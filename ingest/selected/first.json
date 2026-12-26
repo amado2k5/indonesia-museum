@@ -1632,7 +1632,7 @@
    "id": "event/banda-1621",
    "kind": "event",
    "label": "Banda, 1621",
-   "desc": "In 1621 the Dutch East India Company attacked the Banda Islands; many islanders were killed, and survivors were deported to Batavia.",
+   "desc": "In 1621 the Dutch East India Company under Jan Pieterszoon Coen attacked the Banda Islands, executed leading men and deported or enslaved people of Banda; some escaped.",
    "start": {
     "y": 1621,
     "s": 0
@@ -1649,14 +1649,14 @@
      "in_area",
      "area/maluku",
      {
-      "s": 1
+      "s": 2
      }
     ]
    ],
    "x": {
     "frame": "banda-1621",
     "s": {
-     "desc": 0
+     "desc": 1
     }
    },
    "src": [
@@ -1664,6 +1664,11 @@
      "id": "source/globalise-portal",
      "line": "texts/globalise-portal/pages/explore/research-guides/theme-malukan-history.md",
      "loc": "Tristan Mostert, “Researching Malukan history through Globalise” (research guide)"
+    },
+    {
+     "id": "source/nationaalarchief-banda",
+     "loc": "“Genocide op Banda (1621)”",
+     "url": "https://www.nationaalarchief.nl/beleven/onderwijs/bronnenbox/hoe-ging-het-verder-op-banda"
     },
     {
      "id": "source/indonesia-museum",

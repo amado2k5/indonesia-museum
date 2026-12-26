@@ -49,6 +49,66 @@
    "url": "https://github.com/globalise-huygens/globalise-portal-content",
    "publisher": "Globalise project, Huygens Institute",
    "terms": "CC BY 4.0 (globalise.nl/content/licences-and-reuse: texts on the portal)"
+  },
+  {
+   "id": "source/nationaalarchief-banda",
+   "kind": "web-page",
+   "label": "Nationaal Archief: “Genocide op Banda (1621)”",
+   "desc": "A teaching page of the Dutch National Archives on Banda, with extracts from Company papers, in Dutch",
+   "lic": "read-only",
+   "url": "https://www.nationaalarchief.nl/beleven/onderwijs/bronnenbox/hoe-ging-het-verder-op-banda",
+   "publisher": "Nationaal Archief, The Hague",
+   "terms": "General conditions, article 4: reuse of the information is encouraged unless stated otherwise; no named open licence. Read and cited, not copied."
+  },
+  {
+   "id": "source/miske-nutmeg",
+   "kind": "web-page",
+   "label": "S.J. Miske, “Colonisation and cultivation: nutmeg production, labour and ecology on the Banda Islands before and after the conquest of 1621”, Journal of Southeast Asian Studies 56 (2025)",
+   "desc": "A research article with an account of 1621",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.1017/S0022463425100787",
+   "publisher": "Cambridge University Press",
+   "terms": "Creative Commons Attribution licence (CC BY 4.0), as stated on the article"
+  },
+  {
+   "id": "source/pala-1621",
+   "kind": "web-page",
+   "label": "Tristan Mostert, with Wim Manuhutu, “1621: violence and depopulation on and around Banda”",
+   "desc": "An article by the historian Tristan Mostert, in cooperation with Wim Manuhutu, on the PALA site of the Westfries Museum",
+   "lic": "read-only",
+   "url": "https://pala.westfriesmuseum.nl/1621-2/1621-article/?lang=en",
+   "publisher": "Westfries Museum",
+   "terms": "© Westfries Museum 2024. Read and cited, not copied."
+  },
+  {
+   "id": "source/pala-echo",
+   "kind": "web-page",
+   "label": "PALA: “Echo”, a theme page of the Westfries Museum",
+   "desc": "A page on the memory of 1621, with a count of the dead",
+   "lic": "read-only",
+   "url": "https://pala.westfriesmuseum.nl/echo/?lang=en",
+   "publisher": "Westfries Museum",
+   "terms": "© Westfries Museum 2024. Read and cited, not copied."
+  },
+  {
+   "id": "source/mostert-spice-war",
+   "kind": "book",
+   "label": "Tristan Mostert, “Spice War” (doctoral thesis, Leiden, 2023)",
+   "desc": "A thesis on the struggle for the Ambon Islands, which reports what the Hikayat Tanah Hitu says of Banda",
+   "lic": "read-only",
+   "url": "https://hdl.handle.net/1887/3589588",
+   "publisher": "Leiden University",
+   "terms": "Open access in the Leiden repository; no open licence stated. Read and cited, not copied."
+  },
+  {
+   "id": "source/borut-wandan",
+   "kind": "web-page",
+   "label": "Ismail Borut, “Hijrah orang Wandan 400 tahun meningalkan Fukarndan” (2022)",
+   "desc": "An article in Indonesian on the Wandan of Banda Eli and Banda Elat",
+   "lic": "read-only",
+   "url": "http://www.saburomedia.com/2022/06/22/hijrah-orang-wandan-400-tahun-meningalkan-fukarndan/",
+   "publisher": "SABUROmedia",
+   "terms": "No licence stated. Read and cited, not copied."
   }
  ]
 }

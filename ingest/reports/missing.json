@@ -75,12 +75,12 @@
    "no_second_source": 1
   },
   "source": {
-   "records": 5,
-   "no_date": 5,
-   "no_place": 5,
-   "no_picture": 5,
+   "records": 11,
+   "no_date": 11,
+   "no_place": 11,
+   "no_picture": 11,
    "no_licence": 0,
-   "no_second_source": 5
+   "no_second_source": 11
   },
   "state": {
    "records": 2,
