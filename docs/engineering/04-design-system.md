@@ -1,0 +1,223 @@
+# Tanah Air: the design system
+
+26 December 2026. This document fixes how the museum of Indonesia looks and moves: colour, type, shape, motion, and
+each screen. It follows `01-concept.md` (the idea) and `03-information-architecture.md` (the pages). The numbers
+are also in `site/design.json`, which the build and the checks read; where this document and that file differ, the
+file is wrong and is corrected. The engine's charter (`docs/engineering/07-eight-designs.md` in `museum-engine`)
+says what the eight museums share and what each must own.
+
+A pile of lontar leaves: wide, low strips with softly rounded ends. The sea ties them; a voyage is a line of
+harbours.
+
+## 1. Colour
+
+- Unbleached cotton with indigo ink (light theme); the indigo vat with pale ink (dark theme).
+- Links are indigo. Soga brown (`second`) sets small labels and the figures of distances.
+- Turmeric (`accent`) marks the harbour or the island the visitor is in, and nothing else. A turmeric mark always
+  has an indigo edge (`accentEdge`), because turmeric alone is too faint on cotton.
+- No batik motif is used as a ground or a border.
+
+Both themes are complete. The theme follows the visitor's system setting, and a control in the footer changes it; the
+choice is kept on the visitor's device and sent nowhere.
+
+| Token | Light | Dark |
+|---|---|---|
+| `ground` | `#F6F1E4` | `#10173A` |
+| `ground2` | `#ECE4D0` | `#1A2350` |
+| `ink` | `#1B2550` | `#F1ECDD` |
+| `ink2` | `#46507A` | `#BDBACB` |
+| `rule` | `#767C9C` | `#7C84AE` |
+| `link` | `#2433A0` | `#AEBBFF` |
+| `visited` | `#5E3A8C` | `#D4B8F7` |
+| `accent` | `#E0A91E` | `#F0BE3C` |
+| `onAccent` | `#1B2550` | `#10173A` |
+| `focus` | `#2433A0` | `#AEBBFF` |
+| `second` | `#6B4423` | `#D9B38C` |
+| `accentEdge` | `#1B2550` | `#F1ECDD` |
+
+### 1.1 Contrast
+
+Every colour is measured on the surface it stands on. Text needs 4.5 to 1 and a control or a mark needs 3 to 1
+(WCAG 2.2, level AA). The engine's contrast check reads the surfaces from `site/design.json` and fails for a colour
+in a style sheet that no surface lists.
+
+| Theme | Surface | Colour | Value | On | Ratio | Needs |
+|---|---|---|---|---|---|---|
+| light | ground | ink | `#1B2550` | `#F6F1E4` | 13.05 | 4.5 |
+| light | ground | ink2 | `#46507A` | `#F6F1E4` | 6.93 | 4.5 |
+| light | ground | link | `#2433A0` | `#F6F1E4` | 9.06 | 4.5 |
+| light | ground | visited | `#5E3A8C` | `#F6F1E4` | 7.57 | 4.5 |
+| light | ground | second | `#6B4423` | `#F6F1E4` | 7.52 | 4.5 |
+| light | ground | rule | `#767C9C` | `#F6F1E4` | 3.63 | 3 |
+| light | ground | focus | `#2433A0` | `#F6F1E4` | 9.06 | 3 |
+| light | ground | accentEdge | `#1B2550` | `#F6F1E4` | 13.05 | 3 |
+| light | ground2 | ink | `#1B2550` | `#ECE4D0` | 11.61 | 4.5 |
+| light | ground2 | ink2 | `#46507A` | `#ECE4D0` | 6.16 | 4.5 |
+| light | ground2 | link | `#2433A0` | `#ECE4D0` | 8.06 | 4.5 |
+| light | ground2 | visited | `#5E3A8C` | `#ECE4D0` | 6.74 | 4.5 |
+| light | ground2 | second | `#6B4423` | `#ECE4D0` | 6.69 | 4.5 |
+| light | ground2 | focus | `#2433A0` | `#ECE4D0` | 8.06 | 3 |
+| light | accent | onAccent | `#1B2550` | `#E0A91E` | 6.91 | 4.5 |
+| dark | ground | ink | `#F1ECDD` | `#10173A` | 14.75 | 4.5 |
+| dark | ground | ink2 | `#BDBACB` | `#10173A` | 9.16 | 4.5 |
+| dark | ground | link | `#AEBBFF` | `#10173A` | 9.42 | 4.5 |
+| dark | ground | visited | `#D4B8F7` | `#10173A` | 9.95 | 4.5 |
+| dark | ground | second | `#D9B38C` | `#10173A` | 8.94 | 4.5 |
+| dark | ground | rule | `#7C84AE` | `#10173A` | 4.78 | 3 |
+| dark | ground | focus | `#AEBBFF` | `#10173A` | 9.42 | 3 |
+| dark | ground | accentEdge | `#F1ECDD` | `#10173A` | 14.75 | 3 |
+| dark | ground2 | ink | `#F1ECDD` | `#1A2350` | 12.70 | 4.5 |
+| dark | ground2 | ink2 | `#BDBACB` | `#1A2350` | 7.89 | 4.5 |
+| dark | ground2 | link | `#AEBBFF` | `#1A2350` | 8.11 | 4.5 |
+| dark | ground2 | visited | `#D4B8F7` | `#1A2350` | 8.57 | 4.5 |
+| dark | ground2 | second | `#D9B38C` | `#1A2350` | 7.70 | 4.5 |
+| dark | ground2 | focus | `#AEBBFF` | `#1A2350` | 8.11 | 3 |
+| dark | accent | onAccent | `#10173A` | `#F0BE3C` | 10.07 | 4.5 |
+
+## 2. Type
+
+| Role | Face | Use |
+|---|---|---|
+| Reading | Literata | All running text, and every name of a person, a place or a thing, wherever it stands |
+| Interface | Plus Jakarta Sans | The museum's own words, labels and figures |
+| Arabic script | Noto Sans Arabic | As the table of scripts says |
+
+All faces are under the SIL Open Font License. The measured coverage is in the engine's
+`docs/engineering/notes/font-lab.md`. Font files are files of this repository, split by Unicode range and cut to the
+characters that the records use. No page fetches a font from another host.
+
+| Step | Size at 18 px base | Use |
+|---|---|---|
+| -1 | 15 px | notes, captions, the colophon or foot |
+| 0 | 18 px | running text |
+| 1 | 21.5 px | lead sentence, headings inside a block |
+| 2 | 26 px | heading of a block |
+| 3 | 31 px | heading of a page on a phone |
+| 4 | 37.5 px | heading of a page |
+| 5 | 45 px | the name of the museum on the home page |
+
+- Scale 1.2. Line height 1.6 for running text, 1.2 for headings. Measure 68 characters at most.
+- Interface text is 14.5 px at the least. Headings have weight 700; running text 400.
+- Sizes are set in `rem`, so a visitor's own text size is kept. Text can be enlarged to 200 % without loss, and the
+  page reflows at 320 px width without sideways scrolling.
+- Figures in tables and counts have equal width (`font-variant-numeric: tabular-nums`).
+- A string in another script is one element with `lang` and `dir`. Inside a line of another direction it is
+  isolated (`<bdi>` or `dir` on its own element). Arabic text in parentheses inside a Latin line is wrapped in the
+  isolates U+2066 and U+2069 by the engine, so that the parentheses do not turn.
+- The first screen preloads two font files at most: the reading face in weight 400 and the interface face, each
+  for the basic Latin range. Every other range loads when a page uses it, with `font-display: swap` and a fallback
+  of matched width so that lines do not jump.
+
+### 2.1 Scripts
+
+| Script or language | Face |
+|---|---|
+| Kawi | Noto Sans Kawi |
+| Javanese | Noto Sans Javanese |
+| Balinese | Noto Sans Balinese |
+| Sundanese | Noto Sans Sundanese |
+| Batak | Noto Sans Batak |
+| Buginese | Noto Sans Buginese |
+| Makasar | Noto Serif Makasar |
+| Rejang | Noto Sans Rejang |
+| Jawi and Pegon | Noto Sans Arabic |
+| Old Javanese and Sanskrit in Latin letters | Literata |
+
+These are the faces proposed for each script. The thin slice proves each one in a browser, with a real name from the
+records, and the check `fonts` then holds it for every built page. A script that Unicode does not hold is shown as a
+picture of the object, with its reading as text. Search finds a name with and without its marks; the folds for this
+museum are in `schema/search.json`.
+
+## 3. Shape and space
+
+- A strip is a panel with ends of 18 px radius and one binding dot of 8 px at its left end (at its right end in a
+  right-to-left page).
+- A list is a pile of strips with 6 px between them.
+- A voyage is a line with a round mark for each harbour. The distance stands between two marks, in days of sailing
+  where a source gives it and in kilometres otherwise.
+- The script of an island stands in the leaf margin of that island's pages only.
+
+- Corners: controls 10 px, panels 18 px, figures 6 px.
+- Space is counted in steps of 4 px: 4, 8, 12, 16, 24, 32, 48, 64, 96.
+- Texture: one binding dot at the left end of a strip. Textures are drawn in CSS or SVG by the build. No texture
+  is a photograph, and none lies behind text.
+- Layout: strips. Text column 46 rem at most. Margin: none; a voyage is a line of harbours, across on wide screens
+  and down on phones.
+
+## 4. Motion
+
+| Move | Time | Curve | What moves |
+|---|---|---|---|
+| sailOn | 300 ms | `cubic-bezier(.25,.8,.25,1)` | the next harbour slides in from the side the route runs |
+
+- These are the only movements of the museum. Nothing moves by itself: no carousel, no parallax, no film that starts
+  alone.
+- With `prefers-reduced-motion: reduce`, every movement is replaced by an immediate change.
+- A movement never carries meaning alone: the page that it leads to has its own address and its own heading.
+
+## 5. Each screen
+
+| Screen | What changes |
+|---|---|
+| Phone, upright (320 to 430 wide) | A voyage runs down the page, harbours as marks on a line at the left. Strips fill the width. |
+| Phone, on its side (740 × 360, 844 × 390) | A voyage runs across; the strip of the harbour in view stands under the line. |
+| Tablet (768 to 1024) | A voyage runs across. Strips are 46 rem wide at most. |
+| Laptop (1280 to 1440) | The line of harbours stays at the top of the page (`position: sticky`) while the strips of one harbour are read. |
+| Large screen (1920) | As the laptop, base size 20 px. |
+| TV and projector (2560, 3840) | Base size 28 px and 40 px. Sail on and Go ashore are the first two stops of the remote. |
+
+- Checked sizes: 320 × 568, 360 × 740, 390 × 844, 430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768,
+  1280 × 720, 1366 × 768, 1440 × 900, 1920 × 1080, 2560 × 1440, 3840 × 2160.
+- From 2560 px up the base size grows, because such a screen is read from across a room. Nothing depends on a
+  pointer: every control can be reached and used with the keys of a keyboard or a remote, in the order of the page.
+- A phone on its side has little height. No bar stays fixed that takes more than 48 px of it.
+
+## 6. Controls and states
+
+- The focus ring is 3 px in the `focus` colour, 2 px away from the control, on every control and link. It is never
+  removed.
+- A control is at least 44 by 44 px. A link in running text is exempt, as WCAG allows.
+- A part that a script fills has three designed states: an answer, an empty answer, and the service away. The words
+  of each are in `03-information-architecture.md`. In the third state the page gives a plain link that does the
+  same work without the service.
+- Every page is complete without scripts. A script may add a movement or a filter; it never adds content.
+- No state is shown by colour alone: the current place has words ("you are here") or `aria-current`, and a mark.
+
+## 7. A slow connection
+
+- The text of a page is in its HTML. Style sheets, fonts and pictures come after it and never hold it back.
+- Every picture has its width and height in the HTML, loads lazily below the first screen, and has a text
+  alternative. A page is useful before any picture has arrived.
+- The budgets for style sheets and scripts are in `museum.json`, and the built check holds them.
+- The browser check loads pages over a slow connection (150 ms for each request, pictures half a second late) and
+  fails when the page jumps while it arrives.
+
+## 8. The quiet page
+
+A page about painful history carries `data-tone="quiet"`. On it:
+
+- The strips lose their binding dot and the turmeric mark.
+- No picture as decoration; the line of a voyage is not drawn.
+- The accounts stand as strips of equal type, each with its sources in the next strip.
+
+- It never has a preview card with a picture. It uses the museum's text card.
+
+## 9. The preview card
+
+`/share.jpg`, a JPEG of 1200 by 630 px: Cotton ground, one strip with its binding dot, the name in Literata, and a
+line of five harbours with one in turmeric. A record with a picture that may be shown uses that picture, cut by the
+engine. A record under a frame, or with a caution flag, uses `/share.jpg`.
+
+## 10. What this design does not use
+
+- Nothing that Egypt's or Morocco's museum uses as its voice: their faces, their grounds, their header words, their
+  motion.
+- No ruin at sunset, no war picture as decoration, no pattern taken from a people as wallpaper.
+- No picture of a prophet or a Companion, in any tradition's art. Human remains stand behind a notice with a blurred
+  preview.
+
+## 11. What the thin slice proves
+
+- Each face of section 2 with real names, in both themes, at 320 px and at 3840 px.
+- Each movement of section 4, with and without reduced motion.
+- The contrast table against the rendered page, not only against the tokens.

@@ -59,7 +59,7 @@ by work order; no page states a date from this table.
 | The harbour sultanates | about 1270 to 1700 | Pasai, Demak, Aceh, Banten, Makassar, Ternate, Tidore, Banjarmasin |
 | The spice race and the Company | 1511 to 1799 | Malacca, Ambon, Banda, Batavia |
 | The Netherlands Indies | 1800 to 1942 | the Java War, the Aceh War, the national awakening |
-| Occupation and revolution | 1942 to 1949 | |
+| Japanese rule and the war of independence | 1942 to 1949 | |
 | The Republic | 1950 to today | |
 
 Voyages overlap, as the routes did. Each island page tells the island's own order, because the islands entered
