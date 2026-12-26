@@ -11,7 +11,8 @@ harbours.
 
 ## 1. Colour
 
-- Unbleached cotton with indigo ink (light theme); the indigo vat with pale ink (dark theme).
+- Unbleached cotton with indigo ink (light theme); the indigo vat with pale ink (dark theme). A panel is the
+  green-grey of a dried lontar leaf in the light theme (`ground2`).
 - Links are indigo. Soga brown (`second`) sets small labels and the figures of distances.
 - Turmeric (`accent`) marks the harbour or the island the visitor is in, and nothing else. A turmeric mark always
   has an indigo edge (`accentEdge`), because turmeric alone is too faint on cotton.
@@ -23,7 +24,7 @@ choice is kept on the visitor's device and sent nowhere.
 | Token | Light | Dark |
 |---|---|---|
 | `ground` | `#F8EFD6` | `#10173A` |
-| `ground2` | `#ECE4D0` | `#1A2350` |
+| `ground2` | `#DEE3C0` | `#1A2350` |
 | `ink` | `#1B2550` | `#F1ECDD` |
 | `ink2` | `#46507A` | `#BDBACB` |
 | `rule` | `#767C9C` | `#7C84AE` |
@@ -52,12 +53,12 @@ in a style sheet that no surface lists.
 | light | ground | rule | `#767C9C` | `#F8EFD6` | 3.57 | 3 |
 | light | ground | focus | `#2433A0` | `#F8EFD6` | 8.90 | 3 |
 | light | ground | accentEdge | `#1B2550` | `#F8EFD6` | 12.83 | 3 |
-| light | ground2 | ink | `#1B2550` | `#ECE4D0` | 11.61 | 4.5 |
-| light | ground2 | ink2 | `#46507A` | `#ECE4D0` | 6.16 | 4.5 |
-| light | ground2 | link | `#2433A0` | `#ECE4D0` | 8.06 | 4.5 |
-| light | ground2 | visited | `#5E3A8C` | `#ECE4D0` | 6.74 | 4.5 |
-| light | ground2 | second | `#6B4423` | `#ECE4D0` | 6.69 | 4.5 |
-| light | ground2 | focus | `#2433A0` | `#ECE4D0` | 8.06 | 3 |
+| light | ground2 | ink | `#1B2550` | `#DEE3C0` | 11.11 | 4.5 |
+| light | ground2 | ink2 | `#46507A` | `#DEE3C0` | 5.90 | 4.5 |
+| light | ground2 | link | `#2433A0` | `#DEE3C0` | 7.71 | 4.5 |
+| light | ground2 | visited | `#5E3A8C` | `#DEE3C0` | 6.45 | 4.5 |
+| light | ground2 | second | `#6B4423` | `#DEE3C0` | 6.40 | 4.5 |
+| light | ground2 | focus | `#2433A0` | `#DEE3C0` | 7.71 | 3 |
 | light | accent | onAccent | `#1B2550` | `#E0A91E` | 6.91 | 4.5 |
 | light | accent | focus | `#2433A0` | `#E0A91E` | 4.80 | 3 |
 | dark | ground | ink | `#F1ECDD` | `#10173A` | 14.75 | 4.5 |
