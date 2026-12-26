@@ -40,7 +40,8 @@
 
 /* Pictures: the corner of a figure, the caption and its licence beneath. */
 .m-fig { margin-block: var(--space-24); }
-.m-fig img { display: block; border-radius: var(--radius-figure); max-height: 80vh; width: auto; }
+/* The width is stated, not auto: only so does a picture that has not arrived keep the room that its width and height ask for. */
+.m-fig img { display: block; border-radius: var(--radius-figure); width: min(100%, 46rem); max-height: 80vh; object-fit: contain; object-position: left; }
 .m-fig figcaption { font-family: var(--face-interface); font-size: var(--interface-size); color: var(--ink2); margin-block-start: var(--space-8); max-width: var(--measure); }
 .m-cap { color: var(--ink); }
 .still, .chart-frame { border: 1px solid var(--rule); border-radius: var(--radius-figure); overflow: hidden; margin-block-end: var(--space-16); }
