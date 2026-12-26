@@ -56,7 +56,7 @@ export function nameLine(v: RecordView): Raw | '' {
   const rows = v.names.filter((n) => !['variant', 'old', 'romanised'].includes(n.type ?? '') && !seen.has(n.text) && seen.add(n.text))
     .map((n, i) => ({ n, i })).sort((a, b) => rank(a.n.lang) - rank(b.n.lang) || a.i - b.i).map((x) => x.n);
   if (!rows.length) return '';
-  return h`<p class="forms">${join(rows.map((n) => h`<span class="form">${name(n.text, n.lang)}${n.latin ? h` ${name(n.latin, n.latinLang)}` : ''} <span class="forms-lang">${n.langName}</span>${cites(n.note)}</span>`), raw(' <span class="forms-dot" aria-hidden="true">·</span> '))}</p>`;
+  return h`<p class="forms">${join(rows.map((n) => h`<span class="form">${name(n.text, n.lang)}${n.latin ? h` ${name(n.latin, n.latinLang)}` : ''} <span class="forms-lang">${n.langName}</span>${cites(n.note)}</span>`), raw(' '))}</p>`;
 }
 
 const part = (p: Part): Raw => h`${p.href ? h`<a href="${p.href}"${p.external ? raw(' rel="external"') : ''}>${p.text}</a>` : p.text}${cites(p.note)}`;

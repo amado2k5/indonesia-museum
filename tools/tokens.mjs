@@ -24,7 +24,8 @@ export function tokensCss(design) {
   // The steps of the scale, each rounded to half a pixel at the base size, as the design system lists them.
   const steps = [-1, 0, 1, 2, 3, 4, 5].map((n) => `  --step-${n < 0 ? 'small' : n}: ${rem(half(type.base * type.scale ** n))};`).join('\n');
   const space = [4, 8, 12, 16, 24, 32, 48, 64, 96].map((px) => `  --space-${px}: ${rem(px)};`).join('\n');
-  const stack = (face, generic) => `"${face}", "${face} Fallback", ${generic}`;
+  // The stand-ins of site/styles/fallback.css, the first that the device has: `more` counts those after the first.
+  const stack = (face, generic, more = 0) => [`"${face}"`, `"${face} Fallback"`, ...Array.from({ length: more }, (_, i) => `"${face} Fallback ${i + 2}"`), generic].join(', ');
   const percent = (px) => `${trim((px / 16) * 100)}%`;
   const wide = Object.entries(type.steps).sort(([a], [b]) => Number(a) - Number(b));
   const projector = type.steps['1600'];
@@ -41,9 +42,9 @@ ${set('dark').replace(/^/gm, '  ')}
 ${set('dark')}
 }
 html {
-  --face-reading: ${stack(faces.reading, 'serif')};
+  --face-reading: ${stack(faces.reading, 'serif', 2)};
   --face-interface: ${stack(faces.interface, 'sans-serif')};
-  --face-arabic: ${stack(faces.arabic[0], 'sans-serif')};
+  --face-arabic: ${stack(faces.arabic[0], 'sans-serif', 1)};
 ${steps}
   --interface-size: ${rem(type.interfaceSize)};
   --leading: ${type.leading};

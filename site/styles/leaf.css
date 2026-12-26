@@ -9,8 +9,9 @@
 .kept-number { display: block; }
 .forms { font-size: var(--step-1); margin-block-end: var(--space-8); }
 .forms-lang, .names-of { color: var(--ink2); }
-/* On a narrow page each name has its own line, so the lines break in the same place before and after our typeface arrives. */
-@media (max-width: 47.99rem) { .form { display: block; } .forms-dot { display: none; } }
+/* Each name has its own line, and what stands in it adds nothing to the height: so the lines are the same before and after our typefaces arrive. */
+.form { display: block; }
+.form > * { line-height: 1; }
 .lede { font-size: var(--step-1); line-height: 1.45; }
 .note, .m-derived, .m-written, .credit, .tie { color: var(--ink2); }
 .notice { border: 1px solid var(--rule); border-radius: var(--radius-panel); padding: var(--space-12) var(--space-16); font-family: var(--face-interface); }
