@@ -1,0 +1,51 @@
+{
+ "built": "2026-12-26",
+ "note": "Sources of Indonesia's open data and maps that were listed, not harvested, with the reason. Indonesia data-and-maps helper.",
+ "items": [
+  {
+   "name": "David Rumsey Map Collection: maps of the East Indies, Java, Sumatra, Borneo and the archipelago",
+   "url": "https://www.davidrumsey.com/luna/servlet/view/search?q=Indonesia",
+   "licence": "CC BY-NC-SA 3.0 (the collection's stated terms): non-commercial, so listed, not downloaded (brief)"
+  },
+  {
+   "name": "Library of Congress, Geography and Map Division: maps of the Netherlands East Indies and Indonesia",
+   "url": "https://www.loc.gov/maps/?q=netherlands+indies",
+   "licence": "many 'no known restrictions' items, but www.loc.gov answered every API request from this client with a Cloudflare 'Just a moment' challenge (403); not bypassed. Revisit in a browser session."
+  },
+  {
+   "name": "Leiden University Libraries (KITLV) maps of the Indonesian archipelago",
+   "url": "https://digitalcollections.universiteitleiden.nl/",
+   "licence": "per item; not read: the collection's browse and search run under /search, which robots.txt disallows, no OAI-PMH endpoint answered (/oai2 404), and the library is moving all 560,000 objects into its catalogue during 2026 (https://www.library.universiteitleiden.nl/special-collections/relocation-digital-collections). Revisit after the move."
+  },
+  {
+   "name": "Smithsonian Global Volcanism Program, Volcanoes of the World (Indonesia's 130+ Holocene volcanoes, eruption histories)",
+   "url": "https://volcano.si.edu/",
+   "licence": "not read: volcano.si.edu's robots.txt disallows ClaudeBot by name (and declares ai-train=no), so it is link-only under the brief's rule, including its webservices host. NOAA NCEI's volcano tables (U.S. public domain) were taken instead; they carry the GVP volcano numbers for cross-reference."
+  },
+  {
+   "name": "BPS Statistics Indonesia (tables, Statistik Indonesia yearbooks)",
+   "url": "https://www.bps.go.id/",
+   "licence": "robots.txt and pages answer with a Cloudflare challenge (403); the WebAPI (webapi.bps.go.id) needs a registered account and key, which would be the founder's account: not registered. Link-only. The BPS-sourced boundaries come through OCHA COD-AB (CC BY-IGO) and geoBoundaries ADM2."
+  },
+  {
+   "name": "Ministry of Education and Culture heritage portals (Cagar Budaya register, museum registry, ESI, Dapobud)",
+   "url": "https://kebudayaan.kemdikbud.go.id/",
+   "licence": "answer '403 Country Block' outside Indonesia (lead's survey); never reached through a VPN or proxy. Link-only."
+  },
+  {
+   "name": "Komnas HAM (National Human Rights Commission) reports",
+   "url": "https://www.komnasham.go.id/",
+   "licence": "robots.txt disallows ClaudeBot by name (lead's survey): link-only"
+  },
+  {
+   "name": "Noto Serif Makasar (OFL), the only Noto font for the Makasar script",
+   "url": "https://github.com/notofonts/makasar/releases",
+   "licence": "SIL OFL 1.1; not downloaded: github.com's robots.txt disallows /*/releases/download/ (and /*/raw/) for every agent, and the font is not in google/fonts. Fetch by hand if wanted."
+  },
+  {
+   "name": "Copernicus/Smithsonian-independent: geoBoundaries has no IDN ADM3; the kecamatan polygons come from OCHA COD-AB (places/hdx/cod-ab-idn)",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM3/",
+   "licence": "n/a (not found on geoBoundaries)"
+  }
+ ]
+}

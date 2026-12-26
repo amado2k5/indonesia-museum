@@ -1,0 +1,2099 @@
+{
+ "note": "Internet Archive books on Indonesia, chosen by hand by the Indonesia books helper on 26 Dec 2026 (shape of syria-books.json). Each identifier was checked against archive.org's metadata API on 26 Dec 2026 with scripts/check_ia_items.py: present, not lending-only, has a PDF, PDFs under 2 GB, and title, description, subjects and creator screened with scripts/indonesia_screen.py (the AGENTS.md hard block with the Indonesian names). Status: pd = published before 1931 (US public domain) or author dead more than 70 years; crown-expired = UK government publication of 1945 or earlier; us-gov = US federal work; pd-author = author dead more than 70 years but the scanned edition is later or not stated (read and cite); read-only = in copyright or unclear (modern scholarship, including the open-access KITLV and other OAPEN books, whose licences are usually CC BY-NC-ND: read and cite only). Labels name the work from archive.org's metadata; where a volume's contents are inferred they say 'check the title page'. Items whose text layer will be poor (Arabic script, Jawi, Javanese, Dutch of before 1800) are listed in sources-raw/indonesia-ocr-needed.txt. Run with BOOKS_COPY_FROM so items other countries already hold are copied. Report: sources-raw/indonesia-books-report.md.",
+ "items": [
+  [
+   "historyjava02raffgoog",
+   "T. S. Raffles, The history of Java (1817)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyjava00raffgoog",
+   "T. S. Raffles, The history of Java (1830 edition)",
+   "pd",
+   "en"
+  ],
+  [
+   "antiquarianjava",
+   "T. S. Raffles, Antiquarian, architectural and landscape illustrations of the History of Java (1844)",
+   "pd",
+   "en"
+  ],
+  [
+   "memoiroflifepubl00raff",
+   "S. Raffles, Memoir of the life and public services of Sir Thomas Stamford Raffles (1830)",
+   "pd",
+   "en"
+  ],
+  [
+   "historysumatrac00marsgoog",
+   "W. Marsden, The history of Sumatra (1784)",
+   "pd",
+   "en"
+  ],
+  [
+   "dli.ministry.28820",
+   "W. Marsden, The history of Sumatra, third edition (1811)",
+   "pd",
+   "en"
+  ],
+  [
+   "india.history.resource.100493",
+   "W. Marsden, Plates to the History of Sumatra (1810)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyindianar01crawgoog",
+   "J. Crawfurd, History of the Indian Archipelago (1820), vol. 1",
+   "pd",
+   "en"
+  ],
+  [
+   "historyindianar02crawgoog",
+   "J. Crawfurd, History of the Indian Archipelago (1820), vol. 2",
+   "pd",
+   "en"
+  ],
+  [
+   "historyindianar03crawgoog",
+   "J. Crawfurd, History of the Indian Archipelago (1820), vol. 3",
+   "pd",
+   "en"
+  ],
+  [
+   "adescriptivedic00crawgoog",
+   "J. Crawfurd, A descriptive dictionary of the Indian Islands and adjacent countries (1856)",
+   "pd",
+   "en"
+  ],
+  [
+   "grammardictionar00craw",
+   "J. Crawfurd, A grammar and dictionary of the Malay language (1852), vol. 1",
+   "pd",
+   "en"
+  ],
+  [
+   "grammardictionar02craw",
+   "J. Crawfurd, A grammar and dictionary of the Malay language (1852), vol. 2",
+   "pd",
+   "en"
+  ],
+  [
+   "MalayArchipelag00WallA",
+   "A. R. Wallace, The Malay Archipelago (1874 edition of 1869)",
+   "pd",
+   "en"
+  ],
+  [
+   "achehnese00wilkgoog",
+   "C. Snouck Hurgronje, The Achehnese (1906), vol. 1",
+   "pd",
+   "en"
+  ],
+  [
+   "achehnese01wilkgoog",
+   "C. Snouck Hurgronje, The Achehnese (1906), vol. 2",
+   "pd",
+   "en"
+  ],
+  [
+   "deatjehersuitgop01hurg",
+   "C. Snouck Hurgronje, De Atjehers (1893-94), vol. 1",
+   "pd",
+   "nl"
+  ],
+  [
+   "hetgajlandenzij00hurggoog",
+   "C. Snouck Hurgronje, Het Gajōland en zijne bewoners (1903)",
+   "pd",
+   "nl"
+  ],
+  [
+   "11557771bsb",
+   "C. Snouck Hurgronje, Mekka, vol. 1 (1888)",
+   "pd",
+   "de"
+  ],
+  [
+   "11557772bsb",
+   "C. Snouck Hurgronje, Mekka, vol. 2 (1889): the Jawa community in Mecca",
+   "pd",
+   "de"
+  ],
+  [
+   "bilderausmekkami00snou",
+   "C. Snouck Hurgronje, Bilder aus Mekka (1889)",
+   "pd",
+   "de"
+  ],
+  [
+   "in.ernet.dli.2015.79944",
+   "C. Snouck Hurgronje, Mekka in the latter part of the 19th century (English translation, 1931)",
+   "pd-author",
+   "en"
+  ],
+  [
+   "nederlandendeisl00hurg",
+   "C. Snouck Hurgronje, Nederland en de Islâm (1915)",
+   "pd",
+   "nl"
+  ],
+  [
+   "MN40104ucmf_2",
+   "C. Snouck Hurgronje, De Islam in Nederlandsch-Indië (1913)",
+   "pd",
+   "nl"
+  ],
+  [
+   "mohammedanismlec00hurg",
+   "C. Snouck Hurgronje, Mohammedanism: lectures (1916)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.80931",
+   "C. Snouck Hurgronje, Verspreide geschriften, vol. 1 (1923)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.80930",
+   "C. Snouck Hurgronje, Verspreide geschriften, vol. 2 (1923)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.80929",
+   "C. Snouck Hurgronje, Verspreide geschriften, vol. 3 (1923)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.80928",
+   "C. Snouck Hurgronje, Verspreide geschriften, vol. 4 (1924)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.80927",
+   "C. Snouck Hurgronje, Verspreide geschriften, vol. 5 (1925)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.80926",
+   "C. Snouck Hurgronje, Verspreide geschriften, vol. 6 (1927)",
+   "pd",
+   "nl"
+  ],
+  [
+   "oudennieuwoostin01vale",
+   "F. Valentijn, Oud en nieuw Oost-Indiën (1724-26), vol. 1",
+   "pd",
+   "nl"
+  ],
+  [
+   "oudennieuwoostin02vale",
+   "F. Valentijn, Oud en nieuw Oost-Indiën (1724-26), vol. 2",
+   "pd",
+   "nl"
+  ],
+  [
+   "oudennieuwoostin03vale",
+   "F. Valentijn, Oud en nieuw Oost-Indiën (1724-26), vol. 3",
+   "pd",
+   "nl"
+  ],
+  [
+   "oudennieuwoostin05vale",
+   "F. Valentijn, Oud en nieuw Oost-Indiën (1724-26), vol. 5",
+   "pd",
+   "nl"
+  ],
+  [
+   "franoisvalentij00valegoog",
+   "F. Valentijn's Oud en nieuw Oost-Indiën, ed. S. Keijzer (1856-58)",
+   "pd",
+   "nl"
+  ],
+  [
+   "DAmboinscheRari00Rump",
+   "G. E. Rumphius, D'Amboinsche rariteitkamer (1705)",
+   "pd",
+   "nl"
+  ],
+  [
+   "mobot31753002765177",
+   "Rumphius gedenkboek 1702-1902 (1902)",
+   "pd",
+   "nl"
+  ],
+  [
+   "javageographisc00vethgoog",
+   "P. J. Veth, Java, geographisch, ethnologisch, historisch (1875-84)",
+   "pd",
+   "nl"
+  ],
+  [
+   "javageographisc01vethgoog",
+   "P. J. Veth, Java, geographisch, ethnologisch, historisch (1875-84)",
+   "pd",
+   "nl"
+  ],
+  [
+   "javageographisc02vethgoog",
+   "P. J. Veth, Java, geographisch, ethnologisch, historisch (1875-84)",
+   "pd",
+   "nl"
+  ],
+  [
+   "javageographisc03vethgoog",
+   "P. J. Veth, Java, geographisch, ethnologisch, historisch (1875-84)",
+   "pd",
+   "nl"
+  ],
+  [
+   "middensumatrare00unkngoog",
+   "P. J. Veth (ed.), Midden-Sumatra: the Sumatra expedition of 1877-79 (1881)",
+   "pd",
+   "nl"
+  ],
+  [
+   "middensumatrare01unkngoog",
+   "P. J. Veth (ed.), Midden-Sumatra (1881)",
+   "pd",
+   "nl"
+  ],
+  [
+   "middensumatrare02unkngoog",
+   "P. J. Veth (ed.), Midden-Sumatra (1881)",
+   "pd",
+   "nl"
+  ],
+  [
+   "middensumatrare03unkngoog",
+   "P. J. Veth (ed.), Midden-Sumatra (1881)",
+   "pd",
+   "nl"
+  ],
+  [
+   "atchinenzijnebe00vethgoog",
+   "P. J. Veth, Atchin en zijne betrekkingen tot Nederland (1873)",
+   "pd",
+   "nl"
+  ],
+  [
+   "voyagestextearab01ibnb",
+   "Ibn Battuta, Voyages, Arabic text with French translation, ed. Defrémery and Sanguinetti, vol. 1 (1874 printing)",
+   "pd",
+   "ar"
+  ],
+  [
+   "voyagestextearab02ibnb",
+   "Ibn Battuta, Voyages, ed. Defrémery and Sanguinetti, vol. 2",
+   "pd",
+   "ar"
+  ],
+  [
+   "voyagestextearab03ibnb",
+   "Ibn Battuta, Voyages, ed. Defrémery and Sanguinetti, vol. 3",
+   "pd",
+   "ar"
+  ],
+  [
+   "voyagestextearab04ibnb",
+   "Ibn Battuta, Voyages, ed. Defrémery and Sanguinetti, vol. 4 (Sumatra and the sultan of Samudra)",
+   "pd",
+   "ar"
+  ],
+  [
+   "in.ernet.dli.2015.132127",
+   "Ibn Battuta, The travels of Ibn Batuta, trans. S. Lee (1829)",
+   "pd",
+   "en"
+  ],
+  [
+   "dli.ernet.16353",
+   "Ibn Battuta, Travels in Asia and Africa 1325-1354, trans. H. A. R. Gibb (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "firstvoyageround00piga",
+   "A. Pigafetta, The first voyage round the world, by Magellan, trans. Lord Stanley (Hakluyt, 1874)",
+   "pd",
+   "en"
+  ],
+  [
+   "magellansvoyagea02piga",
+   "A. Pigafetta, Magellan's voyage around the world, ed. J. A. Robertson (1906), vol. 2: the Moluccas",
+   "pd",
+   "en"
+  ],
+  [
+   "babad-tanah-djawi-rijckevorsel",
+   "Babad Tanah Djawi, ed. L. van Rijckevorsel (1925)",
+   "pd",
+   "jv"
+  ],
+  [
+   "babad-tanah-jawi",
+   "Serat Babad Tanah Jawi, prose edition after J. J. Meinsma (1874), Indonesian edition of 2014",
+   "read-only",
+   "id"
+  ],
+  [
+   "sumatrahistoired00marr",
+   "A. Marre, Sumatra: histoire des rois de Pasey (Hikayat Raja Pasai, 1874)",
+   "pd",
+   "fr"
+  ],
+  [
+   "biostor-283431",
+   "J. P. Mead, A romanized version of the Hikayat Raja-Raja Pasai (JSBRAS, 1914)",
+   "pd",
+   "ms"
+  ],
+  [
+   "hikayat-raja-raja-pasai",
+   "A. H. Hill, Hikayat Raja-Raja Pasai with English translation (JMBRAS, 1960)",
+   "read-only",
+   "en"
+  ],
+  [
+   "india.history.resource.35061",
+   "Malay Annals (Sejarah Melayu), trans. J. Leyden, introduction by T. S. Raffles (1821)",
+   "pd",
+   "en"
+  ],
+  [
+   "malay-annals-C.-C.-Brown",
+   "C. C. Brown, The Malay Annals translated from Raffles MS 18 (1952)",
+   "read-only",
+   "en"
+  ],
+  [
+   "autobiographyofm00abdu",
+   "Munshi Abdullah, The autobiography of Munshi Abdullah, trans. W. G. Shellabear (1918)",
+   "pd",
+   "en"
+  ],
+  [
+   "malaygrammar00winsrich",
+   "R. O. Winstedt, Malay grammar (1913)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.502629",
+   "Papers on Malay subjects (1923 printing; catalogued under R. O. Winstedt)",
+   "pd",
+   "en"
+  ],
+  [
+   "aeg2034.0001.001.umich.edu",
+   "R. J. Wilkinson, A Malay-English dictionary (1901-03)",
+   "pd",
+   "en"
+  ],
+  [
+   "malaymagicbeing00blaggoog",
+   "W. W. Skeat, Malay magic (1900)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.gov.ignca.10716",
+   "H. Kern, Verspreide geschriften, vol. 3 (1915)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.10717",
+   "H. Kern, Verspreide geschriften, vol. 4 (1916)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.10718",
+   "H. Kern, Verspreide geschriften, vol. 5 (1916)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.10719",
+   "H. Kern, Verspreide geschriften, vol. 6 (1917)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.69429",
+   "H. Kern, Verspreide geschriften, vol. 7 (1917)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.10721",
+   "H. Kern, Verspreide geschriften, vol. 8 (1918)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.10722",
+   "H. Kern, Verspreide geschriften, vol. 9 (1920)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.69423",
+   "H. Kern, Verspreide geschriften, vol. 2 (1913)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.10725",
+   "H. Kern, Verspreide geschriften, vol. 12 (1924)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.10749",
+   "N. J. Krom, Inleiding tot de Hindoe-Javaansche kunst, 2nd ed. (1920), vol. 1",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.10750",
+   "N. J. Krom, Inleiding tot de Hindoe-Javaansche kunst, 2nd ed. (1920), vol. 2",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.16469",
+   "N. J. Krom, Inleiding tot de Hindoe-Javaansche kunst, plates, part 1 (1923)",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.csl.8725",
+   "N. J. Krom and T. van Erp, Barabudur: archaeological description, vol. 1 (1927)",
+   "pd",
+   "en"
+  ],
+  [
+   "dli.csl.8638",
+   "N. J. Krom and T. van Erp, Barabudur: archaeological description, vol. 2 (1927)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.283116",
+   "N. J. Krom, The life of Buddha on the stupa of Barabudur (1926)",
+   "pd",
+   "en"
+  ],
+  [
+   "dli.ministry.26640",
+   "W. F. Stutterheim, Pictorial history of civilization in Java (1927)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.529111",
+   "W. F. Stutterheim, Indian influences in old-Balinese art (1935)",
+   "pd-author",
+   "en"
+  ],
+  [
+   "lettersajavanes00kartgoog",
+   "R. A. Kartini, Letters of a Javanese princess, trans. A. L. Symmers (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "armijn-pane-raden-adjeng-kartini-1938-habis-gelap-terbitlah-terang",
+   "R. A. Kartini, Habis gelap terbitlah terang, trans. Armijn Pane (1938)",
+   "read-only",
+   "id"
+  ],
+  [
+   "notes-on-the-malay-archipelago",
+   "W. P. Groeneveldt, Notes on the Malay Archipelago and Malacca compiled from Chinese sources (1876)",
+   "pd",
+   "en"
+  ],
+  [
+   "supplementary-jottings-malay-archipelago",
+   "W. P. Groeneveldt, Supplementary jottings to the Notes on the Malay Archipelago (1896)",
+   "pd",
+   "en"
+  ],
+  [
+   "catalogusderarc00brangoog",
+   "W. P. Groeneveldt and J. L. A. Brandes, Catalogus der archeologische verzameling van het Bataviaasch Genootschap (1887)",
+   "pd",
+   "nl"
+  ],
+  [
+   "arecordbuddhist00takagoog",
+   "I-tsing, A record of the Buddhist religion as practised in India and the Malay Archipelago, trans. J. Takakusu (1896)",
+   "pd",
+   "en"
+  ],
+  [
+   "part-i-notes-on-the-relations-and-trade-of-china",
+   "W. W. Rockhill, Notes on the relations and trade of China with the Eastern Archipelago, part 1 (T'oung Pao, 1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "notes-on-the-relations-and-trade-of-china-with-the-eastern-archipelago_II",
+   "W. W. Rockhill, Notes on the relations and trade of China with the Eastern Archipelago, part 2 (T'oung Pao, 1915)",
+   "pd",
+   "en"
+  ],
+  [
+   "chaujukuahiswork00chao",
+   "Chau Ju-kua (Zhao Rugua), his work on the Chinese and Arab trade, trans. F. Hirth and W. W. Rockhill (1911)",
+   "pd",
+   "en"
+  ],
+  [
+   "dli.ministry.00951",
+   "The book of Duarte Barbosa, ed. M. L. Dames, vol. 1 (Hakluyt, 1918)",
+   "pd",
+   "en"
+  ],
+  [
+   "dli.ministry.00952",
+   "The book of Duarte Barbosa, ed. M. L. Dames, vol. 2 (Hakluyt, 1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "voyagejohnhuygh00tielgoog",
+   "The voyage of John Huyghen van Linschoten to the East Indies (Hakluyt, 1885), vol. 1",
+   "pd",
+   "en"
+  ],
+  [
+   "voyagejohnhuygh01tielgoog",
+   "The voyage of John Huyghen van Linschoten to the East Indies (Hakluyt, 1885), vol. 2",
+   "pd",
+   "en"
+  ],
+  [
+   "itinerariovoyage01lins",
+   "J. H. van Linschoten, Itinerario, ed. H. Kern (Linschoten-Vereeniging, 1910), vol. 1",
+   "pd",
+   "nl"
+  ],
+  [
+   "travelsludovico00jonegoog",
+   "The travels of Ludovico di Varthema, trans. J. W. Jones (Hakluyt, 1863)",
+   "pd",
+   "en"
+  ],
+  [
+   "beginendevoortganghvandevereenighde",
+   "I. Commelin, Begin ende voortgangh van de Vereenighde Nederlantsche geoctroyeerde Oost-Indische Compagnie (1646)",
+   "pd",
+   "nl"
+  ],
+  [
+   "deeersteschipvaa01rouf",
+   "G. P. Rouffaer and J. W. IJzerman, De eerste schipvaart der Nederlanders naar Oost-Indië onder Cornelis de Houtman, vol. 1 (1915)",
+   "pd",
+   "nl"
+  ],
+  [
+   "deeersteschipvaa03rouf",
+   "G. P. Rouffaer and J. W. IJzerman, De eerste schipvaart der Nederlanders naar Oost-Indië, vol. 3 (1929)",
+   "pd",
+   "nl"
+  ],
+  [
+   "deopkomstvanhet00meingoog",
+   "J. K. J. de Jonge, De opkomst van het Nederlandsch gezag in Oost-Indië (1862-), vol. 1",
+   "pd",
+   "nl"
+  ],
+  [
+   "deopkomstvanhet01devegoog",
+   "J. K. J. de Jonge, De opkomst van het Nederlandsch gezag in Oost-Indië",
+   "pd",
+   "nl"
+  ],
+  [
+   "deopkomstvanhet02devegoog",
+   "J. K. J. de Jonge, De opkomst van het Nederlandsch gezag in Oost-Indië",
+   "pd",
+   "nl"
+  ],
+  [
+   "deopkomstvanhet05devegoog",
+   "J. K. J. de Jonge, De opkomst van het Nederlandsch gezag in Oost-Indië",
+   "pd",
+   "nl"
+  ],
+  [
+   "deopkomstvanhet06devegoog",
+   "J. K. J. de Jonge, De opkomst van het Nederlandsch gezag in Oost-Indië",
+   "pd",
+   "nl"
+  ],
+  [
+   "daghregistergeh00unkngoog",
+   "Dagh-register gehouden int Casteel Batavia, ed. J. A. van der Chijs (1896)",
+   "pd",
+   "nl"
+  ],
+  [
+   "daghregistergeh00rijkgoog",
+   "Dagh-register gehouden int Casteel Batavia (1887-)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.14767",
+   "Dagh-register gehouden int Casteel Batavia, anno 1647-1648 (1903)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.14769",
+   "Dagh-register gehouden int Casteel Batavia, anno 1678 (1907)",
+   "pd",
+   "nl"
+  ],
+  [
+   "nederlandschind01chijgoog",
+   "J. A. van der Chijs, Nederlandsch-Indisch plakaatboek 1602-1811 (1885-1900)",
+   "pd",
+   "nl"
+  ],
+  [
+   "nederlandschind02chijgoog",
+   "J. A. van der Chijs, Nederlandsch-Indisch plakaatboek 1602-1811",
+   "pd",
+   "nl"
+  ],
+  [
+   "nederlandschind03chijgoog",
+   "J. A. van der Chijs, Nederlandsch-Indisch plakaatboek 1602-1811",
+   "pd",
+   "nl"
+  ],
+  [
+   "nederlandschind04chijgoog",
+   "J. A. van der Chijs, Nederlandsch-Indisch plakaatboek 1602-1811",
+   "pd",
+   "nl"
+  ],
+  [
+   "nederlandschind05chijgoog",
+   "J. A. van der Chijs, Nederlandsch-Indisch plakaatboek 1602-1811",
+   "pd",
+   "nl"
+  ],
+  [
+   "corpusdiplomati00stapgoog",
+   "J. E. Heeres, Corpus diplomaticum Neerlando-Indicum (1907-), vol. 1",
+   "pd",
+   "nl"
+  ],
+  [
+   "dejavaoorlogvan100louw",
+   "P. J. F. Louw, De Java-oorlog van 1825-30, vol. 1 (1894-1904)",
+   "pd",
+   "nl"
+  ],
+  [
+   "dejavaoorlogvan104kler",
+   "E. S. de Klerck, De Java-oorlog van 1825-30, vol. 4 (1905)",
+   "pd",
+   "nl"
+  ],
+  [
+   "jstor-25733822",
+   "T. Roorda, Verhaal van de oorsprong en het begin van den opstand van Dipanegara, volgens de Babad (1860)",
+   "pd",
+   "nl"
+  ],
+  [
+   "DLP-DLP-114-De_Atjeh_oorlog",
+   "E. S. de Klerck, De Atjeh-oorlog (1912)",
+   "pd",
+   "nl"
+  ],
+  [
+   "acheenandportso00andegoog",
+   "J. Anderson, Acheen, and the ports on the north and east coasts of Sumatra (1840)",
+   "pd",
+   "en"
+  ],
+  [
+   "hachelijkereysto00royj",
+   "J. J. de Roy, Hachelijke reys-togt na Borneo en Atchin (1706)",
+   "pd",
+   "nl"
+  ],
+  [
+   "voyagesofsirjame00markrich",
+   "The voyages of Sir James Lancaster to the East Indies, ed. C. R. Markham (Hakluyt, 1877): Aceh 1602",
+   "pd",
+   "en"
+  ],
+  [
+   "journaljohnjour00jourgoog",
+   "The journal of John Jourdain, 1608-1617, ed. W. Foster (Hakluyt, 1905)",
+   "pd",
+   "en"
+  ],
+  [
+   "voyageofsirhenry00middrich",
+   "The voyage of Sir Henry Middleton to Bantam and the Maluco Islands (Hakluyt, 1855)",
+   "pd",
+   "en"
+  ],
+  [
+   "voyagefranoispy00pyragoog",
+   "The voyage of François Pyrard of Laval to the East Indies (Hakluyt, 1887), vol. 1",
+   "pd",
+   "en"
+  ],
+  [
+   "voyagefranoispy01pyragoog",
+   "The voyage of François Pyrard of Laval to the East Indies (Hakluyt, 1887), vol. 2",
+   "pd",
+   "en"
+  ],
+  [
+   "commentariesgre00bircgoog",
+   "The commentaries of the great Afonso Dalboquerque (Hakluyt, 1875-84), vol. 1",
+   "pd",
+   "en"
+  ],
+  [
+   "commentariesgre02bircgoog",
+   "The commentaries of the great Afonso Dalboquerque (Hakluyt, 1875-84): the taking of Malacca",
+   "pd",
+   "en"
+  ],
+  [
+   "voyagetonewguine00forr",
+   "T. Forrest, A voyage to New Guinea and the Moluccas, from Balambangan (1779)",
+   "pd",
+   "en"
+  ],
+  [
+   "gri_000033125010882914",
+   "R. van Goens, Javaense reyse (1667)",
+   "pd",
+   "nl"
+  ],
+  [
+   "maxhavelaarofdek00mult",
+   "Multatuli, Max Havelaar, of De koffij-veilingen der Nederlandsche Handel-Maatschappij (1871 edition)",
+   "pd",
+   "nl"
+  ],
+  [
+   "bub_gb_0CpAAAAAYAAJ",
+   "Multatuli, Max Havelaar (first edition, 1860)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.24492",
+   "Multatuli, Max Havelaar, trans. A. Nahuys (1868)",
+   "pd",
+   "en"
+  ],
+  [
+   "lehadhramoutetle00berg",
+   "L. W. C. van den Berg, Le Hadhramout et les colonies arabes dans l'archipel indien (1886)",
+   "pd",
+   "fr"
+  ],
+  [
+   "minhdjattlib01yahyuoft",
+   "al-Nawawi, Minhaj al-talibin, Arabic text with French translation by L. W. C. van den Berg (Batavia, 1882), vol. 1",
+   "pd",
+   "ar"
+  ],
+  [
+   "minhdjalib02yayiuoft",
+   "al-Nawawi, Minhaj al-talibin, ed. L. W. C. van den Berg (1883), vol. 2",
+   "pd",
+   "ar"
+  ],
+  [
+   "minhdjalib03yayiuoft",
+   "al-Nawawi, Minhaj al-talibin, ed. L. W. C. van den Berg (1884), vol. 3",
+   "pd",
+   "ar"
+  ],
+  [
+   "debeginselenvan00berggoog",
+   "L. W. C. van den Berg, De beginselen van het Mohammedaansche recht (1878)",
+   "pd",
+   "nl"
+  ],
+  [
+   "rechtsbronnenva00berggoog",
+   "L. W. C. van den Berg, Rechtsbronnen van Zuid-Sumatra (1894)",
+   "pd",
+   "nl"
+  ],
+  [
+   "handleidingtotd00juyngoog",
+   "T. W. Juynboll, Handleiding tot de kennis van de Mohammedaansche wet volgens de leer der Sjâfi'itische school (1903)",
+   "pd",
+   "nl"
+  ],
+  [
+   "kitabtoehpaheen00roorgoog",
+   "T. Roorda (ed.), Kitab Toehpah: een Javaansch handboek voor het Mohammedaansche recht (1895)",
+   "pd",
+   "jv"
+  ],
+  [
+   "india.history.resource.71131",
+   "G. K. Niemann, Inleiding tot de kennis van den Islam, ook met betrekking tot den Indischen Archipel (1861)",
+   "pd",
+   "nl"
+  ],
+  [
+   "brievenoverdenis00poen",
+   "C. Poensen, Brieven over den Islâm uit de binnenlanden van Java (1886)",
+   "pd",
+   "nl"
+  ],
+  [
+   "MN42089ucmf_1",
+   "B. J. O. Schrieke, Het boek van Bonang (1916)",
+   "pd",
+   "nl"
+  ],
+  [
+   "eenjavaanschepr00kraegoog",
+   "H. Kraemer, Een Javaansche primbon uit de zestiende eeuw (1921)",
+   "pd",
+   "nl"
+  ],
+  [
+   "bloemlezinguitj00poengoog",
+   "C. Poensen, Bloemlezing uit Javaansche proza-geschriften (1893)",
+   "pd",
+   "jv"
+  ],
+  [
+   "sabilal_muhtadin",
+   "Muhammad Arsyad al-Banjari, Sabil al-muhtadin li-l-tafaqquh fi amr al-din (Jawi)",
+   "pd-author",
+   "ms"
+  ],
+  [
+   "Perukunan",
+   "Perukunan, attributed to Muhammad Arsyad al-Banjari (Jawi)",
+   "pd-author",
+   "ms"
+  ],
+  [
+   "SyarahTijanAlDarari",
+   "Muhammad Nawawi al-Jawi (al-Bantani), Sharh Tijan al-darari on al-Bajuri's Risala fi al-tawhid",
+   "pd-author",
+   "ar"
+  ],
+  [
+   "madarej_al-soaud",
+   "Muhammad Nawawi al-Bantani, Madarij al-su'ud ila iktisa' al-burud",
+   "pd-author",
+   "ar"
+  ],
+  [
+   "Maragy-Alaobodiyah",
+   "Muhammad Nawawi al-Bantani, Maraqi al-'ubudiyya sharh Bidayat al-hidaya",
+   "pd-author",
+   "ar"
+  ],
+  [
+   "zulhusnimatresat93_yahoo_201507",
+   "Muhammad Nawawi al-Bantani, Nur al-zalam sharh manzumat 'Aqidat al-'awamm",
+   "pd-author",
+   "ar"
+  ],
+  [
+   "TafsirJawi",
+   "Muhammad Nawawi al-Bantani, Marah Labid (al-Tafsir al-munir) with some of his works",
+   "pd-author",
+   "ar"
+  ],
+  [
+   "CopyOfBughyatulAdzkiyaNew",
+   "Muhammad Mahfuz al-Tirmasi, Bughyat al-adhkiya' fi al-bahth 'an karamat al-awliya'",
+   "pd-author",
+   "ar"
+  ],
+  [
+   "NaskahSyairPerahuHamzahFansuriPasamanSumateraBarat",
+   "Syair Perahu attributed to Hamzah Fansuri, manuscript from Pasaman, West Sumatra (digitised 2016)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "Pithecanthropus00Dubo",
+   "E. Dubois, Pithecanthropus erectus: eine menschenaehnliche Uebergangsform aus Java (1894)",
+   "pd",
+   "de"
+  ],
+  [
+   "b24880814",
+   "E. Dubois, Pithecanthropus erectus: a form from the ancestral stock of mankind (1898)",
+   "pd",
+   "en"
+  ],
+  [
+   "diepithecanthrop00sele",
+   "L. Selenka and M. Blanckenhorn (eds), Die Pithecanthropus-Schichten auf Java (1911)",
+   "pd",
+   "de"
+  ],
+  [
+   "broboedoerophe00leemuoft",
+   "C. Leemans and F. C. Wilsen, Bôro-Boedoer op het eiland Java (1873)",
+   "pd",
+   "nl"
+  ],
+  [
+   "hinduruins00gronrich",
+   "I. Groneman, The Hindu ruins in the plain of Parambanan (1901)",
+   "pd",
+   "en"
+  ],
+  [
+   "boeddhistischet00grongoog",
+   "I. Groneman, Boeddhistische tempelbouwvallen in de Praga-vallei: Barabudur, Mendut and Pawon (1907)",
+   "pd",
+   "nl"
+  ],
+  [
+   "dewajangorangpr00buwogoog",
+   "I. Groneman, De wajang orang Prěgiwå in den kraton te Jogjåkartå (1899)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.37040",
+   "Oudheidkundige Dienst in Nederlandsch-Indië, Oudheidkundig verslag 1917",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.530228",
+   "Oudheidkundige Dienst in Nederlandsch-Indië, Oudheidkundig verslag 1923 (1924)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.gov.ignca.37048",
+   "Oudheidkundige Dienst in Nederlandsch-Indië, Oudheidkundig verslag 1925 (1926)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.530230",
+   "Oudheidkundige Dienst in Nederlandsch-Indië, Oudheidkundig verslag 1926 (1927)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.530233",
+   "Oudheidkundige Dienst in Nederlandsch-Indië, Oudheidkundig verslag 1929 (1930)",
+   "pd",
+   "nl"
+  ],
+  [
+   "relationsdevoyag1a2ferruoft",
+   "G. Ferrand, Relations de voyages et textes géographiques arabes, persans et turks relatifs à l'Extrême-Orient (1913-14)",
+   "pd",
+   "fr"
+  ],
+  [
+   "instructionsnaut01ferruoft",
+   "G. Ferrand, Instructions nautiques et routiers arabes et portugais, vol. 1: Ibn Majid and Sulayman al-Mahri, Arabic text (1921)",
+   "pd",
+   "fr"
+  ],
+  [
+   "instructionsnaut02ferruoft",
+   "G. Ferrand, Instructions nautiques et routiers arabes et portugais, vol. 2 (1925)",
+   "pd",
+   "fr"
+  ],
+  [
+   "instructionsnaut03ferruoft",
+   "G. Ferrand, Instructions nautiques et routiers arabes et portugais, vol. 3 (1928)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesmerveillesde00shahgoog",
+   "Buzurg ibn Shahriyar, 'Aja'ib al-Hind: Les merveilles de l'Inde, Arabic text, ed. P. A. van der Lith (1883-86)",
+   "pd",
+   "ar"
+  ],
+  [
+   "adjbalhindlesme00shahgoog",
+   "Buzurg ibn Shahriyar, 'Aja'ib al-Hind: Les merveilles de l'Inde, trans. L. M. Devic (1878)",
+   "pd",
+   "fr"
+  ],
+  [
+   "bub_gb_8p4pAAAAYAAJ",
+   "J. T. Reinaud, Relation des voyages faits par les Arabes et les Persans dans l'Inde et à la Chine (1845)",
+   "pd",
+   "fr"
+  ],
+  [
+   "javadeszelfsged00junggoog",
+   "F. Junghuhn, Java, deszelfs gedaante, bekleeding en inwendige structuur (1850-54)",
+   "pd",
+   "nl"
+  ],
+  [
+   "topographischeun00junguoft",
+   "F. Junghuhn, Topographische und naturwissenschaftliche Reisen durch Java (1845)",
+   "pd",
+   "de"
+  ],
+  [
+   "incentraalborneo01nieuuoft",
+   "A. W. Nieuwenhuis, In Centraal Borneo: reis van Pontianak naar Samarinda (1900), vol. 1",
+   "pd",
+   "nl"
+  ],
+  [
+   "incentraalborneo02nieuuoft",
+   "A. W. Nieuwenhuis, In Centraal Borneo (1900), vol. 2",
+   "pd",
+   "nl"
+  ],
+  [
+   "headhuntersborn00bockgoog",
+   "C. Bock, The head hunters of Borneo: up the Mahakam and down the Barito (1882)",
+   "pd",
+   "en"
+  ],
+  [
+   "naturalistswande00forb",
+   "H. O. Forbes, A naturalist's wanderings in the Eastern Archipelago (1885)",
+   "pd",
+   "en"
+  ],
+  [
+   "Insulinde00Forb",
+   "A. Forbes, Insulinde: experiences of a naturalist's wife in the Eastern Archipelago (1887)",
+   "pd",
+   "en"
+  ],
+  [
+   "cu31924090283775",
+   "S. J. Hickson, A naturalist in north Celebes: Minahassa, the Sangir and Talaut islands (1889)",
+   "pd",
+   "en"
+  ],
+  [
+   "unterkopfjgern00grub",
+   "A. Grubauer, Unter Kopfjägern in Central-Celebes (1913)",
+   "pd",
+   "de"
+  ],
+  [
+   "in.ernet.dli.2015.54934",
+   "W. Kaudern, Migrations of the Toradja in Central Celebes (1925)",
+   "pd",
+   "en"
+  ],
+  [
+   "deinlandschekuns01jasp",
+   "J. E. Jasper and M. Pirngadie, De inlandsche kunstnijverheid in Nederlandsch Indië, vol. 1: Het vlechtwerk (1912)",
+   "pd",
+   "nl"
+  ],
+  [
+   "deinlandschekuns02jasp",
+   "J. E. Jasper and M. Pirngadie, De inlandsche kunstnijverheid in Nederlandsch Indië, vol. 2: De weefkunst (1912)",
+   "pd",
+   "nl"
+  ],
+  [
+   "deinlandschekuns03jasp",
+   "J. E. Jasper and M. Pirngadie, De inlandsche kunstnijverheid in Nederlandsch Indië, vol. 3: De batikkunst (1916)",
+   "pd",
+   "nl"
+  ],
+  [
+   "de-inlandsche-kunstnijverheid-in-nederlands-indie-deel-v",
+   "J. E. Jasper and M. Pirngadie, De inlandsche kunstnijverheid in Nederlandsch Indië, vol. 5: De bewerking van niet-edele metalen (1930)",
+   "pd",
+   "nl"
+  ],
+  [
+   "batikkunstneder00rouf",
+   "G. P. Rouffaer and H. H. Juynboll, De batik-kunst in Nederlandsch-Indië en haar geschiedenis (1914)",
+   "pd",
+   "nl"
+  ],
+  [
+   "novaguinearsulta31907nede",
+   "Nova Guinea: résultats de l'expédition scientifique néerlandaise à la Nouvelle-Guinée, vol. 3 (1909-)",
+   "pd",
+   "fr"
+  ],
+  [
+   "desluikenkroesh00riedgoog",
+   "J. G. F. Riedel, De sluik- en kroesharige rassen tusschen Selebes en Papua (1886)",
+   "pd",
+   "nl"
+  ],
+  [
+   "makassaarschhol00mattgoog",
+   "B. F. Matthes, Makassaarsch-Hollandsch woordenboek (1885 edition)",
+   "pd",
+   "nl"
+  ],
+  [
+   "kawibalineeschn00tuukgoog",
+   "H. N. van der Tuuk, Kawi-Balineesch-Nederlandsch woordenboek (1897-1912), vol. 1",
+   "pd",
+   "nl"
+  ],
+  [
+   "kawibalineeschn01tuukgoog",
+   "H. N. van der Tuuk, Kawi-Balineesch-Nederlandsch woordenboek, vol. 2",
+   "pd",
+   "nl"
+  ],
+  [
+   "kawibalineeschn02tuukgoog",
+   "H. N. van der Tuuk, Kawi-Balineesch-Nederlandsch woordenboek, vol. 3",
+   "pd",
+   "nl"
+  ],
+  [
+   "kawibalineeschne00juynuoft",
+   "H. H. Juynboll, Kawi-Balineesch-Nederlandsch glossarium op het Oudjavaansche Râmâyana (1902)",
+   "pd",
+   "nl"
+  ],
+  [
+   "maleischnederla00tuukgoog",
+   "H. von de Wall and H. N. van der Tuuk, Maleisch-Nederlandsch woordenboek (1877-84), vol. 1",
+   "pd",
+   "nl"
+  ],
+  [
+   "abiseenjavaansc00hummgoog",
+   "H. C. Humme, Abiasa: een Javaansch tooneelstuk (wajang) (1878)",
+   "pd",
+   "jv"
+  ],
+  [
+   "bijdragetotdeke00hazegoog",
+   "G. A. J. Hazeu, Bijdrage tot de kennis van het Javaansche tooneel (1897)",
+   "pd",
+   "nl"
+  ],
+  [
+   "biostor-176250",
+   "R. van Beuningen van Helsdingen, The Javanese theatre: wayang purwa and wayang gedog (JSBRAS, 1913)",
+   "pd",
+   "en"
+  ],
+  [
+   "deverspreidegesc01wilkuoft",
+   "G. A. Wilken, De verspreide geschriften (1912), vol. 1",
+   "pd",
+   "nl"
+  ],
+  [
+   "deverspreidegesc02wilkuoft",
+   "G. A. Wilken, De verspreide geschriften (1912), vol. 2",
+   "pd",
+   "nl"
+  ],
+  [
+   "deverspreidegesc03wilkuoft",
+   "G. A. Wilken, De verspreide geschriften (1912), vol. 3",
+   "pd",
+   "nl"
+  ],
+  [
+   "deverspreidegesc04wilkuoft",
+   "G. A. Wilken, De verspreide geschriften (1912), vol. 4",
+   "pd",
+   "nl"
+  ],
+  [
+   "handleidingvoor00pleygoog",
+   "G. A. Wilken, Handleiding voor de vergelijkende volkenkunde van Nederlandsch-Indië (1893)",
+   "pd",
+   "nl"
+  ],
+  [
+   "bijdragetotdean00zwaagoog",
+   "J. P. Kleiweg de Zwaan, Bijdrage tot de anthropologie der Menangkabau-Maleiers (1908)",
+   "pd",
+   "nl"
+  ],
+  [
+   "Bijdragentotdek00Cler",
+   "F. S. A. de Clercq, Bijdragen tot de kennis der residentie Ternate (1890)",
+   "pd",
+   "nl"
+  ],
+  [
+   "bankaundpalemba00mohngoog",
+   "O. Mohnike, Banka und Palembang, nebst Mittheilungen über Sumatra im Allgemeinen (1874)",
+   "pd",
+   "de"
+  ],
+  [
+   "nerlandsoostind01buddgoog",
+   "S. A. Buddingh, Neêrlands-Oost-Indië: reizen over Java, Madura, Makasser ... (1859-61), vol. 1",
+   "pd",
+   "nl"
+  ],
+  [
+   "nerlandsoostind02buddgoog",
+   "S. A. Buddingh, Neêrlands-Oost-Indië (1859-61), vol. 2",
+   "pd",
+   "nl"
+  ],
+  [
+   "dechineezenteroo00brui",
+   "A. G. de Bruin, De Chineezen ter oostkust van Sumatra (1918)",
+   "pd",
+   "nl"
+  ],
+  [
+   "bub_gb_LRvcUXwg2CAC",
+   "H. Borel, De Chineezen in Nederlandsch-Indië (1900)",
+   "pd",
+   "nl"
+  ],
+  [
+   "heilige-weefsele-op-lombok.-damste.-h.-t-1923",
+   "H. T. Damsté, Heilige weefsels op Lombok (1923)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.22659",
+   "Yearbook of the Netherlands East Indies (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.510411",
+   "Handbook of the Netherlands East-Indies (1923)",
+   "pd",
+   "en"
+  ],
+  [
+   "cu31924062748995",
+   "Naval Intelligence Division, A manual of Netherlands India (Dutch East Indies) (1920)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "reportoneconomic1921grea",
+   "Department of Overseas Trade, Report on economic and commercial conditions in the Netherlands East Indies (1922)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.70084",
+   "Naval Intelligence Division, Netherlands East Indies, vol. 1 (Geographical Handbook B.R. 518, 1944)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.70085",
+   "Naval Intelligence Division, Netherlands East Indies, vol. 2 (Geographical Handbook B.R. 518A, 1944)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "DTIC_ADA275252",
+   "Library of Congress Federal Research Division, Indonesia: a country study (Area Handbook Series, 1993)",
+   "us-gov",
+   "en"
+  ],
+  [
+   "indonesiacountry00fred",
+   "W. H. Frederick and R. L. Worden (eds), Indonesia: a country study (Library of Congress Federal Research Division, 2011)",
+   "us-gov",
+   "en"
+  ],
+  [
+   "cia-readingroom-document-00186624",
+   "Central Intelligence Agency, Research study: Indonesia 1965, the coup that backfired (1968, released)",
+   "us-gov",
+   "en"
+  ],
+  [
+   "othersideofmedal00klef",
+   "E. N. van Kleffens, The other side of the medal: addresses by the Netherlands representative to the Security Council on the Indonesian question (1947)",
+   "read-only",
+   "en"
+  ],
+  [
+   "marah-rusli-siti-nurbaya-kasih-tak-sampai",
+   "Marah Rusli, Sitti Nurbaya: kasih tak sampai (first published 1922; this scan's edition not stated)",
+   "read-only",
+   "id"
+  ],
+  [
+   "semangat-muda-tan-malaka",
+   "Tan Malaka, Semangat muda (first published 1926; this scan's edition not stated)",
+   "pd-author",
+   "id"
+  ],
+  [
+   "parlemen-atau-soviet-tan-malaka",
+   "Tan Malaka, Parlemen atau soviet (first published 1921; this scan's edition not stated)",
+   "pd-author",
+   "id"
+  ],
+  [
+   "rencana-ekonomi-berjuang-tan-malaka",
+   "Tan Malaka, Rencana ekonomi berjuang (1945)",
+   "pd-author",
+   "id"
+  ],
+  [
+   "gerpolek-tan-malaka",
+   "Tan Malaka, Gerpolek (1948)",
+   "pd-author",
+   "id"
+  ],
+  [
+   "MADILOG",
+   "Tan Malaka, Madilog (written 1943)",
+   "pd-author",
+   "id"
+  ],
+  [
+   "UNIVERSITEITLEIDEN-DIG-KOLONIAAL-VERSLAG-1900",
+   "Ministerie van Koloniën, Koloniaal verslag van 1900",
+   "pd",
+   "nl"
+  ],
+  [
+   "UNIVERSITEITLEIDEN-DIG-KOLONIAAL-VERSLAG-1909",
+   "Ministerie van Koloniën, Koloniaal verslag van 1909",
+   "pd",
+   "nl"
+  ],
+  [
+   "UNIVERSITEITLEIDEN-DIG-KOLONIAAL-VERSLAG-1919",
+   "Ministerie van Koloniën, Koloniaal verslag van 1919",
+   "pd",
+   "nl"
+  ],
+  [
+   "UNIVERSITEITLEIDEN-DIG-KOLONIAAL-VERSLAG-1929",
+   "Ministerie van Koloniën, Koloniaal verslag van 1929",
+   "pd",
+   "nl"
+  ],
+  [
+   "UNIVERSITEITLEIDEN-DIG-KOLONIAAL-VERSLAG-1930",
+   "Ministerie van Koloniën, Koloniaal verslag van 1930",
+   "pd",
+   "nl"
+  ],
+  [
+   "tijdschrift-voor-indische-taal-land-en-volkenkunde-jrg.-09-1860",
+   "Tijdschrift voor Indische taal-, land- en volkenkunde (TBG), vol. 9 (1860)",
+   "pd",
+   "nl"
+  ],
+  [
+   "tijdschrift-voor-indische-taal-land-en-volkenkunde-jrg.-25-1879",
+   "TBG, vol. 25 (1879)",
+   "pd",
+   "nl"
+  ],
+  [
+   "tijdschrift-voor-indische-taal-land-en-volkenkunde-jrg.-35-1893",
+   "TBG, vol. 35 (1893)",
+   "pd",
+   "nl"
+  ],
+  [
+   "tijdschrift-voor-indische-taal-land-en-volkenkunde-jrg.-39-1897",
+   "TBG, vol. 39 (1897)",
+   "pd",
+   "nl"
+  ],
+  [
+   "tijdschrift-voor-indische-taal-land-en-volkenkunde-jrg.-55-1913",
+   "TBG, vol. 55 (1913)",
+   "pd",
+   "nl"
+  ],
+  [
+   "tijdschriftvoor00wetegoog",
+   "TBG, vol. 27 (1882)",
+   "pd",
+   "nl"
+  ],
+  [
+   "tijdschriftvoor01wetegoog",
+   "TBG, vol. 32 (1889)",
+   "pd",
+   "nl"
+  ],
+  [
+   "tijdschriftvoor00indogoog",
+   "TBG, vol. 38 (1895)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.283905",
+   "TBG, vol. 67 (1927)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.283908",
+   "TBG, vol. 68 (1928)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.283909",
+   "TBG, vol. 69 (1929)",
+   "pd",
+   "nl"
+  ],
+  [
+   "registeropdearti00lemb",
+   "Register op de artikelen in het Tijdschrift en de Verhandelingen van het Bataviaasch Genootschap (1908)",
+   "pd",
+   "nl"
+  ],
+  [
+   "registeropdeverh00lemb",
+   "Register op de Verhandelingen en het Tijdschrift van het Bataviaasch Genootschap (1920)",
+   "pd",
+   "nl"
+  ],
+  [
+   "verhandelingenv101825bata",
+   "VBG, vol. 10 (1825)",
+   "pd",
+   "nl"
+  ],
+  [
+   "verhandelingenv231850bata",
+   "VBG, vol. 23 (1850)",
+   "pd",
+   "nl"
+  ],
+  [
+   "verhandelingenv421881bata",
+   "VBG, vol. 42 (1881)",
+   "pd",
+   "nl"
+  ],
+  [
+   "verhandelinge45188586bata",
+   "VBG, vol. 45 (1885-86)",
+   "pd",
+   "nl"
+  ],
+  [
+   "verhandelinge49189697bata",
+   "VBG, vol. 49 (1896-97); expected to hold J. L. A. Brandes' edition of the Pararaton (check the title page)",
+   "pd",
+   "nl"
+  ],
+  [
+   "verhandelinge54190204bata",
+   "VBG, vol. 54 (1902-04); expected to hold J. L. A. Brandes' edition of the Nagarakretagama (check the title page)",
+   "pd",
+   "nl"
+  ],
+  [
+   "verhandelingenv571909bata",
+   "VBG, vol. 57 (1909)",
+   "pd",
+   "nl"
+  ],
+  [
+   "verhandelinge58191011bata",
+   "VBG, vol. 58 (1910-11)",
+   "pd",
+   "nl"
+  ],
+  [
+   "verhandelinge59191113bata",
+   "VBG, vol. 59 (1911-13)",
+   "pd",
+   "nl"
+  ],
+  [
+   "verhandelingenv601913bata",
+   "VBG, vol. 60 (1913); expected to hold J. L. A. Brandes and N. J. Krom, Oud-Javaansche oorkonden (check the title page)",
+   "pd",
+   "nl"
+  ],
+  [
+   "BatGen_62",
+   "VBG, vol. 62 (1920); expected to hold the second edition of the Pararaton by N. J. Krom (check the title page)",
+   "pd",
+   "nl"
+  ],
+  [
+   "BatGen_64",
+   "VBG, vol. 64 (1923-25)",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.105798",
+   "VBG, vol. 65 (1924)",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10316",
+   "Bijdragen tot de taal-, land- en volkenkunde van Nederlandsch-Indië (BKI), 1903",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10283",
+   "BKI, 1904",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10285",
+   "BKI, 1905",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10286",
+   "BKI, 1906",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10284",
+   "BKI, 1907",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10280",
+   "BKI, 1908",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10315",
+   "BKI, 1909",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10281",
+   "BKI, 1910",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10282",
+   "BKI, 1913",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10292",
+   "BKI, 1914",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10303",
+   "BKI, 1915",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10310",
+   "BKI, 1916",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10289",
+   "BKI, 1917",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10312",
+   "BKI, 1918",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10290",
+   "BKI, 1919",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10291",
+   "BKI, 1920",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10313",
+   "BKI, 1921",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10314",
+   "BKI, 1922",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10296",
+   "BKI, 1923",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10293",
+   "BKI, 1924",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10294",
+   "BKI, 1925",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10304",
+   "BKI, 1926",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10295",
+   "BKI, 1927",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10297",
+   "BKI, 1928",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10298",
+   "BKI, 1929",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.10305",
+   "BKI, 1930",
+   "pd",
+   "nl"
+  ],
+  [
+   "bijdragen-tot-de-taal-land-en-volkenkunde-deel-vi-1859",
+   "BKI, vol. 6 (1859)",
+   "pd",
+   "nl"
+  ],
+  [
+   "bijdragen-tot-de-taal-land-en-volkenkunde-deel-xli-1892",
+   "BKI, vol. 41 (1892)",
+   "pd",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-32225",
+   "The Struggle of Islam in Modern Indonesia (1971; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32227",
+   "The Stone Age of Indonesia (1972; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32250",
+   "The Bronze-Iron Age of Indonesia (1958; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-33649",
+   "Prehistory of the Indo-Malaysian Archipelago - Revised Edition (2007; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-27523",
+   "The Archaeology of Sulawesi - Current Research on the Pleistocene to the Historic Per (2018; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-24974",
+   "The Spice Islands in Prehistory - Archaeology in the Northern Moluccas, Indonesia (2019; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-45624",
+   "A History of Christianity in Indonesia (2008; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-52935",
+   "Babad Tanah Jawi, The Chronicle of Java - The Revised Prose Version of C.F. Winter Sr (2022; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-34573",
+   "The power of prophecy; Prince Dipanagara and the end of an old order in Java, 1785-18 (2008; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32880",
+   "The invasion of the Dutch East Indies (2015; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32297",
+   "Adat Atjèh (1958; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-32197",
+   "De Hikajat Atjéh (1958; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-32204",
+   "Commentaar op de Salasilah van Koetai (1956; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-32289",
+   "Sja'ir Perang Mengkasar (1963; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-38171",
+   "The Makassar Annals (2011; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-37222",
+   "The Bugis Chronicle of Bone (2020; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32242",
+   "The Heritage of Arung Palakka (1981; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32288",
+   "Islamic States in Java 1500-1700 (1976; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32199",
+   "De eerste moslimse vorstendommen op Java (1974; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-32194",
+   "De regering van Sultan Agung, vorst van Mataram (1613-1645) en die van zijn voorgange (1958; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-32195",
+   "De regering van Panembahan Sénapati Ingalaga (1954; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-32192",
+   "De regering van Sunan Mangku-Rat I Tegal-Wangi, vorst van Mataram 1646-1677 (1962; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-32185",
+   "Directions for Travellers on the Mystic Path (1977; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32179",
+   "Een 16de eeuwse Maleise vertaling van de Burda van al-Būṣīrī (1955; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-32923",
+   "Maudu', A Union with God (2015; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-33624",
+   "Signs of Wali: Narratives at the Sacred Sites in Pamijahan, West Java (2008; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-33710",
+   "The Islamic Traditions of Cirebon: Ibadat and Adat Among Javanese Muslims - Ibadat an (2006; open access, OAPEN)",
+   "read-only",
+   "fr"
+  ],
+  [
+   "oapen-20.500.12657-26105",
+   "Islamisation and Its Opponents in Java - A Political, Social, Cultural and Religious  (2012; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-26106",
+   "Islam and Politics in Indonesia - The Masyumi Party between Democracy and Integralism (2015; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-58564",
+   "The Official Indonesian Qurʾān Translation - The History and Politics of Al-Qur’an da (2022; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32233",
+   "The Peasants' Revolt of Banten in 1888 (1966; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32298",
+   "Het Sultanaat Palembang 1811-1825 (1975; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-34651",
+   "The lands west of the lakes; A history of the Ajattappareng kingdoms of South Sulawes (2009; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-31129",
+   "Principled Pragmatism: VOC Interaction with Makassar 1637-68 and the Nature of Compan (2017; open access, OAPEN)",
+   "read-only",
+   "de"
+  ],
+  [
+   "oapen-20.500.12657-32182",
+   "Dutch Commerce and Chinese Merchants in Java (2014; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-34639",
+   "The Netherlands Indies and the Great War, 1914-1918 (2007; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32252",
+   "Tan Malaka: strijder voor Indonesië's vrijheid (1976; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-34574",
+   "Heirs to world culture; Being Indonesian 1950-1965 (2011; open access, OAPEN)",
+   "read-only",
+   "de"
+  ],
+  [
+   "oapen-20.500.12657-61370",
+   "Revolutionary Worlds - Local Perspectives and Dynamics during the Indonesian Independ (2023; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-53173",
+   "Beyond the Pale - Dutch Extreme Violence in the Indonesian War of Independence, 1945- (2022; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-25735",
+   "Forbidden Memories - Women's Experiences of 1965 in Eastern Indonesia (2015; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-75431",
+   "Trajectories of Memory - Excavating the Past in Indonesia (2023; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-57512",
+   "Flowers in the Wall - Truth and Reconciliation in Timor-Leste, Indonesia, and Melanes (2018; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-25919",
+   "Three Centuries of Conflict in East Timor (2015; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-33671",
+   "Out of the Ashes - Destruction and Reconstruction of East Timor (2003; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32228",
+   "The Sa'dan-Toraja (1979; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32229",
+   "The Sa'dan Toradja Chant for the Deceased (1966; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32191",
+   "Der Totenkult der Ngadju Dajak in Süd-Borneo (2 Vols.) (1966; open access, OAPEN)",
+   "read-only",
+   "de"
+  ],
+  [
+   "oapen-20.500.12657-32266",
+   "Over de gewoonten en gebruiken der Soendaneezen (1946; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-47199",
+   "Lamak - Ritual objects in Bali (2016; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-43192",
+   "Karawitan - Source Readings in Javanese Gamelan and Vocal Music, Volume 3 (2020; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32234",
+   "The Old-Javanese Rāmāyaṇa Kakawin (1955; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-41870",
+   "Introduction to Old Javanese Language and Literature - A Kawi Prose Anthology (2020; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32196",
+   "De kraton van Majapahit (1948; open access, OAPEN)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "oapen-20.500.12657-32259",
+   "Raffles' Ideas on the Land Rent System in Java and the Mackenzie Land Tenure Commissi (1954; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-32205",
+   "Chairil Anwar - The Poet and His Language (1972; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-33512",
+   "Fire Mountains of the Islands - A History of Volcanic Eruptions and Disaster Manageme (2013; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-46711",
+   "Scraps of Hope in Banda Aceh - Gendered Urban Politics in the Aceh Peace Process (2020; open access, OAPEN)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oapen-20.500.12657-33517",
+   "The Struggle of the Shi‘is in Indonesia (2013; open access, OAPEN)",
+   "read-only",
+   "en"
+  ]
+ ]
+}

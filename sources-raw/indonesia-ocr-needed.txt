@@ -1,0 +1,33 @@
+# Internet Archive items of indonesia-books.json whose own text layer will be poor (Indonesia books helper, 26 Dec 2026):
+# Arabic script and Jawi (Malay in Arabic script) items, Javanese-language items, and Dutch printed before 1800 (Gothic type).
+# Send them to Apple Vision OCR (ocr_book.py) after download rather than straight into the page index. <id>\t<reason>\t<label>
+oudennieuwoostin01vale	dutch-before-1800	F. Valentijn, Oud en nieuw Oost-Indiën (1724-26), vol. 1
+oudennieuwoostin02vale	dutch-before-1800	F. Valentijn, Oud en nieuw Oost-Indiën (1724-26), vol. 2
+oudennieuwoostin03vale	dutch-before-1800	F. Valentijn, Oud en nieuw Oost-Indiën (1724-26), vol. 3
+oudennieuwoostin05vale	dutch-before-1800	F. Valentijn, Oud en nieuw Oost-Indiën (1724-26), vol. 5
+DAmboinscheRari00Rump	dutch-before-1800	G. E. Rumphius, D'Amboinsche rariteitkamer (1705)
+voyagestextearab01ibnb	arabic-script	Ibn Battuta, Voyages, Arabic text with French translation, ed. Defrémery and Sanguinetti, vol. 1 (1874 printing)
+voyagestextearab02ibnb	arabic-script	Ibn Battuta, Voyages, ed. Defrémery and Sanguinetti, vol. 2
+voyagestextearab03ibnb	arabic-script	Ibn Battuta, Voyages, ed. Defrémery and Sanguinetti, vol. 3
+voyagestextearab04ibnb	arabic-script	Ibn Battuta, Voyages, ed. Defrémery and Sanguinetti, vol. 4 (Sumatra and the sultan of Samudra)
+babad-tanah-djawi-rijckevorsel	javanese	Babad Tanah Djawi, ed. L. van Rijckevorsel (1925)
+biostor-283431	jawi-or-malay	J. P. Mead, A romanized version of the Hikayat Raja-Raja Pasai (JSBRAS, 1914)
+beginendevoortganghvandevereenighde	dutch-before-1800	I. Commelin, Begin ende voortgangh van de Vereenighde Nederlantsche geoctroyeerde Oost-Indische Compagnie (1646)
+hachelijkereysto00royj	dutch-before-1800	J. J. de Roy, Hachelijke reys-togt na Borneo en Atchin (1706)
+gri_000033125010882914	dutch-before-1800	R. van Goens, Javaense reyse (1667)
+minhdjattlib01yahyuoft	arabic-script	al-Nawawi, Minhaj al-talibin, Arabic text with French translation by L. W. C. van den Berg (Batavia, 1882), vol. 1
+minhdjalib02yayiuoft	arabic-script	al-Nawawi, Minhaj al-talibin, ed. L. W. C. van den Berg (1883), vol. 2
+minhdjalib03yayiuoft	arabic-script	al-Nawawi, Minhaj al-talibin, ed. L. W. C. van den Berg (1884), vol. 3
+kitabtoehpaheen00roorgoog	javanese	T. Roorda (ed.), Kitab Toehpah: een Javaansch handboek voor het Mohammedaansche recht (1895)
+bloemlezinguitj00poengoog	javanese	C. Poensen, Bloemlezing uit Javaansche proza-geschriften (1893)
+sabilal_muhtadin	jawi-or-malay	Muhammad Arsyad al-Banjari, Sabil al-muhtadin li-l-tafaqquh fi amr al-din (Jawi)
+Perukunan	jawi-or-malay	Perukunan, attributed to Muhammad Arsyad al-Banjari (Jawi)
+SyarahTijanAlDarari	arabic-script	Muhammad Nawawi al-Jawi (al-Bantani), Sharh Tijan al-darari on al-Bajuri's Risala fi al-tawhid
+madarej_al-soaud	arabic-script	Muhammad Nawawi al-Bantani, Madarij al-su'ud ila iktisa' al-burud
+Maragy-Alaobodiyah	arabic-script	Muhammad Nawawi al-Bantani, Maraqi al-'ubudiyya sharh Bidayat al-hidaya
+zulhusnimatresat93_yahoo_201507	arabic-script	Muhammad Nawawi al-Bantani, Nur al-zalam sharh manzumat 'Aqidat al-'awamm
+TafsirJawi	arabic-script	Muhammad Nawawi al-Bantani, Marah Labid (al-Tafsir al-munir) with some of his works
+CopyOfBughyatulAdzkiyaNew	arabic-script	Muhammad Mahfuz al-Tirmasi, Bughyat al-adhkiya' fi al-bahth 'an karamat al-awliya'
+NaskahSyairPerahuHamzahFansuriPasamanSumateraBarat	jawi-or-malay	Syair Perahu attributed to Hamzah Fansuri, manuscript from Pasaman, West Sumatra (digitised 2016)
+lesmerveillesde00shahgoog	arabic-script	Buzurg ibn Shahriyar, 'Aja'ib al-Hind: Les merveilles de l'Inde, Arabic text, ed. P. A. van der Lith (1883-86)
+abiseenjavaansc00hummgoog	javanese	H. C. Humme, Abiasa: een Javaansch tooneelstuk (wajang) (1878)

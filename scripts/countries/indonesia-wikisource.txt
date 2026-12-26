@@ -1,0 +1,71 @@
+# Wikisource pages for Indonesia (books helper, 26 Dec 2026): "<lang>\t<page title>\t<subpage depth>". Titles were checked
+# to exist on 26 Dec 2026 (?action=raw, 1 request a second; robots.txt allows /wiki/ and names no Anthropic agent).
+# Official texts (constitutions, laws, the 1945 proclamation, the 1 June 1945 speech, treaties, UN resolutions) carry no
+# copyright under Law No. 28 of 2014 on Copyright, Art. 42 (results of open meetings of state institutions; laws and
+# regulations; state speeches or speeches of government officials; court decisions; holy scriptures or religious
+# symbols). Classical Malay, Javanese and Old Javanese texts are anonymous or centuries old; modern novels are from 1920-22
+# (US public domain). Each page's own licence template is kept in its .wiki file. UN resolutions are taken on the
+# Indonesian question (1947-49), West New Guinea (1969) and East Timor (1975-2006). Pages checked and missing are listed in
+# sources-raw/indonesia-books-report.md. Not taken: id "Hikayat Abdullah" (a modern author's text).
+id	Undang-Undang Dasar Negara Republik Indonesia Tahun 1945	1
+id	Konstitusi Republik Indonesia Serikat	0
+id	Undang-Undang Dasar Sementara Republik Indonesia 1950	0
+id	Proklamasi Kemerdekaan Indonesia	0
+id	Lahirnya Pancasila	0
+id	Piagam Jakarta	0
+id	Pancasila	0
+id	Putusan Kongres Pemuda-pemuda Indonesia	0
+id	Perjanjian Linggarjati	0
+id	Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka	1
+id	Undang-Undang Republik Indonesia Nomor 28 Tahun 2014	1
+id	Undang-Undang Republik Indonesia Nomor 5 Tahun 1960	1
+id	Pengarang:Soekarno	0
+id	Kakawin Nagarakretagama	1
+id	Sejarah Melayu	0
+id	Gurindam Dua Belas	0
+id	Pengarang:Raja Ali Haji	0
+id	Syair Perahu	0
+id	Pengarang:Hamzah al-Fansuri	0
+id	Hikayat Bayan Budiman	1
+id	Azab dan Sengsara	1
+id	Sitti Nurbaya	1
+id	Max Havelaar	1
+ms	Karya:Sulalatus Salatin	1
+ms	Hikayat Hang Tuah	1
+ms	Karya:Hikayat Raja-Raja Pasai	1
+ms	Hikayat Abdullah (versi tahun 1880)	1
+ms	Karya:Gurindam Dua Belas	1
+jv	Babad Tanah Jawi	1
+jv	Serat Pararaton	1
+jv	Serat Wedhatama	0
+jv	Serat Kalatidha	0
+jv	Serat Wulangreh	0
+nl	Max Havelaar	1
+nl	Max Havelaar/Manuscriptindeling	1
+en	Mohammedanism (Hurgronje)	1
+en	Author:Kartini	0
+en	Author:Alfred Russel Wallace	0
+en	New York Agreement	0
+en	United Nations Security Council Resolution 27	0
+en	United Nations Security Council Resolution 30	0
+en	United Nations Security Council Resolution 31	0
+en	United Nations Security Council Resolution 32	0
+en	United Nations Security Council Resolution 35	0
+en	United Nations Security Council Resolution 36	0
+en	United Nations Security Council Resolution 40	0
+en	United Nations Security Council Resolution 41	0
+en	United Nations Security Council Resolution 55	0
+en	United Nations Security Council Resolution 63	0
+en	United Nations Security Council Resolution 64	0
+en	United Nations Security Council Resolution 65	0
+en	United Nations Security Council Resolution 67	0
+en	United Nations General Assembly Resolution 2504	0
+en	United Nations Security Council Resolution 384	0
+en	United Nations Security Council Resolution 389	0
+en	United Nations Security Council Resolution 1236	0
+en	United Nations Security Council Resolution 1246	0
+en	United Nations Security Council Resolution 1257	0
+en	United Nations Security Council Resolution 1338	0
+en	United Nations Security Council Resolution 1410	0
+en	United Nations Security Council Resolution 1599	0
+en	United Nations Security Council Resolution 1704	0

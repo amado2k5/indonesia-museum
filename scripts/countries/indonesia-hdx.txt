@@ -1,0 +1,33 @@
+# HDX datasets for Indonesia (26 Dec 2026): "<dataset name> <folder or path> [formats or -] [file-name regex]".
+# Licence is checked by scripts/hdx.py (open licences only; hdx-other is listed and skipped). Every title, description
+# and resource name was screened with scripts/indonesia_screen.py before listing (counts in the data report).
+# Settlements and boundaries (the gazetteer join): OCHA COD-AB (BPS, levels 0-4, CC BY-IGO), HOT OSM, Who's On First
+cod-ab-idn places/hdx/cod-ab-idn geojson,xlsx
+hotosm_idn_populated_places places/hdx/hotosm-populated-places geojson,html
+whosonfirst-data-admin-idn places/hdx/whosonfirst-idn
+indonesian-capital-cities places/hdx/itos-capital-cities
+# East Timor, told as history up to 2002: Timor-Leste's admin boundaries (CC BY-IGO)
+cod-ab-tls places/hdx/cod-ab-tls geojson,xlsx
+# Heritage, languages, water and the land
+hotosm_idn_cultural_places places/hdx/hotosm-cultural-places geojson,html
+indonesia-languages datasets/hdx/clear-indonesia-languages csv
+hydroatlas-idn land/hydroatlas-idn geopackage,pdf
+potential-coastal-inundation land/bmkg-coastal-inundation shp
+# Population (UN agencies, the U.S. Census Bureau and open research data; WorldPop 1 km rasters only, the 100 m set is 2.7 GB)
+indonesia-subnational-population-and-housing-data-tables modern/population/us-census-idn
+worldpop-population-counts-2015-2030-idn modern/population/worldpop-2015-2030-idn geotiff _1km
+kontur-population-indonesia modern/population/kontur-population-idn geopackage 20261201
+idn-ghsl modern/population/ghsl-idn geotiff
+unhcr-population-data-for-idn modern/population/unhcr-idn
+idn-idmc-idu-events modern/population/idmc-idu-idn
+# Development and education indicators (UN agencies)
+hdro-data-for-indonesia modern/indicators/undp-hdro-idn
+unesco-data-for-indonesia modern/indicators/unesco-uis-idn
+# Disasters: the UNDRR inventory, the GLIDE event list (the 2004 tsunami and the other great disasters by GLIDE number)
+indonesia-disaster-inventory modern/disasters/undrr-disaster-inventory-idn
+idn-glide-events modern/disasters/glide-events-idn
+# Listed only, not fetched: cod-ps-idn, worldpop-population-counts-for-indonesia and the other WorldPop sets, unep_wdpca_idn,
+# emdat-country-profiles-idn, gar15-global-exposure-dataset-for-indonesia, idn-iom-dtm-from-api, the UNOSAT "geodata-of-..."
+# Kalimantan mining sets (all hdx-other); hotosm_idn_buildings and hotosm_idn_roads (very large, ODbL, not needed);
+# ucdp-data-for-indonesia and indonesia-acled-conflict-data (conflict-event lists that name armed actors: left out under the
+# hard block, and ACLED is hdx-other); the insecurity-insight sets (news-brief event data about private people).

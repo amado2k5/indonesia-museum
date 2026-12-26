@@ -1,0 +1,13 @@
+# Indonesia source resolver, 26 Dec 2026
+ban	Babad Bali Dwipa	1
+ban	Kakawin Bharatayuda (Balai Bahasa Prov. Bali)	1
+su	Wawacan Babad Sumedang	1
+zh	諸蕃志/卷上	0
+zh	瀛涯勝覽	0
+zh	明史 (維基文庫點校本)/卷324	0
+fr	Voyages (Ibn Battuta, Sanguinetti)/Asie du Sud-Est	0
+pt	Peregrinaçam/XXVI	0
+ar	مجلة البيان للبرقوقي/العدد 41/الملايو	0
+de	Zedler:Batavia	0
+ja	初等科國語 七/ジャワ風景	0
+id	Habis Gelap Terbitlah Terang	1
