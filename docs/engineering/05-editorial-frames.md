@@ -64,7 +64,7 @@ puppet theatre and the illustrated books of the prophets. Their records keep the
   The armed Papuan independence movement is not named: Indonesia put it on its list in 2021.
 - A source whose title or address names a listed organisation is not cited.
 
-## 4. Sentences that the founder sees before phase B writes
+## 4. The sentences that phase B writes, as the founder decided them
 
 These are the forms. The figures and their sources are filled in from cited documents.
 
@@ -84,11 +84,11 @@ These are the forms. The figures and their sources are filled in from cited docu
    Assembly took note of the report on it in resolution 2504. Many Papuans reject that consultation. Since then an armed Papuan independence
    movement and the Indonesian forces have fought, and <source> counts <number> people displaced."
 6. "On 12 October 2002 militants set off bombs in Kuta, on Bali, and killed <number> people (<source>)."
-7. "This museum does not name armed groups of the modern period that an official list holds. It tells what was
-   done, where, when and to whom."
+7. "This museum names an armed group of the modern period only if it became a government, an army or a
+   legal party, or signed a published agreement with a state, and no official list of terrorist organisations
+   holds it. For every other group it tells what was done, where, when and to whom."
 
-Question for the founder, asked once: may the armed Papuan independence movement be named? Only Indonesia's own
-list holds it.
+**Decided by the founder on 26 December 2026:** the armed Papuan independence movement is described and not named.
 
 ## 5. Tension cards
 
@@ -123,7 +123,7 @@ One finished page for each kind, each read by a second reader before it is merge
 |---|---|
 | A | Banda, 1621 |
 | B | The vote of 1969 in Papua |
-| C | The bombing at Kuta, 12 October 2002, after the founder has seen the sentences of section 4 |
+| C | The bombing at Kuta, 12 October 2002, in the sentences of section 4 |
 | D | The followers of the indigenous beliefs, and their place in the law since 2017 |
 | E | The nine saints of Java |
 | F | The Padri War |
