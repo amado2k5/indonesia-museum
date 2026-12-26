@@ -23,16 +23,16 @@ choice is kept on the visitor's device and sent nowhere.
 
 | Token | Light | Dark |
 |---|---|---|
-| `ground` | `#F8EFD6` | `#10173A` |
+| `ground` | `#FCF2D6` | `#10173A` |
 | `ground2` | `#DEE3C0` | `#1A2350` |
 | `ink` | `#1B2550` | `#F1ECDD` |
 | `ink2` | `#46507A` | `#BDBACB` |
 | `rule` | `#767C9C` | `#7C84AE` |
-| `link` | `#2433A0` | `#AEBBFF` |
+| `link` | `#2433A0` | `#BABAFF` |
 | `visited` | `#5E3A8C` | `#D4B8F7` |
 | `accent` | `#E0A91E` | `#F0BE3C` |
 | `onAccent` | `#1B2550` | `#10173A` |
-| `focus` | `#2433A0` | `#AEBBFF` |
+| `focus` | `#2433A0` | `#BABAFF` |
 | `second` | `#6B4423` | `#D9B38C` |
 | `accentEdge` | `#1B2550` | `#F1ECDD` |
 | `focus_on_accent` | `#2433A0` | `#10173A` |
@@ -45,14 +45,14 @@ in a style sheet that no surface lists.
 
 | Theme | Surface | Colour | Value | On | Ratio | Needs |
 |---|---|---|---|---|---|---|
-| light | ground | ink | `#1B2550` | `#F8EFD6` | 12.83 | 4.5 |
-| light | ground | ink2 | `#46507A` | `#F8EFD6` | 6.81 | 4.5 |
-| light | ground | link | `#2433A0` | `#F8EFD6` | 8.90 | 4.5 |
-| light | ground | visited | `#5E3A8C` | `#F8EFD6` | 7.44 | 4.5 |
-| light | ground | second | `#6B4423` | `#F8EFD6` | 7.39 | 4.5 |
-| light | ground | rule | `#767C9C` | `#F8EFD6` | 3.57 | 3 |
-| light | ground | focus | `#2433A0` | `#F8EFD6` | 8.90 | 3 |
-| light | ground | accentEdge | `#1B2550` | `#F8EFD6` | 12.83 | 3 |
+| light | ground | ink | `#1B2550` | `#FCF2D6` | 13.18 | 4.5 |
+| light | ground | ink2 | `#46507A` | `#FCF2D6` | 7.00 | 4.5 |
+| light | ground | link | `#2433A0` | `#FCF2D6` | 9.15 | 4.5 |
+| light | ground | visited | `#5E3A8C` | `#FCF2D6` | 7.65 | 4.5 |
+| light | ground | second | `#6B4423` | `#FCF2D6` | 7.60 | 4.5 |
+| light | ground | rule | `#767C9C` | `#FCF2D6` | 3.66 | 3 |
+| light | ground | focus | `#2433A0` | `#FCF2D6` | 9.15 | 3 |
+| light | ground | accentEdge | `#1B2550` | `#FCF2D6` | 13.18 | 3 |
 | light | ground2 | ink | `#1B2550` | `#DEE3C0` | 11.11 | 4.5 |
 | light | ground2 | ink2 | `#46507A` | `#DEE3C0` | 5.90 | 4.5 |
 | light | ground2 | link | `#2433A0` | `#DEE3C0` | 7.71 | 4.5 |
@@ -63,18 +63,18 @@ in a style sheet that no surface lists.
 | light | accent | focus | `#2433A0` | `#E0A91E` | 4.80 | 3 |
 | dark | ground | ink | `#F1ECDD` | `#10173A` | 14.75 | 4.5 |
 | dark | ground | ink2 | `#BDBACB` | `#10173A` | 9.16 | 4.5 |
-| dark | ground | link | `#AEBBFF` | `#10173A` | 9.42 | 4.5 |
+| dark | ground | link | `#BABAFF` | `#10173A` | 9.58 | 4.5 |
 | dark | ground | visited | `#D4B8F7` | `#10173A` | 9.95 | 4.5 |
 | dark | ground | second | `#D9B38C` | `#10173A` | 8.94 | 4.5 |
 | dark | ground | rule | `#7C84AE` | `#10173A` | 4.78 | 3 |
-| dark | ground | focus | `#AEBBFF` | `#10173A` | 9.42 | 3 |
+| dark | ground | focus | `#BABAFF` | `#10173A` | 9.58 | 3 |
 | dark | ground | accentEdge | `#F1ECDD` | `#10173A` | 14.75 | 3 |
 | dark | ground2 | ink | `#F1ECDD` | `#1A2350` | 12.70 | 4.5 |
 | dark | ground2 | ink2 | `#BDBACB` | `#1A2350` | 7.89 | 4.5 |
-| dark | ground2 | link | `#AEBBFF` | `#1A2350` | 8.11 | 4.5 |
+| dark | ground2 | link | `#BABAFF` | `#1A2350` | 8.25 | 4.5 |
 | dark | ground2 | visited | `#D4B8F7` | `#1A2350` | 8.57 | 4.5 |
 | dark | ground2 | second | `#D9B38C` | `#1A2350` | 7.70 | 4.5 |
-| dark | ground2 | focus | `#AEBBFF` | `#1A2350` | 8.11 | 3 |
+| dark | ground2 | focus | `#BABAFF` | `#1A2350` | 8.25 | 3 |
 | dark | accent | onAccent | `#10173A` | `#F0BE3C` | 10.07 | 4.5 |
 | dark | accent | focus | `#10173A` | `#F0BE3C` | 10.07 | 3 |
 
