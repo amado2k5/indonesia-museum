@@ -1,0 +1,77 @@
+/* Strips and piles, the chart, the mark "You are here", and the parts that a script fills. */
+.pile { list-style: none; padding: 0; margin: 0 0 var(--space-16); display: grid; gap: 6px; }
+.strip { position: relative; max-width: none; display: flex; gap: var(--space-12); align-items: flex-start; justify-content: space-between;
+  background: var(--ground2); border-radius: var(--radius-panel); padding: var(--space-12) var(--space-16) var(--space-12) calc(var(--space-16) + 8px + var(--space-12)); }
+/* The binding dot: one hole at the left end of a strip, through which the ground shows. */
+.strip::before { content: ""; position: absolute; inset-inline-start: var(--space-16); top: calc(var(--space-12) + 0.8em - 4px); width: 8px; height: 8px; border-radius: 50%; background: var(--ground); }
+.strip-text { min-width: 0; flex: 1 1 auto; }
+.strip-name { font-weight: 700; overflow-wrap: anywhere; }
+a.strip-name { display: inline-block; padding-block: var(--space-4); }
+/* The ring of a link with the focus lies over its neighbours. */
+.strip a:focus-visible { position: relative; z-index: 1; }
+.strip-names, .strip-line, .call-ways { display: block; }
+.strip-text > br { display: none; }
+.strip-meta, .distance, .call-ways { font-family: var(--face-interface); font-size: var(--interface-size); color: var(--ink2); }
+.distance { color: var(--second); display: block; }
+.strip .m-thumb { order: 2; flex: 0 0 auto; width: 4rem; height: 4rem; object-fit: cover; border-radius: var(--radius-figure); }
+.call-ways a { display: inline-block; padding-block: var(--space-8); margin-inline-end: var(--space-16); }
+.sail-on { font-weight: 600; }
+
+/* A numbered pile: the number takes the place of the dot, and ties the strip to its mark on the drawing. */
+.numbered { counter-reset: strip; }
+.numbered > .strip { counter-increment: strip; padding-inline-start: calc(var(--space-16) + 1.6em + var(--space-8)); }
+.numbered > .strip::before { content: counter(strip); width: 1.6em; height: 1.6em; top: var(--space-12); background: var(--ground); color: var(--ink);
+  font-family: var(--face-interface); font-size: var(--interface-size); font-weight: 600; display: grid; place-items: center; }
+
+/* The harbour or the island that the visitor is in: turmeric with an indigo edge, and always the words. */
+.here { display: inline-block; background: var(--accent); color: var(--on-accent); border: 2px solid var(--accent-edge); border-radius: var(--radius-control);
+  padding: 0 var(--space-8); font-family: var(--face-interface); font-size: var(--interface-size); font-weight: 600; }
+
+/* The drawing of land and water. The sea is the ground of the page. */
+.chart-box { position: relative; }
+.chart { display: block; width: 100%; height: auto; background: var(--ground); }
+.chart-over { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.chart-over circle { r: 0.72rem; }
+.chart-over .chart-dot circle { r: 0.38rem; }
+.chart path, .chart polyline, .chart circle { vector-effect: non-scaling-stroke; }
+.chart-land { fill: var(--ground2); stroke: var(--ink2); stroke-width: 1px; }
+.chart-around { fill: none; stroke: var(--rule); stroke-width: 1px; }
+.chart-route { fill: none; stroke: var(--second); stroke-width: 2px; stroke-dasharray: 6 5; }
+.chart-over text { font-family: var(--face-interface); font-size: var(--interface-size); font-weight: 600; text-anchor: middle; }
+.chart-number circle { fill: var(--ground); stroke: var(--ink); stroke-width: 1.5px; }
+.chart-number text { fill: var(--ink); }
+.chart-mark circle { fill: var(--ink); stroke: var(--ground); stroke-width: 1.5px; }
+.chart-mark text { fill: var(--ground); }
+.chart-here circle, .chart-mark[data-in-view] circle { fill: var(--accent); stroke: var(--accent-edge); stroke-width: 2px; }
+.chart-here text, .chart-mark[data-in-view] text { fill: var(--on-accent); }
+
+/* A voyage is a line of harbours: down on a phone, with the chart above; on a wide screen the chart stays beside the list. */
+.in-view { font-family: var(--face-interface); font-size: var(--interface-size); color: var(--ink2); }
+@media (min-width: 75rem) {
+  .voyage-line { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-32); align-items: start; width: min(100vw - 2 * var(--space-32), 72rem); margin-inline: calc((100% - min(100vw - 2 * var(--space-32), 72rem)) / 2); }
+  .voyage-chart { position: sticky; top: var(--space-16); }
+}
+/* The next harbour slides in when a visitor sails on. */
+@media (prefers-reduced-motion: no-preference) {
+  .call:target, .story-leaf:target { animation: sail-on var(--sail-time) var(--sail-curve); }
+  @keyframes sail-on { from { transform: translateX(1.5rem); opacity: 0; } to { transform: none; opacity: 1; } }
+}
+
+/* The letters of a pile and the pages of a long list. */
+.letters ul, .pager ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; font-family: var(--face-interface); }
+.letters li, .pager li { max-width: none; background: var(--ground2); border-radius: var(--radius-control); padding: 0 var(--space-12); color: var(--ink2); font-size: var(--interface-size); }
+.letters a, .pager a { display: inline-block; min-width: 1.75rem; text-align: center; padding: var(--space-12) var(--space-4); font-weight: 600; font-size: var(--step-0); }
+
+/* The parts that a script fills keep their height, so that nothing moves when the answer comes. */
+.fill { min-height: 3.5rem; margin-block: var(--space-16); font-family: var(--face-interface); }
+.fill > p:first-child { font-weight: 600; }
+.fill-ends { min-height: 2.75rem; margin-block: var(--space-8); }
+.fill mark { background: var(--ground2); color: var(--ink); font-weight: 600; }
+.fill .passage-text { font-family: var(--face-reading); }
+.fill button.choice { display: block; width: 100%; text-align: start; margin-block-end: 6px; font-weight: 400; border: 0; border-radius: var(--radius-panel); }
+.passage-form { display: grid; gap: var(--space-16); margin-block: var(--space-24); }
+.passage-form label { font-weight: 600; display: block; margin-block-end: var(--space-4); }
+.passage-form > button { justify-self: start; }
+@media (min-width: 48rem) { .passage-form { grid-template-columns: 1fr 1fr; } .passage-form > button { grid-column: 1 / -1; } }
+.steps { list-style: none; padding: 0; display: grid; gap: 6px; }
+.step-tie { font-family: var(--face-interface); font-size: var(--interface-size); color: var(--second); display: block; }

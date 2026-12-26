@@ -1,0 +1,8 @@
+/* The faces of the device that stand in until ours arrive, one for each weight and style: a bold face runs wider against ours than the regular one, and the cutter of the engine writes one row for a family. The factors were measured in Chromium on 26 December 2026: one line of English at 100 px in our face and in the first face named. The Arabic face has no measured factor yet. */
+@font-face { font-family: "Literata Fallback"; font-style: normal; font-weight: 400; src: local("Georgia"), local("Noto Serif"), local("Times New Roman"); size-adjust: 106%; }
+@font-face { font-family: "Literata Fallback"; font-style: italic; font-weight: 400; src: local("Georgia Italic"), local("Noto Serif Italic"), local("Times New Roman Italic"); size-adjust: 98.8%; }
+@font-face { font-family: "Literata Fallback"; font-style: normal; font-weight: 700; src: local("Georgia Bold"), local("Noto Serif Bold"), local("Times New Roman Bold"); size-adjust: 97.1%; }
+@font-face { font-family: "Plus Jakarta Sans Fallback"; font-style: normal; font-weight: 400; src: local("Arial"), local("Helvetica Neue"), local("Roboto"); size-adjust: 101.6%; }
+@font-face { font-family: "Plus Jakarta Sans Fallback"; font-style: normal; font-weight: 600; src: local("Arial Bold"), local("Helvetica Neue Bold"), local("Roboto Bold"); size-adjust: 98%; }
+@font-face { font-family: "Noto Sans Arabic Fallback"; font-style: normal; font-weight: 400; src: local("Geeza Pro"), local("Segoe UI"), local("Noto Naskh Arabic"); size-adjust: 100%; }
+@font-face { font-family: "Noto Sans Arabic Fallback"; font-style: normal; font-weight: 700; src: local("Geeza Pro Bold"), local("Segoe UI Bold"), local("Noto Naskh Arabic Bold"); size-adjust: 100%; }

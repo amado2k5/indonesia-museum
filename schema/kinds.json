@@ -1,0 +1,11 @@
+{
+ "about": "Kinds that Tanah Air adds to the engine's list: an island group that is a place of its own inside one of the seven groups of the museum.",
+ "kinds": {
+  "place": {
+   "island-group": [
+    "group of islands",
+    "groups of islands"
+   ]
+  }
+ }
+}

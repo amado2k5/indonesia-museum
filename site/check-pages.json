@@ -1,0 +1,170 @@
+{
+ "about": "One address of every page family of Tanah Air for the browser check of the engine, and the parts of a page that a script fills, each with the way to its three states. The passage service does not run beside the check, so its answers stand here in the form in which the graph Worker gives them (engine: workers/graph/src/handlers.js).",
+ "families": {
+  "home": "/",
+  "islands": "/island/",
+  "voyages": "/voyage/",
+  "things": "/things/",
+  "people": "/people/",
+  "aksara": "/script/",
+  "voyage": "/voyage/harbour-sultanates/",
+  "voyage-group": "/voyage/harbour-sultanates/sumatra/",
+  "island-group": "/island/sumatra/",
+  "island": "/island/banda-besar/",
+  "place": "/place/banda-aceh/",
+  "sea": "/place/strait-of-malacca/",
+  "monument": "/monument/baiturrahman-grand-mosque/",
+  "object": "/object/shield-met-36-25-620/",
+  "person": "/person/taj-ul-alam/",
+  "state": "/state/aceh-sultanate/",
+  "work": "/work/hikayat-tanah-hitu/",
+  "holder": "/holder/rijksmuseum/",
+  "source": "/source/globalise-portal/",
+  "story": "/story/three-things-from-aceh/",
+  "pile": "/pile/",
+  "pile-class": "/pile/place/",
+  "pile-letter": "/pile/place/b/",
+  "pile-kind": "/pile/place/kind/city/",
+  "search": "/search/",
+  "passage": "/passage/",
+  "map": "/map/",
+  "about": "/about/",
+  "method": "/about/method/"
+ },
+ "also": [
+  "/about/privacy/",
+  "/about/last-leaf/",
+  "/pile/story/",
+  "/object/mas-of-taj-ul-alam-kog-mp-1-4359/",
+  "/place/pasai/"
+ ],
+ "scripted": [
+  {
+   "fills": "names",
+   "page": "/search/#q=aceh",
+   "service": "search",
+   "ready": "html[data-answered]",
+   "region": "#names",
+   "empty": "/search/#q=zzqqxx"
+  },
+  {
+   "fills": "texts",
+   "page": "/search/#q=sultanate",
+   "service": "texts",
+   "ready": "html[data-answered]",
+   "region": "#texts",
+   "empty": "/search/#q=zzqqxx"
+  },
+  {
+   "fills": "passage-ends",
+   "page": "/passage/#a=ac",
+   "service": "graph",
+   "ready": "html[data-answered]",
+   "region": "#ends-from",
+   "reply": {
+    "answer": {
+     "results": [
+      {
+       "id": "place/banda-aceh",
+       "cls": "place",
+       "kind": "city",
+       "label": "Banda Aceh"
+      },
+      {
+       "id": "state/aceh-sultanate",
+       "cls": "state",
+       "kind": "sultanate",
+       "label": "Sultanate of Aceh"
+      }
+     ],
+     "counts": {
+      "results": 2
+     }
+    },
+    "empty": {
+     "results": [],
+     "counts": {
+      "results": 0
+     }
+    }
+   }
+  },
+  {
+   "fills": "passage",
+   "page": "/passage/#from=place/banda-aceh&to=state/aceh-sultanate",
+   "service": "graph",
+   "ready": "html[data-answered]",
+   "region": "#passage",
+   "reply": {
+    "answer": {
+     "from": {
+      "id": "place/banda-aceh",
+      "cls": "place",
+      "kind": "city",
+      "label": "Banda Aceh"
+     },
+     "to": {
+      "id": "state/aceh-sultanate",
+      "cls": "state",
+      "kind": "sultanate",
+      "label": "Sultanate of Aceh"
+     },
+     "found": true,
+     "length": 1,
+     "paths": [
+      {
+       "length": 1,
+       "nodes": [
+        {
+         "id": "place/banda-aceh",
+         "cls": "place",
+         "kind": "city",
+         "label": "Banda Aceh"
+        },
+        {
+         "id": "state/aceh-sultanate",
+         "cls": "state",
+         "kind": "sultanate",
+         "label": "Sultanate of Aceh"
+        }
+       ],
+       "steps": [
+        {
+         "predicate": "capital_of",
+         "a": "place/banda-aceh",
+         "b": "state/aceh-sultanate",
+         "forward": true
+        }
+       ]
+      }
+     ],
+     "limits": {
+      "steps": 6,
+      "paths": 3
+     }
+    },
+    "empty": {
+     "from": {
+      "id": "place/banda-aceh",
+      "cls": "place",
+      "kind": "city",
+      "label": "Banda Aceh"
+     },
+     "to": {
+      "id": "state/aceh-sultanate",
+      "cls": "state",
+      "kind": "sultanate",
+      "label": "Sultanate of Aceh"
+     },
+     "found": false,
+     "length": 0,
+     "paths": [],
+     "limits": {
+      "steps": 6,
+      "paths": 3
+     }
+    }
+   }
+  }
+ ]
+}

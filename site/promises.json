@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "about": "What Tanah Air promises its visitors, as the smoke test of a deploy asks for it (engine: docs/engineering/04-hosting-and-deploy.md). The museum has no moving map yet, so it promises no atlas.",
+ "families": {
+  "voyage": "/voyage/",
+  "island": "/island/",
+  "place": "/place/",
+  "state": "/state/",
+  "person": "/person/",
+  "object": "/object/",
+  "monument": "/monument/",
+  "work": "/work/",
+  "story": "/story/",
+  "pile": "/pile/",
+  "about": "/about/"
+ },
+ "search": ["/search/index.json"],
+ "atlas": false,
+ "media": ["picture"],
+ "texts": { "index": "/search/text/index.json", "word": "sultanate" },
+ "graph": { "record": "state/aceh-sultanate" }
+}

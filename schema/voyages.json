@@ -1,0 +1,35 @@
+{
+ "about": "The harbours of each voyage of Tanah Air in sailing order (docs/engineering/03-information-architecture.md, section 2.6). Each harbour names its place, and each statement its source. `carried` and `days` (days of sailing from the harbour before) stand only where a source gives them; without `days` the page gives kilometres in a straight line, computed from the two positions. A voyage that is absent here has no harbours yet, and its page says so.",
+ "voyages": {
+  "period/harbour-sultanates": {
+   "harbours": [
+    {
+     "place": "place/pasai",
+     "why": "The harbour of Samudra Pasai, the older of the two sultanates of this coast.",
+     "src": {
+      "id": "source/wikidata",
+      "loc": "Q3284315",
+      "url": "https://www.wikidata.org/wiki/Q3284315"
+     }
+    },
+    {
+     "place": "place/banda-aceh",
+     "why": "The seat of the sultanate of Aceh, which took the place of Samudra Pasai.",
+     "src": {
+      "id": "source/wikidata",
+      "loc": "Q1061057",
+      "url": "https://www.wikidata.org/wiki/Q1061057"
+     }
+    }
+   ],
+   "order": {
+    "says": "Pasai stands before Banda Aceh because Wikidata names the sultanate of Aceh as the state that replaced Samudra Pasai.",
+    "src": {
+     "id": "source/wikidata",
+     "loc": "Q3284315",
+     "url": "https://www.wikidata.org/wiki/Q3284315"
+    }
+   }
+  }
+ }
+}

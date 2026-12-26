@@ -1,0 +1,15 @@
+{
+ "about": "The review of the pictures that the first selected list publishes: three photographs of the Metropolitan Museum of Art, New York, of things from Aceh.",
+ "looked": [
+  {
+   "set": "selected-first",
+   "pictures": 3,
+   "how": "The slice builder, an AI agent (Claude Fable 5.2), opened each of the three photographs at 700 pixels and looked at the whole picture: a cane shield with brass stars, a kris beside its sheath, a flintlock gun, each alone on a plain grey ground. None shows a person, human remains, a prophet or a Companion, or a scene of the modern period.",
+   "at": "2026-12-26"
+  }
+ ],
+ "flag": [],
+ "clear": [],
+ "drop": [],
+ "seen": []
+}

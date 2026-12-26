@@ -1,0 +1,54 @@
+{
+ "about": "The sources of Tanah Air. Every record names one or more of them. `lic` is the class of the engine's schema/licences.json; `terms` is the statement of the provider as the harvest manifest keeps it.",
+ "sources": [
+  {
+   "id": "source/indonesia-museum",
+   "kind": "reference",
+   "label": "Tanah Air",
+   "desc": "The museum's own choices: the island groups, the voyages, and where a record lies among them",
+   "lic": "cc0",
+   "url": "https://indonesia.islam.museum/",
+   "publisher": "islam.museum"
+  },
+  {
+   "id": "source/wikidata",
+   "kind": "dataset",
+   "label": "Wikidata",
+   "desc": "The free knowledge base; the museum reads names, years, positions and ties from it",
+   "lic": "cc0",
+   "url": "https://www.wikidata.org/",
+   "publisher": "Wikimedia Foundation",
+   "terms": "CC0 1.0 (Wikidata)"
+  },
+  {
+   "id": "source/met",
+   "kind": "museum-collection",
+   "label": "The Met Open Access",
+   "desc": "The open records and pictures of the Metropolitan Museum of Art, New York",
+   "lic": "cc0",
+   "url": "https://www.metmuseum.org/",
+   "publisher": "The Metropolitan Museum of Art",
+   "terms": "CC0 1.0 (The Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "id": "source/rijksmuseum",
+   "kind": "museum-collection",
+   "label": "Rijksmuseum collection data",
+   "desc": "The open records of the Rijksmuseum, Amsterdam; the museum takes facts from them and links to the holder for the pictures",
+   "lic": "cc0",
+   "url": "https://www.rijksmuseum.nl/",
+   "publisher": "Rijksmuseum",
+   "terms": "metadata CC0 1.0"
+  },
+  {
+   "id": "source/globalise-portal",
+   "kind": "web-page",
+   "label": "Globalise portal: research guides and archived posts",
+   "desc": "Texts of the Globalise project on the archives of the Dutch East India Company, written by its historians",
+   "lic": "cc-by",
+   "url": "https://github.com/globalise-huygens/globalise-portal-content",
+   "publisher": "Globalise project, Huygens Institute",
+   "terms": "CC BY 4.0 (globalise.nl/content/licences-and-reuse: texts on the portal)"
+  }
+ ]
+}

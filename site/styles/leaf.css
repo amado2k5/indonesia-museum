@@ -1,0 +1,80 @@
+/* A leaf: the page of a record or of a part of the museum. One column, the title in the reading face, the museum's own
+   words small and in soga brown above it. */
+.leaf-head { margin-block-end: var(--space-24); }
+.leaf-head h1 { margin-block: var(--space-4) var(--space-8); overflow-wrap: anywhere; }
+.kind, .when, .moored, .kept, .note, .more, .forms-lang, .names-of, .distance, .move, .move-near, .tie, .credit, .m-derived, .m-written, .m-loc {
+  font-family: var(--face-interface); font-size: var(--interface-size); }
+.kind { color: var(--second); font-weight: 600; margin: 0; }
+.when, .kept { color: var(--ink2); margin-block-end: var(--space-8); }
+.kept-number { display: block; }
+.forms { font-size: var(--step-1); margin-block-end: var(--space-8); }
+.forms-lang, .names-of { color: var(--ink2); }
+/* On a narrow page each name has its own line, so the lines break in the same place before and after our typeface arrives. */
+@media (max-width: 47.99rem) { .form { display: block; } .forms-dot { display: none; } }
+.lede { font-size: var(--step-1); line-height: 1.45; }
+.note, .m-derived, .m-written, .credit, .tie { color: var(--ink2); }
+.notice { border: 1px solid var(--rule); border-radius: var(--radius-panel); padding: var(--space-12) var(--space-16); font-family: var(--face-interface); }
+.none, .untold { color: var(--ink2); font-family: var(--face-interface); font-size: var(--interface-size); }
+
+/* Where a record is moored: the lands that hold it, the widest first. */
+.moored { color: var(--second); margin-block-end: var(--space-12); display: flex; flex-wrap: wrap; gap: 0 var(--space-8); align-items: baseline; }
+.moored-word { font-weight: 600; }
+.moored ol { display: contents; list-style: none; }
+.moored li { display: inline; }
+.moored li + li::before { content: "/"; padding-inline-end: var(--space-8); color: var(--ink2); }
+.moored a { display: inline-block; padding-block: var(--space-8); }
+
+.block { margin-block-start: var(--space-48); }
+.block > h2 { margin-block-start: 0; }
+.glance { display: grid; grid-template-columns: 1fr; gap: var(--space-8) var(--space-24); }
+.glance > div { display: grid; grid-template-columns: 1fr; border-block-start: 1px solid var(--rule); padding-block-start: var(--space-8); }
+.glance dt, .readings dt, .own-stop { font-family: var(--face-interface); font-size: var(--interface-size); color: var(--second); font-weight: 600; }
+.glance dd, .readings dd { margin: 0; }
+@media (min-width: 40rem) { .glance > div { grid-template-columns: 11rem 1fr; gap: var(--space-16); } }
+.names, .ids, .words { list-style: none; padding: 0; }
+.names li, .ids li { padding-block: var(--space-4); border-block-start: 1px solid var(--rule); max-width: none; }
+.own-voyage { list-style: none; padding: 0; border-inline-start: 2px solid var(--rule); }
+.own-voyage li { padding: var(--space-4) 0 var(--space-12) var(--space-16); }
+.own-stop { display: block; }
+
+/* Pictures: the corner of a figure, the caption and its licence beneath. */
+.m-fig { margin-block: var(--space-24); }
+.m-fig img { display: block; border-radius: var(--radius-figure); max-height: 80vh; width: auto; }
+.m-fig figcaption { font-family: var(--face-interface); font-size: var(--interface-size); color: var(--ink2); margin-block-start: var(--space-8); max-width: var(--measure); }
+.m-cap { color: var(--ink); }
+.still, .chart-frame { border: 1px solid var(--rule); border-radius: var(--radius-figure); overflow: hidden; margin-block-end: var(--space-16); }
+
+/* The account and the sources. */
+.m-account > h2 { margin-block-start: var(--space-48); }
+.m-cite a { font-family: var(--face-interface); padding-inline: 0.15em; text-decoration: none; font-weight: 600; }
+.sources, .its-sources ol { font-size: var(--step-small); padding-inline-start: var(--space-32); }
+.sources li, .its-sources li { margin-block-end: var(--space-8); }
+.cite-line { font-size: var(--step-small); overflow-wrap: anywhere; }
+.sources-block h3 { font-size: var(--step-0); }
+
+/* By water and by land: the ways on, last on the page. */
+.ways { margin-block-start: var(--space-64); border-block-start: 2px solid var(--ink); padding-block-start: var(--space-16); }
+.ways h2 { margin-block: 0 var(--space-12); font-size: var(--step-1); }
+.ways ul { list-style: none; padding: 0; margin: 0; }
+.ways li { padding-block: var(--space-4); max-width: none; }
+.ways a { font-size: var(--step-1); font-weight: 700; display: inline-block; padding-block: var(--space-8); }
+.ways .move-near a { font-size: var(--step-0); font-weight: 400; }
+.move, .move-near { color: var(--second); }
+.move { font-weight: 600; }
+.move-near { display: block; }
+
+/* The quiet page: equal blocks, no dot, no turmeric, nothing that slides. */
+[data-tone="quiet"] .quiet-block { margin-block-start: var(--space-48); }
+[data-tone="quiet"] .quiet-block > h2 { margin-block-start: 0; }
+.account { border-block-start: 1px solid var(--rule); padding-block: var(--space-16) var(--space-8); }
+.account > h3 { margin-block-start: 0; }
+.its-sources { margin-block-start: var(--space-16); }
+.its-sources-word { font-family: var(--face-interface); font-size: var(--interface-size); font-weight: 600; color: var(--second); margin-block-end: var(--space-4); }
+.way-out { margin-block-start: var(--space-64); border-block-start: 2px solid var(--ink); padding-block-start: var(--space-16); font-family: var(--face-interface); }
+.way-out a { font-family: var(--face-reading); font-size: var(--step-1); font-weight: 700; }
+
+/* A picture story: one leaf after the other. */
+.story-leaf { margin-block-start: var(--space-64); padding-block-start: var(--space-16); border-block-start: 1px solid var(--rule); }
+.story-leaf > h2 { font-family: var(--face-reading); margin-block-start: 0; }
+.leaf-ways { font-family: var(--face-interface); }
+.leaf-ways a { font-weight: 600; display: inline-block; padding-block: var(--space-8); }

@@ -1,0 +1,1676 @@
+{
+ "v": 1,
+ "about": "The first records of Tanah Air: the harbour sultanate of Aceh with Banda Aceh and Pasai, its rulers, things kept abroad, and the Banda Islands for the page “Banda, 1621”. Every value was read in a file of the harvest that the record names.",
+ "by": "The slice builder of Tanah Air, an AI agent, 26 December 2026",
+ "model": "claude-fable-5-2",
+ "records": [
+  {
+   "id": "place/aceh",
+   "kind": "province",
+   "label": "Aceh",
+   "names": [
+    {
+     "t": "آتشيه",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The province at the northern end of Sumatra; its capital is Banda Aceh.",
+   "geo": [
+    5.570277777777778,
+    95.34077777777777
+   ],
+   "geop": "centroid",
+   "rel": [
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q1823",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q1823",
+     "url": "https://www.wikidata.org/wiki/Q1823"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "place/banda-aceh",
+   "kind": "city",
+   "label": "Banda Aceh",
+   "names": [
+    {
+     "t": "بندة آجة",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Kuta Banda Acèh",
+     "lang": "ace",
+     "s": 0
+    }
+   ],
+   "desc": "A harbour city at the northern tip of Sumatra: the seat of the sultans of Aceh, and today the capital of the province of Aceh.",
+   "geo": [
+    5.55,
+    95.3175
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/aceh",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "capital_of",
+     "state/aceh-sultanate",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q5779",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q5779",
+     "url": "https://www.wikidata.org/wiki/Q5779"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 1
+  },
+  {
+   "id": "place/pasai",
+   "kind": "former-settlement",
+   "label": "Pasai",
+   "desc": "The harbour of the sultanate of Samudra Pasai on the north coast of Sumatra. Its point on the map is the one that the museum's source gives for the sultanate; the site itself has not been read from a survey yet.",
+   "geo": [
+    5.1340555,
+    97.2005618
+   ],
+   "geop": "approx",
+   "rel": [
+    [
+     "related_to",
+     "state/samudra-pasai",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00012.jsonl.gz",
+     "loc": "Q3284315",
+     "url": "https://www.wikidata.org/wiki/Q3284315"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 1
+  },
+  {
+   "id": "place/strait-of-malacca",
+   "kind": "strait",
+   "label": "Strait of Malacca",
+   "names": [
+    {
+     "t": "Selat Malaka",
+     "lang": "id"
+    },
+    {
+     "t": "مضيق ملقا",
+     "lang": "ar"
+    }
+   ],
+   "desc": "The strait between Sumatra and the Malay Peninsula.",
+   "geo": [
+    2.833,
+    101.037
+   ],
+   "geop": "centroid",
+   "ext": {
+    "wikidata": {
+     "id": "Q48359",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q48359",
+     "url": "https://www.wikidata.org/wiki/Q48359"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "place/banda-islands",
+   "kind": "island-group",
+   "label": "Banda Islands",
+   "names": [
+    {
+     "t": "Kepulauan Banda",
+     "lang": "id",
+     "s": 0
+    },
+    {
+     "t": "جزر باندا",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A small group of islands in the Banda Sea, in the province of Maluku, where nutmeg grew.",
+   "geo": [
+    -4.5833333333333,
+    129.91666666667
+   ],
+   "geop": "centroid",
+   "rel": [
+    [
+     "in_area",
+     "area/maluku",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q739411",
+     "line": "wikidata/entities/part-00003.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00003.jsonl.gz",
+     "loc": "Q739411",
+     "url": "https://www.wikidata.org/wiki/Q739411"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    },
+    {
+     "id": "source/globalise-portal",
+     "line": "texts/globalise-portal/pages/explore/research-guides/theme-malukan-history.md",
+     "loc": "Tristan Mostert, “Researching Malukan history through Globalise” (research guide)"
+    }
+   ],
+   "imp": 2,
+   "facts": [
+    {
+     "k": "crop",
+     "v": "nutmeg",
+     "s": 2
+    }
+   ]
+  },
+  {
+   "id": "place/banda-besar",
+   "kind": "island",
+   "label": "Banda Besar",
+   "names": [
+    {
+     "t": "Pulau Banda Besar",
+     "lang": "id",
+     "s": 0
+    },
+    {
+     "t": "جزيرة باندا الكبرى",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The largest island of the Banda Islands.",
+   "geo": [
+    -4.555831,
+    129.909719
+   ],
+   "rel": [
+    [
+     "part_of",
+     "place/banda-islands",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/maluku",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q2658452",
+     "line": "wikidata/entities/part-00010.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00010.jsonl.gz",
+     "loc": "Q2658452",
+     "url": "https://www.wikidata.org/wiki/Q2658452"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "place/banda-neira",
+   "kind": "settlement",
+   "label": "Banda Neira",
+   "desc": "The harbour town of the Banda Islands.",
+   "geo": [
+    -4.5167027777778,
+    129.90303055556
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/maluku",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q1534265",
+     "line": "wikidata/entities/part-00006.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00006.jsonl.gz",
+     "loc": "Q1534265",
+     "url": "https://www.wikidata.org/wiki/Q1534265"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "state/samudra-pasai",
+   "kind": "sultanate",
+   "label": "Samudra Pasai",
+   "names": [
+    {
+     "t": "سلطنة ساموديرا باساي",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Samudra Pasè",
+     "lang": "ace",
+     "s": 0
+    }
+   ],
+   "desc": "A sultanate on the north coast of Sumatra, which the sultanate of Aceh replaced.",
+   "start": {
+    "y": 1267,
+    "cal": "julian",
+    "s": 0
+   },
+   "end": {
+    "y": 1521,
+    "cal": "julian",
+    "s": 0
+   },
+   "geo": [
+    5.1340555,
+    97.2005618
+   ],
+   "geop": "approx",
+   "rel": [
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q3284315",
+     "line": "wikidata/entities/part-00012.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00012.jsonl.gz",
+     "loc": "Q3284315",
+     "url": "https://www.wikidata.org/wiki/Q3284315"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 1
+  },
+  {
+   "id": "state/aceh-sultanate",
+   "kind": "sultanate",
+   "label": "Sultanate of Aceh",
+   "names": [
+    {
+     "t": "Kesultanan Aceh",
+     "lang": "id",
+     "s": 0
+    },
+    {
+     "t": "سلطنة آتشيه",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Keurajeuën Acèh Darussalam",
+     "lang": "ace",
+     "s": 0
+    },
+    {
+     "t": "Aceh Sultanate",
+     "lang": "en",
+     "type": "variant",
+     "s": 0
+    },
+    {
+     "t": "Aceh Darussalam",
+     "lang": "en",
+     "type": "variant",
+     "s": 0
+    }
+   ],
+   "desc": "A sultanate at the northern end of Sumatra with its seat at Banda Aceh; the Dutch East Indies followed it.",
+   "start": {
+    "y": 1496,
+    "cal": "julian",
+    "s": 0
+   },
+   "end": {
+    "y": 1903,
+    "s": 0
+   },
+   "rel": [
+    [
+     "successor_of",
+     "state/samudra-pasai",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q1061057",
+     "line": "wikidata/entities/part-00004.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00004.jsonl.gz",
+     "loc": "Q1061057",
+     "url": "https://www.wikidata.org/wiki/Q1061057"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00012.jsonl.gz",
+     "loc": "Q3284315",
+     "url": "https://www.wikidata.org/wiki/Q3284315"
+    }
+   ],
+   "imp": 1
+  },
+  {
+   "id": "person/ali-mughayat-syah",
+   "kind": "person",
+   "label": "Ali Mughayat Syah",
+   "names": [
+    {
+     "t": "علي الدين محياة شاه",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Sôleutan Ali Mughayat Syah",
+     "lang": "ace",
+     "s": 0
+    }
+   ],
+   "desc": "The first sultan of Aceh, who ruled from 1514 to 1530.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/aceh-sultanate",
+     {
+      "from": 1514,
+      "to": 1530,
+      "s": 0
+     }
+    ],
+    [
+     "died_in",
+     "place/banda-aceh",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/harbour-sultanates",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q868350",
+     "line": "wikidata/entities/part-00004.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00004.jsonl.gz",
+     "loc": "Q868350",
+     "url": "https://www.wikidata.org/wiki/Q868350"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json and schema/periods.json: the island group and the voyage in which the record lies"
+    }
+   ],
+   "imp": 2,
+   "end": {
+    "y": 1530,
+    "s": 0
+   }
+  },
+  {
+   "id": "person/iskandar-muda",
+   "kind": "person",
+   "label": "Iskandar Muda",
+   "names": [
+    {
+     "t": "إسكندر مودا",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Sultan Iskandar Muda",
+     "lang": "ace",
+     "s": 0
+    }
+   ],
+   "desc": "Sultan of Aceh from 1607 to 1636, born at Banda Aceh.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/aceh-sultanate",
+     {
+      "from": 1607,
+      "to": 1636,
+      "s": 0
+     }
+    ],
+    [
+     "born_in",
+     "place/banda-aceh",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/harbour-sultanates",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q375774",
+     "line": "wikidata/entities/part-00002.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q375774",
+     "url": "https://www.wikidata.org/wiki/Q375774"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json and schema/periods.json: the island group and the voyage in which the record lies"
+    }
+   ],
+   "imp": 2,
+   "start": {
+    "y": 1583,
+    "s": 0
+   },
+   "end": {
+    "y": 1636,
+    "m": 12,
+    "d": 27,
+    "p": "day",
+    "s": 0
+   }
+  },
+  {
+   "id": "person/iskandar-thani",
+   "kind": "person",
+   "label": "Iskandar Thani",
+   "names": [
+    {
+     "t": "إسكندر شاه الثاني",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Iskandar Tsani dari Aceh",
+     "lang": "id",
+     "s": 0
+    }
+   ],
+   "desc": "Sultan of Aceh from 1636 to 1641, the husband of Taj ul-Alam.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/aceh-sultanate",
+     {
+      "from": 1636,
+      "to": 1641,
+      "s": 0
+     }
+    ],
+    [
+     "died_in",
+     "place/banda-aceh",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "spouse_of",
+     "person/taj-ul-alam",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/harbour-sultanates",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q4264509",
+     "line": "wikidata/entities/part-00024.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00024.jsonl.gz",
+     "loc": "Q4264509",
+     "url": "https://www.wikidata.org/wiki/Q4264509"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json and schema/periods.json: the island group and the voyage in which the record lies"
+    }
+   ],
+   "imp": 2,
+   "start": {
+    "y": 1610,
+    "s": 0
+   },
+   "end": {
+    "y": 1641,
+    "m": 2,
+    "d": 15,
+    "p": "day",
+    "s": 0
+   }
+  },
+  {
+   "id": "person/taj-ul-alam",
+   "kind": "person",
+   "label": "Taj ul-Alam",
+   "names": [
+    {
+     "t": "صافية الدين تاج العالم",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Tajul Alam Safiatuddin",
+     "lang": "ace",
+     "s": 0
+    },
+    {
+     "t": "Safiatuddin dari Aceh",
+     "lang": "id",
+     "s": 0
+    }
+   ],
+   "desc": "Sultana of Aceh from 1641 to 1675, a daughter of Iskandar Muda.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/aceh-sultanate",
+     {
+      "from": 1641,
+      "to": 1675,
+      "s": 0
+     }
+    ],
+    [
+     "born_in",
+     "place/banda-aceh",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/iskandar-muda",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/harbour-sultanates",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q7676752",
+     "line": "wikidata/entities/part-00037.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00037.jsonl.gz",
+     "loc": "Q7676752",
+     "url": "https://www.wikidata.org/wiki/Q7676752"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json and schema/periods.json: the island group and the voyage in which the record lies"
+    }
+   ],
+   "imp": 2,
+   "start": {
+    "y": 1612,
+    "s": 0
+   },
+   "end": {
+    "y": 1675,
+    "s": 0
+   }
+  },
+  {
+   "id": "monument/baiturrahman-grand-mosque",
+   "kind": "mosque",
+   "label": "Baiturrahman Grand Mosque",
+   "names": [
+    {
+     "t": "Masjid Raya Baiturrahman",
+     "lang": "id",
+     "s": 0
+    },
+    {
+     "t": "مسجد بيت الرحمن الكبير",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Meuseujid Raya Baiturrahman",
+     "lang": "ace",
+     "s": 0
+    }
+   ],
+   "desc": "The great mosque of Banda Aceh; the building dates from 1879.",
+   "start": {
+    "y": 1879,
+    "s": 0
+   },
+   "geo": [
+    5.5536111111111,
+    95.317194444444
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/banda-aceh",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q1548318",
+     "line": "wikidata/entities/part-00006.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00006.jsonl.gz",
+     "loc": "Q1548318",
+     "url": "https://www.wikidata.org/wiki/Q1548318"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 1
+  },
+  {
+   "id": "monument/gunongan",
+   "kind": "park",
+   "label": "Gunongan Historical Park",
+   "names": [
+    {
+     "t": "Taman Putroe Phang",
+     "lang": "id",
+     "s": 0
+    },
+    {
+     "t": "Gunongan",
+     "lang": "ace",
+     "s": 0
+    }
+   ],
+   "desc": "A historical park at the northern end of Sumatra, known in Acehnese as Gunongan. Its point lies about half a kilometre from the point that the same source gives for Banda Aceh.",
+   "geo": [
+    5.54588,
+    95.31623
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q4199258",
+     "line": "wikidata/entities/part-00018.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00018.jsonl.gz",
+     "loc": "Q4199258",
+     "url": "https://www.wikidata.org/wiki/Q4199258"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "holder/aceh-museum",
+   "kind": "museum",
+   "label": "Aceh Museum",
+   "names": [
+    {
+     "t": "Museum Negeri Aceh",
+     "lang": "id",
+     "s": 0
+    },
+    {
+     "t": "متحف آتشيه",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Museum Rumoh Aceh",
+     "lang": "ace",
+     "s": 0
+    }
+   ],
+   "desc": "The state museum of Aceh in Banda Aceh, opened in 1915.",
+   "start": {
+    "y": 1915,
+    "s": 0
+   },
+   "geo": [
+    5.548581,
+    95.320642
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/banda-aceh",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "city",
+     "v": "Banda Aceh",
+     "s": 0
+    },
+    {
+     "k": "country",
+     "v": "Indonesia",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q8465860",
+     "line": "wikidata/entities/part-00039.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00039.jsonl.gz",
+     "loc": "Q8465860",
+     "url": "https://www.wikidata.org/wiki/Q8465860"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "object/shield-met-36-25-620",
+   "kind": "weapon",
+   "label": "Shield (peurise tuju bintang)",
+   "desc": "A round shield of woven cane with seven brass stars, from the sultanate of Aceh; its Acehnese name means “seven-star shield”.",
+   "start": {
+    "y": 1801,
+    "p": "century",
+    "s": 0
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/aceh-sultanate",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "36.25.620",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "Cane, brass, iron",
+     "s": 0
+    },
+    {
+     "k": "dimensions",
+     "v": "Diam. 10 1/4 in. (26 cm); D. 2 1/4 in. (5.7 cm); Wt. 1 lb. 9.2 oz. (713 g)",
+     "s": 0
+    },
+    {
+     "k": "culture, in the holder's words",
+     "v": "Sumatran, Sultanate of Aceh",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Bequest of George C. Stone, 1935",
+     "s": 0
+    }
+   ],
+   "img": [
+    "media/met-26824"
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/metadata/26824.json",
+     "loc": "36.25.620",
+     "url": "https://www.metmuseum.org/art/collection/search/26824"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "media/met-26824",
+   "kind": "photograph",
+   "label": "Shield (peurise tuju bintang), seen from the front",
+   "desc": "A round shield of dark woven cane with seven pierced brass stars, one large in the middle and six around it, on a plain grey ground",
+   "rel": [
+    [
+     "depicts",
+     "object/shield-met-36-25-620"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Bequest of George C. Stone, 1935",
+   "page": "https://www.metmuseum.org/art/collection/search/26824",
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/images/26824.jpg"
+    }
+   ]
+  },
+  {
+   "id": "object/kris-met-69-40",
+   "kind": "weapon",
+   "label": "Kris with sheath",
+   "desc": "A kris from Aceh with a wavy-patterned iron blade, a carved ivory hilt and a wooden sheath.",
+   "start": {
+    "y": 1701,
+    "p": "century",
+    "s": 0
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "made_in",
+     "place/aceh",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "69.40a, b",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "Iron, silver, gold, ivory, wood",
+     "s": 0
+    },
+    {
+     "k": "dimensions",
+     "v": "L. with sheath 18 7/8 in. (45.4 cm); L. without sheath 17 1/2 in. (44.5 cm); L. of blade 15 in. (38.2 cm); W. 3 1/4 in. (8.3 cm); Wt. 10 oz. (283.5 g); Wt. of sheath 4.9 oz. (138.9 g)",
+     "s": 0
+    },
+    {
+     "k": "culture, in the holder's words",
+     "v": "Sumatran, Acheen",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Gift of Isabelle Murray, 1969",
+     "s": 0
+    }
+   ],
+   "img": [
+    "media/met-27387"
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/metadata/27387.json",
+     "loc": "69.40a, b",
+     "url": "https://www.metmuseum.org/art/collection/search/27387"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "media/met-27387",
+   "kind": "photograph",
+   "label": "Kris with sheath, laid side by side",
+   "desc": "A straight dagger with a patterned grey blade and a carved ivory hilt, below its brown wooden sheath, on a plain grey ground",
+   "rel": [
+    [
+     "depicts",
+     "object/kris-met-69-40"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Gift of Isabelle Murray, 1969",
+   "page": "https://www.metmuseum.org/art/collection/search/27387",
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/images/27387.jpg"
+    }
+   ]
+  },
+  {
+   "id": "object/flintlock-blunderbuss-met-36-25-2195",
+   "kind": "firearm",
+   "label": "Flintlock blunderbuss",
+   "desc": "A short gun with a flared muzzle, made in Aceh around a British flintlock; the walnut stock is inlaid with a flower pattern.",
+   "start": {
+    "y": 1750,
+    "p": "circa",
+    "s": 0
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "made_in",
+     "place/aceh",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "36.25.2195",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "Steel, wood (walnut), brass, silver, gold",
+     "s": 0
+    },
+    {
+     "k": "dimensions",
+     "v": "L. 34 1/2 in. (87.6 cm); L. of barrel 19 3/8 in. (49.2 cm); Cal. 1.93 in. (49.0 mm); Wt. 8 lb. 6 oz. (3798.8 g)",
+     "s": 0
+    },
+    {
+     "k": "culture, in the holder's words",
+     "v": "Aceh, Sumatra; lock, British",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Bequest of George C. Stone, 1935",
+     "s": 0
+    }
+   ],
+   "img": [
+    "media/met-30631"
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/metadata/30631.json",
+     "loc": "36.25.2195",
+     "url": "https://www.metmuseum.org/art/collection/search/30631"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 2,
+   "end": {
+    "y": 1850,
+    "p": "circa",
+    "s": 0
+   }
+  },
+  {
+   "id": "media/met-30631",
+   "kind": "photograph",
+   "label": "Flintlock blunderbuss, seen from the right side",
+   "desc": "A short gun with a wide muzzle and a wooden stock inlaid with a pale flower pattern, on a plain grey ground",
+   "rel": [
+    [
+     "depicts",
+     "object/flintlock-blunderbuss-met-36-25-2195"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Bequest of George C. Stone, 1935",
+   "page": "https://www.metmuseum.org/art/collection/search/30631",
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/images/30631.jpg"
+    }
+   ]
+  },
+  {
+   "id": "object/mas-of-taj-ul-alam-kog-mp-1-4359",
+   "kind": "coin",
+   "label": "Gold mas of Sultana Taj ul-Alam",
+   "names": [
+    {
+     "t": "Atjeh, Sumatra, sultanah Tadj al-Alam, mas",
+     "lang": "nl",
+     "by": "the Rijksmuseum, as the title of its record",
+     "s": 0
+    }
+   ],
+   "desc": "A small gold coin, a mas, struck in Aceh in the reign of Sultana Taj ul-Alam; each side carries three lines in Arabic letters.",
+   "start": {
+    "y": 1641,
+    "s": 0
+   },
+   "end": {
+    "y": 1675,
+    "s": 0
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/rijksmuseum",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "made_in",
+     "place/aceh",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_reign_of",
+     "person/taj-ul-alam",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/aceh-sultanate",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/harbour-sultanates",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "object number",
+     "v": "KOG-MP-1-4359",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "gold",
+     "s": 0
+    },
+    {
+     "k": "technique",
+     "v": "striking",
+     "s": 0
+    },
+    {
+     "k": "diameter",
+     "v": 1.3,
+     "u": "cm",
+     "s": 0
+    },
+    {
+     "k": "weight",
+     "v": 0.58,
+     "u": "g",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "On loan from the Koninklijk Oudheidkundig Genootschap",
+     "s": 0
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/rijksmuseum",
+     "line": "museums/rijksmuseum/metadata/KOG-MP-1-4359.json"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json and schema/periods.json: the island group and the voyage in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "work/hikayat-tanah-hitu",
+   "kind": "chronicle",
+   "label": "Hikayat Tanah Hitu",
+   "desc": "A history of Hitu on Ambon and of its wars with the Dutch East India Company, written by Imam Rijali in exile at Makassar.",
+   "rel": [
+    [
+     "written_by",
+     "person/imam-rijali",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/maluku",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/globalise-portal",
+     "line": "texts/globalise-portal/pages/explore/research-guides/theme-malukan-history.md",
+     "loc": "Tristan Mostert, “Researching Malukan history through Globalise” (research guide)"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "person/imam-rijali",
+   "kind": "person",
+   "label": "Imam Rijali",
+   "names": [
+    {
+     "t": "Radjalij",
+     "lang": "nl",
+     "type": "variant",
+     "by": "the letters of the Dutch East India Company",
+     "s": 0
+    }
+   ],
+   "desc": "A nobleman of Hitu on Ambon who led the fight against the Dutch East India Company there, went into exile at Makassar after 1646 and wrote the Hikayat Tanah Hitu.",
+   "start": {
+    "y": 1590,
+    "p": "circa",
+    "s": 0
+   },
+   "rel": [
+    [
+     "in_area",
+     "area/maluku",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/globalise-portal",
+     "line": "texts/globalise-portal/pages/explore/research-guides/theme-malukan-history.md",
+     "loc": "Tristan Mostert, “Researching Malukan history through Globalise” (research guide)"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "event/banda-1621",
+   "kind": "event",
+   "label": "Banda, 1621",
+   "desc": "In 1621 the Dutch East India Company attacked the Banda Islands; many islanders were killed, and survivors were deported to Batavia.",
+   "start": {
+    "y": 1621,
+    "s": 0
+   },
+   "rel": [
+    [
+     "occurred_at",
+     "place/banda-islands",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/maluku",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "frame": "banda-1621",
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/globalise-portal",
+     "line": "texts/globalise-portal/pages/explore/research-guides/theme-malukan-history.md",
+     "loc": "Tristan Mostert, “Researching Malukan history through Globalise” (research guide)"
+    },
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json: the island group in which the record lies"
+    }
+   ],
+   "imp": 1
+  }
+ ]
+}

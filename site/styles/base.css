@@ -1,0 +1,49 @@
+/* The ground of every page: cotton and indigo, the two faces, the measure. Every colour is a token of site/design.json
+   (tokens.css); this file types none. */
+:root { color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; } }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: var(--space-16); }
+body {
+  margin: 0; min-width: 320px;
+  background: var(--ground); color: var(--ink);
+  font-family: var(--face-reading); font-size: var(--step-0); line-height: var(--leading);
+  font-variant-numeric: tabular-nums; overflow-wrap: break-word;
+}
+h1, h2, h3, h4 { line-height: 1.2; font-weight: var(--heading-weight); margin: 0; text-wrap: balance; }
+h1 { font-family: var(--face-reading); font-size: var(--step-4); letter-spacing: -0.01em; }
+h2 { font-family: var(--face-interface); font-size: var(--step-2); margin-block: var(--space-48) var(--space-16); }
+h3 { font-family: var(--face-interface); font-size: var(--step-1); margin-block: var(--space-24) var(--space-12); }
+h4 { font-family: var(--face-interface); font-size: var(--step-0); margin-block: var(--space-16) var(--space-8); }
+@media (min-width: 48rem) { h1 { font-size: var(--step-5); } }
+p, ul, ol, dl, figure, blockquote { margin: 0 0 var(--space-16); }
+p, li, dd, blockquote { max-width: var(--measure); }
+ul, ol { padding-inline-start: var(--space-24); }
+blockquote { padding-inline-start: var(--space-16); border-inline-start: 3px solid var(--rule); }
+img { max-width: 100%; height: auto; }
+sup { line-height: 0; font-size: var(--step-small); }
+code { font-size: var(--step-small); overflow-wrap: anywhere; }
+cite { font-style: italic; }
+[dir="rtl"], :lang(ar) { font-family: var(--face-arabic); font-style: normal; }
+
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:visited { color: var(--visited); }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+main:focus { outline: 0; }
+
+/* The words of the museum itself (labels, buttons, figures) are set in the interface face. */
+button, input, summary, label { font: inherit; font-family: var(--face-interface); font-size: var(--step-0); color: var(--ink); }
+button, input[type="search"] { min-height: 2.75rem; border-radius: var(--radius-control); }
+button { background: var(--ground2); border: 1px solid var(--ink); padding: var(--space-8) var(--space-16); font-weight: 600; cursor: pointer; }
+button:hover { text-decoration: underline; }
+input[type="search"] { background: var(--ground); border: 1px solid var(--rule); padding: var(--space-8) var(--space-12); min-width: 0; width: 100%; }
+[hidden] { display: none !important; }
+
+.skip { position: absolute; left: var(--space-16); top: 0; transform: translateY(-120%); background: var(--ground2); color: var(--ink); padding: var(--space-12) var(--space-16); border-radius: var(--radius-control); font-family: var(--face-interface); z-index: 2; }
+.skip:focus { transform: translateY(var(--space-8)); }
+
+/* Where the device asks for less movement, every movement is an immediate change. */
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

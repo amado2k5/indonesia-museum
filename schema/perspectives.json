@@ -1,0 +1,26 @@
+{
+ "about": "The labels and the frames of Tanah Air (docs/engineering/05-editorial-frames.md). `labels` is the closed list of the labels that a page of this museum may carry; it grows only with a frame of that document. `frames` names each framed record. The frame of colonial violence lists three perspectives: academic work, the official position of the Netherlands with its date, and the account of the community concerned. The page “Banda, 1621” carries two of them, because the museum has read no dated statement of the Dutch government on 1621; the page itself says so, and the label stays in the closed list for the day on which its source is read.",
+ "labels": [
+  "Academic consensus",
+  "Official position of the Netherlands",
+  "The Moluccans' own account"
+ ],
+ "frames": {
+  "event/banda-1621": {
+   "frame": "banda-1621",
+   "kind": "A",
+   "order": "modern",
+   "labels": [
+    "Academic consensus",
+    "The Moluccans' own account"
+   ],
+   "left_to_others": [
+    "expedition",
+    "pacification",
+    "punishment",
+    "excesses"
+   ],
+   "way_out": "area/maluku"
+  }
+ }
+}
