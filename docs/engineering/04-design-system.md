@@ -141,8 +141,15 @@ museum are in `schema/search.json`.
 - Space is counted in steps of 4 px: 4, 8, 12, 16, 24, 32, 48, 64, 96.
 - Texture: one binding dot at the left end of a strip. Textures are drawn in CSS or SVG by the build. No texture
   is a photograph, and none lies behind text.
-- Layout: strips. Text column 46 rem at most. Margin: none; a voyage is a line of harbours, across on wide screens
-  and down on phones.
+- Layout: strips. Text column 46 rem at most. Margin: the leaf margin: a strip across the top of an island's pages
+  that holds the island's script as text; a voyage is a line of harbours, across on wide screens and down on phones.
+
+### 3.1 Addresses and words that are this museum's own
+
+- The museum's own structures: `/voyage/<slug>/`, `/island/<slug>/`, `/script/<slug>/`.
+- A class whose page stands at an own address: `period` at `/voyage/<slug>/`; `area` at `/island/<slug>/`; `place:island` at `/island/<slug>/`; `topic:script` at `/script/<slug>/`. The class address redirects to it (engine decision E16).
+- Lists by name stand under `/pile/`, and the page that ties two records is `/passage/`.
+- The header: Islands, Voyages, Things, People, Aksara. The field in it says "Find an island or a town". The move words: Sail on, Go ashore.
 
 ## 4. Motion
 
@@ -213,8 +220,8 @@ engine. A record under a frame, or with a caution flag, uses `/share.jpg`.
 - Nothing that Egypt's or Morocco's museum uses as its voice: their faces, their grounds, their header words, their
   motion.
 - No ruin at sunset, no war picture as decoration, no pattern taken from a people as wallpaper.
-- No picture of a prophet or a Companion, in any tradition's art. Human remains stand behind a notice with a blurred
-  preview.
+- No picture of a prophet or a Companion, in any tradition's art. This museum shows no picture of human
+  remains: they are told in words.
 
 ## 11. What the thin slice proves
 

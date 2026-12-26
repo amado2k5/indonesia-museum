@@ -14,13 +14,19 @@
     "Go ashore"
   ],
   "own": [
-    "/voyage/<age>/",
-    "/island/<island>/"
+    "/voyage/<slug>/",
+    "/island/<slug>/",
+    "/script/<slug>/"
   ],
   "standsFor": {
     "period": "/voyage/<slug>/",
-    "area": "/island/<slug>/"
+    "area": "/island/<slug>/",
+    "place:island": "/island/<slug>/",
+    "topic:script": "/script/<slug>/"
   },
+  "lists": "/pile/",
+  "graph": "/passage/",
+  "field": "Find an island or a town",
   "faces": {
     "reading": "Literata",
     "interface": "Plus Jakarta Sans",
@@ -44,7 +50,7 @@
   "layout": {
     "kind": "strips",
     "column": 46,
-    "margin": "none; a voyage is a line of harbours, across on wide screens and down on phones"
+    "margin": "the leaf margin: a strip across the top of an island's pages that holds the island's script as text; a voyage is a line of harbours, across on wide screens and down on phones"
   },
   "texture": [
     "one binding dot at the left end of a strip"
