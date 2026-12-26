@@ -1,0 +1,121 @@
+# Tanah Air: decisions
+
+The decisions of the museum of Indonesia, each with what was decided, why, and how to reverse it. The shared
+engine's decisions (E1 and following) are in `docs/decisions.md` of `amado2k5/museum-engine`. Phase B adds its own
+decisions below these, with the next number.
+
+All decisions below are of 26 December 2026.
+
+## D1 · The idea: Tanah Air
+
+**Decided.** A pile of lontar leaves: wide, low strips with softly rounded ends. The sea ties them; a voyage is a
+line of harbours. The header says Islands, Voyages, Things, People, Aksara. The move words are Sail on, Go ashore.
+
+**Why.** Indonesians call their country tanah air, land and water. The sea ties the islands and does not part them,
+so the museum is travelled by voyages between harbours. Egypt's museum is entered through a timeline and a room, and
+Morocco's through its own; a third museum of the same build would be one site in another colour.
+
+**To reverse.** The idea cannot be changed without a new concept, journeys and architecture. Change `01-concept.md`
+first.
+
+## D2 · One page for each thing
+
+**Decided.** The classes that stand at this museum's own addresses: `period` at `/voyage/<slug>/`; `area` at
+`/island/<slug>/`; `place:island` at `/island/<slug>/`; `topic:script` at `/script/<slug>/`. The class address
+answers with a permanent redirect. Every other class keeps `/<class>/<slug>/`.
+
+**Why.** Engine decision E16. Two pages for one age or one land would drift apart, and links from sister museums use
+the class address.
+
+**To reverse.** Remove the class from `standsFor` in `site/museum.ts` and from `site/design.json`; the engine then
+writes the redirects the other way.
+
+## D3 · Words and addresses that are this museum's own
+
+**Decided.** Lists by name stand under `/pile/`, the page that ties two records is `/passage/`, and the field in the
+header says "Find an island or a town". Lists stand under `/pile/` and the page that ties two records is
+`/passage/`. The field says "Find an island or a town".
+
+**Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
+two museums share makes them one site.
+
+**To reverse.** Change the word in `03-information-architecture.md` and in `site/design.json`, and add a row to the
+redirect table for an address that was published.
+
+## D4 · Typefaces
+
+**Decided.** Reading: Literata. Interface: Plus Jakarta Sans. Arabic script: Noto Sans Arabic. The reading face sets
+every name.
+
+**Why.** Literata was made for long reading on screens, and Plus Jakarta Sans was made for Jakarta. Because that
+sans lacks four letters of transliteration, every name is set in Literata. Noto Sans Arabic holds every Jawi and
+Pegon letter. The choice rests on measured coverage (`docs/engineering/notes/font-lab.md` in the engine), and no
+sister uses these faces in these roles.
+
+**To reverse.** Change the face in `site/design.json`, run the lab's script for it, and let `check fonts` read the
+built pages.
+
+## D5 · Colour
+
+**Decided.** Light ground `#F8EFD6`, dark ground `#10173A`; links `#2433A0` and `#AEBBFF`. After the comparison the
+cotton ground was made yellower (`#F8EFD6`), away from Syria, Yemen and Pakistan. Turmeric always has an indigo
+edge, because alone it is too faint on cotton.
+
+**Why.** Each colour is measured on the surface it stands on and meets WCAG 2.2 AA; the table is in
+`04-design-system.md`. The colours are those of materials of this land, named in the concept.
+
+**To reverse.** Change the value in `site/design.json`; the contrast check and the comparison with the sisters must
+pass again.
+
+## D6 · Motion
+
+**Decided.** The museum has one movement: the next harbour slides in from the side the route runs (300 ms). Nothing
+else moves, and with reduced motion nothing moves.
+
+**Why.** A movement here says how the museum is travelled. More movement would be decoration, and would cost
+visitors on slow devices.
+
+**To reverse.** Remove the movement from `site/design.json`; every page already works without it.
+
+## D7 · The quiet page
+
+**Decided.** The strips lose their binding dot and the turmeric mark. No picture as decoration; the line of a voyage
+is not drawn. The accounts stand as strips of equal type, each with its sources in the next strip. What the sources
+agree on comes first, then the accounts in the order of the frames.
+
+**Why.** Painful history is not a place for the museum's ornament. The order with the agreed facts first is the
+editorial method's (section 4).
+
+**To reverse.** Not to be reversed without the founder.
+
+## D8 · Names of armed parties
+
+**Decided.** The Free Aceh Movement and the party and the army that became Timor-Leste's are named, because a state
+signed an agreement with them or they became a state's own. The armed Papuan independence movement is described and
+not named, pending the founder. A militia of the 1940s in Java shares its name with a listed organisation and is
+therefore "a Muslim militia" unless the founder allows an exception.
+
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
+put to the founder stays out until he answers.
+
+**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+
+## D9 · Plain words in titles
+
+**Decided.** The age from 1942 to 1949 is "Japanese rule and the war of independence". The frames say "Indonesian
+forces entered East Timor in December 1975". The note on the map for Papua says how the land became part of
+Indonesia and leads to its page; it does not speak of an open status.
+
+**Why.** The editorial method (section 5) leaves words that carry a judgment to those who use them, also in the
+title of an age or of a page.
+
+**To reverse.** Not to be reversed; a title may change to another plain wording.
+
+## D10 · Pictures of human remains
+
+**Decided.** This museum shows no picture of human remains. They are told in words.
+
+**Why.** The concept says so: the remains this museum must speak of are those of people whose communities are
+present today.
+
+**To reverse.** Not to be reversed without the founder.
