@@ -33,8 +33,9 @@ writes the redirects the other way.
 ## D3 · Words and addresses that are this museum's own
 
 **Decided.** Lists by name stand under `/pile/`, the page that ties two records is `/passage/`, and the field in the
-header says "Find an island or a town". Lists stand under `/pile/` and the page that ties two records is
-`/passage/`. The field says "Find an island or a town".
+header says "Find an island or a town". The caption that says where a thing is kept: "In the collection of <holder>,
+<city>". Lists stand under `/pile/` and the page that ties two records is `/passage/`. The field says "Find an
+island or a town".
 
 **Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
 two museums share makes them one site.
@@ -103,8 +104,9 @@ put to the founder stays out until he answers.
 ## D9 · Plain words in titles
 
 **Decided.** The age from 1942 to 1949 is "Japanese rule and the war of independence". The frames say "Indonesian
-forces entered East Timor in December 1975". The note on the map for Papua says how the land became part of
-Indonesia and leads to its page; it does not speak of an open status.
+forces entered East Timor in December 1975". The note on the map for Papua is this sentence and nothing more: "How
+this land became part of Indonesia is told on its own page, with the account of each side and the documents of the
+United Nations."
 
 **Why.** The editorial method (section 5) leaves words that carry a judgment to those who use them, also in the
 title of an age or of a page.
@@ -115,7 +117,17 @@ title of an age or of a page.
 
 **Decided.** This museum shows no picture of human remains. They are told in words.
 
-**Why.** The concept says so: the remains this museum must speak of are those of people whose communities are
-present today.
+**Why.** The remains this museum must speak of are those of people whose communities are present today.
 
 **To reverse.** Not to be reversed without the founder.
+
+## D11 · What the review of 26 December 2026 changed
+
+**Decided.** No picture of human remains is shown, and the concept now says the same. The note on the map for Papua
+is one sentence and nothing more (D9). A voyage runs across on a phone held sideways.
+
+**Why.** Two readers with no stake read the eight designs, and the lead ruled on each finding. The changes that
+touch what two museums shared are in `09-eight-designs-compared.md` in the engine.
+
+**To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
+comparison to pass again.

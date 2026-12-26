@@ -265,8 +265,8 @@ The journey is the one of section 2.3: from a voyage to a harbour, on to the nex
 
 - **Stays:** the title in the first screen. The header takes one line and scrolls away with the page. No bar is fixed
   to the top or the foot.
-- The line of harbours runs down the page, not across. The chart stands beside the list only from the width of a
-  tablet.
+- The line of harbours runs across the page, as the route runs. The strip of the harbour in view stands under it. The
+  list of all harbours follows, complete.
 - The five header words stand behind "Parts of the museum", a `<details>` block. The field stands on the finding page
   and on the home page.
 - **Absent:** the field in the header. A link "Find an island or a town" takes its place.

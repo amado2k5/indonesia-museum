@@ -27,6 +27,14 @@
   "lists": "/pile/",
   "graph": "/passage/",
   "field": "Find an island or a town",
+  "words": {
+    "kept": "In the collection of <holder>, <city>",
+    "footer": [
+      "About Tanah Air",
+      "Sources and licences",
+      "Open data"
+    ]
+  },
   "faces": {
     "reading": "Literata",
     "interface": "Plus Jakarta Sans",
@@ -40,7 +48,13 @@
     "measure": 68,
     "leading": 1.6,
     "interfaceSize": 14.5,
-    "headingWeight": 700
+    "headingWeight": 700,
+    "steps": {
+      "1600": 18.5,
+      "1920": 20,
+      "2560": 27,
+      "3840": 39
+    }
   },
   "radius": {
     "control": 10,
@@ -104,7 +118,9 @@
           "text": [
             "#1B2550"
           ],
-          "ui": []
+          "ui": [
+            "#2433A0"
+          ]
         }
       ],
       "tokens": {
@@ -119,7 +135,8 @@
         "onAccent": "#1B2550",
         "focus": "#2433A0",
         "second": "#6B4423",
-        "accentEdge": "#1B2550"
+        "accentEdge": "#1B2550",
+        "focus_on_accent": "#2433A0"
       }
     },
     "dark": {
@@ -162,7 +179,9 @@
           "text": [
             "#10173A"
           ],
-          "ui": []
+          "ui": [
+            "#10173A"
+          ]
         }
       ],
       "tokens": {
@@ -177,7 +196,8 @@
         "onAccent": "#10173A",
         "focus": "#AEBBFF",
         "second": "#D9B38C",
-        "accentEdge": "#F1ECDD"
+        "accentEdge": "#F1ECDD",
+        "focus_on_accent": "#10173A"
       }
     }
   }
