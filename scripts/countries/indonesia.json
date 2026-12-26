@@ -1,0 +1,704 @@
+{
+ "country": "indonesia",
+ "note": "Settings for the Indonesia harvest (26 December 2026). Scope (founder, 26 Dec 2026): today's Indonesia in every era, from Homo erectus at Sangiran and the cave art of Sulawesi and Borneo, through Kutai, Tarumanagara, Srivijaya, the Shailendra and Mataram kingdoms, Majapahit, the sultanates and the coming of Islam, the VOC and the Dutch East Indies, the Japanese occupation and the Revolution, to today; Papua included; East Timor told as history up to 2002; neighbouring lands appear only where the story passes through them. Painful modern history (1965-66, Aceh, Papua, East Timor) as labelled perspectives from UN, academic and official sources, no verdict, under the hard block (listed organisations never named). English prose first.",
+ "wikidata": {
+  "country": "Q252",
+  "civilisations": [
+   "Q188161",
+   "Q49326",
+   "Q234197",
+   "Q3827",
+   "Q3845",
+   "Q5317276"
+  ],
+  "extra_areas": [
+   "Q941881"
+  ],
+  "religions": [],
+  "states_query": "states (subclass of Q3024240 historical country) whose capital lies in Q252",
+  "states_exclude": [],
+  "positions": [
+   "Q11755916",
+   "Q3543445",
+   "Q1432239",
+   "Q4437068"
+  ],
+  "subjects": [
+   "Q141770",
+   "Q2854751",
+   "Q686441",
+   "Q1951917",
+   "Q49209",
+   "Q682079",
+   "Q1130350",
+   "Q1002570",
+   "Q340520",
+   "Q4850935",
+   "Q1945786",
+   "Q424129",
+   "Q810714",
+   "Q847603",
+   "Q142702",
+   "Q290201",
+   "Q643103",
+   "Q1332160",
+   "Q2665403",
+   "Q17058688",
+   "Q83942",
+   "Q116451",
+   "Q879704",
+   "Q975802",
+   "Q42798"
+  ],
+  "place_name": "Indonesia"
+ },
+ "pleiades_bbox": [
+  94.9,
+  -11.1,
+  141.1,
+  6.1
+ ],
+ "gazetteer": {
+  "wikidata_country": "Q252",
+  "note": "Wikidata only: GeoNames' dump host and Geofabrik's extracts are disallowed by robots.txt (Turkey's check); geoBoundaries IDN ADM1/ADM2 go to places/admin-divisions/; OCHA and HOT place lists on HDX for the coordinates join (Iraq's lesson). Pleiades barely reaches the archipelago: the box is kept only so the scripts run."
+ },
+ "position_states": {
+  "Q11755916": "Q252",
+  "Q3543445": "Q252",
+  "Q1432239": "Q188161",
+  "Q4437068": "Q2114397"
+ },
+ "land": {
+  "note": "Filters index/must-not-miss to what lies in, comes from or ruled today's Indonesia (scripts/must_not_miss.py). states: their citizens, works and participants count as the land's; also_states: kept in the state list only (empires and companies whose centre lay elsewhere, sultanates shared with Malaysia, Brunei or the Philippines, and Portuguese Timor and Timor-Leste, told up to 2002); not_land_countries: modern neighbours inside the box.",
+  "states": [
+   "Q252",
+   "Q188161",
+   "Q5317276",
+   "Q523435",
+   "Q702310",
+   "Q941881",
+   "Q234197",
+   "Q49326",
+   "Q402145",
+   "Q402580",
+   "Q1061057",
+   "Q49322",
+   "Q734867",
+   "Q2029522",
+   "Q4118614",
+   "Q1408641",
+   "Q2060657",
+   "Q2247225",
+   "Q1469742",
+   "Q2077648",
+   "Q3503555",
+   "Q2114397",
+   "Q2122499",
+   "Q1660566",
+   "Q2817348",
+   "Q3503553",
+   "Q3284315",
+   "Q2988765",
+   "Q1794655",
+   "Q11237141",
+   "Q1148477",
+   "Q892292",
+   "Q2030015",
+   "Q2044695"
+  ],
+  "also_states": [
+   "Q46652",
+   "Q130654",
+   "Q188712",
+   "Q200464",
+   "Q887803",
+   "Q422065",
+   "Q1150344",
+   "Q142965",
+   "Q159766",
+   "Q55",
+   "Q29999",
+   "Q574"
+  ],
+  "not_land_countries": [
+   "Q833",
+   "Q334",
+   "Q921",
+   "Q691",
+   "Q928",
+   "Q408",
+   "Q869"
+  ],
+  "bbox": [
+   94.9,
+   -11.1,
+   141.1,
+   6.1
+  ]
+ },
+ "museum_filters": {
+  "met_search": [
+   {
+    "q": "Indonesia",
+    "hasImages": "true"
+   },
+   {
+    "q": "Indonesian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Dutch East Indies",
+    "hasImages": "true"
+   },
+   {
+    "q": "Netherlands Indies",
+    "hasImages": "true"
+   },
+   {
+    "q": "Java",
+    "hasImages": "true"
+   },
+   {
+    "q": "Javanese",
+    "hasImages": "true"
+   },
+   {
+    "q": "Bali",
+    "hasImages": "true"
+   },
+   {
+    "q": "Balinese",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sumatra",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sumatran",
+    "hasImages": "true"
+   },
+   {
+    "q": "Borneo",
+    "hasImages": "true"
+   },
+   {
+    "q": "Bornean",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kalimantan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sulawesi",
+    "hasImages": "true"
+   },
+   {
+    "q": "Celebes",
+    "hasImages": "true"
+   },
+   {
+    "q": "Moluccas",
+    "hasImages": "true"
+   },
+   {
+    "q": "Maluku",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ambon",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ternate",
+    "hasImages": "true"
+   },
+   {
+    "q": "Banda",
+    "hasImages": "true"
+   },
+   {
+    "q": "Lombok",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sumbawa",
+    "hasImages": "true"
+   },
+   {
+    "q": "Flores",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sumba",
+    "hasImages": "true"
+   },
+   {
+    "q": "Timor",
+    "hasImages": "true"
+   },
+   {
+    "q": "Nias",
+    "hasImages": "true"
+   },
+   {
+    "q": "Madura",
+    "hasImages": "true"
+   },
+   {
+    "q": "Madurese",
+    "hasImages": "true"
+   },
+   {
+    "q": "Aceh",
+    "hasImages": "true"
+   },
+   {
+    "q": "Acehnese",
+    "hasImages": "true"
+   },
+   {
+    "q": "Batak",
+    "hasImages": "true"
+   },
+   {
+    "q": "Dayak",
+    "hasImages": "true"
+   },
+   {
+    "q": "Dyak",
+    "hasImages": "true"
+   },
+   {
+    "q": "Toraja",
+    "hasImages": "true"
+   },
+   {
+    "q": "Asmat",
+    "hasImages": "true"
+   },
+   {
+    "q": "Papua",
+    "hasImages": "true"
+   },
+   {
+    "q": "Irian Jaya",
+    "hasImages": "true"
+   },
+   {
+    "q": "Minangkabau",
+    "hasImages": "true"
+   },
+   {
+    "q": "Bugis",
+    "hasImages": "true"
+   },
+   {
+    "q": "Makassar",
+    "hasImages": "true"
+   },
+   {
+    "q": "Majapahit",
+    "hasImages": "true"
+   },
+   {
+    "q": "Srivijaya",
+    "hasImages": "true"
+   },
+   {
+    "q": "Borobudur",
+    "hasImages": "true"
+   },
+   {
+    "q": "Prambanan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Batavia",
+    "hasImages": "true"
+   },
+   {
+    "q": "Jakarta",
+    "hasImages": "true"
+   },
+   {
+    "q": "Yogyakarta",
+    "hasImages": "true"
+   },
+   {
+    "q": "Surakarta",
+    "hasImages": "true"
+   },
+   {
+    "q": "Cirebon",
+    "hasImages": "true"
+   },
+   {
+    "q": "Palembang",
+    "hasImages": "true"
+   },
+   {
+    "q": "Lampung",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sundanese",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sasak",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tanimbar",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sentani",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kris",
+    "hasImages": "true"
+   },
+   {
+    "q": "Keris",
+    "hasImages": "true"
+   },
+   {
+    "q": "Batik",
+    "hasImages": "true"
+   },
+   {
+    "q": "Wayang",
+    "hasImages": "true"
+   },
+   {
+    "q": "Gamelan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Songket",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ikat",
+    "hasImages": "true"
+   },
+   {
+    "q": "Lontar",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mentawai",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kamoro",
+    "hasImages": "true"
+   },
+   {
+    "q": "Biak",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kutai",
+    "hasImages": "true"
+   },
+   {
+    "q": "Banten",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mataram",
+    "hasImages": "true"
+   },
+   {
+    "q": "Singhasari",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kediri",
+    "hasImages": "true"
+   },
+   {
+    "q": "Demak",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Indonesia",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Java",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Bali",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Sumatra",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Borneo",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Sulawesi",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Papua",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Timor",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Lombok",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Sumba",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Moluccas",
+    "q": "*",
+    "hasImages": "true"
+   }
+  ],
+  "cleveland_search": [
+   "Indonesia",
+   "Indonesian",
+   "Java",
+   "Javanese",
+   "Bali",
+   "Balinese",
+   "Sumatra",
+   "Sumatran",
+   "Borneo",
+   "Kalimantan",
+   "Sulawesi",
+   "Celebes",
+   "Moluccas",
+   "Lombok",
+   "Sumba",
+   "Flores",
+   "Timor",
+   "Madura",
+   "Aceh",
+   "Batak",
+   "Dayak",
+   "Toraja",
+   "Asmat",
+   "Papua",
+   "Majapahit",
+   "Srivijaya",
+   "Borobudur",
+   "Batavia",
+   "Yogyakarta",
+   "Cirebon",
+   "Palembang",
+   "Lampung",
+   "kris",
+   "keris",
+   "batik",
+   "wayang",
+   "gamelan",
+   "songket",
+   "ikat"
+  ],
+  "culture_words": [
+   "indonesia",
+   "indonesian",
+   "indonesisch",
+   "east indies",
+   "nederlands-indi",
+   "nederlandsch-indi",
+   "java",
+   "javanese",
+   "javaans",
+   "bali",
+   "balinese",
+   "sumatra",
+   "sumatran",
+   "borneo",
+   "bornean",
+   "kalimantan",
+   "sulawesi",
+   "celebes",
+   "molucca",
+   "maluku",
+   "ambon",
+   "ternate",
+   "lombok",
+   "sumbawa",
+   "sumba",
+   "flores",
+   "timor",
+   "nias",
+   "madura",
+   "madurese",
+   "aceh",
+   "atjeh",
+   "achin",
+   "batak",
+   "dayak",
+   "dyak",
+   "toraja",
+   "asmat",
+   "papua",
+   "irian",
+   "minangkabau",
+   "bugis",
+   "makassar",
+   "macassar",
+   "majapahit",
+   "srivijaya",
+   "borobudur",
+   "prambanan",
+   "batavia",
+   "yogyakarta",
+   "jogjakarta",
+   "surakarta",
+   "cirebon",
+   "palembang",
+   "lampung",
+   "sundanese",
+   "sasak",
+   "tanimbar",
+   "sentani",
+   "mentawai",
+   "kamoro"
+  ],
+  "text_words": [
+   "indonesi\\w*",
+   "indon[eé]si\\w*",
+   "nederlandsch?e?-?indi[eë]",
+   "dutch east indies",
+   "netherlands(?: east)? indies",
+   "java\\w*",
+   "jawa",
+   "bali\\w*",
+   "sumatr\\w*",
+   "sumatera",
+   "borneo",
+   "kalimantan",
+   "sulawesi",
+   "celebes",
+   "molucc\\w*",
+   "maluku",
+   "ambon\\w*",
+   "amboina",
+   "ternate",
+   "tidore",
+   "banda islands",
+   "lombok",
+   "sumbawa",
+   "sumba\\w*",
+   "flores",
+   "timor\\w*",
+   "nias",
+   "madur\\w*",
+   "aceh\\w*",
+   "atjeh\\w*",
+   "achin\\w*",
+   "batak\\w*",
+   "dayak\\w*",
+   "dyak\\w*",
+   "toraja\\w*",
+   "toradja\\w*",
+   "asmat\\w*",
+   "papua\\w*",
+   "irian",
+   "new guinea",
+   "minangkabau",
+   "bugis",
+   "buginese",
+   "makass\\w*",
+   "macass\\w*",
+   "majapahit",
+   "sri ?vijaya",
+   "sriwijaya",
+   "borobudur",
+   "prambanan",
+   "batavia\\w*",
+   "jakarta",
+   "djakarta",
+   "yogyakarta",
+   "jogjakarta",
+   "djokjakarta",
+   "surakarta",
+   "soerakarta",
+   "cirebon",
+   "cheribon",
+   "palembang",
+   "lampung",
+   "sunda\\w*",
+   "sasak",
+   "tanimbar",
+   "sentani",
+   "mentawai",
+   "kamoro",
+   "kutai",
+   "banten",
+   "bantam",
+   "mataram",
+   "singhasari",
+   "kediri",
+   "demak",
+   "surabaya",
+   "soerabaja",
+   "semarang",
+   "bandung",
+   "bandoeng",
+   "pekalongan",
+   "riau",
+   "bangka",
+   "minahasa",
+   "gorontalo"
+  ],
+  "wellcome_queries": [
+   "indonesia",
+   "dutch east indies",
+   "netherlands indies",
+   "java",
+   "javanese",
+   "bali",
+   "balinese",
+   "sumatra",
+   "borneo",
+   "celebes",
+   "sulawesi",
+   "moluccas",
+   "ambon",
+   "batavia",
+   "aceh",
+   "atjeh",
+   "madura",
+   "lombok",
+   "timor",
+   "nias",
+   "batak",
+   "dayak",
+   "papua",
+   "new guinea dutch"
+  ],
+  "note_open_museums": "26 Dec 2026, Indonesia museums helper: written from syria.json's shape. met_search: 83 Met searches, all hasImages=true (72 word searches and 11 geoLocation searches), plus the 3,135 object ids found offline in Egypt's CC0 copy of MetObjects.csv (indonesia-museums.json met_ids_files); cleveland_search (39 terms), wellcome_queries (24), culture_words (the Walters and Penn word sieves) and text_words (the Smithsonian word sieve). Craft words (kris/keris, batik, wayang, gamelan, songket, ikat) are search words only: ikat, batik and the kris are made in Malaysia, the Philippines, India, Central Asia, Japan, Africa and Latin America too, so every record must then pass the Indonesia test of indonesia-match.json on its own place and culture fields."
+ }
+}

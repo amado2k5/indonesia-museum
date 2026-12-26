@@ -1,0 +1,11 @@
+# Zenodo records for Indonesia (source resolver, 26 Dec 2026): licence CC BY 4.0 read on each record page. "<record> <folder>"
+6975793 palimbani-urwah-wuthqa
+5940242 liang-abu-pottery
+1291534 javanese-literary-history
+1257012 javanese-authors-biographies
+18136479 jakarta-ondel-ondel
+13926225 globalise-early-modern-maps
+4926669 gado2-indies-newspapers
+18323007 austronesian-eastern-indonesia
+7598803 voc-plakaatboek
+10599528 voc-workforce-enriched

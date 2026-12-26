@@ -1,0 +1,539 @@
+{
+ "note": "Indonesia source resolver, 26 Dec 2026: Internet Archive items beyond indonesia-books.json, each checked with scripts/check_ia_items.py. QUEUED, not started. Run after books.py indonesia ends: HARVEST_MANIFEST=res-books python3 -u scripts/books.py indonesia-res. pd = published before 1931 by the item's stated date (US public domain); read-only = date, edition or scan rights not established. The BioStor items' CC BY-NC tag is the aggregator's; the articles are of 1909-1921.",
+ "items": [
+  [
+   "ldpd_in00033929952_000",
+   "Sadjarah Malajoe of de Maleische Kronieken (1884)",
+   "pd",
+   "ms"
+  ],
+  [
+   "hikayatsimiskin00unkngoog",
+   "Hikayat Si-Miskin (1897)",
+   "pd",
+   "ms"
+  ],
+  [
+   "bahwainikesahpu00abdugoog",
+   "Munshi Abdullah, Kesah pelayaran Abdullah (1838)",
+   "pd",
+   "ms"
+  ],
+  [
+   "sjairkntamboeha00mustgoog",
+   "Sjair Ken Tamboehan, Malay poem with Dutch (1856)",
+   "pd",
+   "ms"
+  ],
+  [
+   "bloemlezinguitm00niemgoog",
+   "Niemann, Bloemlezing uit Maleische geschriften (1906)",
+   "pd",
+   "ms"
+  ],
+  [
+   "biostor-176393",
+   "Winstedt, Hikayat Hang Tuah (1921)",
+   "pd",
+   "ms"
+  ],
+  [
+   "biostor-176315",
+   "Sturrock, Hikayat Marong Maha Wangsa (1916)",
+   "pd",
+   "ms"
+  ],
+  [
+   "biostor-176261",
+   "Overbeck, Shaer Burong Punggok (1914)",
+   "pd",
+   "ms"
+  ],
+  [
+   "biostor-176366",
+   "Winstedt, The genealogy of Malacca's kings from a copy of the Bustanu's-Salatin (1920)",
+   "pd",
+   "ms"
+  ],
+  [
+   "biostor-176377",
+   "Winstedt, Bustanu's-Salatin: its date and author (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "11009541bsb",
+   "Si Daoed Kadja Medan, Menangkabausch-Maleische zamenspraken (1872)",
+   "pd",
+   "ms"
+  ],
+  [
+   "minangkabauschm00toorgoog",
+   "Van der Toorn, Minangkabausch-Maleisch-Nederlandsch woordenboek (1891)",
+   "pd",
+   "nl"
+  ],
+  [
+   "werndly-maleische-spraakkunst",
+   "Werndly, Maleische spraakkunst (1826)",
+   "pd",
+   "nl"
+  ],
+  [
+   "woordenboekdera00langgoog",
+   "Van Langen, Woordenboek der Atjehsche taal (1889)",
+   "pd",
+   "nl"
+  ],
+  [
+   "atjhschetolklij00westgoog",
+   "Westenenk, Atjehsche tolk (1903)",
+   "pd",
+   "nl"
+  ],
+  [
+   "batakschnederdu00tuukgoog",
+   "Van der Tuuk, Bataksch-Nederduitsch woordenboek (1861)",
+   "pd",
+   "nl"
+  ],
+  [
+   "dajackschdeutsc00hardgoog",
+   "Hardeland, Dajacksch-deutsches Woerterbuch (1859)",
+   "pd",
+   "de"
+  ],
+  [
+   "nederlandschmad00kiligoog",
+   "Kiliaan, Nederlandsch-Madoereesch woordenboek (1898)",
+   "pd",
+   "nl"
+  ],
+  [
+   "afu8504.0001.001.umich.edu",
+   "Coolsma, Soendaneesch-Hollandsch woordenboek (1913)",
+   "pd",
+   "nl"
+  ],
+  [
+   "nederduitschmal00roorgoog",
+   "De Wilde and Roorda, Nederduitsch-Maleisch en Soendasch woordenboek (1841)",
+   "pd",
+   "nl"
+  ],
+  [
+   "kutara-agama-tr-djlantik-1918-ocr",
+   "I Goesti Poetoe Djlantik, Wetboek Koetara Agama in Balinese and Malay (1918)",
+   "pd",
+   "ban"
+  ],
+  [
+   "degeschiedenisv00broegoog",
+   "Van den Broek, De geschiedenis van het rijk Kediri (1902)",
+   "pd",
+   "jv"
+  ],
+  [
+   "dejavaanschegee00hiengoog",
+   "Van Hien, De Javaansche geestenwereld (1896)",
+   "pd",
+   "nl"
+  ],
+  [
+   "eenjavaanschges00gunngoog",
+   "Gunning, Een Javaansch geschrift uit de 16de eeuw handelende over den Mohammedaanschen godsdienst (1881)",
+   "pd",
+   "jv"
+  ],
+  [
+   "javaanscheverte00broegoog",
+   "Javaansche vertellingen, the tales of the kantjil (1878)",
+   "pd",
+   "jv"
+  ],
+  [
+   "serat-kapratjajan",
+   "R. Soetamiarsa, Serat Kapratjajan (1923)",
+   "pd",
+   "jv"
+  ],
+  [
+   "serat-katuranggan-kucing",
+   "Serat Katuranggan Kucing (1871)",
+   "pd",
+   "jv"
+  ],
+  [
+   "serat-goerma-lelana-1884",
+   "Serat goerma lelana (1884)",
+   "pd",
+   "jv"
+  ],
+  [
+   "serat-poesara-krama",
+   "Karijawiredja, Serat Poesara Krama (1917)",
+   "pd",
+   "jv"
+  ],
+  [
+   "mss-jav-24",
+   "Serat Jaya Lengkara Wulang, Yogyakarta court manuscript of 1803 (British Library MSS Jav 24)",
+   "pd",
+   "jv"
+  ],
+  [
+   "desumatraansche00kromgoog",
+   "Krom, De Sumatraansche periode der Javaansche geschiedenis (1919)",
+   "pd",
+   "nl"
+  ],
+  [
+   "aam3338.0001.001.umich.edu",
+   "Kats, Het Ramayana op Javaansche tempelreliefs (1919)",
+   "pd",
+   "nl"
+  ],
+  [
+   "eenblikinhetjav00mayegoog",
+   "Mayer, Een blik in het Javaansche volksleven (1897)",
+   "pd",
+   "nl"
+  ],
+  [
+   "jstor-25735856",
+   "Van der Tuuk, Kort verslag der Maleische handschriften van de Royal Asiatic Society (1866)",
+   "pd",
+   "nl"
+  ],
+  [
+   "jstor-25735782",
+   "Meinsma, De Javaansche vorsten voor de stichting van Madjapait (1864)",
+   "pd",
+   "nl"
+  ],
+  [
+   "jstor-25733692",
+   "Leemans, Javaansche tempels bij Prambanan (1854)",
+   "pd",
+   "nl"
+  ],
+  [
+   "jstor-25581245",
+   "Niemann, Brief account of a Javanese manuscript (1863)",
+   "pd",
+   "en"
+  ],
+  [
+   "b30095967",
+   "Matthes, Makassaarsch-Hollandsch woordenboek (1859)",
+   "pd",
+   "nl"
+  ],
+  [
+   "hetevangelievanm01matt",
+   "Matthes, Het Evangelie van Mattheus in het Boegineesch (1863)",
+   "pd",
+   "bug"
+  ],
+  [
+   "hetevangelievanm00matt",
+   "Matthes, Het evangelie van Matteus in het Makassaarsch (1864)",
+   "pd",
+   "mak"
+  ],
+  [
+   "AAlexandrina-066208",
+   "Nawawi al-Bantani, Kashifat al-saja (1298 AH)",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-145357",
+   "Kifayat al-atqiya wa-minhaj al-asfiya (1303 AH)",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-124015",
+   "Nawawi al-Bantani, al-Tafsir al-munir li-ma'alim al-tanzil (1305 AH)",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-139502",
+   "Nawawi al-Bantani, Qatr al-ghayth",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-119588",
+   "Nawawi al-Bantani, al-Tafsir al-munir vol. 1",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-133260",
+   "Nawawi al-Bantani, al-Tafsir al-munir vols 1-2",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-201831",
+   "Nawawi al-Bantani, Marah Labid (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ar"
+  ],
+  [
+   "AAlexandrina-138204",
+   "Juz' 'Amma translated into the language of Jawa (1351 AH) (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "jv"
+  ],
+  [
+   "McGillLibrary-rbsc_isl_malay_ms1-19808",
+   "McGill Malay MS 1, commentary on a hadith collection (18th c.)",
+   "pd",
+   "ms"
+  ],
+  [
+   "McGillLibrary-rbsc_isl_malay_ms2-19809",
+   "McGill Malay MS 2, document of Sultan Mahmud Badaruddin II of Palembang (1813)",
+   "pd",
+   "ms"
+  ],
+  [
+   "pdf-20_202610",
+   "Hikayat Raja Banjar dan Kutaringin, Or.1701 (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "netherlandspossessionseastindies1919",
+   "British General Staff, Military report on the Netherlands' possessions in the East Indies (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "javasumatraother00caba",
+   "Cabaton, Java, Sumatra and the other islands of the Dutch East Indies (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "HidayahAlSalikin",
+   "al-Palimbani, Hidayat al-salikin fi suluk maslak al-muttaqin (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "kitab-hidayah-al-salikin-karangan-al-fal-1",
+   "al-Palimbani, Hidayat al-salikin (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "kitab-hidayatus-salikin-toba-halabi",
+   "al-Palimbani, Hidayat al-salikin (Halabi printing) (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "hidayatus-salikin-li-imam-al-ghazali-hidayah-al-salikin-fi-suluk-maslak-al-mutta",
+   "al-Palimbani, Hidayat al-salikin",
+   "read-only",
+   "ms"
+  ],
+  [
+   "tarjuman-al-mustafid",
+   "al-Singkili, Tarjuman al-mustafid (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "turjumanmustafid",
+   "al-Singkili, Tarjuman al-mustafid (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "20210215_20210215_0329",
+   "al-Singkili, Tarjuman al-mustafid (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "20250201_20250201_0745",
+   "al-Singkili, Tarjuman al-mustafid (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "TanbihAlMasyiSyekhAbdurRaufAlFansuriAsSingkili",
+   "al-Singkili, Tanbih al-mashi (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ar"
+  ],
+  [
+   "KitabKaryaSyekhYusufAlMakasar",
+   "Yusuf al-Makassari, collected treatises (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ar"
+  ],
+  [
+   "file-syekh-yusuf",
+   "file-syekh-yusuf (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "id"
+  ],
+  [
+   "5.-rahasia-segala-rahasia-syekh-yusuf-makasar",
+   "Yusuf al-Makassari, Rahasia segala rahasia (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "id"
+  ],
+  [
+   "machasin-dkk.-2013-syekh-yusuf-tentang-wahdat-al-wujud-suntingan-analisis-intert",
+   "Machasin et al., Syekh Yusuf tentang Wahdat al-Wujud (2013)",
+   "read-only",
+   "id"
+  ],
+  [
+   "nasai_yopmail_20180210_1331",
+   "al-Banjari, Sabil al-muhtadin (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "2_20240921_20240921_2255",
+   "al-Banjari, Sabil al-muhtadin vol. 2 (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "bughyahtullab",
+   "Dawud al-Fatani, Bughyat al-tullab (1326 AH) (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ms"
+  ],
+  [
+   "FaidhurRahman340477_201603",
+   "Salih Darat, Fayd al-Rahman pp. 340-477 (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "jv"
+  ],
+  [
+   "babad-giyanti",
+   "Babad Giyanti (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "jv"
+  ],
+  [
+   "01-la-galigo-i",
+   "La Galigo I (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "bug"
+  ],
+  [
+   "kakawin-sutasoma-kak72",
+   "Kakawin Sutasoma, lontar (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "ban"
+  ],
+  [
+   "Schetsen",
+   "Schetsen over den oorlog van Java 1825-30 (edition, date or scan rights not established: check the title page)",
+   "read-only",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.172603",
+   "Raffles, The History of Java vol. 1 (DLI copy; 1817)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.48824",
+   "Crawfurd, History of the Indian Archipelago vol. 1 (1820)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofindiana02crawuoft",
+   "Crawfurd, History of the Indian Archipelago vol. 2 (1820)",
+   "pd",
+   "en"
+  ],
+  [
+   "interpretationof00merr",
+   "Merrill, An interpretation of Rumphius's Herbarium Amboinense (1917)",
+   "pd",
+   "en"
+  ],
+  [
+   "javageographisch01veth",
+   "Veth, Java, geographisch, ethnologisch, historisch, 2nd ed. vol. 1 (1896)",
+   "pd",
+   "nl"
+  ],
+  [
+   "bijdragentotdet03netgoog",
+   "Bijdragen tot de taal-, land- en volkenkunde vol. 3",
+   "pd",
+   "nl"
+  ],
+  [
+   "bijdragentotdet20hagugoog",
+   "Bijdragen tot de taal-, land- en volkenkunde vol. 20",
+   "pd",
+   "nl"
+  ],
+  [
+   "in.ernet.dli.2015.530847",
+   "Bijdragen tot de taal-, land- en volkenkunde vol. 83 (1927)",
+   "pd",
+   "nl"
+  ],
+  [
+   "UNIVERSITEITLEIDEN-DIG-KOLONIAAL-VERSLAG-1924",
+   "Koloniaal Verslag 1924",
+   "pd",
+   "nl"
+  ],
+  [
+   "dli.ministry.29723",
+   "Oudheidkundig Verslag 1922 (1923)",
+   "pd",
+   "nl"
+  ],
+  [
+   "biostor-283335",
+   "Notes on Groeneveldt's Notes on the Malay Archipelago (JSBRAS 1909)",
+   "pd",
+   "en"
+  ],
+  [
+   "or.-6547-d",
+   "Babad Diponegoro, Leiden Or. 6547 a-d (scan rights not stated)",
+   "read-only",
+   "jv"
+  ],
+  [
+   "kakawin-nagarakertagama-a",
+   "Kakawin Nagarakertagama A, lontar (Balinese Digital Library; rights not stated)",
+   "read-only",
+   "ban"
+  ],
+  [
+   "nagarakertagama-b",
+   "Nagarakertagama B, lontar (Balinese Digital Library; rights not stated)",
+   "read-only",
+   "ban"
+  ],
+  [
+   "BustanusSalatinBab7Fasal3PREVIEW",
+   "al-Raniri, Bustan al-salatin VII.3 (preview of a modern edition)",
+   "read-only",
+   "ms"
+  ]
+ ]
+}

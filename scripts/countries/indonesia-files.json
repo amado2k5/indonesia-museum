@@ -1,0 +1,576 @@
+[
+ [
+  "geoboundaries",
+  "IDN-ADM0",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IDN/ADM0/geoBoundaries-IDN-ADM0-all.zip",
+  "places/admin-divisions/geoBoundaries-IDN-ADM0-all.zip",
+  "Open Data Commons Open Database License 1.0 (geoBoundaries API metadata, boundaryLicense; OpenStreetMap, Wambacher; 2017 boundaries); ODbL share-alike"
+ ],
+ [
+  "geoboundaries",
+  "IDN-ADM1",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IDN/ADM1/geoBoundaries-IDN-ADM1-all.zip",
+  "places/admin-divisions/geoBoundaries-IDN-ADM1-all.zip",
+  "Open Data Commons Open Database License 1.0 (geoBoundaries API metadata, boundaryLicense; OpenStreetMap, Wambacher; 2017 boundaries); ODbL share-alike"
+ ],
+ [
+  "geoboundaries",
+  "IDN-ADM2",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IDN/ADM2/geoBoundaries-IDN-ADM2-all.zip",
+  "places/admin-divisions/geoBoundaries-IDN-ADM2-all.zip",
+  "CC BY 3.0 IGO, Creative Commons Attribution 3.0 Intergovernmental Organisations (geoBoundaries API metadata, boundaryLicense; BPS Statistics Indonesia, WFP, OCHA ROAP; 2020 boundaries)"
+ ],
+ [
+  "natural-earth",
+  "admin0",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip",
+  "places/natural-earth/ne_10m_admin_0_countries.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "admin0-disputed",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_disputed_areas.zip",
+  "places/natural-earth/ne_10m_admin_0_disputed_areas.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "admin1",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_1_states_provinces.zip",
+  "places/natural-earth/ne_10m_admin_1_states_provinces.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "rivers",
+  "https://naciscdn.org/naturalearth/10m/physical/ne_10m_rivers_lake_centerlines.zip",
+  "places/natural-earth/ne_10m_rivers_lake_centerlines.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "populated",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places.zip",
+  "places/natural-earth/ne_10m_populated_places.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "coast",
+  "https://naciscdn.org/naturalearth/10m/physical/ne_10m_coastline.zip",
+  "places/natural-earth/ne_10m_coastline.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "land",
+  "https://naciscdn.org/naturalearth/10m/physical/ne_10m_land.zip",
+  "places/natural-earth/ne_10m_land.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "minor-islands",
+  "https://naciscdn.org/naturalearth/10m/physical/ne_10m_minor_islands.zip",
+  "places/natural-earth/ne_10m_minor_islands.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "reefs",
+  "https://naciscdn.org/naturalearth/10m/physical/ne_10m_reefs.zip",
+  "places/natural-earth/ne_10m_reefs.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "world-bank",
+  "wdi-idn",
+  "https://api.worldbank.org/v2/en/country/IDN?downloadformat=csv",
+  "modern/world-bank/wdi-indonesia-all-indicators.zip",
+  "CC BY 4.0 (World Bank)"
+ ],
+ [
+  "world-bank",
+  "wdi-tls",
+  "https://api.worldbank.org/v2/en/country/TLS?downloadformat=csv",
+  "modern/world-bank/wdi-timor-leste-all-indicators.zip",
+  "CC BY 4.0 (World Bank) (Timor-Leste, for the history of East Timor up to 2002)"
+ ],
+ [
+  "unicode",
+  "UA980",
+  "https://www.unicode.org/charts/PDF/UA980.pdf",
+  "scripts-and-languages/unicode/UA980-javanese.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U1B00",
+  "https://www.unicode.org/charts/PDF/U1B00.pdf",
+  "scripts-and-languages/unicode/U1B00-balinese.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U1B80",
+  "https://www.unicode.org/charts/PDF/U1B80.pdf",
+  "scripts-and-languages/unicode/U1B80-sundanese.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U1CC0",
+  "https://www.unicode.org/charts/PDF/U1CC0.pdf",
+  "scripts-and-languages/unicode/U1CC0-sundanese-supplement.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U1A00",
+  "https://www.unicode.org/charts/PDF/U1A00.pdf",
+  "scripts-and-languages/unicode/U1A00-buginese.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U1BC0",
+  "https://www.unicode.org/charts/PDF/U1BC0.pdf",
+  "scripts-and-languages/unicode/U1BC0-batak.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "UA930",
+  "https://www.unicode.org/charts/PDF/UA930.pdf",
+  "scripts-and-languages/unicode/UA930-rejang.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U11EE0",
+  "https://www.unicode.org/charts/PDF/U11EE0.pdf",
+  "scripts-and-languages/unicode/U11EE0-makasar.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U11F00",
+  "https://www.unicode.org/charts/PDF/U11F00.pdf",
+  "scripts-and-languages/unicode/U11F00-kawi.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U0600",
+  "https://www.unicode.org/charts/PDF/U0600.pdf",
+  "scripts-and-languages/unicode/U0600-arabic.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U0750",
+  "https://www.unicode.org/charts/PDF/U0750.pdf",
+  "scripts-and-languages/unicode/U0750-arabic-supplement.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U08A0",
+  "https://www.unicode.org/charts/PDF/U08A0.pdf",
+  "scripts-and-languages/unicode/U08A0-arabic-extended-a.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "UFB50",
+  "https://www.unicode.org/charts/PDF/UFB50.pdf",
+  "scripts-and-languages/unicode/UFB50-arabic-presentation-forms-a.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U0000",
+  "https://www.unicode.org/charts/PDF/U0000.pdf",
+  "scripts-and-languages/unicode/U0000-basic-latin.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U0080",
+  "https://www.unicode.org/charts/PDF/U0080.pdf",
+  "scripts-and-languages/unicode/U0080-latin-1-supplement.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U0100",
+  "https://www.unicode.org/charts/PDF/U0100.pdf",
+  "scripts-and-languages/unicode/U0100-latin-extended-a.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "U1E00",
+  "https://www.unicode.org/charts/PDF/U1E00.pdf",
+  "scripts-and-languages/unicode/U1E00-latin-extended-additional.pdf",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "UnicodeData.txt",
+  "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt",
+  "scripts-and-languages/unicode/UnicodeData.txt",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "ScriptExtensions.txt",
+  "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt",
+  "scripts-and-languages/unicode/ScriptExtensions.txt",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "unicode",
+  "Scripts.txt",
+  "https://www.unicode.org/Public/UCD/latest/ucd/Scripts.txt",
+  "scripts-and-languages/unicode/Scripts.txt",
+  "Unicode License v3 (Unicode Terms of Use)"
+ ],
+ [
+  "google-fonts",
+  "NotoSansJavanese[wght].ttf",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjavanese/NotoSansJavanese%5Bwght%5D.ttf",
+  "scripts-and-languages/fonts/NotoSansJavanese-wght.ttf",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansjavanese",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjavanese/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansjavanese.txt",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "NotoSansBalinese[wght].ttf",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansbalinese/NotoSansBalinese%5Bwght%5D.ttf",
+  "scripts-and-languages/fonts/NotoSansBalinese-wght.ttf",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansbalinese",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansbalinese/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansbalinese.txt",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "NotoSansSundanese[wght].ttf",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssundanese/NotoSansSundanese%5Bwght%5D.ttf",
+  "scripts-and-languages/fonts/NotoSansSundanese-wght.ttf",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosanssundanese",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssundanese/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosanssundanese.txt",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "NotoSansBuginese-Regular.ttf",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansbuginese/NotoSansBuginese-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansBuginese-Regular.ttf",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansbuginese",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansbuginese/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansbuginese.txt",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "NotoSansBatak-Regular.ttf",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansbatak/NotoSansBatak-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansBatak-Regular.ttf",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansbatak",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansbatak/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansbatak.txt",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "NotoSansRejang-Regular.ttf",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansrejang/NotoSansRejang-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansRejang-Regular.ttf",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansrejang",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansrejang/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansrejang.txt",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "NotoSansKawi[wght].ttf",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanskawi/NotoSansKawi%5Bwght%5D.ttf",
+  "scripts-and-languages/fonts/NotoSansKawi-wght.ttf",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosanskawi",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanskawi/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosanskawi.txt",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "NotoNaskhArabic[wght].ttf",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notonaskharabic/NotoNaskhArabic%5Bwght%5D.ttf",
+  "scripts-and-languages/fonts/NotoNaskhArabic-wght.ttf",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "OFL-notonaskharabic",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notonaskharabic/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notonaskharabic.txt",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "NotoKufiArabic[wght].ttf",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notokufiarabic/NotoKufiArabic%5Bwght%5D.ttf",
+  "scripts-and-languages/fonts/NotoKufiArabic-wght.ttf",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "OFL-notokufiarabic",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notokufiarabic/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notokufiarabic.txt",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "NotoSans[wdth,wght].ttf",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosans/NotoSans%5Bwdth%2Cwght%5D.ttf",
+  "scripts-and-languages/fonts/NotoSans-wdth-wght.ttf",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosans",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notosans/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosans.txt",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "NotoSerif[wdth,wght].ttf",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserif/NotoSerif%5Bwdth%2Cwght%5D.ttf",
+  "scripts-and-languages/fonts/NotoSerif-wdth-wght.ttf",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "google-fonts",
+  "OFL-notoserif",
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserif/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notoserif.txt",
+  "SIL Open Font License 1.1 (OFL), google/fonts repository"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-index@oldid=91599",
+  "https://id.wikisource.org/w/index.php?oldid=91599&action=raw",
+  "modern/law/constitutions/uud-1945-index.wikitext",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 91599; Undang-Undang Dasar Negara Republik Indonesia Tahun 1945)"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-index@oldid=91599/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=91599&prop=text&format=json&formatversion=2",
+  "modern/law/constitutions/uud-1945-index.parse.json",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 91599; Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-original@oldid=138525",
+  "https://id.wikisource.org/w/index.php?oldid=138525&action=raw",
+  "modern/law/constitutions/uud-1945-original.wikitext",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 138525; UUD 1945/Naskah asli (the original text of 18 August 1945))"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-original@oldid=138525/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=138525&prop=text&format=json&formatversion=2",
+  "modern/law/constitutions/uud-1945-original.parse.json",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 138525; UUD 1945/Naskah asli (the original text of 18 August 1945); rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-elucidation@oldid=104321",
+  "https://id.wikisource.org/w/index.php?oldid=104321&action=raw",
+  "modern/law/constitutions/uud-1945-original-elucidation.wikitext",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 104321; UUD 1945/Naskah asli/Penjelasan (the elucidation))"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-elucidation@oldid=104321/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=104321&prop=text&format=json&formatversion=2",
+  "modern/law/constitutions/uud-1945-original-elucidation.parse.json",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 104321; UUD 1945/Naskah asli/Penjelasan (the elucidation); rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-amendment-1@oldid=92410",
+  "https://id.wikisource.org/w/index.php?oldid=92410&action=raw",
+  "modern/law/constitutions/uud-1945-amendment-1-1999.wikitext",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 92410; UUD 1945/Perubahan I (1999))"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-amendment-1@oldid=92410/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=92410&prop=text&format=json&formatversion=2",
+  "modern/law/constitutions/uud-1945-amendment-1-1999.parse.json",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 92410; UUD 1945/Perubahan I (1999); rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-amendment-2@oldid=44512",
+  "https://id.wikisource.org/w/index.php?oldid=44512&action=raw",
+  "modern/law/constitutions/uud-1945-amendment-2-2000.wikitext",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 44512; UUD 1945/Perubahan II (2000))"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-amendment-2@oldid=44512/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=44512&prop=text&format=json&formatversion=2",
+  "modern/law/constitutions/uud-1945-amendment-2-2000.parse.json",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 44512; UUD 1945/Perubahan II (2000); rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-amendment-3@oldid=46841",
+  "https://id.wikisource.org/w/index.php?oldid=46841&action=raw",
+  "modern/law/constitutions/uud-1945-amendment-3-2001.wikitext",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 46841; UUD 1945/Perubahan III (2001))"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-amendment-3@oldid=46841/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=46841&prop=text&format=json&formatversion=2",
+  "modern/law/constitutions/uud-1945-amendment-3-2001.parse.json",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 46841; UUD 1945/Perubahan III (2001); rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-amendment-4@oldid=46849",
+  "https://id.wikisource.org/w/index.php?oldid=46849&action=raw",
+  "modern/law/constitutions/uud-1945-amendment-4-2002.wikitext",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 46849; UUD 1945/Perubahan IV (2002))"
+ ],
+ [
+  "id-wikisource",
+  "uud-1945-amendment-4@oldid=46849/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=46849&prop=text&format=json&formatversion=2",
+  "modern/law/constitutions/uud-1945-amendment-4-2002.parse.json",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 46849; UUD 1945/Perubahan IV (2002); rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "konstitusi-ris-1949@oldid=327369",
+  "https://id.wikisource.org/w/index.php?oldid=327369&action=raw",
+  "modern/law/constitutions/konstitusi-ris-1949.wikitext",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 327369; Konstitusi Republik Indonesia Serikat (1949))"
+ ],
+ [
+  "id-wikisource",
+  "konstitusi-ris-1949@oldid=327369/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=327369&prop=text&format=json&formatversion=2",
+  "modern/law/constitutions/konstitusi-ris-1949.parse.json",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 327369; Konstitusi Republik Indonesia Serikat (1949); rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "uuds-1950@oldid=252099",
+  "https://id.wikisource.org/w/index.php?oldid=252099&action=raw",
+  "modern/law/constitutions/uuds-1950.wikitext",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 252099; Undang-Undang Dasar Sementara Republik Indonesia 1950)"
+ ],
+ [
+  "id-wikisource",
+  "uuds-1950@oldid=252099/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=252099&prop=text&format=json&formatversion=2",
+  "modern/law/constitutions/uuds-1950.parse.json",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 252099; Undang-Undang Dasar Sementara Republik Indonesia 1950; rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "dekret-5-juli-1959@oldid=252396",
+  "https://id.wikisource.org/w/index.php?oldid=252396&action=raw",
+  "modern/law/constitutions/dekret-presiden-1959.wikitext",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 252396; Dekret Presiden tentang Kembali kepada UUD 1945 (5 July 1959))"
+ ],
+ [
+  "id-wikisource",
+  "dekret-5-juli-1959@oldid=252396/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=252396&prop=text&format=json&formatversion=2",
+  "modern/law/constitutions/dekret-presiden-1959.parse.json",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(b) ('laws and regulations'; WIPO Lex ID064, modern/law/copyright/); text from id.wikisource.org at the fixed revision (oldid 252396; Dekret Presiden tentang Kembali kepada UUD 1945 (5 July 1959); rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "proklamasi-1945@oldid=101634",
+  "https://id.wikisource.org/w/index.php?oldid=101634&action=raw",
+  "modern/founding-texts/proklamasi-1945.wikitext",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(c) ('State speeches or speeches of government officials'; WIPO Lex ID064); text from id.wikisource.org at the fixed revision (oldid 101634; Proklamasi Kemerdekaan Indonesia (17 August 1945))"
+ ],
+ [
+  "id-wikisource",
+  "proklamasi-1945@oldid=101634/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=101634&prop=text&format=json&formatversion=2",
+  "modern/founding-texts/proklamasi-1945.parse.json",
+  "Official text: no copyright under Law No. 28 of 2014 on Copyright, Art. 42(c) ('State speeches or speeches of government officials'; WIPO Lex ID064); text from id.wikisource.org at the fixed revision (oldid 101634; Proklamasi Kemerdekaan Indonesia (17 August 1945); rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "piagam-jakarta-1945@oldid=259736",
+  "https://id.wikisource.org/w/index.php?oldid=259736&action=raw",
+  "modern/founding-texts/piagam-jakarta-1945.wikitext",
+  "Official text (assumed): Law No. 28 of 2014, Art. 42(a) ('results of open meetings of State institutions'); the founder should confirm for a BPUPK committee document; text from id.wikisource.org at the fixed revision (oldid 259736; Piagam Jakarta (22 June 1945))"
+ ],
+ [
+  "id-wikisource",
+  "piagam-jakarta-1945@oldid=259736/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=259736&prop=text&format=json&formatversion=2",
+  "modern/founding-texts/piagam-jakarta-1945.parse.json",
+  "Official text (assumed): Law No. 28 of 2014, Art. 42(a) ('results of open meetings of State institutions'); the founder should confirm for a BPUPK committee document; text from id.wikisource.org at the fixed revision (oldid 259736; Piagam Jakarta (22 June 1945); rendered HTML)"
+ ],
+ [
+  "id-wikisource",
+  "lahirnya-pancasila-1945@oldid=244092",
+  "https://id.wikisource.org/w/index.php?oldid=244092&action=raw",
+  "modern/founding-texts/lahirnya-pancasila-1945.wikitext",
+  "read-only: Sukarno's speech of 1 June 1945 to the BPUPK; whether Law No. 28 of 2014, Art. 42(a) or (c) frees it is unclear (the BPUPK met in closed session under the Japanese occupation; Sukarno died 1970, so life + 70 years runs to 2040 under Art. 58); read and cite until the founder decides; text from id.wikisource.org at the fixed revision (oldid 244092; Lahirnya Pancasila (speech of 1 June 1945))"
+ ],
+ [
+  "id-wikisource",
+  "lahirnya-pancasila-1945@oldid=244092/parse",
+  "https://id.wikisource.org/w/api.php?action=parse&oldid=244092&prop=text&format=json&formatversion=2",
+  "modern/founding-texts/lahirnya-pancasila-1945.parse.json",
+  "read-only: Sukarno's speech of 1 June 1945 to the BPUPK; whether Law No. 28 of 2014, Art. 42(a) or (c) frees it is unclear (the BPUPK met in closed session under the Japanese occupation; Sukarno died 1970, so life + 70 years runs to 2040 under Art. 58); read and cite until the founder decides; text from id.wikisource.org at the fixed revision (oldid 244092; Lahirnya Pancasila (speech of 1 June 1945); rendered HTML)"
+ ]
+]

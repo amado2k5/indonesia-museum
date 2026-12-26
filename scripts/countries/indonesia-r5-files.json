@@ -1,0 +1,835 @@
+[
+ [
+  "noaa-ghcn",
+  "ghcnm-v4-tavg-qcf",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/v4/ghcnm.tavg.latest.qcf.tar.gz",
+  "land/climate/ghcnm-v4/ghcnm.tavg.latest.qcf.tar.gz",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); GHCN-Monthly v4, global file (Indonesia's stations have ids ID...)"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnm-v4-readme",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/v4/readme.txt",
+  "land/climate/ghcnm-v4/readme.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnm-v4-countries",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/v4/ghcnm-countries.txt",
+  "land/climate/ghcnm-v4/ghcnm-countries.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "esa-worldcover",
+  "worldcover-grid",
+  "https://esa-worldcover.s3.eu-central-1.amazonaws.com/esa_worldcover_grid.geojson",
+  "land/esa-worldcover-2021/esa_worldcover_grid.geojson",
+  "CC BY 4.0 (ESA WorldCover 10 m 2021 v200, © ESA WorldCover project / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium)"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000096073",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000096073.dly",
+  "land/climate/ghcnd/ID000096073.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SIBOLGA/PINANGSORI"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000096145",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000096145.dly",
+  "land/climate/ghcnd/ID000096145.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); TAREMPA"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000096163",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000096163.dly",
+  "land/climate/ghcnd/ID000096163.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); PADANG/TABING"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000096745",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000096745.dly",
+  "land/climate/ghcnd/ID000096745.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); JAKARTA/OBSERVATORY"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000096805",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000096805.dly",
+  "land/climate/ghcnd/ID000096805.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); CILACAP"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000096925",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000096925.dly",
+  "land/climate/ghcnd/ID000096925.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SANGKAPURA (BAWEAN"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000097014",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000097014.dly",
+  "land/climate/ghcnd/ID000097014.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MENADO/ SAM RATULAN"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000097146",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000097146.dly",
+  "land/climate/ghcnd/ID000097146.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); KENDARI/WOLTER MONG"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000097340",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000097340.dly",
+  "land/climate/ghcnd/ID000097340.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); WAINGAPU/MAU HAU"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000097372",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000097372.dly",
+  "land/climate/ghcnd/ID000097372.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); KUPANG/ELTARI"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000097502",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000097502.dly",
+  "land/climate/ghcnd/ID000097502.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SORONG/JEFMAN"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000097560",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000097560.dly",
+  "land/climate/ghcnd/ID000097560.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); BIAK/FRANS KAISIEPO"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000097686",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000097686.dly",
+  "land/climate/ghcnd/ID000097686.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); WAMENA"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000097690",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000097690.dly",
+  "land/climate/ghcnd/ID000097690.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); JAYAPURA/SENTANI"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000097724",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000097724.dly",
+  "land/climate/ghcnd/ID000097724.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); AMBON/PATTIMURA"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000097900",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000097900.dly",
+  "land/climate/ghcnd/ID000097900.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SAUMLAKI/OLILIT"
+ ],
+ [
+  "noaa-ghcn",
+  "ID000097980",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ID000097980.dly",
+  "land/climate/ghcnd/ID000097980.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MERAUKE/MOPAH"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096001",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096001.dly",
+  "land/climate/ghcnd/IDM00096001.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MAIMUN SALEH"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096009",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096009.dly",
+  "land/climate/ghcnd/IDM00096009.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MALIKUS SALEH"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096011",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096011.dly",
+  "land/climate/ghcnd/IDM00096011.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SULTAN ISKANDARMUDA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096015",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096015.dly",
+  "land/climate/ghcnd/IDM00096015.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MEULABOH/CUT NYAK"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096033",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096033.dly",
+  "land/climate/ghcnd/IDM00096033.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MEDAN/BELAWAN"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096035",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096035.dly",
+  "land/climate/ghcnd/IDM00096035.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); POLONIA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096075",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096075.dly",
+  "land/climate/ghcnd/IDM00096075.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); BINAKA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096087",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096087.dly",
+  "land/climate/ghcnd/IDM00096087.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); BATAM/HANG NADIM"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096091",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096091.dly",
+  "land/climate/ghcnd/IDM00096091.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); KIJANG"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096109",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096109.dly",
+  "land/climate/ghcnd/IDM00096109.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SULTAN SYARIF KASIM II"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096171",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096171.dly",
+  "land/climate/ghcnd/IDM00096171.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); JAPURA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096179",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096179.dly",
+  "land/climate/ghcnd/IDM00096179.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); DABO"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096195",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096195.dly",
+  "land/climate/ghcnd/IDM00096195.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SULTAN THAHA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096207",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096207.dly",
+  "land/climate/ghcnd/IDM00096207.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); KERINCI/DEPATI PARB"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096221",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096221.dly",
+  "land/climate/ghcnd/IDM00096221.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SULTAN MAHMUD BADARUDDIN II"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096237",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096237.dly",
+  "land/climate/ghcnd/IDM00096237.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); PANGKALPINANG"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096249",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096249.dly",
+  "land/climate/ghcnd/IDM00096249.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); H AS HANANDJOEDDIN"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096253",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096253.dly",
+  "land/climate/ghcnd/IDM00096253.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); FATMAWATI SOEKARNO"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096295",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096295.dly",
+  "land/climate/ghcnd/IDM00096295.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); RADIN INTEN II"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096509",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096509.dly",
+  "land/climate/ghcnd/IDM00096509.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); JUWATA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096525",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096525.dly",
+  "land/climate/ghcnd/IDM00096525.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); TANJUNG SELOR"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096529",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096529.dly",
+  "land/climate/ghcnd/IDM00096529.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); KALIMARU"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096535",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096535.dly",
+  "land/climate/ghcnd/IDM00096535.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); PALOH"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096559",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096559.dly",
+  "land/climate/ghcnd/IDM00096559.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SUSILO"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096581",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096581.dly",
+  "land/climate/ghcnd/IDM00096581.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SUPADIO"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096595",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096595.dly",
+  "land/climate/ghcnd/IDM00096595.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MUARATEWE/BERINGIN"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096607",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096607.dly",
+  "land/climate/ghcnd/IDM00096607.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); TEMINDUNG"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096615",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096615.dly",
+  "land/climate/ghcnd/IDM00096615.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); RAHADI USMAN"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096633",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096633.dly",
+  "land/climate/ghcnd/IDM00096633.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SEPINGGAN"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096645",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096645.dly",
+  "land/climate/ghcnd/IDM00096645.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); ISKANDAR"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096655",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096655.dly",
+  "land/climate/ghcnd/IDM00096655.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); TJILIK RIWUT"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096685",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096685.dly",
+  "land/climate/ghcnd/IDM00096685.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SYAMSUDIN NOOR"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096695",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096695.dly",
+  "land/climate/ghcnd/IDM00096695.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); KOTABARU/SETAGEN"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096737",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096737.dly",
+  "land/climate/ghcnd/IDM00096737.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SERANG"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096739",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096739.dly",
+  "land/climate/ghcnd/IDM00096739.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); BUDIARTO"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096741",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096741.dly",
+  "land/climate/ghcnd/IDM00096741.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); JAKARTA/TANJUNG PRIOK"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096749",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096749.dly",
+  "land/climate/ghcnd/IDM00096749.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SOEKARNO HATTA INTL"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096751",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096751.dly",
+  "land/climate/ghcnd/IDM00096751.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); BOGOR/CITEKO"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096753",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096753.dly",
+  "land/climate/ghcnd/IDM00096753.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); BOGOR/DERMAGA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096791",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096791.dly",
+  "land/climate/ghcnd/IDM00096791.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); CIREBON/JATIWANGI"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096797",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096797.dly",
+  "land/climate/ghcnd/IDM00096797.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); TEGAL"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096837",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096837.dly",
+  "land/climate/ghcnd/IDM00096837.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SEMARANG"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096839",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096839.dly",
+  "land/climate/ghcnd/IDM00096839.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); ACHMAD YANI"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096933",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096933.dly",
+  "land/climate/ghcnd/IDM00096933.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SURABAYA/PERAK"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096935",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096935.dly",
+  "land/climate/ghcnd/IDM00096935.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SURABAYA JUANDA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096937",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096937.dly",
+  "land/climate/ghcnd/IDM00096937.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SURABAYA/GEDANGAN"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096973",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096973.dly",
+  "land/climate/ghcnd/IDM00096973.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); KALIANGET (MADURA IS)"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00096987",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00096987.dly",
+  "land/climate/ghcnd/IDM00096987.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); BANYUWANGI"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097008",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097008.dly",
+  "land/climate/ghcnd/IDM00097008.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); NAHA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097016",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097016.dly",
+  "land/climate/ghcnd/IDM00097016.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); BITUNG"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097028",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097028.dly",
+  "land/climate/ghcnd/IDM00097028.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); TOLI-TOLI/LALOS"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097048",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097048.dly",
+  "land/climate/ghcnd/IDM00097048.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); JALALUDDIN"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097072",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097072.dly",
+  "land/climate/ghcnd/IDM00097072.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MUTIARA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097086",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097086.dly",
+  "land/climate/ghcnd/IDM00097086.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); BUBUNG"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097096",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097096.dly",
+  "land/climate/ghcnd/IDM00097096.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); KASIGUNCU"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097120",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097120.dly",
+  "land/climate/ghcnd/IDM00097120.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MAJENE"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097126",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097126.dly",
+  "land/climate/ghcnd/IDM00097126.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MASAMBA/ANDI JEMMA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097180",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097180.dly",
+  "land/climate/ghcnd/IDM00097180.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); HASANUDDIN"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097182",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097182.dly",
+  "land/climate/ghcnd/IDM00097182.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); UJANG PANDANG/PAOTERE"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097192",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097192.dly",
+  "land/climate/ghcnd/IDM00097192.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); BAU-BAU/BETO AMBIRI"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097230",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097230.dly",
+  "land/climate/ghcnd/IDM00097230.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); DENPASAR NGURAH RAI"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097240",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097240.dly",
+  "land/climate/ghcnd/IDM00097240.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MATARAM-LOMBOK INTL AIRPORT"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097260",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097260.dly",
+  "land/climate/ghcnd/IDM00097260.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SUMBAWA BESAR"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097270",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097270.dly",
+  "land/climate/ghcnd/IDM00097270.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); MUHAMMAD SALAHUDDIN"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097300",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097300.dly",
+  "land/climate/ghcnd/IDM00097300.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); WAI OTI"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097310",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097310.dly",
+  "land/climate/ghcnd/IDM00097310.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); LARANTUKA/GEWAYENTA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097320",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097320.dly",
+  "land/climate/ghcnd/IDM00097320.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); ALOR/MALI/KALABAHI"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097378",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097378.dly",
+  "land/climate/ghcnd/IDM00097378.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); ROTE/BAA/LEKUNIK"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097380",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097380.dly",
+  "land/climate/ghcnd/IDM00097380.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SABU/TARDAMU"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097406",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097406.dly",
+  "land/climate/ghcnd/IDM00097406.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); GALELA/GAMARMALAMU"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097430",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097430.dly",
+  "land/climate/ghcnd/IDM00097430.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); BABULLAH"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097460",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097460.dly",
+  "land/climate/ghcnd/IDM00097460.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); LABUHA/TALIABU"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097530",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097530.dly",
+  "land/climate/ghcnd/IDM00097530.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); RENDANI"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097570",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097570.dly",
+  "land/climate/ghcnd/IDM00097570.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SERUI/YENDOSA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097580",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097580.dly",
+  "land/climate/ghcnd/IDM00097580.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SARMI/ORAI"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097600",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097600.dly",
+  "land/climate/ghcnd/IDM00097600.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); SANANA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097630",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097630.dly",
+  "land/climate/ghcnd/IDM00097630.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); FAK-FAK/TOREA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097682",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097682.dly",
+  "land/climate/ghcnd/IDM00097682.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); NABIRE"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097698",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097698.dly",
+  "land/climate/ghcnd/IDM00097698.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); JAYAPURA/DOK II"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097700",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097700.dly",
+  "land/climate/ghcnd/IDM00097700.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); NAMLEA/BURU ISLAND"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097722",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097722.dly",
+  "land/climate/ghcnd/IDM00097722.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); AMAHAI"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097748",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097748.dly",
+  "land/climate/ghcnd/IDM00097748.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); GESER"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097760",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097760.dly",
+  "land/climate/ghcnd/IDM00097760.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); KAIMANA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097780",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097780.dly",
+  "land/climate/ghcnd/IDM00097780.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); ENAROTALI"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097796",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097796.dly",
+  "land/climate/ghcnd/IDM00097796.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); KOKONAO/TIMUKA"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097810",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097810.dly",
+  "land/climate/ghcnd/IDM00097810.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); TUAL/DUMATUBUN"
+ ],
+ [
+  "noaa-ghcn",
+  "IDM00097876",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IDM00097876.dly",
+  "land/climate/ghcnd/IDM00097876.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); TANAH MERAH"
+ ],
+ [
+  "noaa-ncei-hazards",
+  "volcano-locations/p1",
+  "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?country=Indonesia&itemsPerPage=200&page=1",
+  "land/hazards/ncei/volcano-locations-p1.json",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information, NCEI/WDS Global Historical Hazards Database: Significant Volcanic Eruptions doi:10.7289/V5JW8BSH, Volcano Locations, Global Historical Tsunami doi:10.7289/V5PN93H7, Significant Earthquakes doi:10.7289/V5TD9V7K)"
+ ],
+ [
+  "noaa-ncei-hazards",
+  "significant-eruptions/p1",
+  "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanoes?country=Indonesia&itemsPerPage=200&page=1",
+  "land/hazards/ncei/significant-eruptions-p1.json",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information, NCEI/WDS Global Historical Hazards Database: Significant Volcanic Eruptions doi:10.7289/V5JW8BSH, Volcano Locations, Global Historical Tsunami doi:10.7289/V5PN93H7, Significant Earthquakes doi:10.7289/V5TD9V7K)"
+ ],
+ [
+  "noaa-ncei-hazards",
+  "significant-eruptions/p2",
+  "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanoes?country=Indonesia&itemsPerPage=200&page=2",
+  "land/hazards/ncei/significant-eruptions-p2.json",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information, NCEI/WDS Global Historical Hazards Database: Significant Volcanic Eruptions doi:10.7289/V5JW8BSH, Volcano Locations, Global Historical Tsunami doi:10.7289/V5PN93H7, Significant Earthquakes doi:10.7289/V5TD9V7K)"
+ ],
+ [
+  "noaa-ncei-hazards",
+  "tsunami-events/p1",
+  "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/tsunamis/events?country=INDONESIA&itemsPerPage=200&page=1",
+  "land/hazards/ncei/tsunami-events-p1.json",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information, NCEI/WDS Global Historical Hazards Database: Significant Volcanic Eruptions doi:10.7289/V5JW8BSH, Volcano Locations, Global Historical Tsunami doi:10.7289/V5PN93H7, Significant Earthquakes doi:10.7289/V5TD9V7K)"
+ ],
+ [
+  "noaa-ncei-hazards",
+  "tsunami-events/p2",
+  "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/tsunamis/events?country=INDONESIA&itemsPerPage=200&page=2",
+  "land/hazards/ncei/tsunami-events-p2.json",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information, NCEI/WDS Global Historical Hazards Database: Significant Volcanic Eruptions doi:10.7289/V5JW8BSH, Volcano Locations, Global Historical Tsunami doi:10.7289/V5PN93H7, Significant Earthquakes doi:10.7289/V5TD9V7K)"
+ ],
+ [
+  "noaa-ncei-hazards",
+  "significant-earthquakes/p1",
+  "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/earthquakes?country=INDONESIA&itemsPerPage=200&page=1",
+  "land/hazards/ncei/significant-earthquakes-p1.json",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information, NCEI/WDS Global Historical Hazards Database: Significant Volcanic Eruptions doi:10.7289/V5JW8BSH, Volcano Locations, Global Historical Tsunami doi:10.7289/V5PN93H7, Significant Earthquakes doi:10.7289/V5TD9V7K)"
+ ],
+ [
+  "noaa-ncei-hazards",
+  "significant-earthquakes/p2",
+  "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/earthquakes?country=INDONESIA&itemsPerPage=200&page=2",
+  "land/hazards/ncei/significant-earthquakes-p2.json",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information, NCEI/WDS Global Historical Hazards Database: Significant Volcanic Eruptions doi:10.7289/V5JW8BSH, Volcano Locations, Global Historical Tsunami doi:10.7289/V5PN93H7, Significant Earthquakes doi:10.7289/V5TD9V7K)"
+ ],
+ [
+  "noaa-ncei-hazards",
+  "significant-earthquakes/p3",
+  "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/earthquakes?country=INDONESIA&itemsPerPage=200&page=3",
+  "land/hazards/ncei/significant-earthquakes-p3.json",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information, NCEI/WDS Global Historical Hazards Database: Significant Volcanic Eruptions doi:10.7289/V5JW8BSH, Volcano Locations, Global Historical Tsunami doi:10.7289/V5PN93H7, Significant Earthquakes doi:10.7289/V5TD9V7K)"
+ ],
+ [
+  "noaa-ncei-hazards",
+  "volcano-locations-timor-leste/p1",
+  "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/volcanolocs?country=Timor-Leste&itemsPerPage=200&page=1",
+  "land/hazards/ncei/volcano-locations-timor-leste-p1.json",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information, NCEI/WDS Global Historical Hazards Database: Significant Volcanic Eruptions doi:10.7289/V5JW8BSH, Volcano Locations, Global Historical Tsunami doi:10.7289/V5PN93H7, Significant Earthquakes doi:10.7289/V5TD9V7K)"
+ ],
+ [
+  "usgs",
+  "catalog-m6",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&minlatitude=-11.1&maxlatitude=6.1&minlongitude=94.9&maxlongitude=141.1&minmagnitude=6&starttime=1900-01-01&orderby=time-asc&limit=20000",
+  "modern/usgs/catalogue/indonesia-box-m6-1900-2026.csv",
+  "Public domain (U.S. Geological Survey: 'USGS-authored or produced data and information are considered to be in the U.S. Public Domain', https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits) (USGS ComCat events in the box [94.9, -11.1, 141.1, 6.1], 1900 to 26 Dec 2026)"
+ ],
+ [
+  "usgs",
+  "catalog-m5",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&minlatitude=-11.1&maxlatitude=6.1&minlongitude=94.9&maxlongitude=141.1&minmagnitude=5&starttime=1900-01-01&orderby=time-asc&limit=20000",
+  "modern/usgs/catalogue/indonesia-box-m5-1900-2026.csv",
+  "Public domain (U.S. Geological Survey: 'USGS-authored or produced data and information are considered to be in the U.S. Public Domain', https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits) (USGS ComCat events in the box [94.9, -11.1, 141.1, 6.1], 1900 to 26 Dec 2026)"
+ ]
+]

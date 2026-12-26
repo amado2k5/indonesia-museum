@@ -1,0 +1,228 @@
+{
+ "note": "The Indonesia test for the open-museum harvest (scripts/openmuseum.py country_match), written 26 December 2026 by the Indonesia museums helper from syria-match.json and built by a script kept in that session's scratchpad. Tiers: place (the country, the Dutch East Indies and its Dutch, French and German names, Nusantara; Java, Bali, Sumatra, Kalimantan and the Indonesian halves of Borneo, Sulawesi/Celebes, Maluku, Nusa Tenggara, Timor (East Timor counts: told as history up to 2002), Papua/Irian Jaya and the Asmat coast; the cities, courts, temples, fossil sites, sultanates and kingdoms; Solo, Bima, Ende, Bone, Banda, Bantam, Flores, Padang, Tuban, Ceram, Kei, Aru, Lio and Deli only as whole place fields), region (Borneo, New Guinea, Papua alone, the East Indies, the Malay Archipelago, the Straits of Malacca, Melanesia: shared with Malaysia, Brunei, Papua New Guinea, the Philippines and Timor-Leste, so region tier only and withdrawn when another country is named), culture (Javanese, Balinese, Sundanese, Madurese, Acehnese, Minangkabau, Bugis, Makassarese, Toraja, Asmat, Batak, Nias/Ono Niha, Sasak, Sumbanese, Ambonese, Lampung, Majapahit, Srivijaya, Shailendra and others; Dayak, Iban, Kenyah, Kayan, Bidayuh, Maloh, Malay, Papuan, Peranakan, Bornean and Dong Son need an Indonesian place when the record is placed elsewhere, and Iban, Kenyah, Kayan, Malay, Papuan, Peranakan and Dong Son are withdrawn with no place at all), depicts (an Indonesian place or ruler in the title: Diponegoro, the Hamengkubuwono and Pakubuwono rulers, Sultan Agung, Gajah Mada, Kartini, Sukarno...), title-culture (Javanese, Balinese, Sumatran... in the title only; withdrawn as a style when the maker is elsewhere). Craft words never place an object by themselves: batik (also Malaysian, Indian and African wax prints), ikat (also India, Central Asia, Japan, Latin America), kris/keris (also Malaysia, Brunei, southern Thailand and the Philippines' Moro kris), wayang and gamelan are search words only, and each hit must pass the place test. False friends scrubbed first: Java sparrows, Java prints and Java coffee, JavaScript and the Java towns of the United States; Batavia in New York, Illinois, Ohio and Iowa, the Batavi, the Batavian Republic (the Netherlands, 1795-1806) and Lugdunum Batavorum (Leiden); Sumatra wrapper tobacco from Connecticut and Florida; Macassar oil and ebony and antimacassars; amboyna wood veneers; Max Ernst's Elephant Celebes; Madura as the old name of Madurai and Tuban near Aden; Papua New Guinea and its colonial names (a different country: its records need an Indonesian place); Flores in Guatemala, the Azores and Uruguay; Bali the monkey king and Mahabali of the Indian epics (and 'Bali' in Indian, Nepalese, Tibetan, Khmer, Thai and Burmese settings); Java in Japanese prints; Toba Sojo and the Toba of the Gran Chaco; BHP Billiton; bantam chickens; Kudus as the Turkish name of Jerusalem; Malang in Pakistani and Indian Sufi names. Trade textiles made in India for the Indonesian market keep the place tier (they are part of the story). The scrub_if contexts are read in the place, culture, title and subject fields only (scrub_if_context: fields).",
+ "strong": [
+  [
+   "\\b(?:indon[eé]si\\w*|r[eé]publi(?:c|k|que) (?:of )?indonesia|dutch east indi(?:es|a)|netherlands(?:-| )(?:east )?indi(?:es|a)|nederlandsch?e?-?indi[eë]|nederlands-?indi[eë]|indes (?:n[ée]erlandaises|orientales n[ée]erlandaises)|niederl[aä]ndisch-?indien|nusantara|hindia belanda|spice islands|bataviaa?sch\\w*|ned(?:erlandsch)?\\.? ?o(?:ost)?\\.? ?indi[eë])\\b|インドネシア|印度尼西亚|إندونيسيا|اندونيسيا",
+   "i"
+  ],
+  [
+   "\\b(?:java|jawa|djawa|javanese|javaans\\w*|javanais\\w*|javanisch\\w*|giava|java island|central java|east java|west java|jawa (?:tengah|timur|barat))\\b|جاوة|جاوا",
+   "i"
+  ],
+  [
+   "\\b(?:bali|balinese|balinees\\w*|balinais\\w*|balinesisch\\w*|nusa penida|nusa dua)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:sumatr(?:a|an|ans|e|aans\\w*|anisch\\w*|ais)|sumatera|soematra|sumatera (?:utara|barat|selatan))\\b|سومطرة",
+   "i"
+  ],
+  [
+   "\\b(?:kalimantan(?: (?:barat|timur|tengah|selatan|utara))?|dutch borneo|south(?:ern)? borneo|east(?:ern)? borneo|west(?:ern)? borneo|southeast borneo|zuider-? en oosterafdeeling van borneo|wester-?afdeeling van borneo)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:sulawesi(?: (?:utara|selatan|tengah|tenggara|barat))?|celebes|c[eé]l[eè]bes|selebes|minahasa\\w*|gorontalo|makass(?:a|e)r\\w*|macass(?:a|e)r\\w*|ujung pandang|bugis|buginese|boegi\\w*|toraja\\w*|toradja\\w*|sa'?dan toraja|tana toraja|buton|butung|selayar|saleier|wajo|luwu|manado|menado|tomohon|kendari|sangihe|talaud|banggai)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:molucc(?:as|an|ans|a)|moluques|molukk\\w*|moluk(?:ken|se|s)|maluku|ambon\\w*|amboin(?:a|ese)|amboyna|ternat(?:e|an|ese)|tidore\\w*|halmahera|banda (?:islands|neira|naira|sea)|bandanaira|seram|buru island|tanimbar\\w*|kei islands|kai islands|aru islands|leti islands?|kisar|wetar|saparua|haruku|bacan|batjan|morotai|sula islands|obi island)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:lombok|sasak|sumbawa\\w*|bima(?:nese)?, sumbawa|sumba(?:nese)?|sumba island|flores island|flores, indonesia|east flores|flores \\(indonesia\\)|nusa tenggara(?: (?:barat|timur))?|nusa tengarra|lesser sunda(?: islands)?|sunda islands|kleine soenda-?eilanden|timor(?:ese|-leste|-l'este|ees)?|east timor|west timor|portuguese timor|timor timur|dili|atauro|kupang|koepang|roti island|rote island|savu island|sawu|alor(?: island| archipelago)|solor|adonara|lembata|lomblen|lamaholot|larantuka|maumere|ngada|manggarai|atoni|tetum)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:papua(?:,? indonesia| province| barat| tengah| selatan| pegunungan| barat daya)|west papua|irian(?: jaya| barat)?|netherlands new guinea|dutch new guinea|west(?:ern)? new guinea|nederlandsch?e? nieuw-?guinea|nederlands nieuw-?guinea|asmat\\w*|casuarina coast|kamoro|mimika|sentani\\w*|lake sentani|humboldt bay|jayapura|hollandia|biak\\w*|cenderawasih|cendrawasih|geelvink bay|geelvinkbaai|raja ampat|rajah ampat|fakfak|sorong|manokwari|merauke|marind(?:-anim)?|baliem|dani people|wamena|frederik hendrik island|kolopom|yos sudarso island|mappi|citak|jaqai|korowai|yapen|numfor|waropen|mamberamo|bird'?s head peninsula|vogelkop)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:aceh\\w*|atjeh\\w*|acheh\\w*|achin(?:ese)?|acheen\\w*|atchin|banda aceh|kutaraja|koetaradja|pidie|gayo|batak\\w*|battak|bataks|toba batak|karo batak|lake toba|danau toba|samosir|simalungun|mandailing|pakpak|angkola|nias|ono niha|batu islands|mentawa?i\\w*|siberut|enggano|minangkabau\\w*|minang|padang (?:highlands|bovenlanden)|padangsche|padang, sumatra|pagaruyung|pagarruyung|bukittinggi|fort de kock|palembang\\w*|sriwijaya|srivijaya\\w*|shrivijaya|jambi|djambi|muara jambi|muaro jambi|muara takus|padang lawas|barus|lamreh|samudera pasai|samudra pasai|pasai|lampung\\w*|lampong\\w*|bengkulu|bencoolen|benkulen|riau\\w*|riouw|lingga|bangka|natuna|belitung|billiton|siak|deli sultanate|deli, sumatra|langkat|serdang|kerinci|korinchi|rejang|kubu|semangka bay|krui|medan)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:jakarta|djakarta|batavia(?!,? (?:new york|n\\.? ?y|illinois|ill|ohio|iowa|genesee))|betawi|jayakarta|sunda kelapa|yogyakarta|jogjakarta|jogja|djokjakarta|djokja|djocja|djogja|jokja|yogya|jogya|surakarta|soerakarta|solo \\(surakarta\\)|mangkunegaran|mangkoenegaran|pakualaman|kraton|keraton|kartasura|kotagede|kota gede|imogiri|cirebon|cheribon|tjirebon|kasepuhan|kanoman|banten|bantam, java|surabaya|soerabaja|soerabaia|sourabaya|semarang|bandung|bandoeng|bogor|buitenzorg|malang|pekalongan|lasem|tuban, java|gresik|grissee|grisee|demak|kudus|koedoes|jepara|japara|rembang|madiun|kediri|blitar|ponorogo|banyuwangi|probolinggo|pasuruan|mojokerto|modjokerto|majakerta|trowulan|lumajang|pasiran|nganjuk|ngandjuk|ndangjuk|magelang|klaten|banyumas|tegal|indramayu|garut|garoet|tasikmalaya|sukabumi|priangan|preanger|sunda(?:nese|neesch\\w*)?|soenda\\w*|pasundan|madura|madurese|madoera\\w*|maduran|sumenep|bangkalan|pamekasan|borobudur|barabudur|boro ?boedoer|prambanan|loro jonggrang|mendut|pawon|kalasan|sewu|plaosan|sambisari|ratu boko|dieng(?: plateau)?|gedong songo|penataran|panataran|singosari|singhasari\\w*|singasari|candi jago|candi kidal|candi jawi|sukuh|cetho|sangiran|trinil|ngandong|mojokerto child|wajak|pacitan|mount bromo|gunung bromo|tengger\\w*|baduy|badui|osing|pasisir)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:klungkung|karangasem|karang asem|gianyar|badung|tabanan|buleleng|singaraja|bangli|jembrana|ubud|denpasar|kamasan|besakih|tenganan|batuan|mas, bali|pejeng|goa gajah|tanah lot|cakranegara|tjakranegara)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:banjarmasin|bandjermasin|banjar|martapura|pontianak|sambas|samarinda|balikpapan|kutai|koetei|kutei|tenggarong|muara kaman|kapuas|mahakam|barito|ngaju|ngadju|ot danum|maanyan|bahau|apo kayan|long iram|benuaq|tunjung)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:majapahit\\w*|madjapahit|mataram\\w*|shailendra\\w*|sailendra\\w*|syailendra|medang|kalingga|tarumanagara|tarumanegara|kahuripan|janggala|singhasari|pajajaran|padjadjaran|pakuan|galuh|pajang|demak sultanate|banten sultanate|sultanate of banten|gowa|gowa-tallo|sultanate of aceh|aceh sultanate|sultanate of ternate|sultanate of tidore|riau-lingga|siak sri indrapura|sultanate of deli|pagaruyung|wali songo|walisongo|wali sanga|sunan kalijaga|sunan bonang|sunan giri|sunan ampel|sunan kudus|sunan muria|sunan drajat|sunan gunung jati|maulana malik ibrahim|menara kudus|masjid agung demak|great mosque of demak|baiturrahman|baiturrahim)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:Diponegoro|Dipanegara|Hamengkubuwono|Hamengku ?Buwono|Hamengkoe ?Boewono|Pakubuwono|Paku ?Buwono|Pakoe ?Boewono|Mangkunegara|Mangkoenegoro|Sultan Agung|Hayam Wuruk|Gajah Mada|Raden Wijaya|Kertanegara|Kertanagara|Ken Arok|Ken Dedes|Airlangga|Erlangga|Sukarno|Soekarno|Suharto|Soeharto|Mohamm[ae]d Hatta|Kartini|Iskandar Muda|Teuku Umar|Cut Nyak Dhien|Tjoet Nja Dhien|Imam Bonjol|Pattimura|Sultan Hasanuddin|Raden Saleh|Raffles'?s? Java)\\b",
+   ""
+  ]
+ ],
+ "place_only": [
+  [
+   "(?!x)x",
+   "i"
+  ]
+ ],
+ "place_exact": [
+  "Solo",
+  "Bima",
+  "Ende",
+  "Alor",
+  "Aru",
+  "Kei",
+  "Kai",
+  "Buru",
+  "Rote",
+  "Roti",
+  "Savu",
+  "Sawu",
+  "Deli",
+  "Bone",
+  "Seram",
+  "Ceram",
+  "Banda",
+  "Bantam",
+  "Tuban",
+  "Padang",
+  "Flores",
+  "Flores Island",
+  "Bacan",
+  "Lio",
+  "Lio or Ende peoples",
+  "Ende or Lio",
+  "Mandar",
+  "Palu",
+  "Poso",
+  "Sikka",
+  "Belu",
+  "Babar",
+  "Tallo"
+ ],
+ "place_exact_case": [
+  "Solo",
+  "Bima",
+  "Ende",
+  "Bone",
+  "Banda",
+  "Bantam",
+  "Flores",
+  "Padang",
+  "Tuban",
+  "Ceram",
+  "Kei",
+  "Aru",
+  "Lio",
+  "Deli",
+  "Mandar",
+  "Palu",
+  "Poso",
+  "Sikka",
+  "Belu",
+  "Babar",
+  "Tallo"
+ ],
+ "soft_place": [],
+ "culture": [
+  [
+   "\\b(?:indonesian\\w*|javanese\\w*|javaans\\w*|balinese\\w*|balinees\\w*|sundanese\\w*|madurese\\w*|acehnese|achinese|atjehnese|atjehs\\w*|minangkabau\\w*|bugis|buginese|makassarese|macassarese|toraja\\w*|toradja\\w*|asmat\\w*|batak\\w*|niasan|ono niha|sasak|sumbanese|timorese|ambonese|moluccan\\w*|minahasan|lampung\\w*|palembang|majapahit\\w*|srivijaya\\w*|sriwijaya|shailendra\\w*|sailendra|mataram|singhasari|kediri|tanimbarese|atoni|lamaholot|kamoro|sentani|biak|marind\\w*|dayak\\w*|dyak\\w*|dajak\\w*|ngaju|ngadju|ot danum|bahau|maloh|kantu'?|iban\\w*|kenyah|kayan|bidayuh|land dayak|sea dayak|malay(?:an)?|papuan|peranakan|dong ?son|dongson|hindu-javanese|indo-javanese|pasisir|tengger\\w*|bornean)\\b",
+   "i"
+  ]
+ ],
+ "needs_place": "dayak|dyak|dajak|iban|kenyah|kayan|bidayuh|land dayak|sea dayak|maloh|kantu|malay|malayan|papuan|peranakan|dong ?son|dongson|bornean|batak|minangkabau|bugis|buginese",
+ "period_only": "(?!x)x",
+ "period_keep": "(?!x)x",
+ "period_firm": "(?!x)x",
+ "period_reason": "period-elsewhere",
+ "style_reason": "culture-word-as-style-or-revival",
+ "withhold_depictions": true,
+ "title_culture": [
+  [
+   "\\b(?:indonesian\\w*|javanese\\w*|balinese\\w*|sumatran\\w*|sundanese|madurese|acehnese|achinese|bugis|buginese|toraja\\w*|asmat\\w*|batak\\w*|dayak\\w*|dyak\\w*|moluccan)\\b",
+   "i"
+  ]
+ ],
+ "scrub": [
+  [
+   "\\bjava (?:sparrows?|finch\\w*|rice ?birds?|prints?|cloth|wax|coffee|script|applets?|programming|language|plum|pepper|moss|fern)\\b|\\bjavascript\\b|\\bjava,? (?:south dakota|s\\.?\\s?d\\.?|virginia|va\\.?|new york|n\\.? ?y\\.?|wyoming county|montana|ohio|georgia|alabama|iowa)\\b|\\bjava township\\b|\\bjava center\\b",
+   "i"
+  ],
+  [
+   "\\bbatavia,? (?:new york|n\\.? ?y\\.?|illinois|ill\\.?|ohio|iowa|genesee county|kane county)\\b|\\bbatavian (?:republic|revolt|legion|cohorts?|auxiliar\\w*)\\b|\\bbataafse?\\w* (?:republiek|revolutie|legioen)\\b|\\blugdunum batavorum\\b|\\bbatavorum\\b|\\bbatavi\\b|\\bbatavier\\b",
+   "i"
+  ],
+  [
+   "\\b(?:connecticut |florida |shade[- ]grown )?sumatra (?:wrapper|leaf|tobacco|seed|cigars?|type)\\b|\\bmacassar (?:oil|ebony|wood)\\b|\\bantimacassars?\\b|\\bamboyna (?:wood|burl|veneers?|panels?|banding|inlay)\\b|\\bamboyna\\b(?=[^|]{0,30}\\b(?:veneer|inlay|burl|banding|mahogany|rosewood|walnut)\\b)",
+   "i"
+  ],
+  [
+   "\\b(?:the )?elephant celebes\\b|\\bmadura,? (?:india|madras|district|tamil nadu|presidency)\\b|\\bmadura (?:district|temple|nayak\\w*)\\b|\\btuban,? (?:yemen|aden|lahej|lahij)\\b",
+   "i"
+  ],
+  [
+   "\\bpapua(?:n)?[- ]new[- ]guinea\\w*\\b|\\bgulf of papua\\b|\\bpapuan gulf\\b|\\bterritory of (?:papua|new guinea)\\b|\\bbritish new guinea\\b|\\bgerman new guinea\\b|\\bkaiser[- ]?wilhelms?[- ]?land\\b|\\bterritoire de papouasie\\b|\\bpapua-neuguinea\\b|\\bpapouasie-nouvelle-guin[ée]e\\b|\\bpapoea-nieuw-guinea\\b",
+   "i"
+  ],
+  [
+   "\\bflores,? (?:pet[eé]n|guatemala|azores|a[çc]ores|uruguay|brazil|brasil|argentina)\\b|\\bisla de flores\\b|\\bilha das flores\\b",
+   "i"
+  ],
+  [
+   "\\bmaha-?bali\\b|\\bking bali\\b|\\bbali (?:and|&) (?:sugriva|sugreeva|vamana)\\b|\\b(?:rama|vamana|vishnu) (?:and|slays|kills|shoots|with|before|subdues) bali\\b|\\bbali,? the monkey\\b",
+   "i"
+  ],
+  [
+   "\\btoba (?:s[oō]j[oō]|kakuyu|bay|city)\\b|\\btoba,? (?:mie|japan)\\b|\\btoba (?:people|qom)\\b|\\bqom\\b",
+   "i"
+  ],
+  [
+   "\\bbhp billiton\\b|\\bbilliton (?:plc|company|maatschappij\\b(?! .{0,20}belitung))\\b|\\bbantam (?:chickens?|hens?|cocks?|roosters?|fowl|weight|books)\\b",
+   "i"
+  ]
+ ],
+ "scrub_if": [
+  [
+   "\\bbali\\b",
+   "\\b(?:india|indian|rajasthan\\w*|pahari|mughal|rajput|deccan\\w*|mewar|kangra|basohli|malwa|bundi|kota|guler|chamba|bikaner|jaipur|orissa|odisha|tamil nadu|karnataka|kerala|nepal\\w*|tibet\\w*|cambodia\\w*|khmer|thai\\w*|burm\\w*|myanmar)\\b(?![^|]{0,40}\\bindonesia)"
+  ],
+  [
+   "\\bjava\\b",
+   "\\b(?:japan\\w*|ukiyo-?e|edo period|meiji|hiroshige|hokusai|utagawa|chin(?:a|ese) (?:painting|bird)|kakemono)\\b"
+  ],
+  [
+   "\\bmadura\\b",
+   "\\b(?:india|indian|tamil|madras|chola|nayaka?|pandya|south india\\w*)\\b"
+  ],
+  [
+   "\\bachin\\b",
+   "\\b(?:afghan\\w*|nangarhar|jalalabad|khyber)\\b"
+  ],
+  [
+   "\\bpadang\\b",
+   "\\b(?:singapore|malaya|malaysia|penang|kedah|perlis|padang besar)\\b"
+  ],
+  [
+   "\\bkudus\\b",
+   "\\b(?:t[uü]rk\\w*|ottoman|osmanl\\w*|jerusalem|kud[uü]s-i)\\b"
+  ],
+  [
+   "\\bmalang\\b",
+   "\\b(?:pakistan|punjab\\w*|sindh|india|indian|sufi|qalandar)\\b"
+  ]
+ ],
+ "vague": "^\\s*(?:the |eastern |east |western |west |north(?:ern)? |south(?:ern)? |central |greater |upper |lower |ancient |coastal |inland |insular |island |maritime |mainland )*(?:asia|southeast asia|south-east asia|south east asia|island southeast asia|insular southeast asia|maritime southeast asia|asia-pacific|pacific|oceania|indian ocean|unknown|uncertain|probably|possibly|attributed to|made in|found|excavated|said to be from|reportedly|islamic world|islamic lands|world|international|silk road|maritime silk road|east indies|malay world|malay archipelago|indian archipelago|melanesia|melanesian|austronesian|islands?|archipelago|coast|highlands|lowlands|interior|outer islands|for the (?:indonesian|south-?east asian|export) market|for export|export|possibly|or|and|vietnam \\(north\\) or indonesia|indonesia or malaysia|malaysia or indonesia)\\s*$",
+ "region_only": [
+  [
+   "\\b(?:borneo|bornean|born[eé]o|new guinea|nieuw-?guinea|neuguinea|nouvelle-?guin[eé]e|papua|east indi(?:es|a)|oost-?indi[eë]|indes orientales|ostindien|malay archipelago|indian archipelago|eastern archipelago|straits? of malacca|malacca strait|sunda shelf|sundaland|melanesia|wallacea)\\b",
+   "i"
+  ]
+ ],
+ "needs_own_place": "^(?:iban\\w*|kenyah|kayan|bidayuh|maloh|kantu'?|malay(?:an)?|papuan|peranakan|dong ?son|dongson|sea dayak|land dayak)$",
+ "scrub_if_all_fields": true,
+ "scrub_if_context": "fields",
+ "elsewhere_strip": "^\\s*(?:(?:probably|possibly|perhaps|likely)\\s+)?(?:from|at|in|near|of|said to come from|said to have come from|allegedly from|purportedly from)\\s+|^\\s*(?:probably|possibly|perhaps|likely)\\s+|\\bmodern\\b|\\bancient\\b|\\bpresent-day\\b|\\btoday\\b|\\bpeoples?\\b|\\bartist\\b|\\bisland\\b|\\bregion\\b|\\bprovince\\b|\\bclan\\b"
+}

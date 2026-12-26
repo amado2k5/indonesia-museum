@@ -1,0 +1,8 @@
+[
+ ["dharma","erc-dharma/tfc-nusantara-epigraphy",["/xml/","/README.md"],"texts/dharma/nusantara-epigraphy","CC BY 4.0 (README of the repository); the licence element of each XML file governs, some are CC BY-SA 4.0",[]],
+ ["dharma","erc-dharma/tfd-nusantara-philology",["/editions/","/plain/","/README.md"],"texts/dharma/nusantara-philology","CC BY 4.0 (licence element of the XML files and dharmalekha.info; check each file)",[]],
+ ["volkstelling1930","monirbounadi/volkstelling1930",[],"datasets/github/volkstelling1930","CC0 1.0 (LICENSE file)",[]],
+ ["globalise","globalise-huygens/language-identification-data",[],"datasets/github/globalise-language-identification","CC0 1.0 (LICENSE file)",[]],
+ ["globalise","globalise-huygens/globalise-portal-content",["/pages/","/README.md","/LICENSE"],"texts/globalise-portal","CC BY 4.0 (globalise.nl/content/licences-and-reuse: texts on the portal)",[".md"]],
+ ["nusax","IndoNLP/nusax",["/datasets/","/README.md"],"datasets/github/nusax","CC BY-SA 4.0 (datasets/LICENSE)",[]]
+]
