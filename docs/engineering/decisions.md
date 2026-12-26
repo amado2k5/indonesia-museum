@@ -58,8 +58,8 @@ built pages.
 
 ## D5 · Colour
 
-**Decided.** Light ground `#F8EFD6`, dark ground `#10173A`; links `#2433A0` and `#AEBBFF`. After the comparison the
-cotton ground was made yellower (`#F8EFD6`), away from Syria, Yemen and Pakistan. Turmeric always has an indigo
+**Decided.** Light ground `#FCF2D6`, dark ground `#10173A`; links `#2433A0` and `#BABAFF`. After the comparison the
+cotton ground was made yellower (`#FCF2D6`), away from Syria, Yemen and Pakistan. Turmeric always has an indigo
 edge, because alone it is too faint on cotton.
 
 **Why.** Each colour is measured on the surface it stands on and meets WCAG 2.2 AA; the table is in
@@ -132,14 +132,16 @@ touch what two museums shared are in `09-eight-designs-compared.md` in the engin
 **To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
 comparison to pass again.
 
-## D12 · The second ground
+## D12 · Grounds that are this museum's own
 
 **Decided.** In the light theme the second ground is the green-grey of a dried lontar leaf, `#DEE3C0`. It was
-`#ECE4D0`.
+`#ECE4D0`. The cotton ground is `#FCF2D6`; it was `#F8EFD6`, near the papyrus ground of Egypt's museum. The link of
+the dark theme is an indigo tint, `#BABAFF`; it was `#AEBBFF`, near the blue of Morocco's museum.
 
-**Why.** The check of the eight designs against each other (`fingerprint`) measured the second grounds for the first
-time. Three museums had nearly the same one in the light theme, and two pairs in the dark theme. Each second ground
-now comes from a material of its own museum, and every colour on it still meets AA.
+**Why.** The check of the designs against each other (`fingerprint`) now measures grounds and second grounds of the
+eight museums and of Egypt and Morocco with one measure (CIEDE2000), and no two of the same role may stand nearer
+than 3.5. The values that stood nearer were moved, each inside its own material. Every colour on them still meets
+AA.
 
 **To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.
