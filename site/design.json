@@ -65,12 +65,12 @@
   "reducedMotion": "every movement is replaced by an immediate change",
   "themes": {
     "light": {
-      "ground": "#F6F1E4",
+      "ground": "#F8EFD6",
       "link": "#2433A0",
       "surfaces": [
         {
           "name": "ground",
-          "ground": "#F6F1E4",
+          "ground": "#F8EFD6",
           "text": [
             "#1B2550",
             "#46507A",
@@ -108,7 +108,7 @@
         }
       ],
       "tokens": {
-        "ground": "#F6F1E4",
+        "ground": "#F8EFD6",
         "ground2": "#ECE4D0",
         "ink": "#1B2550",
         "ink2": "#46507A",

@@ -22,7 +22,7 @@ choice is kept on the visitor's device and sent nowhere.
 
 | Token | Light | Dark |
 |---|---|---|
-| `ground` | `#F6F1E4` | `#10173A` |
+| `ground` | `#F8EFD6` | `#10173A` |
 | `ground2` | `#ECE4D0` | `#1A2350` |
 | `ink` | `#1B2550` | `#F1ECDD` |
 | `ink2` | `#46507A` | `#BDBACB` |
@@ -43,14 +43,14 @@ in a style sheet that no surface lists.
 
 | Theme | Surface | Colour | Value | On | Ratio | Needs |
 |---|---|---|---|---|---|---|
-| light | ground | ink | `#1B2550` | `#F6F1E4` | 13.05 | 4.5 |
-| light | ground | ink2 | `#46507A` | `#F6F1E4` | 6.93 | 4.5 |
-| light | ground | link | `#2433A0` | `#F6F1E4` | 9.06 | 4.5 |
-| light | ground | visited | `#5E3A8C` | `#F6F1E4` | 7.57 | 4.5 |
-| light | ground | second | `#6B4423` | `#F6F1E4` | 7.52 | 4.5 |
-| light | ground | rule | `#767C9C` | `#F6F1E4` | 3.63 | 3 |
-| light | ground | focus | `#2433A0` | `#F6F1E4` | 9.06 | 3 |
-| light | ground | accentEdge | `#1B2550` | `#F6F1E4` | 13.05 | 3 |
+| light | ground | ink | `#1B2550` | `#F8EFD6` | 12.83 | 4.5 |
+| light | ground | ink2 | `#46507A` | `#F8EFD6` | 6.81 | 4.5 |
+| light | ground | link | `#2433A0` | `#F8EFD6` | 8.90 | 4.5 |
+| light | ground | visited | `#5E3A8C` | `#F8EFD6` | 7.44 | 4.5 |
+| light | ground | second | `#6B4423` | `#F8EFD6` | 7.39 | 4.5 |
+| light | ground | rule | `#767C9C` | `#F8EFD6` | 3.57 | 3 |
+| light | ground | focus | `#2433A0` | `#F8EFD6` | 8.90 | 3 |
+| light | ground | accentEdge | `#1B2550` | `#F8EFD6` | 12.83 | 3 |
 | light | ground2 | ink | `#1B2550` | `#ECE4D0` | 11.61 | 4.5 |
 | light | ground2 | ink2 | `#46507A` | `#ECE4D0` | 6.16 | 4.5 |
 | light | ground2 | link | `#2433A0` | `#ECE4D0` | 8.06 | 4.5 |
