@@ -93,13 +93,13 @@ editorial method's (section 4).
 
 **Decided.** The Free Aceh Movement and the party and the army that became Timor-Leste's are named, because a state
 signed an agreement with them or they became a state's own. The armed Papuan independence movement is described and
-not named, pending the founder. A militia of the 1940s in Java shares its name with a listed organisation and is
-therefore "a Muslim militia" unless the founder allows an exception.
+not named; the founder decided this on 26 December 2026. A militia of the 1940s in Java shares its name with a
+listed organisation and is therefore "a Muslim militia" unless the founder allows an exception.
 
-**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
-put to the founder stays out until he answers.
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). The founder decided the
+open names on 26 December 2026; `05-editorial-frames.md` records each one.
 
-**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+**To reverse.** A decision of the founder; then one line in `05-editorial-frames.md`.
 
 ## D9 · Plain words in titles
 
