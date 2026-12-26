@@ -76,11 +76,12 @@ These are the forms. The figures and their sources are filled in from cited docu
 3. "In 2012 the National Commission on Human Rights found that <finding> (<document>). In January 2023 the President
    of Indonesia named the events of 1965 and 1966 among the gross violations of human rights that the state
    acknowledged (<document>)."
-4. "Indonesian forces invaded East Timor in December 1975. Timor-Leste's commission estimated that between <number>
+4. "Indonesian forces entered East Timor in December 1975. Timor-Leste's commission estimated that between <number>
    and <number> people died from the conflict between 1974 and 1999 (<document>). On 30 August 1999, <share> of the
    voters chose independence in a vote that the United Nations held."
-5. "In 1969, <number> chosen representatives voted for Papua to stay with Indonesia. The General Assembly took
-   note of the result in resolution 2504. Many Papuans reject that vote. Since then an armed Papuan independence
+5. "In 1969 Indonesia held the consultation that its agreement of 1962 with the Netherlands asked for. <number>
+   representatives, selected under the Indonesian administration, declared for remaining with Indonesia. The General
+   Assembly took note of the report on it in resolution 2504. Many Papuans reject that consultation. Since then an armed Papuan independence
    movement and the Indonesian forces have fought, and <source> counts <number> people displaced."
 6. "On 12 October 2002 militants set off bombs in Kuta, on Bali, and killed <number> people (<source>)."
 7. "This museum does not name armed groups of the modern period that an official list holds. It tells what was

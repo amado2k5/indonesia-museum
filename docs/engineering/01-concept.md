@@ -36,7 +36,7 @@ harbour a visitor can sail on to the next one, or go ashore.
 | A voyage | `/voyage/<slug>/` | One age as a route: its harbours in sailing order, what was carried, who ruled the harbours. |
 | An island group, an island | `/island/<slug>/` | A room: its own ages, its peoples and languages, its script, its places. |
 | A place | `/place/<slug>/` | A harbour, a town, a village, a temple site. A harbour lists the voyages that called there. |
-| An object | `/object/<slug>/` | The thing, where it was made or found, how it travelled, where it is kept. |
+| An object | `/object/<slug>/` | The thing, where it was made or found, how it travelled, where it is kept: "In the collection of <holder>, <city>". |
 | A person, a state, a monument, an event, a work, a group | `/<class>/<slug>/` | Record pages. |
 | A script | `/script/<slug>/` | One *aksara*: its island, its letters as text, its texts. |
 
@@ -108,8 +108,8 @@ its reading from a cited source.
    links with the harbour's name, so they work without scripts. A harbour that several voyages called at lists each.
 2. **The voyage.** An ordered list of harbours with what was carried between them. With scripts, a small chart beside
    the list marks the harbour in view. Without scripts the list is complete.
-3. **The three calendars.** A `<details>` block beside a date. The search field has three designed and tested
-   states: results, no result, and search not loaded (a link to the list of islands and places A to Z).
+3. **The three calendars.** A `<details>` block beside a date. The search field has three designed states, which the
+   thin slice tests: results, no result, and search not loaded (a link to the list of islands and places A to Z).
 
 ## 9. The quiet page
 
@@ -122,8 +122,8 @@ part in an event, the page says "an armed group" or "militants" and never gives 
 ## 10. What this museum never does
 
 No "exotic paradise". No dancer or temple at sunset as a hero picture. No wayang figure in silhouette and no kris as
-ornament. No picture of the dead, the wounded or the detained. Human remains are told in words: preserved bodies and
-burial customs are described, not shown, unless a reviewed picture stands behind a notice. No wayang figure, painting
+ornament. No picture of the dead, the wounded or the detained. No picture of human remains, ever: fossils,
+preserved bodies and the dead of burial customs are told in words. No wayang figure, painting
 or print that shows a prophet or a Companion: the object keeps its record and its text, and the picture is never
 shown.
 

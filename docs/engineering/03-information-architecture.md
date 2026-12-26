@@ -179,11 +179,13 @@ says: "The museum holds nothing here yet."
 `RecordView.description`.
 
 **Preview card.** `RecordView.card` when the record has one. Never for a record under a frame, with a caution flag
-(`contested`), with human remains, or whose picture is withheld. These get the museum's own text card, `/share.jpg`. A
+(`contested`), about human remains, or whose picture is withheld. These get the museum's own text card, `/share.jpg`. A
 page that is no record has the text card too.
 
-**Pictures.** Always through `figure()`. It withholds a picture of a prophet or a Companion and puts human remains
-behind a notice. This museum does not use that notice for the dead of a burial custom: they are told in words only.
+**Pictures.** Always through `figure()`. It withholds a picture of a prophet or a Companion. **This museum shows no
+picture of human remains, ever.** Fossils, preserved bodies and the dead of a burial custom are told in words only. The
+engine can put such a picture behind a notice; this museum does not use that notice, and the import takes no such
+picture in.
 
 **Without scripts.** The page is the same, unless its subsection says otherwise.
 
@@ -445,14 +447,14 @@ region, so a screen reader says the change once. It has its height kept, so the 
 - **Address:** `/object/<slug>/`. **Family:** `object`.
 - **For:** the thing, its text, and how it travelled.
 - **Blocks:**
-  1. The title and names; kind, date, holder and number.
+  1. The title and names; kind, date, and the holder line, "In the collection of <holder>, <city>", with the number.
   2. The first picture, or the notice that stands in its place.
   3. The opening line; the account.
   4. "The text": the script as text, the reading in Latin letters, the translation, each with its source. Only on a
      thing that carries a text.
   5. "The thing's own voyage": an ordered list. Where it was made; where it was found; how it left, in the words of
-     the frame on collections; where it is kept; any return. Each stop has its source. A stop that no source gives
-     says "No source of the museum tells this part."
+     the frame on collections; where it is kept, in the words of the holder line; any return. Each stop has its
+     source. A stop that no source gives says "No source of the museum tells this part."
   6. "At a glance"; "Tied to"; more pictures.
   7. Sources; how to cite.
   8. "By water and by land": "Sail on" to its voyage, "Go ashore" to where it was made or found.
@@ -594,7 +596,8 @@ region, so a screen reader says the change once. It has its height kept, so the 
      sentence below.
   3. The sentence: "The order of these accounts is fixed and says nothing about their weight."
   4. The accounts, in equal blocks, one under the other, in the order of the frame. Each has its label as a heading,
-     its text, and its sources directly under it.
+     its text, and its sources directly under it. After the last one stands "A second reader read this page", with
+     the words that this reader is an AI model.
   5. "Where one fact is read in two ways": the tension cards.
   6. "The words that people use": each word that the frame leaves to others, with who uses it.
   7. The way out: one line, "Go ashore: <land>".
@@ -610,8 +613,15 @@ region, so a screen reader says the change once. It has its height kept, so the 
 - **Words:** only the frame's own words in the museum's voice. No kind word of the engine is printed.
 - **Pictures:** a map, a document, a building, a memorial or a published list of names, inside the block that speaks
   of it. Never first on the page. Nobody who is dead, wounded or detained.
-- **A contested status (kind B):** every map on the page carries the note "The status of this land is told above, as
-  each party and the United Nations state it." The map stands after block 2.
+- **The note on a map (kind B):** every map of Papua carries this sentence and nothing more: "How this land became part
+  of Indonesia is told on its own page, with the account of each side and the documents of the United Nations." It is
+  the same sentence as on `/map/` (2.31). A map of East Timor carries the frame's words, "the years of Indonesian rule,
+  1975 to 1999". The map stands after block 2.
+- **The sentences that the founder sees first** are used word for word from the frames, section 4. On East Timor:
+  "Indonesian forces entered East Timor in December 1975." On 1969: "In 1969 Indonesia held the consultation that its
+  agreement of 1962 with the Netherlands asked for. <number> representatives, selected under the Indonesian
+  administration, declared for remaining with Indonesia. The General Assembly took note of the report on it in
+  resolution 2504. Many Papuans reject that consultation."
 - **Look:** no binding dot, no turmeric mark, no slide, no leaf margin.
 - **It exists only** when a second reader has read it, and when every account has a source. For the bombings of the
   2000s the founder has seen the sentences first. Until then no page, no strip and no list names the subject.
@@ -673,6 +683,17 @@ region, so a screen reader says the change once. It has its height kept, so the 
   lists.
 - **A result** for a place says in its row which unit and island hold it. The place's own page then leads to the
   island.
+- **Spellings that are one.** `schema/search.json` holds them for the names of this museum:
+  - Old and new Indonesian spelling: oe and u, tj and c, dj and j, j and y, nj and ny, sj and sy, ch and kh.
+  - The letter e with and without its marks (é, è, ĕ), and names with and without a hyphen or an apostrophe.
+  - Old Javanese and Sanskrit in Latin letters with and without their dots and macrons: ṛ and r, ṅ and ng, ś and s or
+    sh, ṣ and s, ā and a.
+  - Jawi, Pegon and Arabic with and without vowel marks; the forms of alif and hamza; ta marbuta and ha; alif maqsura
+    and ya; the Jawi and Pegon letters and the Arabic letters that stand for them in older texts.
+  - Dutch spellings of places beside the ones in use, where a source gives both.
+
+  The list grows from the names in the data. The thin slice proves it with a list of questions, each a spelling and the
+  record it must find.
 - **Without scripts:** "This page needs a script to look up a name, and scripts are off here. The lists from A to Z
   below hold every name."
 - **States:** `names` F1 to F3; `texts` F4 to F6.
@@ -722,7 +743,7 @@ region, so a screen reader says the change once. It has its height kept, so the 
 | Address | Title on the page | What it holds |
 |---|---|---|
 | `/about/` | About Tanah Air | the idea, `<n>` records, links to all pages below |
-| `/about/method/` | How it was made | how a fact gets its source; the frames; the second reader |
+| `/about/method/` | How it was made | how this museum was made: AI agents built it under the direction of the founder of islam.museum; how a fact gets its source; the frames; the second reader, which is an AI model |
 | `/about/sources/` | Sources and licences | the collections of data, each with its licence |
 | `/about/licences/` | The licences in full | the terms of the texts, the data and the pictures |
 | `/about/cite/` | How to cite | one example for a page, one for an object |
@@ -761,12 +782,11 @@ region, so a screen reader says the change once. It has its height kept, so the 
 | 5 | People | `/people/` |
 | 6 | Aksara | `/script/` |
 | 7 | the field "Find an island or a town" | `/search/` |
-| 8 | the theme switch | none |
 
 - The word of the part that a visitor is in carries `aria-current`. A record of a place marks "Islands"; an object, a
   work or a monument marks "Things"; a person, a state or a group marks "People". An event marks "Voyages".
 - **On a phone** the header is one line: the name, the link "Find an island or a town", and "Parts of the museum". The
-  last is a `<details>` block with the five words and the theme switch. It works without scripts.
+  last is a `<details>` block with the five words. It works without scripts.
 - The header is not fixed. It scrolls away with the page.
 - A name in the header is set in the reading face.
 
@@ -780,7 +800,7 @@ region, so a screen reader says the change once. It has its height kept, so the 
 
 Under them stand islam.museum and each sister that is live, as links. The last line gives the licence of the texts and
 of the data. The list of sisters comes from `family()`, so a sister that is not live has no link. The other pages
-about the museum are one step away, on `/about/`.
+about the museum are one step away, on `/about/`. The theme switch is the last thing in the footer.
 
 ### The move words
 
@@ -810,9 +830,9 @@ about the museum are one step away, on `/about/`.
 ### Skip link, theme, language, sisters
 
 - **Skip link:** the first element of every page: "Skip to the content". It leads to `#main`.
-- **Theme switch:** a button "Theme", with "Light" and "Dark". The engine's `theme.js` runs it. The build writes it
-  with `hidden`, and the script shows it. The device decides until the visitor chooses.
-- **Language:** the place for a later switch is in the header, between the field and the theme switch, and on a phone
+- **Theme switch:** in the footer of every page: a button "Theme", with "Light" and "Dark". The engine's `theme.js`
+  runs it. The build writes it with `hidden`, and the script shows it. The device decides until the visitor chooses.
+- **Language:** the place for a later switch is in the header, after the field, and on a phone
   inside "Parts of the museum". Nothing stands there now. The museum is in English only.
 - **Sisters:** a link to a sister stands only in the footer and on the record of a shared subject.
 
@@ -872,7 +892,7 @@ For a people, line 1 is always the name that the community uses for itself.
 | Screen | The chart (home) | A record page | A voyage |
 |---|---|---|---|
 | Phone, upright (360 to 430) | drawing above the list | one column; names wrap | harbours run down; small chart |
-| Phone on its side (740 × 360, 844 × 390) | drawing fits the screen | picture fits the screen | harbours run down |
+| Phone on its side (740 × 360, 844 × 390) | drawing fits the screen | picture fits the screen | harbours run across; the strip of the one in view under them |
 | Tablet | drawing and list side by side | one column, wider margins | chart beside the list |
 | Laptop | the same | text at its measure; facts beside it | line of harbours across the top; list under it |
 | Large TV (1920 × 1080, three metres) | larger text and targets | larger text, same measure | chart beside the list |
@@ -954,7 +974,8 @@ the concept.
 - The frames name no way out. It is the island group in which the event lies.
 - How an event is remembered stands inside the account of those who remember it. The fixed order has no block of its
   own for it.
-- The note for the maps of a contested land is written here, because the frames ask for one and give no words.
+- The note on a map of Papua is the sentence of decision D9. For East Timor no text gives a note, so its maps carry the
+  frame's own words.
 - An account without a source keeps the page back.
 - A picture story never leads to a quiet page.
 
@@ -964,12 +985,8 @@ the concept.
   the margin is one strip across the top.
 - The concept puts "Sources and licences" on one page. The engine links to `/about/sources/` and `/about/licences/`.
   Both exist, and the footer leads to the first.
-- Section 4 of the frames says in one sentence on East Timor what section 2 of the frames says with another verb. The
-  verb of section 4 is a word that the method leaves to others. The words of section 2 hold: "Indonesian forces
-  entered East Timor in December 1975".
 - The frames' title for the years 1942 to 1945 uses a word that the method leaves to others. The concept's words hold:
   "Japanese rule".
-- The method orders communities by the alphabet. One row of the frames does not. The order of the frames holds.
 - The clone of the engine holds an older text of the method, which names fewer armed organisations. The later text and
   the frames hold.
 - The registry's link to a home museum uses words that the brief bars. The words of the engine's strings hold: "Read

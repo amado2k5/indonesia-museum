@@ -34,6 +34,7 @@ choice is kept on the visitor's device and sent nowhere.
 | `focus` | `#2433A0` | `#AEBBFF` |
 | `second` | `#6B4423` | `#D9B38C` |
 | `accentEdge` | `#1B2550` | `#F1ECDD` |
+| `focus_on_accent` | `#2433A0` | `#10173A` |
 
 ### 1.1 Contrast
 
@@ -58,6 +59,7 @@ in a style sheet that no surface lists.
 | light | ground2 | second | `#6B4423` | `#ECE4D0` | 6.69 | 4.5 |
 | light | ground2 | focus | `#2433A0` | `#ECE4D0` | 8.06 | 3 |
 | light | accent | onAccent | `#1B2550` | `#E0A91E` | 6.91 | 4.5 |
+| light | accent | focus | `#2433A0` | `#E0A91E` | 4.80 | 3 |
 | dark | ground | ink | `#F1ECDD` | `#10173A` | 14.75 | 4.5 |
 | dark | ground | ink2 | `#BDBACB` | `#10173A` | 9.16 | 4.5 |
 | dark | ground | link | `#AEBBFF` | `#10173A` | 9.42 | 4.5 |
@@ -73,6 +75,7 @@ in a style sheet that no surface lists.
 | dark | ground2 | second | `#D9B38C` | `#1A2350` | 7.70 | 4.5 |
 | dark | ground2 | focus | `#AEBBFF` | `#1A2350` | 8.11 | 3 |
 | dark | accent | onAccent | `#10173A` | `#F0BE3C` | 10.07 | 4.5 |
+| dark | accent | focus | `#10173A` | `#F0BE3C` | 10.07 | 3 |
 
 ## 2. Type
 
@@ -123,10 +126,32 @@ characters that the records use. No page fetches a font from another host.
 | Jawi and Pegon | Noto Sans Arabic |
 | Old Javanese and Sanskrit in Latin letters | Literata |
 
-These are the faces proposed for each script. The thin slice proves each one in a browser, with a real name from the
-records, and the check `fonts` then holds it for every built page. A script that Unicode does not hold is shown as a
-picture of the object, with its reading as text. Search finds a name with and without its marks; the folds for this
-museum are in `schema/search.json`.
+These faces are chosen from measured coverage of their character maps; joining and shaping are tested in the thin
+slice's browser check. That check uses a real name from the records for each script, and the check `fonts` then
+holds the face for every built page. A script that Unicode does not hold is shown as a picture of the object, with
+its reading as text. Search finds a name with and without its marks; the folds for this museum are in
+`schema/search.json`.
+
+### 2.2 Large screens
+
+Running text (step 0) grows with the width of the screen, and every other size grows with it. The numbers are
+`type.steps` in `site/design.json`.
+
+| Step | Up to 1599 px | From 1600 px | From 1920 px | From 2560 px | From 3840 px |
+|---|---|---|---|---|---|
+| -1 | 15 px | 15.5 px | 16.5 px | 22.5 px | 32.5 px |
+| 0 | 18 px | 18.5 px | 20 px | 27 px | 39 px |
+| 1 | 21.5 px | 22 px | 24 px | 32.5 px | 47 px |
+| 2 | 26 px | 26.5 px | 29 px | 39 px | 56 px |
+| 3 | 31 px | 32 px | 34.5 px | 46.5 px | 67.5 px |
+| 4 | 37.5 px | 38.5 px | 41.5 px | 56 px | 81 px |
+| 5 | 45 px | 46 px | 50 px | 67 px | 97 px |
+| interface, at the least | 14.5 px | 15 px | 16 px | 22 px | 31.5 px |
+
+- A projector that shows 1280 × 720 gets the same layout as a laptop, with the body size one step up: 18.5 px, the
+  size from 1600 px. The style sheet knows it by a page area of exactly 1280 by 720 px, so a window of exactly that
+  size gets it too.
+- The columns are set in `rem` and grow with the text, so a line keeps its number of letters.
 
 ## 3. Shape and space
 
@@ -149,7 +174,11 @@ museum are in `schema/search.json`.
 - The museum's own structures: `/voyage/<slug>/`, `/island/<slug>/`, `/script/<slug>/`.
 - A class whose page stands at an own address: `period` at `/voyage/<slug>/`; `area` at `/island/<slug>/`; `place:island` at `/island/<slug>/`; `topic:script` at `/script/<slug>/`. The class address redirects to it (engine decision E16).
 - Lists by name stand under `/pile/`, and the page that ties two records is `/passage/`.
-- The header: Islands, Voyages, Things, People, Aksara. The field in it says "Find an island or a town". The move words: Sail on, Go ashore.
+- The header: Islands, Voyages, Things, People, Aksara. The field in it says "Find an island or a town". The move
+  words: Sail on, Go ashore.
+- The caption that says where a thing is kept: "In the collection of <holder>, <city>". It never has "From here."
+  before it.
+- The footer has this museum's own words: "About Tanah Air", "Sources and licences", "Open data".
 
 ## 4. Motion
 
@@ -170,19 +199,23 @@ museum are in `schema/search.json`.
 | Phone, on its side (740 × 360, 844 × 390) | A voyage runs across; the strip of the harbour in view stands under the line. |
 | Tablet (768 to 1024) | A voyage runs across. Strips are 46 rem wide at most. |
 | Laptop (1280 to 1440) | The line of harbours stays at the top of the page (`position: sticky`) while the strips of one harbour are read. |
+| Projector (1280 × 720) | The same layout as the laptop, with the body size one step up: 18.5 px. |
+| Wide screen (1600) | As the laptop, base size 18.5 px. |
 | Large screen (1920) | As the laptop, base size 20 px. |
-| TV and projector (2560, 3840) | Base size 28 px and 40 px. Sail on and Go ashore are the first two stops of the remote. |
+| TV and projector (2560, 3840) | Base size 27 px and 39 px. Sail on and Go ashore are the first two stops of the remote. |
 
-- Checked sizes: 320 × 568, 360 × 740, 390 × 844, 430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768,
-  1280 × 720, 1366 × 768, 1440 × 900, 1920 × 1080, 2560 × 1440, 3840 × 2160.
-- From 2560 px up the base size grows, because such a screen is read from across a room. Nothing depends on a
-  pointer: every control can be reached and used with the keys of a keyboard or a remote, in the order of the page.
+- This design is drawn for these sizes, and the thin slice tests it at them: 320 × 568, 360 × 740, 390 × 844,
+  430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768, 1280 × 720, 1366 × 768, 1440 × 900, 1600 × 900,
+  1920 × 1080, 2560 × 1440, 3840 × 2160.
+- From 1600 px up the base size grows by the steps of section 2.2, because a large screen is read from further away.
+- Nothing depends on a pointer: every control can be reached and used with the keys of a keyboard or a remote,
+  in the order of the page.
 - A phone on its side has little height. No bar stays fixed that takes more than 48 px of it.
 
 ## 6. Controls and states
 
 - The focus ring is 3 px in the `focus` colour, 2 px away from the control, on every control and link. It is never
-  removed.
+  removed. On a block of the `accent` colour it takes `focus_on_accent`. It has 3 to 1 on every ground (section 1.1).
 - A control is at least 44 by 44 px. A link in running text is exempt, as WCAG allows.
 - A part that a script fills has three designed states: an answer, an empty answer, and the service away. The words
   of each are in `03-information-architecture.md`. In the third state the page gives a plain link that does the
