@@ -1,0 +1,1 @@
+- The list of events of Indonesia is repaired: 605 events instead of 263, with the great eruptions, earthquakes, conquests and massacres that were missing.

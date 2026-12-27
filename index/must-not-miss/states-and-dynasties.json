@@ -1439,24 +1439,6 @@
   "rulers_found": 1
  },
  {
-  "id": "Q180573",
-  "en": "South Vietnam",
-  "ar": "فيتنام الجنوبية",
-  "fr": "république du Vietnam",
-  "desc": "former state in Southeast Asia",
-  "sitelinks": 99,
-  "wiki_en": "South Vietnam",
-  "kind": [
-   "Q3024240"
-  ],
-  "from": 1955,
-  "to": 1975,
-  "capital": [
-   "Saigon"
-  ],
-  "rulers_found": 11
- },
- {
   "id": "Q47676",
   "en": "Isyana dynasty",
   "desc": "A Hindu dynasty of Java",
@@ -1692,17 +1674,6 @@
   "wiki_en": "Sanjaya dynasty",
   "kind": [
    "Q164950"
-  ],
-  "rulers_found": 0
- },
- {
-  "id": "Q7689209",
-  "en": "Tawalisi",
-  "desc": "legendary Asian kingdom claimed to have been visited by Ibn Battuta",
-  "sitelinks": 2,
-  "wiki_en": "Tawalisi",
-  "kind": [
-   "Q1250464"
   ],
   "rulers_found": 0
  },

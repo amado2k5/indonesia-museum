@@ -35,6 +35,7 @@
   "donate": "/about/donate/"
  },
  "also": [
+  "/about/api/",
   "/about/privacy/",
   "/about/last-leaf/",
   "/pile/story/",

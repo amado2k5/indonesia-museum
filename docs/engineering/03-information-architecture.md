@@ -59,6 +59,7 @@ are patterns or examples. The import sets the real ones.
 /about/licences/                        the licences in full
 /about/cite/                            how to cite
 /about/data/                            Open data
+/about/api/                             Open API, and MCP for AI
 /about/accessibility/                   accessibility
 /about/privacy/                         privacy
 /about/last-leaf/                       the last leaf: who made this museum
@@ -774,6 +775,7 @@ region, so a screen reader says the change once. It has its height kept, so the 
 | `/about/licences/` | The licences in full | the terms of the texts, the data and the pictures |
 | `/about/cite/` | How to cite | one example for a page, one for an object |
 | `/about/data/` | Open data | the files of the records, their terms, the repository |
+| `/about/api/` | Open API | the records as JSON, the MCP server for AI, the questions to the graph, the terms. The engine writes the words (`site/kit/api-page.ts`); each heading keeps the id of the engine, because the footer leads to `#mcp` |
 | `/about/accessibility/` | Accessibility | what works, what does not yet, how to report |
 | `/about/privacy/` | Privacy | no cookies, no accounts; the script that the host adds; letters; the links to the shop and the ways to give |
 | `/about/last-leaf/` | The last leaf | who made the museum, its typefaces, its thanks |
@@ -836,9 +838,11 @@ region, so a screen reader says the change once. It has its height kept, so the 
 | 1 | About Tanah Air | `/about/` |
 | 2 | Sources and licences | `/about/sources/` |
 | 3 | Open data | `/about/data/` |
-| 4 | Volunteer | `/about/volunteer/` |
-| 5 | Shop | `https://shop.islam.museum/` |
-| 6 | Donate | `/about/donate/` |
+| 4 | Open API, put in by the engine | `/about/api/` |
+| 5 | MCP for AI, put in by the engine | `/about/api/#mcp` |
+| 6 | Volunteer | `/about/volunteer/` |
+| 7 | Shop | `https://shop.islam.museum/` |
+| 8 | Donate | `/about/donate/` |
 
 The emblem stands above them. Under them stand islam.museum and each sister that is live, as links. The last line gives the licence of the texts and
 of the data. The list of sisters comes from `family()`, so a sister that is not live has no link. The other pages
