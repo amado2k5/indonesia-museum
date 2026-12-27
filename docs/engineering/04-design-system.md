@@ -199,7 +199,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 | Phone, upright (320 to 430 wide) | A voyage runs down the page, harbours as marks on a line at the left. Strips fill the width. |
 | Phone, on its side (740 × 360, 844 × 390) | A voyage runs across; the strip of the harbour in view stands under the line. |
 | Tablet (768 to 1024) | A voyage runs across. Strips are 46 rem wide at most. |
-| Laptop (1280 to 1440) | The line of harbours stays at the top of the page (`position: sticky`) while the strips of one harbour are read. |
+| Laptop (1280 to 1440) | The chart stays beside the list of harbours (`position: sticky`) while the list is read. |
 | Projector (1280 × 720) | The same layout as the laptop, with the body size one step up: 18.5 px. |
 | Wide screen (1600) | As the laptop, base size 18.5 px. |
 | Large screen (1920) | As the laptop, base size 20 px. |
