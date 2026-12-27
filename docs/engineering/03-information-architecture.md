@@ -629,10 +629,11 @@ region, so a screen reader says the change once. It has its height kept, so the 
   Indonesian administration, declared for remaining with Indonesia. The General Assembly took note of the report on it
   in resolution 2504. Many Papuans reject that consultation."
 - **Look:** no binding dot, no turmeric mark, no slide, no leaf margin.
-- **It exists only** when a second reader has read it, and when every account has a source. One account may say openly
-  that the museum found no published text of it. With two such gaps, or without the own account on the page of a
-  community itself (kind D), the page waits. For the bombings of the 2000s the founder decided the sentences on 26
-  December 2026. Until the page exists, no page, no strip and no list names the subject.
+- **It exists only** when a second reader has read it, and when every account on it has a source. One needed account
+  (`05-editorial-frames.md`, section 1) may say openly that the museum found no published text of it. With two such
+  gaps, or without the own account on the page of a community itself (kind D), the page waits. For the bombings of the
+  2000s the founder decided the sentences on 26 December 2026. Until the page exists, no page, no strip and no list
+  names the subject.
 - **Title and description:** the title from the record; the description from the first sentence of block 2. **Card:**
   always the text card.
 
@@ -996,8 +997,8 @@ the concept.
   own for it.
 - The note on a map of Papua is the sentence of decision D9. For East Timor no text gives a note, so its maps carry the
   frame's own words.
-- One account may say openly that no published text of it was found. With two, or without the own account on the page
-  of a community itself (kind D), the page waits.
+- One needed account may say openly that no published text of it was found. With two, or without the own account on
+  the page of a community itself (kind D), the page waits.
 - A picture story never leads to a quiet page.
 
 **Where the inputs differ, and which side this document follows**
