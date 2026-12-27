@@ -1,0 +1,2942 @@
+[
+ {
+  "id": "Q1332160",
+  "en": "Indonesian National Revolution",
+  "ar": "الثورة الوطنية الإندونيسية",
+  "fr": "révolution nationale indonésienne",
+  "desc": "armed conflict and diplomatic struggle between Indonesia and the Dutch Empire",
+  "sitelinks": 48,
+  "wiki_en": "Indonesian National Revolution",
+  "kind": [
+   "Q10931",
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q86584",
+  "en": "2002 Bali bombings",
+  "ar": "تفجيرات بالي عام 2002",
+  "fr": "attentats de Bali",
+  "desc": "terrorist attack in Indonesia",
+  "sitelinks": 36,
+  "wiki_en": "2002 Bali bombings",
+  "kind": [
+   "Q18493502",
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": -8.7172222222222,
+   "lon": 115.17416666667
+  }
+ },
+ {
+  "id": "Q2156895",
+  "en": "Borneo campaign",
+  "ar": "حملة بورنيو",
+  "fr": "campagne de Bornéo",
+  "desc": "1945 last major Allied campaign in the South West Pacific Area during World War II",
+  "sitelinks": 28,
+  "wiki_en": "Borneo campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q1361929",
+  "en": "Indonesia–Malaysia confrontation",
+  "ar": "المواجهة الإندونيسية الماليزية",
+  "fr": "konfrontasi",
+  "desc": "military conflict (1963–1966)",
+  "sitelinks": 28,
+  "wiki_en": "Konfrontasi",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q2276692",
+  "en": "New Guinea campaign",
+  "ar": "حملة غينيا الجديدة",
+  "fr": "campagne de Nouvelle-Guinée",
+  "desc": "1942 to 1945 campaign of the Pacific Theater of World War II",
+  "sitelinks": 27,
+  "wiki_en": "New Guinea campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q698226",
+  "en": "Dutch East Indies campaign",
+  "ar": "حملة الهند الشرقية الهولندية",
+  "fr": "invasion des Indes orientales néerlandaises",
+  "desc": "conflict",
+  "sitelinks": 26,
+  "wiki_en": "Dutch East Indies campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q22067779",
+  "en": "2016 Jakarta attacks",
+  "ar": "هجمات جاكرتا 2016",
+  "fr": "attentat de Jakarta du 14 janvier 2016",
+  "desc": "terrorist attacks in Indonesia",
+  "sitelinks": 25,
+  "wiki_en": "2016 Jakarta attacks",
+  "kind": [
+   "Q18493502",
+   "Q2406205",
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": -6.1868222222222,
+   "lon": 106.82316111111
+  }
+ },
+ {
+  "id": "Q524272",
+  "en": "South-East Asian theater of World War II",
+  "ar": "مسرح عمليات جنوب شرق آسيا في الحرب العالمية الثانية",
+  "fr": "théâtre du sud-est asiatique de la Seconde Guerre mondiale",
+  "desc": "campaigns of the Pacific War in Burma, Ceylon, India, Thailand, Indochina, the Philippines, Malaya and Singapore",
+  "sitelinks": 24,
+  "wiki_en": "South-East Asian theatre of World War II",
+  "kind": [
+   "Q718893",
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 10,
+   "lon": 110
+  }
+ },
+ {
+  "id": "Q2583734",
+  "en": "Indonesian invasion of East Timor",
+  "ar": "الغزو الإندونيسي لتيمور الشرقية",
+  "fr": "invasion indonésienne du Timor oriental",
+  "desc": "1975 military invasion",
+  "sitelinks": 24,
+  "wiki_en": "Indonesian invasion of East Timor",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q277450",
+  "en": "Aceh War",
+  "ar": "حرب آتشيه",
+  "fr": "guerre d'Aceh",
+  "desc": "1873–1904 war resulting in Dutch annexation of Aceh",
+  "sitelinks": 22,
+  "wiki_en": "Aceh War",
+  "kind": [
+   "Q198"
+  ],
+  "coord": {
+   "lat": 4.59,
+   "lon": 97.41
+  }
+ },
+ {
+  "id": "Q2299343",
+  "en": "Kokoda Track campaign",
+  "ar": "حملة طريق كوكودا",
+  "fr": "campagne de la Piste Kokoda",
+  "desc": "part of the Pacific War of World War II",
+  "sitelinks": 22,
+  "wiki_en": "Kokoda Track campaign",
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": -8.87776389,
+   "lon": 147.73749722
+  }
+ },
+ {
+  "id": "Q2672432",
+  "en": "Mongol invasion of Java",
+  "ar": "غزو المغول لجزيرة جاوة",
+  "fr": "Invasion mongole de Java",
+  "desc": "1293 invasion",
+  "sitelinks": 22,
+  "wiki_en": "Mongol invasion of Java",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q339159",
+  "en": "Battle of Borneo",
+  "ar": "معركة بورنيو (1941–1942)",
+  "fr": "bataille de Bornéo",
+  "desc": "1941 battle",
+  "sitelinks": 21,
+  "wiki_en": "Battle of Borneo (1941–1942)",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q1440764",
+  "en": "Battle of Timor",
+  "ar": "معركة تيمور",
+  "fr": "invasion du Timor",
+  "desc": "1942 WWII battle in the Pacific Theatre",
+  "sitelinks": 20,
+  "wiki_en": "Battle of Timor",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -10.38333333,
+   "lon": 123.63333333
+  }
+ },
+ {
+  "id": "Q26496",
+  "en": "Battle of Surabaya",
+  "ar": "معركة سورابايا",
+  "fr": "bataille de Surabaya",
+  "desc": "1945 battle between British and Indonesian forces during the Indonesian National Revolution",
+  "sitelinks": 18,
+  "wiki_en": "Battle of Surabaya",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -7.26024,
+   "lon": 112.73965
+  }
+ },
+ {
+  "id": "Q569255",
+  "en": "2005 Bali bombings",
+  "ar": "تفجيرات بالي 2005",
+  "desc": "terrorist attack",
+  "sitelinks": 18,
+  "wiki_en": "2005 Bali bombings",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": -8.36916667,
+   "lon": 115.13833333
+  }
+ },
+ {
+  "id": "Q2026016",
+  "en": "Operation Cartwheel",
+  "fr": "opération Cartwheel",
+  "desc": "1943 major military strategy for the Allies in the Pacific theater of World War II",
+  "sitelinks": 17,
+  "wiki_en": "Operation Cartwheel",
+  "kind": [
+   "Q645883",
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -4.1961305555556,
+   "lon": 152.17294166667
+  }
+ },
+ {
+  "id": "Q2661859",
+  "en": "Battle of Penang",
+  "ar": "معركة بينانق",
+  "fr": "combat de Penang",
+  "desc": "1914 naval battle of the First World War",
+  "sitelinks": 17,
+  "wiki_en": "Battle of Penang",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 5.43333333,
+   "lon": 100.33333333
+  }
+ },
+ {
+  "id": "Q2725993",
+  "en": "Padri War",
+  "ar": "حرب بادري",
+  "fr": "guerre des Padri",
+  "desc": "1803–1837 armed conflict in Sumatra, Indonesia",
+  "sitelinks": 17,
+  "wiki_en": "Padri Wars",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q7891770",
+  "en": "Operation Kraai",
+  "ar": "عملية كرايي",
+  "fr": "Operatie Kraai",
+  "desc": "Dutch military offensive during the Indonesian National Revolution",
+  "sitelinks": 17,
+  "wiki_en": "Operation Kraai",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q610048",
+  "en": "Battle of Balikpapan",
+  "fr": "bataille de Balikpapan",
+  "desc": "1942 battle of World War II",
+  "sitelinks": 16,
+  "wiki_en": "Battle of Balikpapan (1942)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -1.24611111,
+   "lon": 116.82166667
+  }
+ },
+ {
+  "id": "Q796498",
+  "en": "Third Indochina War",
+  "ar": "حرب الهند الصينية الثالثة",
+  "fr": "troisième guerre d'Indochine",
+  "desc": "series of wars in Indochina following the end of the Vietnam War",
+  "sitelinks": 16,
+  "wiki_en": "Third Indochina War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q2440134",
+  "en": "Second Battle of the Java Sea",
+  "fr": "Seconde bataille de la mer de Java",
+  "desc": "naval battle during World War II",
+  "sitelinks": 15,
+  "wiki_en": "Second Battle of the Java Sea",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2598930",
+  "en": "Battle of Tarakan",
+  "fr": "bataille de Tarakan",
+  "desc": "First stage in the Borneo campaign of 1945 during World War II",
+  "sitelinks": 14,
+  "wiki_en": "Battle of Tarakan (1945)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 3.35,
+   "lon": 117.56666667
+  }
+ },
+ {
+  "id": "Q2889417",
+  "en": "Battle of Morotai",
+  "fr": "bataille de Morotai",
+  "desc": "1944 Extended WWII battle of the Pacific War",
+  "sitelinks": 14,
+  "wiki_en": "Battle of Morotai",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 2.031111111111111,
+   "lon": 128.29055555555556
+  }
+ },
+ {
+  "id": "Q301300",
+  "en": "Battle of Java",
+  "fr": "bataille de Java",
+  "desc": "1942 A battle on the Pacific theatre of World War II",
+  "sitelinks": 13,
+  "wiki_en": "Battle of Java (1942)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q1331140",
+  "en": "Tabuik",
+  "ar": "طبويق",
+  "fr": "Tabuik",
+  "desc": "remembrance of Muharram",
+  "sitelinks": 13,
+  "wiki_en": "Tabuik",
+  "kind": [
+   "Q189819",
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q2392991",
+  "en": "Battle of Ambon",
+  "fr": "bataille d'Ambon",
+  "desc": "World War II battle between Allied and Japanese forces which occurred on the island in 1942",
+  "sitelinks": 13,
+  "wiki_en": "Battle of Ambon",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -3.7088888888889,
+   "lon": 128.09194444444
+  }
+ },
+ {
+  "id": "Q66594425",
+  "en": "2019 Papua and West Papua protests",
+  "ar": "احتجاجات بابوا 2019",
+  "desc": "a series of protests by Papuans",
+  "sitelinks": 13,
+  "wiki_en": "2019 Papua protests",
+  "kind": [
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q31880",
+  "en": "Castille War",
+  "ar": "الحرب القشتالية",
+  "fr": "guerre de Castille",
+  "desc": "1578 war between Brunei and Spain",
+  "sitelinks": 12,
+  "wiki_en": "Castilian War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q918132",
+  "en": "Invasion of Java",
+  "ar": "غزو جاوة (1811)",
+  "fr": "guerre anglo-néerlandaise de Java",
+  "desc": "1811 British amphibious operation",
+  "sitelinks": 12,
+  "wiki_en": "Invasion of Java (1811)",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q1330937",
+  "en": "Operation Cockpit",
+  "fr": "opération Cockpit",
+  "desc": "1944 Allied raid on the Japanese-held island of Sabang",
+  "sitelinks": 12,
+  "wiki_en": "Operation Cockpit",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q16957926",
+  "en": "Chola invasion of Srivijaya",
+  "ar": "غزو تشولا لسريفيجايا",
+  "fr": "invasion Chola de Sriwijaya",
+  "desc": "medieval naval raids",
+  "sitelinks": 12,
+  "wiki_en": "Chola invasion of Srivijaya",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q2126105",
+  "en": "Roem–Van Roijen Agreement",
+  "fr": "Accord Roem-Van Roijen",
+  "desc": "1949 agreement between the Netherlands and Indonesia",
+  "sitelinks": 11,
+  "wiki_en": "Roem–Van Roijen Agreement",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q2587905",
+  "en": "Battle of Manado",
+  "fr": "bataille de Manado",
+  "desc": "1942 WWII battle of the Dutch East Indies Campaign",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Manado",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 1.16333333,
+   "lon": 124.85722222
+  }
+ },
+ {
+  "id": "Q4271928",
+  "en": "Battle of Balikpapan",
+  "fr": "bataille de Balikpapan",
+  "desc": "1945 battle of World War II",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Balikpapan (1945)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -1.273,
+   "lon": 116.849
+  }
+ },
+ {
+  "id": "Q663277",
+  "en": "Invasion of Sumatra",
+  "fr": "invasion de Sumatra",
+  "desc": "part of the Pacific War in South-East Asia during World War II",
+  "sitelinks": 10,
+  "wiki_en": "Invasion of Sumatra",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q2165376",
+  "en": "Battle of Tarakan",
+  "fr": "bataille de Tarakan",
+  "desc": "1942 battle involving Japanese Empire and Dutch Empire",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Tarakan (1942)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 3.35,
+   "lon": 117.56666667
+  }
+ },
+ {
+  "id": "Q3180568",
+  "en": "Luso Sundanese padrão",
+  "fr": "traité d'alliance luso-sundanais",
+  "desc": "Sundanese archaeological site",
+  "sitelinks": 10,
+  "wiki_en": "Luso-Sundanese padrão",
+  "kind": [
+   "Q131569",
+   "Q1640824"
+  ]
+ },
+ {
+  "id": "Q4272542",
+  "en": "Operation Trikora",
+  "fr": "opération Trikora",
+  "desc": "1961–1962 Indonesian military operation",
+  "sitelinks": 10,
+  "wiki_en": "Operation Trikora",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q6165029",
+  "en": "Java War of 1743-1741",
+  "ar": "حرب جاوة (1741-1743)",
+  "fr": "guerre de Java de 1743-1741",
+  "desc": "armed struggle against Dutch colonialism",
+  "sitelinks": 10,
+  "wiki_en": "Java War (1741–1743)",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q28136838",
+  "en": "Trunajaya rebellion",
+  "ar": "تمرد تروناجايا",
+  "fr": "révolte de Trunajaya",
+  "desc": "17th-century unsuccessful rebellion in Java",
+  "sitelinks": 10,
+  "wiki_en": "Trunajaya rebellion",
+  "kind": [
+   "Q198",
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q56032317",
+  "en": "Operation Boomerang",
+  "ar": "العملية بومرانغ",
+  "fr": "opération Boomerang",
+  "desc": "United States air raid in Japanese-occupied Dutch East Indies during World War II",
+  "sitelinks": 10,
+  "wiki_en": "Operation Boomerang",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": -2.986,
+   "lon": 104.755
+  }
+ },
+ {
+  "id": "Q368594",
+  "en": "Banjarmasin War",
+  "ar": "حرب بنجرماسين",
+  "fr": "guerre de Banjarmasin",
+  "desc": "war between the Dutch Empire and the pro-Antasari faction",
+  "sitelinks": 9,
+  "wiki_en": "Banjarmasin War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q712181",
+  "en": "Battle of Biak",
+  "fr": "bataille de Biak",
+  "desc": "1944 battle in the New Guinea campaign of World War II",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Biak",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -1,
+   "lon": 136
+  }
+ },
+ {
+  "id": "Q2201391",
+  "en": "Dutch intervention in Lombok and Karangasem",
+  "fr": "guerre de Lombok",
+  "desc": "1894 intervention and colonization by Dutch East Indies",
+  "sitelinks": 9,
+  "wiki_en": "Dutch intervention in Lombok and Karangasem",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q2583233",
+  "en": "Battle of Palembang",
+  "fr": "bataille de Palembang",
+  "desc": "battle of World War II near Palembang, on Sumatra, on 13–15 February 1942",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Palembang",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -2.986111111111111,
+   "lon": 104.75555555555556
+  }
+ },
+ {
+  "id": "Q4186464",
+  "en": "Western New Guinea campaign",
+  "fr": "Campagne de Nouvelle-Guinée occidentale",
+  "desc": "series of actions in the New Guinea campaign of World War II",
+  "sitelinks": 9,
+  "wiki_en": "Western New Guinea campaign",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q28223779",
+  "en": "South China Sea raid",
+  "fr": "raid en mer de Chine méridionale",
+  "desc": "World War II raid operated by the U.S from Jan 10th to Jan 20th 1945",
+  "sitelinks": 9,
+  "wiki_en": "South China Sea raid",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q2219250",
+  "en": "Battle of Arafura Sea",
+  "ar": "معركة بحر آرافورا",
+  "fr": "bataille de la mer d'Arafura",
+  "desc": "1962 naval battle in Western New Guinea",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Arafura Sea",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2978493",
+  "en": "Treaty of Giyanti",
+  "ar": "اتفاقية جيانتي",
+  "fr": "traité de Giyanti",
+  "desc": "treaties that ended the third javanese succession war",
+  "sitelinks": 8,
+  "wiki_en": "Treaty of Giyanti",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q3354066",
+  "en": "Operation Product",
+  "fr": "Operatie Product",
+  "desc": "Dutch military offensive during the Indonesian National Revolution",
+  "sitelinks": 8,
+  "wiki_en": "Operation Product",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q29629470",
+  "en": "Kediri Campaign",
+  "fr": "campagne de Kediri",
+  "desc": "1678 military campaign in which Mataram and VOC forces took Kediri from Trunajaya",
+  "sitelinks": 8,
+  "wiki_en": "1678 Kediri campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q68664291",
+  "en": "September 2019 Indonesian protests and riots",
+  "ar": "الاحتجاجات الإندونيسية 2019",
+  "desc": "Protests in Indonesia",
+  "sitelinks": 8,
+  "wiki_en": "2019 Indonesian protests and riots",
+  "kind": [
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q3273940",
+  "en": "Malari incident",
+  "ar": "حادثة مالاري",
+  "desc": "Series of Riots in Jakarta, 1974",
+  "sitelinks": 7,
+  "wiki_en": "Malari incident",
+  "kind": [
+   "Q175331",
+   "Q124757",
+   "Q1679887"
+  ]
+ },
+ {
+  "id": "Q4872707",
+  "en": "Battle of Wakde",
+  "fr": "bataille de Wakde",
+  "desc": "1944 battle in New Guinea during World War II",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Wakde",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -1.93333333,
+   "lon": 139.01666667
+  }
+ },
+ {
+  "id": "Q4940724",
+  "en": "Bombing of South-East Asia",
+  "fr": "bombardement de l'Asie du Sud-Est",
+  "desc": "1944 strategic bombing of south-east Asia during WWII",
+  "sitelinks": 7,
+  "wiki_en": "Bombing of South-East Asia (1944–1945)",
+  "kind": [
+   "Q831663",
+   "Q715695"
+  ]
+ },
+ {
+  "id": "Q5692233",
+  "en": "Heart of Borneo",
+  "ar": "قلب بورنيو",
+  "desc": "conservation agreement initiated by the World Wide Fund for Nature to protect a 2.2×10⁵ km² forested region on Borneo island",
+  "sitelinks": 7,
+  "wiki_en": "Heart of Borneo",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q7509865",
+  "en": "Siege of Batavia",
+  "ar": "حصار باتافيا",
+  "fr": "siège de Java",
+  "desc": "military campaign in Java by Sultan Agung in 1628 and 1629",
+  "sitelinks": 7,
+  "wiki_en": "Siege of Batavia",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": -7.491666666,
+   "lon": 110.004444444
+  }
+ },
+ {
+  "id": "Q7837256",
+  "en": "Treaty of The Hague",
+  "fr": "traité de La Haye",
+  "desc": "1895 treaty between the United Kingdom and the Netherlands",
+  "sitelinks": 7,
+  "wiki_en": "Treaty of The Hague (1895)",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q12517356",
+  "en": "Japanese occupation of West Sumatra",
+  "ar": "احتلال اليابان لسومطرة الغربية",
+  "desc": "1942‒1945 Japanese military rule over West Sumatra",
+  "sitelinks": 7,
+  "wiki_en": "Japanese occupation of West Sumatra",
+  "kind": [
+   "Q180684"
+  ],
+  "coord": {
+   "lat": -1,
+   "lon": 100.5
+  }
+ },
+ {
+  "id": "Q12689907",
+  "en": "Java campaign of 1806–1807",
+  "ar": "حملة جاوة في عامي 1806-1807",
+  "desc": "military campaign in Netherlands East Indies",
+  "sitelinks": 7,
+  "wiki_en": "Java campaign of 1806–1807",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q16208784",
+  "en": "Battle of Medan",
+  "desc": "1946 battle between Indonesian and Allied forces during the Indonesian National Revolution",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Medan",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q16932099",
+  "en": "Malay-Portuguese War",
+  "fr": "guerre malaiso-portugaise",
+  "desc": "1509–1641 series of military engagements",
+  "sitelinks": 7,
+  "wiki_en": "Malay–Portuguese conflicts",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q54843126",
+  "en": "Indonesia-Japan Economic Partnership Agreement",
+  "ar": "اتفاقية الشراكة الاقتصادية بين إندونيسيا واليابان",
+  "fr": "Accord de libre-échange entre le Japon et l'Indonésie",
+  "desc": "free trade agreement",
+  "sitelinks": 7,
+  "wiki_en": "Indonesia–Japan Economic Partnership Agreement",
+  "kind": [
+   "Q16945649",
+   "Q131569",
+   "Q3536928"
+  ]
+ },
+ {
+  "id": "Q100150977",
+  "en": "Indonesia omnibus law protests",
+  "ar": "احتجاجات القانون الشامل في إندونيسيا",
+  "desc": "ongoing protests against controversial Indonesian omnibus law",
+  "sitelinks": 7,
+  "wiki_en": "Indonesia omnibus law protests",
+  "kind": [
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q106235302",
+  "en": "2021 Makassar cathedral bombing",
+  "fr": "attentat du 28 mars 2021 à Makassar",
+  "desc": "2021 suicide bombing attack in Makassar, Indonesia",
+  "sitelinks": 7,
+  "wiki_en": "2021 Makassar cathedral bombing",
+  "kind": [
+   "Q18493502",
+   "Q891854",
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q129565991",
+  "en": "2024 Indonesian local election law protests",
+  "ar": "احتجاجات قانون الانتخابات الإندونيسي 2024",
+  "desc": "2024 protests in Indonesia",
+  "sitelinks": 7,
+  "wiki_en": "2024 Indonesian local election law protests",
+  "kind": [
+   "Q175331",
+   "Q6056014",
+   "Q273120"
+  ]
+ },
+ {
+  "id": "Q5471529",
+  "en": "1 March General Offensive",
+  "desc": "Indonesian military offensive during the Indonesian National Revolution",
+  "sitelinks": 6,
+  "wiki_en": "General Offensive of 1 March 1949",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q11349991",
+  "en": "Operation Lentil",
+  "ar": "عملية لنتيل",
+  "fr": "opération Lentil",
+  "desc": "British naval air attack on Japanese installations",
+  "sitelinks": 6,
+  "wiki_en": "Operation Lentil (Sumatra)",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q15346303",
+  "en": "Operation Banquet (Padang)",
+  "fr": "Opération Banquet (Padang)",
+  "desc": "1944 British air raid against the Japanese",
+  "sitelinks": 6,
+  "wiki_en": "Operation Banquet (Padang)",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": -0.95,
+   "lon": 100.35305555555556
+  }
+ },
+ {
+  "id": "Q30041275",
+  "en": "2017 Jakarta Bombings",
+  "fr": "attentat de Jakarta du 24 mai 2017",
+  "desc": "terrorist attacks in Jakarta, Indonesia",
+  "sitelinks": 6,
+  "wiki_en": "2017 Jakarta bombings",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": -6.229322222222223,
+   "lon": 106.85093888888888
+  }
+ },
+ {
+  "id": "Q63914227",
+  "en": "2010 Southeast Asian haze",
+  "ar": "ضباب عام 2010 على جنوب شرق آسيا",
+  "desc": "haze over the Southeast Asia region in mid-2010",
+  "sitelinks": 6,
+  "wiki_en": "2010 Southeast Asian haze",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q97348258",
+  "en": "Acehnese–Portuguese conflicts",
+  "sitelinks": 6,
+  "wiki_en": "Acehnese–Portuguese conflicts",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q4871905",
+  "en": "Battle of Noemfoor",
+  "fr": "bataille de Noemfoor",
+  "desc": "1944 World War II battle in Dutch New Guinea",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Noemfoor",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -0.980482,
+   "lon": 134.892197
+  }
+ },
+ {
+  "id": "Q15837637",
+  "en": "Operation Crimson",
+  "fr": "opération Crimson",
+  "desc": "naval operation of World War II",
+  "sitelinks": 6,
+  "wiki_en": "Operation Crimson",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": -2,
+   "lon": 118
+  }
+ },
+ {
+  "id": "Q278039",
+  "en": "Police Actions (Indonesia)",
+  "ar": "الثورة الإندونيسية",
+  "fr": "Politionele acties",
+  "desc": "1947 and 1948–1949 Dutch military offensives on Java and Sumatra",
+  "sitelinks": 5,
+  "wiki_en": "Police Actions (Indonesia)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q1351039",
+  "en": "Treaty of Bongaja",
+  "ar": "معاهدة بونغايا",
+  "desc": "Agreement between the Kingdom of Gowa and the VOC",
+  "sitelinks": 5,
+  "wiki_en": "Treaty of Bongaya",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q4201090",
+  "en": "Battle of Bubat",
+  "ar": "معركة بوبات",
+  "desc": "1357 battle at Bubat Square",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Bubat",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q7097676",
+  "en": "Operation Unified Assistance",
+  "desc": "US response to the 2004 Indian Ocean tsunami",
+  "sitelinks": 5,
+  "wiki_en": "Operation Unified Assistance",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7193247",
+  "en": "pig roast",
+  "desc": "mealtime event roasting a whole pig and the pork dish",
+  "sitelinks": 5,
+  "wiki_en": "Pig roast",
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q13095653",
+  "en": "Battle of Ambarawa",
+  "fr": "bataille d'Ambarawa",
+  "desc": "battle between Indonesian and Allied forces during the Indonesian National Revolution",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Ambarawa",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q25245555",
+  "en": "Operation Madago Raya",
+  "ar": "عملية تينومبالا",
+  "fr": "opération Madago Raya",
+  "desc": "2016 operation conducted by Indonesian National Police and Indonesian military against terrorist group Mujahidin Indonesia Timur",
+  "sitelinks": 5,
+  "wiki_en": "Operation Madago Raya",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q27958661",
+  "en": "Mataram conquest of Surabaya",
+  "fr": "conquête de Mataram de Surabaya",
+  "desc": "military campaign in Java",
+  "sitelinks": 5,
+  "wiki_en": "Mataram conquest of Surabaya",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q76495389",
+  "en": "Invasion of the Spice Islands",
+  "ar": "غزو جزر التوابل",
+  "desc": "1810 British military campaign in the Dutch East Indies",
+  "sitelinks": 5,
+  "wiki_en": "Invasion of the Spice Islands",
+  "kind": [
+   "Q467011"
+  ],
+  "coord": {
+   "lat": -3.15,
+   "lon": 129.38333333333333
+  }
+ },
+ {
+  "id": "Q87506978",
+  "en": "Battle of Samarinda",
+  "ar": "معركة ساماريندا",
+  "desc": "1942 WWII battle in Borneo",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Samarinda",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q88664721",
+  "en": "Battle of Banjarmasin",
+  "ar": "معركة بانجارماسين",
+  "desc": "1942 battle involving Japanese Empire and Dutch Empire",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Banjarmasin",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q6124464",
+  "en": "Jakarta Fair",
+  "ar": "معرض جاكرتا",
+  "desc": "annual fair in Jakarta",
+  "sitelinks": 4,
+  "wiki_en": "Jakarta Fair",
+  "kind": [
+   "Q1656682",
+   "Q57305"
+  ],
+  "coord": {
+   "lat": -6.14638716,
+   "lon": 106.84573046
+  }
+ },
+ {
+  "id": "Q7097594",
+  "en": "Operation Sumatra Assist",
+  "ar": "عملية مساعدة سومطرة",
+  "fr": "opération d'assistance à Sumatra",
+  "desc": "Australian disaster relief operation after the 2004 Indian Ocean earthquake and tsunami",
+  "sitelinks": 4,
+  "wiki_en": "Operation Sumatra Assist",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7406798",
+  "en": "Talangsari incident",
+  "ar": "حادثة تالانغساري",
+  "desc": "Event in Indonesia 1989",
+  "sitelinks": 4,
+  "wiki_en": "Talangsari incident",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q11313278",
+  "en": "Battle of Semarang",
+  "desc": "battle in Semarang which lasted for 5 days in 1942",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Semarang",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q12269712",
+  "en": "1990-98 Indonesian military operations in Aceh",
+  "ar": "العمليات العسكرية الإندونيسية في آتشيه 1990-98",
+  "sitelinks": 4,
+  "wiki_en": "1990–1998 Indonesian military operations in Aceh",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q12504995",
+  "en": "Rengasdengklok Incident",
+  "desc": "1945 Indonesian kidnapping",
+  "sitelinks": 4,
+  "wiki_en": "Rengasdengklok Incident",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q18711518",
+  "en": "2013 Ekayana Monastery bombing",
+  "ar": "تفجير معبد إكايانا 2013",
+  "fr": "attentat du monastère d'Ekayana",
+  "desc": "terrorist attack in Jakarta, Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "2013 Ekayana Monastery bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": -6.1779,
+   "lon": 106.7784
+  }
+ },
+ {
+  "id": "Q27861981",
+  "en": "November 2016 Jakarta protests",
+  "ar": "احتجاجات جاكرتا (نوفمبر 2016)",
+  "desc": "religous protests in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "November 2016 Jakarta protests",
+  "kind": [
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q27958733",
+  "en": "War of the League of the Indies",
+  "ar": "حرب عصبة جزر الهند",
+  "fr": "Guerre de la ligue des Indes",
+  "desc": "Indo-Portuguese war (1570-1575)",
+  "sitelinks": 4,
+  "wiki_en": "War of the League of the Indies",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q28111468",
+  "en": "December 2016 Jakarta protests",
+  "ar": "احتجاجات جاكرتا (ديسمبر 2016)",
+  "desc": "Mass protest by Islamist group in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "December 2016 Jakarta protests",
+  "kind": [
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q29043962",
+  "en": "Battle of Surabaya (1677)",
+  "fr": "bataille de Surabaya (1677)",
+  "desc": "battle during the Trunajaya rebellion",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Surabaya (1677)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q58309837",
+  "en": "Battle of Genter",
+  "desc": "battle",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Genter",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q83834887",
+  "en": "Battle of Tjiater Pass",
+  "desc": "1942 battle of World War II",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Tjiater Pass",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -6.766666666666667,
+   "lon": 107.63333333333334
+  }
+ },
+ {
+  "id": "Q96239046",
+  "en": "Nuku rebellion",
+  "ar": "تمرد نوكو",
+  "fr": "Nuku Rebellion",
+  "desc": "18th-century revolts in the Moluccas",
+  "sitelinks": 4,
+  "wiki_en": "Nuku rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q97308609",
+  "en": "Helsinki Agreement",
+  "desc": "peace Agreement between Indonesia and GAM (Aceh Freedom Movement)",
+  "sitelinks": 4,
+  "wiki_en": "Helsinki Agreement (Aceh)",
+  "kind": [
+   "Q1053964",
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q115623724",
+  "en": "Astana Anyar bombing",
+  "ar": "تفجير أستانا أنيار",
+  "desc": "2022 suicide bombing attack in Bandung, East Java, Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "Astana Anyar bombing",
+  "kind": [
+   "Q18493502",
+   "Q891854",
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": -6.9278,
+   "lon": 107.6003
+  }
+ },
+ {
+  "id": "Q117749768",
+  "en": "Removal of Indonesia as FIFA U-20 World Cup 2023 hosts",
+  "desc": "FIFA's decision to remove the tournament from Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "Removal of Indonesia as 2023 FIFA U-20 World Cup hosts",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q131405728",
+  "en": "Majapahit Attack on Nansarunai",
+  "desc": "1355–1362 invasion",
+  "sitelinks": 4,
+  "wiki_en": "Majapahit invasion of Nan Sarunai",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q845771",
+  "en": "Argentina — Safeguard Measures on Imports of Footwear",
+  "ar": "الأرجنتين - تدابير وقائية على واردات الأحذية",
+  "sitelinks": 3,
+  "wiki_en": "Argentina — Safeguard Measures on Imports of Footwear",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q3254029",
+  "en": "Jambi Uprising",
+  "sitelinks": 3,
+  "wiki_en": "Jambi uprising",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q4872461",
+  "en": "Battle of Sungei Koemba",
+  "desc": "battle took place during the Indonesia–Malaysia confrontation. Involving Australian and Indonesian troops,",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Sungei Koemba",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q6738826",
+  "en": "Makassar Uprising",
+  "desc": "skirmish between Indonesian and ex-Dutch soldiers",
+  "sitelinks": 3,
+  "wiki_en": "Makassar Uprising",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q12504837",
+  "en": "Dayak Desa War",
+  "desc": "1945–1948 war in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Dayak Desa War",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q12504843",
+  "en": "Regreg War",
+  "desc": "civil war located in Majapahit Empire",
+  "sitelinks": 3,
+  "wiki_en": "Regreg War",
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q15631408",
+  "en": "South Sulawesi Campaign",
+  "ar": "حملة سولاوسي الجنوبية 1946–1947",
+  "desc": "battle between Indonesian and Dutch forces during the Indonesian National Revolution",
+  "sitelinks": 3,
+  "wiki_en": "South Sulawesi campaign of 1946–1947",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q19752611",
+  "en": "Battle of Margarana",
+  "desc": "a battle between the Netherlands Indies Civil Administration (NICA) and the Ciung Wanara Battalion in Marga, Bali, Indonesia.",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Margarana",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q29025689",
+  "en": "Landing at Pontian",
+  "desc": "Indonesian advance on Pontian Island",
+  "sitelinks": 3,
+  "wiki_en": "Landing at Pontian",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q29285156",
+  "en": "Fall of Plered",
+  "fr": "Chute de Plered",
+  "desc": "1677 capture of the Mataram Sultanate capital by Trunajaya loyalists",
+  "sitelinks": 3,
+  "wiki_en": "Fall of Plered",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -7.863471,
+   "lon": 110.411285
+  }
+ },
+ {
+  "id": "Q30672918",
+  "en": "1945 PETA Revolt in Blitar",
+  "ar": "ثورة بيتا في بليتار 1945",
+  "desc": "Uprising against Japanese occupation by local armies in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "1945 PETA revolt in Blitar",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q60649475",
+  "en": "Invasion of Ambon",
+  "desc": "Indonesian military operation against Republic of South Maluku",
+  "sitelinks": 3,
+  "wiki_en": "Invasion of Ambon",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q89501405",
+  "en": "Japanese invasion of Dutch New Guinea",
+  "desc": "1945 Japanese invasion of Dutch New Guinea",
+  "sitelinks": 3,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q105634882",
+  "en": "Fall of the Riau Islands",
+  "ar": "سقوط جزر رياو",
+  "desc": "1942 invasion",
+  "sitelinks": 3,
+  "wiki_en": "Fall of the Riau Islands",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q109339721",
+  "en": "Inauguration of Megawati Sukarnoputri",
+  "ar": "تنصيب ميجاواتي سوكارنوبوتري",
+  "desc": "commencement of Indonesian president Megawati Sukarnoputri",
+  "sitelinks": 3,
+  "wiki_en": "Inauguration of Megawati Sukarnoputri",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q110032375",
+  "en": "Ternatean–Portuguese conflicts",
+  "ar": "الصراع البرتغالي التيرناتي",
+  "desc": "colonial wars in South Eastern Asia",
+  "sitelinks": 3,
+  "wiki_en": "Ternatean–Portuguese conflicts",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q111575729",
+  "en": "2022 Indonesian student protests",
+  "desc": "2022 protests by students in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "2022 Indonesian student protests",
+  "kind": [
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q116731613",
+  "en": "Nduga hostage crisis",
+  "desc": "2023 incident in Highland Papua, Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Nduga hostage crisis",
+  "kind": [
+   "Q180684"
+  ],
+  "coord": {
+   "lat": -4.3897,
+   "lon": 138.235
+  }
+ },
+ {
+  "id": "Q122611123",
+  "en": "Kiwirok bombings",
+  "desc": "Bombings against civilians in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Kiwirok bombings",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q127263512",
+  "en": "Inauguration of Prabowo Subianto",
+  "desc": "2024 presidential inauguration in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Inauguration of Prabowo Subianto",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q127503681",
+  "en": "WikiKata",
+  "sitelinks": 3,
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q131299619",
+  "en": "Battle of Karangresik",
+  "desc": "1947 battle in Tasikmalaya, West Java",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Karangresik",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q131824478",
+  "en": "Dutch–Mataram conflicts",
+  "ar": "الصراعات الهولندية–الماتارامية",
+  "desc": "1628–1757 conflicts",
+  "sitelinks": 3,
+  "wiki_en": "Dutch–Mataram conflicts",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q132861199",
+  "en": "Jayakarta War",
+  "fr": "guerre de Jayakarta",
+  "desc": "1618–1619 war",
+  "sitelinks": 3,
+  "wiki_en": "Jayakarta War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q133521490",
+  "en": "Fall of Jayakarta",
+  "desc": "1619 battle",
+  "sitelinks": 3,
+  "wiki_en": "Fall of Jayakarta",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q134287009",
+  "en": "Invasion of Buru",
+  "ar": "غزو بورو",
+  "desc": "1950 invasion",
+  "sitelinks": 3,
+  "wiki_en": "Invasion of Buru",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q135703781",
+  "en": "Malay-Acehnese conflicts",
+  "desc": "1528–1629 conflict",
+  "sitelinks": 3,
+  "wiki_en": "Malay-Acehnese conflicts",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q141902100",
+  "en": "October 2026 Indonesian protests",
+  "desc": "series of protests in October 2026 in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "October 2026 Indonesian protests",
+  "kind": [
+   "Q273120",
+   "Q686984",
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q148574",
+  "en": "Operation fence of legs",
+  "fr": "Fence des jambes",
+  "desc": "1981 action of the Indonesian army against the East Timorese resistance movement Falintil",
+  "sitelinks": 2,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q4871593",
+  "en": "Battle of Long Jawai",
+  "desc": "1963 Indonesian attack on Long Jawai outpost",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Long Jawai",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q7096742",
+  "en": "Operation Alpha 29",
+  "desc": "Indonesian military operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Alpha 29",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q12474592",
+  "en": "Liquidity Aid of Bank Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "Bank Indonesia Liquidity Aid",
+  "kind": [
+   "Q189539",
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q12504786",
+  "en": "Battle of Kotabaru",
+  "desc": "1945 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Kotabaru",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q12981987",
+  "en": "Simpang KKA incident",
+  "desc": "shooting of protesters in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "Simpang KKA incident",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q16046545",
+  "sitelinks": 2,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q18326286",
+  "en": "Kublai Khan's Campaigns",
+  "fr": "campagnes de Kubilai Khan",
+  "desc": "Mongol military efforts",
+  "sitelinks": 2,
+  "wiki_en": "Kublai Khan's campaigns",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q19637859",
+  "en": "Siege of Surakarta",
+  "fr": "siège de Surakarta",
+  "desc": "1949 battle between Indonesian and Dutch forces during the Indonesian National Revolution",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Surakarta",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": -7.566666666,
+   "lon": 110.816666666
+  }
+ },
+ {
+  "id": "Q20716853",
+  "en": "Darul Islam rebellion",
+  "desc": "rebellion in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "Darul Islam rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q20981837",
+  "en": "Operation Semut",
+  "desc": "Allied World War II special operation in Borneo",
+  "sitelinks": 2,
+  "wiki_en": "Operation Semut",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q22909476",
+  "en": "Treaty of Labuan",
+  "desc": "1846 treaty between Great Britain and the Sultan of Brunei",
+  "sitelinks": 2,
+  "wiki_en": "Treaty of Labuan",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q28709674",
+  "en": "Dutch military actions in Borneo",
+  "sitelinks": 2,
+  "kind": [
+   "Q15835236",
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q31172818",
+  "en": "Silungkang Rebellion",
+  "sitelinks": 2,
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q31173128",
+  "en": "Operation Alpha (Indonesia)",
+  "desc": "covert operation by Indonesian military",
+  "sitelinks": 2,
+  "wiki_en": "Operation Alpha (Indonesia)",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q65208454",
+  "en": "Operation Pagar Betis",
+  "desc": "1949–1962 military operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Pagar Betis",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q83207524",
+  "en": "3 March affair",
+  "desc": "unsuccessful coup against Indonesian administration in West Sumatra",
+  "sitelinks": 2,
+  "wiki_en": "3 March affair",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q97165071",
+  "en": "Japanese invasion of the Lesser Sunda Islands",
+  "sitelinks": 2,
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q97222745",
+  "en": "Operation Trisula",
+  "desc": "TNI communist cleansing operation in Blitar in 1968",
+  "sitelinks": 2,
+  "wiki_en": "Operation Trisula",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q105973510",
+  "en": "Zahro Express disaster",
+  "desc": "2017 ferry disaster in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "Zahro Express disaster",
+  "kind": [
+   "Q1190554"
+  ],
+  "coord": {
+   "lat": 6.053166666666667,
+   "lon": 106.77698333333333
+  }
+ },
+ {
+  "id": "Q106390605",
+  "en": "Operation Nemangkawi",
+  "desc": "2018 Indonesian anti-seperatist operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Cartenz's Peace",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q109110101",
+  "en": "Battle of Kumai",
+  "desc": "Dutch military conflict against Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Kumai",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q112665913",
+  "en": "Storming of Pleret",
+  "desc": "1826 battle during the Java War",
+  "sitelinks": 2,
+  "wiki_en": "Storming of Pleret",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q116158567",
+  "en": "Siege of Bintan",
+  "desc": "1526 successful Portuguese siege on Bintan",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Bintan",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q116169828",
+  "en": "Battle of Lingga",
+  "desc": "1525 successful Portuguese battle in the Lingga archipelago",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Lingga",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q117350122",
+  "en": "Capture of Amboina",
+  "ar": "الاستيلاء على أمبونا",
+  "desc": "1605 Dutch–Portuguese War",
+  "sitelinks": 2,
+  "wiki_en": "Capture of Amboina",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q118900813",
+  "en": "Attack on Bintan",
+  "desc": "16th c. military engagement",
+  "sitelinks": 2,
+  "wiki_en": "Attack on Bintan (1521)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q123550791",
+  "en": "2023 Bitung clashes",
+  "ar": "اشتباكات بيتونج 2023",
+  "desc": "Clashes in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "2023 Bitung clashes",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q124077514",
+  "en": "2022 Timika killings",
+  "desc": "Mass killing in West Papua, Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "2022 Timika killings",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q125511914",
+  "en": "426 Battalion rebellion",
+  "desc": "Part of Darul Islam rebellion",
+  "sitelinks": 2,
+  "wiki_en": "426 Battalion rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q125565339",
+  "en": "Operation 17 Agustus",
+  "desc": "Indonesian military operations against PRRI",
+  "sitelinks": 2,
+  "wiki_en": "Operation 17 Agustus",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q127503944",
+  "en": "North Sumatran Malay WikiKata",
+  "sitelinks": 2,
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q131412158",
+  "en": "Battle of Bali Strait",
+  "desc": "1946 battle in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Bali Strait",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q131696429",
+  "en": "First Battle of Mount Pamaton",
+  "desc": "1861 battle",
+  "sitelinks": 2,
+  "wiki_en": "First Battle of Mount Pamaton",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q131824327",
+  "en": "Operation Merapi",
+  "desc": "1965 military operation in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "Operation Merapi",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q132160485",
+  "en": "Battle of Pagatan",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q133286997",
+  "en": "Battle of Fort Vredeburg",
+  "desc": "1825 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Fort Vredeburg",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -7.800277777777778,
+   "lon": 110.36611111111111
+  }
+ },
+ {
+  "id": "Q133287944",
+  "en": "Attack on Selarong",
+  "desc": "1825 battle",
+  "sitelinks": 2,
+  "wiki_en": "Attack on Selarong",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q133296999",
+  "en": "Sasradilaga rebellion",
+  "desc": "1827–1828 rebellion",
+  "sitelinks": 2,
+  "wiki_en": "Sasradilaga rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q133444706",
+  "en": "2025 Jakarta Fairmont Hotel occupation",
+  "desc": "Occupation protest at the Jakarta Fairmont Hotel",
+  "sitelinks": 2,
+  "wiki_en": "2025 Jakarta Fairmont Hotel occupation",
+  "kind": [
+   "Q1190554"
+  ],
+  "coord": {
+   "lat": -6.222009,
+   "lon": 106.798946
+  }
+ },
+ {
+  "id": "Q133504213",
+  "en": "Battle of Delanggu",
+  "desc": "1826 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Delanggu",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q133521514",
+  "en": "Battle of Lengkong",
+  "desc": "1826 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Lengkong (1826)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -7.679166666666667,
+   "lon": 110.29222222222222
+  }
+ },
+ {
+  "id": "Q133538148",
+  "en": "Tellumpoccoe War",
+  "fr": "guerre de Tellumpoccoe",
+  "desc": "1582–1611 war",
+  "sitelinks": 2,
+  "wiki_en": "Tellumpoccoe War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q133539837",
+  "en": "Battle of Gawok",
+  "desc": "1826 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Gawok",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -7.603055555555556,
+   "lon": 110.75166666666667
+  }
+ },
+ {
+  "id": "Q133696157",
+  "en": "Battle of Nanggulon",
+  "desc": "1828 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Nanggulon",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -7.765555555555555,
+   "lon": 110.20916666666666
+  }
+ },
+ {
+  "id": "Q133735807",
+  "en": "Battle of Kroya",
+  "desc": "1828 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Kroya",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q133808800",
+  "en": "Operation Black Crow",
+  "ar": "عملية الغراب الأسود",
+  "desc": "1965 military operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Black Crow",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q133825724",
+  "en": "Malacca–Majapahit conflict",
+  "desc": "15th-century conflict",
+  "sitelinks": 2,
+  "wiki_en": "Malacca–Majapahit conflict",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q134005984",
+  "en": "Banten invasion of Palembang",
+  "desc": "1596 invasion",
+  "sitelinks": 2,
+  "wiki_en": "Banten invasion of Palembang",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q134044245",
+  "en": "2021 Maybrat attack",
+  "sitelinks": 2,
+  "wiki_en": "2021 Maybrat attack",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q134272435",
+  "en": "Battle of Mount Pamaton",
+  "desc": "1861–1862 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battles of Mount Pamaton",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q134539643",
+  "en": "Jayakatwang Rebellion",
+  "desc": "1292 rebellion",
+  "sitelinks": 2,
+  "wiki_en": "Jayakatwang rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q134780471",
+  "en": "Makassar War",
+  "fr": "guerre de Makassar",
+  "desc": "1666–1669 war",
+  "sitelinks": 2,
+  "wiki_en": "Makassar War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q135067868",
+  "en": "Banten invasions of Pajajaran",
+  "desc": "1527–1579 invasions",
+  "sitelinks": 2,
+  "wiki_en": "Banten invasions of Pajajaran",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q135110557",
+  "en": "Banten–Dutch war",
+  "fr": "guerre Banten–Hollande",
+  "desc": "1656–1659 war",
+  "sitelinks": 2,
+  "wiki_en": "Banten–Dutch war (1656–1659)",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q135153110",
+  "en": "Operation Security and Order",
+  "desc": "1967 raid in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "Operation Security and Order",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q135185267",
+  "en": "Operation Khas",
+  "desc": "commonwealth military operation conducted during the Indonesia–Malaysia Confrontation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Khas",
+  "kind": [
+   "Q180684"
+  ],
+  "coord": {
+   "lat": 4.276964650116947,
+   "lon": 117.89263019076655
+  }
+ },
+ {
+  "id": "Q135212829",
+  "en": "Battle of Tawau",
+  "desc": "military engagement in Tawau during the Indonesia–Malaysia Confrontation",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Tawau",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 4.276964650116947,
+   "lon": 117.89263019076655
+  }
+ },
+ {
+  "id": "Q136763011",
+  "en": "Attack on Soanggama",
+  "desc": "2025 military operation",
+  "sitelinks": 2,
+  "wiki_en": "Attack on Soanggama",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": -3.7552777777777777,
+   "lon": 137.11444444444444
+  }
+ },
+ {
+  "id": "Q136799076",
+  "en": "Indonesian invasion of South Maluku",
+  "ar": "الغزو الإندونيسي لجنوب مالوكو",
+  "desc": "1950–1966 invasion",
+  "sitelinks": 2,
+  "wiki_en": "Indonesian invasion of South Maluku",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q138299968",
+  "en": "Padas Damit War",
+  "fr": "guerre du barrage de Padas",
+  "desc": "1888–1889 war",
+  "sitelinks": 2,
+  "wiki_en": "Padas Damit War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q138789187",
+  "en": "Battle of Daha",
+  "desc": "1293 battle during the Mongol invasion of Java",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Daha",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q138842589",
+  "en": "The Case of Amsal Christy Sitepu",
+  "desc": "Corruption case involving village profile video projects in Karo Regency, Indonesia",
+  "sitelinks": 2,
+  "kind": [
+   "Q1190554",
+   "Q366"
+  ],
+  "coord": {
+   "lat": 2.9397267,
+   "lon": 98.5093057
+  }
+ },
+ {
+  "id": "Q140603099",
+  "en": "Ra Kuti uprising",
+  "desc": "1319 rebellion",
+  "sitelinks": 2,
+  "wiki_en": "Ra Kuti uprising",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q141910018",
+  "en": "August 2026 Indonesian protests",
+  "desc": "series of demonstration against government program policy",
+  "sitelinks": 2,
+  "kind": [
+   "Q175331",
+   "Q273120"
+  ]
+ },
+ {
+  "id": "Q129165070",
+  "en": "Siege of Malacca",
+  "desc": "1573 siege",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Malacca (1573)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q130199743",
+  "en": "Siege of Malacca",
+  "desc": "1575 siege",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Malacca (1575)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q132126605",
+  "en": "Dutch-Selangor war",
+  "fr": "guerre néerlandaise-Selangor",
+  "desc": "Conflict over the Malay Peninsula tin trade",
+  "sitelinks": 2,
+  "wiki_en": "Dutch–Selangor war (1784–1786)",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q1648564",
+  "en": "Japanese invasion of Southeast Asia",
+  "desc": "pacific war",
+  "sitelinks": 1,
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q11309686",
+  "en": "1986 embassy bombings in Jakarta",
+  "sitelinks": 1,
+  "kind": [
+   "Q891854",
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q12504543",
+  "sitelinks": 1,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q16898811",
+  "en": "Project Opossum",
+  "desc": "allied World War II special operation in Borneo",
+  "sitelinks": 1,
+  "wiki_en": "Operation Opossum",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 0.783333,
+   "lon": 127.367
+  }
+ },
+ {
+  "id": "Q19069904",
+  "en": "Sumatra Treaty",
+  "fr": "traité de Sumatra",
+  "sitelinks": 1,
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q19752061",
+  "en": "Jazz Gunung",
+  "desc": "Indonesian jazz event/festival",
+  "sitelinks": 1,
+  "kind": [
+   "Q1656682",
+   "Q27148732"
+  ]
+ },
+ {
+  "id": "Q20981832",
+  "en": "Operation Agas",
+  "desc": "1945 Allied World War II special operation in Borneo",
+  "sitelinks": 1,
+  "wiki_en": "Operation Agas",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q22075598",
+  "sitelinks": 1,
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": -6.238577,
+   "lon": 106.803316
+  }
+ },
+ {
+  "id": "Q23689864",
+  "sitelinks": 1,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q28219572",
+  "en": "Demak–Majapahit conflicts",
+  "desc": "1478 conflict in Java",
+  "sitelinks": 1,
+  "wiki_en": "Demak–Majapahit conflicts",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q28724647",
+  "en": "Operasi Camar Maleo",
+  "desc": "Indonesian counterterrorism operation",
+  "sitelinks": 1,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q31172802",
+  "en": "Napu–Ondae Wars",
+  "fr": "guerres Napu–Ondae",
+  "desc": "series of wars between Pamona subgroup Napu and Ondae",
+  "sitelinks": 1,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q56391616",
+  "sitelinks": 1,
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q56391763",
+  "en": "2013 Poso Police Resort bombing",
+  "desc": "terrorist attacks in Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q18493502",
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q64796945",
+  "en": "Battle of Celebes",
+  "desc": "1942 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q97435579",
+  "en": "Operation T",
+  "sitelinks": 1,
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q106371769",
+  "en": "2020 South Daha attack",
+  "desc": "terrorist incident in Indonesia",
+  "sitelinks": 1,
+  "wiki_en": "2020 South Daha attack",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q106619215",
+  "en": "Japanese invasion of West Borneo",
+  "desc": "1942 invasion",
+  "sitelinks": 1,
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q108083917",
+  "en": "First inauguration of Suharto",
+  "desc": "swearing in of Indonesian president",
+  "sitelinks": 1,
+  "wiki_en": "First inauguration of Suharto",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q109432680",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q109440974",
+  "en": "2017 Bandung bombing",
+  "desc": "2017 bombing attack in Bandung, West Java, Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q2223653",
+   "Q891854"
+  ],
+  "coord": {
+   "lat": -6.908892,
+   "lon": 107.591672
+  }
+ },
+ {
+  "id": "Q109441108",
+  "en": "Operation Tegas",
+  "desc": "1958 Military Operations in Sumatra",
+  "sitelinks": 1,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q110897328",
+  "en": "Wadas conflict",
+  "desc": "2018–present conflict in Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q180684"
+  ],
+  "coord": {
+   "lat": -7.6249,
+   "lon": 110.0839
+  }
+ },
+ {
+  "id": "Q116686435",
+  "en": "Treaty of Jatisari",
+  "desc": "treaties that divide mataram culture",
+  "sitelinks": 1,
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q117149812",
+  "en": "2023 Indonesian child abduction scare",
+  "desc": "child safety scare in Indonesia",
+  "sitelinks": 1,
+  "wiki_en": "2023 Indonesian child abduction scare",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q121090955",
+  "en": "Battle of Tidore",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Tidore",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q130493251",
+  "en": "Battle of Maguwo air base",
+  "desc": "battle between Indonesian and Japanese forces in Yogyakarta, October 1945",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Maguwo",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q130711778",
+  "en": "Mataram-Blambangan War",
+  "fr": "guerre Mataram-Blambangan",
+  "desc": "1639–1659 war",
+  "sitelinks": 1,
+  "wiki_en": "Mataram–Blambangan wars",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q131400560",
+  "en": "Majapahit invasions of Borneo",
+  "desc": "1365 invasions",
+  "sitelinks": 1,
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q131598182",
+  "en": "Majapahit–Sundanese conflicts",
+  "desc": "series of conflicts between Majapahit and Sundanese kingdoms",
+  "sitelinks": 1,
+  "wiki_en": "Majapahit–Sundanese conflicts",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q131696605",
+  "en": "Kali Bekasi incident",
+  "desc": "1945 international incident between Japan and Indonesia",
+  "sitelinks": 1,
+  "wiki_en": "Kali Bekasi incident",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q132168373",
+  "en": "Operation Sadar",
+  "desc": "1965-1967 Indonesian Military Operations In Papua",
+  "sitelinks": 1,
+  "wiki_en": "Operation Sadar",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q133093579",
+  "en": "Demak–Portuguese conflicts",
+  "desc": "1512–1527 conflicts",
+  "sitelinks": 1,
+  "wiki_en": "Demak invasions of Malacca",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q133463023",
+  "sitelinks": 1,
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q135180898",
+  "sitelinks": 1,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q135263667",
+  "en": "Apostate War",
+  "fr": "guerre de Vingt Ans",
+  "desc": "1769–1790 war",
+  "sitelinks": 1,
+  "wiki_en": "Apostate War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q135424657",
+  "en": "Nusantara TNI Fun Run 2024",
+  "desc": "the fun run event, inaugurated and attended by President Joko Widodo in the Nusantara Capital City area in 2024",
+  "sitelinks": 1,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q136327147",
+  "en": "2021 Indonesian submarine cable disruption",
+  "sitelinks": 1,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q136548050",
+  "en": "2008 PON XVII Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q136702443",
+  "en": "Pencak silat at the 2025 Asian Youth Games",
+  "desc": "2025 Asian Youth Games competition",
+  "sitelinks": 1,
+  "wiki_en": "Pencak silat at the 2025 Asian Youth Games",
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q137177468",
+  "en": "Battle of Petaling",
+  "desc": "1946 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Petaling",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": -2.1166666666666667,
+   "lon": 106.01666666666667
+  }
+ },
+ {
+  "id": "Q137527932",
+  "sitelinks": 1,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q137660261",
+  "en": "2025 Dukuh Kuwukan land dispute",
+  "desc": "Agrarian conflict and legal case involving the forced eviction of an elderly resident in Surabaya in 2025.",
+  "sitelinks": 1,
+  "kind": [
+   "Q180684",
+   "Q105071637"
+  ],
+  "coord": {
+   "lat": -7.2724351,
+   "lon": 112.663976
+  }
+ },
+ {
+  "id": "Q138781773",
+  "sitelinks": 1,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q139677799",
+  "en": "SheSaid 2025 in Indonesia",
+  "desc": "#SheSaid campaign organized in the Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q1656682",
+   "Q16022392"
+  ]
+ },
+ {
+  "id": "Q139854091",
+  "en": "Siege of Jailolo",
+  "fr": "siège de Jailolo",
+  "desc": "1550–1551 siege",
+  "sitelinks": 1,
+  "wiki_en": "Siege of Jailolo (1550)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q140357930",
+  "en": "Riau War",
+  "fr": "guerre de Riau",
+  "desc": "1783–1784 war",
+  "sitelinks": 1,
+  "wiki_en": "Riau War",
+  "kind": [
+   "Q198"
+  ],
+  "coord": {
+   "lat": 0.935,
+   "lon": 104.4475
+  }
+ },
+ {
+  "id": "Q133097705",
+  "en": "Johorean invasion of Aru",
+  "fr": "invasion johoréenne d’Aru",
+  "sitelinks": 1,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q135742223",
+  "en": "Sarawak Uprising of 1836",
+  "desc": "1836–1840 rebellion",
+  "sitelinks": 1,
+  "wiki_en": "Sarawak Uprising of 1836",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q42410504",
+  "en": "Indonesian Leftists War",
+  "desc": "Civil War for Capital between 1956 to 1962",
+  "sitelinks": 0,
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q42434755",
+  "en": "Moluccas Sectarian Conflict",
+  "desc": "This term refers to the conflict in Maluku Province, Indonesia",
+  "sitelinks": 0,
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q42773782",
+  "en": "Third Aceh War",
+  "fr": "troisième guerre d’Aceh",
+  "desc": "conflict with the goal of making the province of Aceh independent from Indonesia",
+  "sitelinks": 0,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q105578528",
+  "en": "Batak War",
+  "fr": "guerre Batak",
+  "desc": "Dutch colonial war in Sumatra",
+  "sitelinks": 0,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q116973115",
+  "en": "Nas Summit 2023 Jakarta",
+  "sitelinks": 0,
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q119873160",
+  "en": "2023 Sulawesi Sea Treaty",
+  "sitelinks": 0,
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q119873163",
+  "en": "2023 Malacca Straits Treaty",
+  "sitelinks": 0,
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q120244318",
+  "en": "iNVESTFORUM Bali",
+  "desc": "conference",
+  "sitelinks": 0,
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q123246122",
+  "en": "The 3rd Sarikat Islam Congress",
+  "desc": "political convention in Bandung, Dutch East Indies",
+  "sitelinks": 0,
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q133236609",
+  "en": "Johor-Jambi war",
+  "fr": "guerre de Johor-Jambi",
+  "desc": "1666–1681 war",
+  "sitelinks": 0,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q137753091",
+  "en": "Profesional Mengajar",
+  "desc": "marketing workshop",
+  "sitelinks": 0,
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q138756975",
+  "en": "Presidential Discussion on Geopolitics 2026",
+  "desc": "event in Jakarta",
+  "sitelinks": 0,
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q141910170",
+  "en": "2026 Indonesian protests",
+  "desc": "series of protests in Indonesia",
+  "sitelinks": 0,
+  "kind": [
+   "Q175331",
+   "Q273120"
+  ]
+ }
+]
