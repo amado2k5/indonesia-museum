@@ -58,10 +58,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/source/*.jsonl` | 29 in `schema-00.jsonl`, and in the files of the library one record for each distinct work of the inputs; the plan's number and this one are the same |
+| `wc -l data/source/schema-00.jsonl`, and `grep -c '"by":"ingest/library' data/source/*.jsonl` | 30, or more when `schema/sources.json` has grown since N-01: one for each of its rows; and in the files of the library one record for each distinct work of the inputs, the same number as in the plan |
 | `grep -c '^## N-' docs/work-orders/books-by-order.md` | 41: one part for each order from N-10 to N-55; a part without a source names the request |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/free-verse.md` | 0 open: each row has a poem, a language, two sources, and last their pages; or the file says in words that there is none |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and both are run again after `main` is merged in (“The proof of a content order” of this folder's README) |
 
 ## Hand back
 

@@ -6,7 +6,7 @@
 | Needs | N-02; E-02 |
 | May run beside | N-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Haiku |
-| Size | 98 records, measured in `contracts/im.md`, section 8 |
+| Size | 98 records, measured in `contracts/im.md`, section 8. The sources of these records come with them |
 | Second reader | no |
 
 ## Goal
@@ -27,12 +27,12 @@ The records of islam.museum that belong to these islands stand in this museum to
 
 ## Steps
 
-1. Branch `wo/N-03-islam-museum-records` from `main`. `node .engine/bin/museum.ts private:check`. An import without the lists stops, and that is right.
+1. Branch `wo/N-03-islam-museum-records` from `main`. `node .engine/bin/museum.ts private:check --on <today>`. An import without the lists stops, and that is right.
 2. Write `ingest/im.json`: `v` 1; `commit` as above; `review` ["published"]; `lived_in` true; `max_records` 5000; `keep` and `leave_out` empty; `expect` {"records":98,"within":0.15}.
 3. Add the step `im` after `places` in `ingest/order.json`. Plan. Read the counts by class and by the relation that brought each record in. Then import.
 4. Read the list of flags in `ingest/reports/im.md`. A Companion, a prophet or a member of the Prophet's household keeps `no-depiction`.
-5. The slice's own records of the same subjects (`person/iskandar-muda`, `monument/baiturrahman-grand-mosque`, `state/aceh-sultanate` and others) must join by their Q number and not stand twice. Where islam.museum is the home of a subject (`registry/subjects.json` of the engine), its record wins and the slice's row leaves `ingest/selected/first.json` before the import. After the import, look at the row that it wrote for the old id in `schema/former.json`, and set the new id there.
-6. Compare ten copied records, chosen as every tenth of the report, with their page on islam.museum: label, years, relations, flags.
+5. The slice's own records of the same subjects (`person/iskandar-muda`, `monument/baiturrahman-grand-mosque`, `state/aceh-sultanate` and others) must join by their Q number and not stand twice. Where islam.museum is the home of a subject (`registry/subjects.json` of the engine), its record wins and the slice's row leaves `ingest/selected/first.json` before the import (N-05 takes other rows out of the same file: the later one merges `main` first). After the import, look at the row that it wrote for the old id in `schema/former.json`, and set the new id there.
+6. Compare ten copied records, chosen as every tenth of the report, with their page on islam.museum: label, years, relations, flags. A record that has no page there, or that is not copied, is written down nowhere: it is part of one number.
 7. What looks wrong in a copied record goes into `ingest/reports/im-suggestions.md`, by its id. A copied record is never corrected here. Finish “Run an import” from step 5 on.
 
 ## Rules of this order
@@ -51,11 +51,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `node .engine/bin/museum.ts private:check` | 0 numbers of a private list stand in the repository |
 | `grep -c dd36d8908e15967c3c6641aad2968990a322bd81 ingest/reports/im.md` | 1 or more; the number of records stands beside it and is within 15% of 98, else the import stops by itself |
 | `python3 -I docs/work-orders/proof.py twins` | 0 records of the slice that stand twice |
 | `git -C "$IM_REPO" status --short` | empty |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and both are run again after `main` is merged in (“The proof of a content order” of this folder's README) |
 
 ## Hand back
 

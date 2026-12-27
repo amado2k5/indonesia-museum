@@ -55,7 +55,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/N-63-blocks.md 10` | one row for each landing page: address, the blocks that its section names, the blocks in the built page in their order, and last “the same” or what was left out by which rule; 0 open |
 | `for g in sumatra java-and-madura kalimantan sulawesi bali-and-nusa-tenggara maluku papua; do ls -d dist/voyage/*/$g/; done` piped to `wc -l` | 77 |
 | `grep -o 'href="/voyage/[a-z-]*/"' dist/voyage/index.html` piped to `sort -u` and `wc -l`; the same for `dist/index.html` | 11 or more in each: every voyage is there |
-| `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass; `ingest/reports/private-lists.json` is committed, and both are run again after `main` is merged in (“The proof of a content order” of this folder's README) |
 
 ## Hand back
 

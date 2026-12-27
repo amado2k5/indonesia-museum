@@ -26,7 +26,7 @@ A visitor who opens an island group sees at each of the eleven voyages one sente
 
    ```json
    {"v":1,"lines":{
-     "sumatra":{"period/harbour-sultanates":{"line":"The sultanate of Samudra Pasai began in 1267 on the north coast.","src":"source/wikidata","at":"Q3284315"}},
+     "sumatra":{"period/harbour-sultanates":{"line":"The sultanate of Samudra Pasai began in about 1267 on the north coast.","src":"source/wikidata","at":"Q3284315"}},
      "maluku":{"period/before-the-sailors":{"none":true}}
    }}
    ```
@@ -38,7 +38,7 @@ A visitor who opens an island group sees at each of the eleven voyages one sente
 1. Branch `wo/N-65-the-lines-of-the-groups` from `main`. Look that each of the seven records has `x.unit` with its key: without it `check:launch` says “has no record” of that group.
 2. `node .engine/bin/museum.ts unit-lines` prints, for each group and each voyage, the records that the museum holds. Keep the list in `$MUSEUM_WORK/unit-lines.txt`.
 3. **One line for each group and voyage that has a record.** One sentence, at most 200 signs, that says what stood, happened, was made or was found **in this group in this voyage**. Take the record with the lowest number of importance; of two, the one with more sources in `src`; of two again, the first by the alphabet. The sentence rests on one place in one source, which was opened: `src` is the id of the source, `at` the item, the page or the article with its revision.
-4. A record under a frame gives no line while another record is there. If it is the only one, the line is a dated sentence of the agreed core of its page, once both readers have passed that page; until then the entry is missing, and the pull request names it.
+4. A record under a frame gives no line while another record is there. If it is the only one, the line is a dated sentence of the agreed core of its page, once both readers have passed that page; until then the entry is missing, and one row in `docs/work-orders/QUESTIONS.md` has the group and the voyage in this form: `papua period/republic`.
 5. `node .engine/bin/museum.ts unit-lines --fill` writes `{"none":true}` where the museum holds no record. The page then says “This museum holds nothing for this age here yet.” Write that entry nowhere by hand, and never where a record exists.
 6. Print the lines on `/island/<group>/` in block 5, “Voyage by voyage”, behind the name of each voyage (`site/theme/voyages.ts`), with the source in the list of sources.
 7. The second reader opens the source of every line, one row each in `docs/work-orders/proof/N-65-reader.md`: group, voyage, line, source with its place, and last the answer. Repair.
@@ -63,11 +63,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `node .engine/bin/museum.ts unit-lines` | names no group and voyage that has a record and no line |
-| `python3 -I docs/work-orders/proof.py lines` | “7 groups by 11 voyages”, 0 faults: each line has at most 200 signs, a source that the museum has, and its place; the lines and the “none” are 77 together |
+| `node .engine/bin/museum.ts unit-lines` | names no group and voyage that has a record and no line, but those with a row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py lines` | “7 groups by 11 voyages”, 0 faults: each line has at most 200 signs, a source that the museum has, and its place; the lines, the “none” and the rows of `docs/work-orders/QUESTIONS.md` are 77 together |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/N-65-reader.md 1` | one row for each line, 0 open |
-| `node .engine/bin/museum.ts check:launch --list` piped to `grep -c -e 'has no line for' -e 'has no record'` | 0 |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts check:launch --list` piped to `grep -c -e 'has no line for' -e 'has no record'` | 0, or the number of the rows of the step before |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and both are run again after `main` is merged in (“The proof of a content order” of this folder's README) |
 
 ## Hand back
 

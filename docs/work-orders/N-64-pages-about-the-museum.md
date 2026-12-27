@@ -20,7 +20,7 @@ A visitor can see who made this museum, from what, under which licences, what it
 
 ## Inputs
 
-- `site/theme/about.ts`: it prints the strings `ta.about.home`, `method`, `sources`, `licences`, `cite`, `data`, `accessibility`, `privacy` and `last-leaf` in the order of their numbers, and stops at the first number that is missing; `site/promises.json`; `schema/gaps.json`; `docs/work-orders/missing.md` of N-09.
+- `site/theme/about.ts`: it prints the strings `ta.about.home`, `method`, `sources`, `licences`, `cite`, `data`, `accessibility`, `privacy` and `last-leaf` in the order of their numbers, and stops at the first number that is missing; `site/promises.json` (read, not changed); `schema/gaps.json`; `docs/work-orders/missing.md` of N-09.
 - **Example:** the strings of the slice, which are true for the slice; a number with its claim as `claim` in `site/theme/pages.ts` prints it.
 - `data/source/`, `data/media/`, `schema/sources.json`, `site/fonts/`.
 - No record class is changed. What is missing stands in the page `data`; corrections stand in `method`.

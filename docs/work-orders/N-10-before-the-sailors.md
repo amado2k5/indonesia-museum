@@ -6,7 +6,7 @@
 | Needs | N-09; N-09a |
 | May run beside | every other order of group B; it shares `schema/voyages.json`, `site/data/pages.json`, `content/reviews/pages.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
-| Size | estimated: 20 to 35 accounts, from 13 names below and the sites of the check lists that lie before 2000 BCE. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
+| Size | estimated: 20 to 35 accounts, from 12 names below and the sites of the check lists that lie before 2000 BCE. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | yes: every age in years, and every sentence about human remains |
 
 ## Goal
@@ -31,7 +31,7 @@ The page “Before the sailors” at `/voyage/before-the-sailors/` tells this ag
 1. Branch `wo/N-10-before-the-sailors` from `main`. List the records of the voyage by class with their importance, from `docs/work-orders/accounts.md` and `data/`.
 2. **The harbours,** in `schema/voyages.json` under `period/before-the-sailors`, as “A voyage”, step 2, says: this age has no harbours that a source names. Write no row. The page keeps the sentence “The harbours of this voyage are not fixed yet. What the museum holds of this age stands below.”, and the text says in one sentence that nobody knows from which shores people crossed, if a study says so.
 3. **The text of the voyage,** as “A voyage”, step 3, says. It must tell, each with a source: the first people on Java and how old the layers are, with the span and the method; the small people of Flores, in the words of the studies; when our own species came, and what is debated; the caves of Maros and Kalimantan, what is painted there and how it was dated; tools and food; that the sea stood lower, by a study that says it; the people who lived here before the sailors and whose descendants live in the east today, in the words of a study; what is not known.
-4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Sangiran Q842328, Trinil Q1318724, the Java Man skull Q115311088, Liang Bua Q1822737, Leang Tedongnge Q105044544, Leang Bulu' Sipong Q109339346, Karampuang Q127256239, Pettakere Q3117263, Leang-Leang Q19944351, Lubang Jeriji Saléh Q58441632, Sangkulirang Q7418029, Maros-Pangkep Q66023283. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
+4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Sangiran Q842328, Trinil Q1318724, the Java Man skull Q115311088, Liang Bua Q1822737, Leang Tedongnge Q105044544, Leang Bulu' Sipong Q109339346, Karampuang Q127256239, Pettakere Q3117263, Leang-Leang Q19944351, Lubang Jeriji Saléh Q58441632, Sangkulirang Q7418029, Maros-Pangkep Q66023283. A record that has no page gets a row in `docs/work-orders/QUESTIONS.md` with its id. A state, a place, a building or a work without a record may stand there by its name, several in one row. **A person or an event without a record stands nowhere:** no name, no number of an item, no reason; the pull request gives one number for all of them.
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 6. **The tension cards:** none of its own. The dispute on whose the fossils are belongs to N-55.
 7. **The seven crossings** `/voyage/before-the-sailors/<group>/`: open each. A group without a record keeps the sentence “The museum holds nothing of this voyage in <group> yet.” Compare ten records with their sources for the right voyage and group; a wrong one is repaired as “A repair of a record” of this folder's README says.
@@ -59,10 +59,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/before-the-sailors.md` | 10 citations or more, 4 sources or more |
 | `grep -c 'period/before-the-sailors' schema/voyages.json` | 0: this age has no harbours |
 | `python3 -I docs/work-orders/proof.py accounts N-10`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
-| `python3 -I docs/work-orders/proof.py names N-10`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py names N-10`, after the build | 0 records without a page and without a row in `docs/work-orders/QUESTIONS.md`; names without a record are one number and no fault |
 | `for g in sumatra java-and-madura kalimantan sulawesi bali-and-nusa-tenggara maluku papua; do if ! test -f dist/voyage/before-the-sailors/$g/index.html; then echo $g; fi; done` | prints nothing |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; names that are not in the import.
+“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; how many names have no record, as one number.

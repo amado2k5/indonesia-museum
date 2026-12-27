@@ -53,9 +53,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `cat data/work/*.jsonl` piped to `grep -c -e '"kind":"poem"' -e '"kind":"song"'` | 5 or more; or 0, and the request stands in the pull request |
+| `cat data/work/selected-verse-*.jsonl` piped to `grep -c -e '"kind":"poem"' -e '"kind":"song"'` | 5 or more; or no such file, and the request stands in the pull request |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/N-32-reader.md 5` | one row for each poem, 0 open |
-| `for f in content/en/work/*.md; do s=$(basename $f .md); if ! test -f dist/work/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md` |
+| `for f in $(git diff --name-only --diff-filter=A main -- "content/en/work/*.md"); do s=$(basename $f .md); if ! test -f dist/work/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md` |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

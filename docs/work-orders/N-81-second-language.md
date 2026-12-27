@@ -52,11 +52,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
+| `node .engine/tools/deploy/smoke.mjs --files-only`, after the build | passes: every file that `site/promises.json` promises is there |
 | `find dist/id -name index.html` piped to `wc -l`, and `grep -L hreflang` over them | 10; and nothing |
 | `python3 -I -c "import json;a,b=[json.load(open(f'site/strings/{x}.json')) for x in ('en','id')];print(sorted(set(a)-set(b)))"` | `[]` |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/N-81-search.md 20` | 20 questions, the page of each, and last “found”; 0 open |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/N-81-reader.md 10` | ten pages, and last the answer; 0 open |
-| `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass; `ingest/reports/private-lists.json` is committed, and both are run again after `main` is merged in (“The proof of a content order” of this folder's README) |
 
 ## Hand back
 

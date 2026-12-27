@@ -21,7 +21,7 @@ A visitor can follow a route stop by stop: the spice harbour, the strait, the po
 ## Inputs
 
 - Record class: `route`. The slice has no example: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/route/test-00.jsonl`: `"stops":[{"id":"place/test-town-alpha","s":0},{"t":"Test Milestone","geo":[5,5.2],"s":0},…]`.
-- **Files that this order writes:** `ingest/routes.json`; `ingest/selected/routes.json`; two steps in `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `data/route/` by the import; `site/addresses.lock`.
+- **Files that this order writes:** `ingest/routes.json`; `ingest/selected/routes.json`; two steps in `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `data/route/` by the import; `site/addresses.lock`; `site/promises.json`: the line `"route": "/route/"` in `families`.
 - Not to be touched: places, and `schema/voyages.json`: the harbours of an age belong to N-10 to N-19a. A stop without a record stays a named point.
 
 ## Steps
@@ -40,6 +40,7 @@ A visitor can follow a route stop by stop: the spice harbour, the strait, the po
    | `route/great-post-road` | `road` | Anyer to Panarukan, Q4201104: Veth `javageographisc00vethgoog` |
    | `route/deli-railway` | `railway` | Medan to Belawan, Q14538294, and its article; the stations in their order |
    | `route/forrest-to-new-guinea` | `sea-route` | Balambangan to Dore Bay, 1774 to 1776: Forrest, `voyagetonewguine00forr` |
+
 3. A path below `articles/`, `datasets/` or `texts/` stands in `$MUSEUM_RAW`. The others are books that are not in the harvest: “A book that is queued” of this folder's README says how their pages are read. A route that cannot be written so waits: name it in the pull request.
 4. A line on the map is drawn only where a source has the line. Else the stops are points, and the page gives kilometres “in a straight line”.
 5. **Each route carries `tie`,** the sentence that binds it to these islands, with its source in `x.s.tie`, for example “The ships loaded nutmeg at Banda.” A stop alone does not bind it: without `tie`, an area, an age or an edge to a place the route gets no page, and no check says so. One sentence `desc` for each; the account belongs to the order of the group in which its first stop of these islands lies. `in_period` names every voyage in which a source has the route in use.
@@ -65,7 +66,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `wc -l data/route/*.jsonl` | at least 5 and at most 9 records by hand |
 | `for r in spice-trade-of-the-islands pilgrim-sea-route-from-the-islands sailing-with-the-monsoon yijing-to-srivijaya the-indies-run-of-the-company ibn-battuta-to-pasai great-post-road deli-railway forrest-to-new-guinea; do if ! test -f dist/route/$r/index.html; then echo $r; fi; done`, after the build | prints only the routes that wait for a book, each named in the pull request |
 | `python3 -I docs/work-orders/proof.py road ingest/selected/routes.json` | each route has three stops or more, each stop its `s`, and the distances show no jump back that the source does not tell |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and both are run again after `main` is merged in (“The proof of a content order” of this folder's README) |
 
 ## Hand back
 

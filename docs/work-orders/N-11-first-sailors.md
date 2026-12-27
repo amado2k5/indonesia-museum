@@ -31,7 +31,7 @@ The page “The first sailors” at `/voyage/first-sailors/` tells this age as a
 1. Branch `wo/N-11-first-sailors` from `main`. List the records of the voyage by class with their importance, from `docs/work-orders/accounts.md` and `data/`.
 2. **The harbours,** in `schema/voyages.json` under `period/first-sailors`, as “A voyage”, step 2, says: places where a study found the oldest traces of the newcomers, in the order in which the study dates them, from north to south: Sulawesi, Halmahera, Seram, Timor, Java. A place is a harbour here only if the study says that people landed or settled there. `order.says` names the study and says that the order is that of its dates.
 3. **The text of the voyage,** as “A voyage”, step 3, says. It must tell, each with a source: where the languages of the islands come from, in the words of the study, and what is debated about it; what the sailors brought: words for boat, sail, rice, pig, by the reconstructed vocabulary that a source prints; the boats, only as far as a source has them; the people who lived here already, and what they gave; the languages of Papua, Timor and Halmahera that are not Austronesian; that this age has no written word and no named person.
-4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Timor Q83067, Halmahera Q201398, Seram Q185532, Sulawesi Q3812, the Lapita culture Q1021436. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
+4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Timor Q83067, Halmahera Q201398, Seram Q185532, Sulawesi Q3812, the Lapita culture Q1021436. A record that has no page gets a row in `docs/work-orders/QUESTIONS.md` with its id. A state, a place, a building or a work without a record may stand there by its name, several in one row. **A person or an event without a record stands nowhere:** no name, no number of an item, no reason; the pull request gives one number for all of them.
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 6. **The tension cards:** none of its own.
 7. **The seven crossings** `/voyage/first-sailors/<group>/`: open each. A group without a record keeps the sentence “The museum holds nothing of this voyage in <group> yet.” Compare ten records with their sources for the right voyage and group; a wrong one is repaired as “A repair of a record” of this folder's README says.
@@ -56,12 +56,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `python3 -I docs/work-orders/proof.py words 600-900 content/en/period/first-sailors.md` | 600 to 900; the head, the headings and the citations are not counted |
 | `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/first-sailors.md` | 10 citations or more, 4 sources or more |
-| `python3 -I docs/work-orders/proof.py harbours N-11` | each harbour has a record, a sentence `why` and a source; the order of the row has its source; 3 harbours or more, or the reason in the pull request |
+| `python3 -I docs/work-orders/proof.py harbours N-11` | each harbour has a record, a sentence `why` and a source; the order of the row has its source; 3 harbours or more. Where the sources name fewer, or none, one row in `docs/work-orders/QUESTIONS.md` names `period/first-sailors` and the reason, and the page keeps the sentence “The harbours of this voyage are not fixed yet.” |
 | `python3 -I docs/work-orders/proof.py accounts N-11`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
-| `python3 -I docs/work-orders/proof.py names N-11`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py names N-11`, after the build | 0 records without a page and without a row in `docs/work-orders/QUESTIONS.md`; names without a record are one number and no fault |
 | `for g in sumatra java-and-madura kalimantan sulawesi bali-and-nusa-tenggara maluku papua; do if ! test -f dist/voyage/first-sailors/$g/index.html; then echo $g; fi; done` | prints nothing |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; the harbours and what each source gives of days or cargo; accounts written; names that are not in the import.
+“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; the harbours and what each source gives of days or cargo; accounts written; how many names have no record, as one number.

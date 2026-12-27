@@ -54,7 +54,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/N-70-looks.md 432` | 432 rows (36 pages, 6 screens, 2 themes): page, screen, theme, what is seen, and last “right” or its repair; 0 open |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/N-70-journeys.md 8` | the eight journeys without scripts, and last what was repaired; 0 open |
 | `npm run check:browser` | passes on all pages of `site/check-pages.json` |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and both are run again after `main` is merged in (“The proof of a content order” of this folder's README) |
 
 ## Hand back
 

@@ -18,17 +18,17 @@ kinds, the first letter is the kind of the record.
 
 | ID | Title | Needs | May run beside | Model | Second reader | Size |
 |---|---|---|---|---|---|---|
-| N-01 | [The base lists](N-01-base-lists.md) | the thin slice (merged as pull request 14) | nothing: every other order of this folder waits for it | Sonnet | no | 11 voyages, 7 island groups, 15 holders, 29 sources; 6 web sources of the slice whose pages were not saved … |
+| N-01 | [The base lists](N-01-base-lists.md) | the thin slice (merged as pull request 14) | nothing: every other order of this folder waits for it | Sonnet | no | 11 voyages, 7 island groups, 15 holders, 30 sources; 6 web sources of the slice whose pages were not saved … |
 | N-02 | [Places: the gazetteer](N-02-places.md) | N-01; E-01; E-09 | N-08; both write `ingest/order.json` | Sonnet | no | Measured on 26 December 2026 in `index/wikidata/`: 720,684 items, 87,612 of them places, 82,677 with a … |
-| N-03 | [islam.museum's records of the islands](N-03-islam-museum-records.md) | N-02; E-02 | N-08; both write `ingest/order.json` | Haiku | no | 98 records, measured in `contracts/im.md`, section 8 |
+| N-03 | [islam.museum's records of the islands](N-03-islam-museum-records.md) | N-02; E-02 | N-08; both write `ingest/order.json` | Haiku | no | 98 records, measured in `contracts/im.md`, section 8. The sources of these records come with them |
 | N-04 | [States, rulers, persons, events and works](N-04-states-rulers-persons.md) | N-03; E-03 | N-08; both write `ingest/order.json` | Sonnet | yes: the whole join report, the dropped names, and a sample of 200 … | Measured on 26 December 2026 in `index/must-not-miss/summary.json`: 235 states and dynasties, 28 state keys … |
 | N-05 | [Objects from the open collections](N-05-objects.md) | N-04; E-13 | N-08; both write `ingest/order.json` | Sonnet | yes: 100 objects chosen as every n-th, each against its holder's … | Measured on 27 December 2026 in the manifests: `rijksmuseum` 10,348 records, `met` 1,453 with 1,453 pictures … |
 | N-06 | [Pictures](N-06-pictures.md) | N-05; E-14 | N-07 and N-08; all three write `ingest/order.json` | Sonnet for the import; Opus for every look | yes: an independent reader for every protective flag that was … | Measured on 27 December 2026: pictures of `met` 1,453, `cleveland` 142, `wellcome` 87. Planned by the ground … |
 | N-07 | [Sea routes and roads](N-07-routes.md) | N-02; E-12 | N-03 to N-06; all write `ingest/order.json` | Sonnet | no | 9 routes by hand (the list of “Steps”); the engine's contract names three of them, and says that the harvest … |
 | N-08 | [The library: books, articles, inscriptions](N-08-library.md) | N-01; E-10; E-11 | N-02 to N-07; all write `ingest/order.json` | Sonnet | no | Measured on 27 December 2026: `dharma` 511 files, `wikisource` 370 and `id-wikisource` 26, `zenodo` 109 … |
 | N-09 | [Flags, gaps, and the sharing out of the accounts](N-09-flags-and-gaps.md) | N-03; N-04; N-05; N-06; N-07; N-08 | nothing: it reads every record; N-09a may still run, because it writes no record | Sonnet; the second reader Opus | yes: every record that is flagged never shown, human remains, modern … | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 30,000 to 90,000 after N-05, from the … |
-| N-09a | [The page of accounts, the cards, and the page types that the slice lacks](N-09a-page-types-and-cards.md) | N-01 | N-02 to N-09: it changes the theme and no record; it shares `site/strings/en.json` | Opus | no | 6 page types without a template of their own (2.13, 2.18, 2.19, 2.21, 2.26, 2.27), 1 list of cards, 1 … |
-| N-10 | [Voyage 1: Before the sailors](N-10-before-the-sailors.md) | N-09; N-09a | every other order of group B; it shares `schema/voyages.json`, `site/data/pages.json` … | Opus | yes: every age in years, and every sentence about human remains | estimated: 20 to 35 accounts, from 13 names below and the sites of the check lists that lie before 2000 BCE. … |
+| N-09a | [The page of accounts, the cards, and the page types that the slice lacks](N-09a-page-types-and-cards.md) | N-01 | N-02 to N-09: it changes the theme and no record; it shares `site/strings/en.json` and … | Opus | no | 6 page types without a template of their own (2.13, 2.18, 2.19, 2.21, 2.26, 2.27), 1 list of cards, 1 … |
+| N-10 | [Voyage 1: Before the sailors](N-10-before-the-sailors.md) | N-09; N-09a | every other order of group B; it shares `schema/voyages.json`, `site/data/pages.json` … | Opus | yes: every age in years, and every sentence about human remains | estimated: 20 to 35 accounts, from 12 names below and the sites of the check lists that lie before 2000 BCE. … |
 | N-11 | [Voyage 2: The first sailors](N-11-first-sailors.md) | N-09; N-09a | every other order of group B; it shares `schema/voyages.json`, `site/data/pages.json` … | Opus | yes: every sentence about where people came from | estimated: 12 to 25 accounts, from 5 names below and the megaliths and sites of the check lists. The exact … |
 | N-12 | [Voyage 3: Bronze drums](N-12-bronze-drums.md) | N-09; N-09a | every other order of group B; it shares `schema/voyages.json`, `site/data/pages.json` … | Opus | yes: every date, and every sentence about what a drum was for | estimated: 12 to 25 accounts, from 6 names below, the objects of the open collections and the sites of the … |
 | N-13 | [Voyage 4: Letters from India](N-13-letters-from-india.md) | N-09; N-09a | every other order of group B; it shares `schema/voyages.json`, `site/data/pages.json` … | Opus | yes: every reading of an inscription against the edition | estimated: 12 to 25 accounts, from 10 names below and the inscriptions of `dharma`. The exact number of … |
@@ -47,9 +47,9 @@ kinds, the first letter is the kind of the record.
 | N-25 | [The island group Maluku](N-25-maluku.md) | N-09 | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with … | Opus | no | estimated: 40 to 60 accounts of places, from 34 of the 1,000 best-known places. The exact number of accounts … |
 | N-26 | [The island group Papua](N-26-papua.md) | N-09 | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with … | Opus | no | estimated: 35 to 55 accounts of places, from 61 of the 1,000 best-known places. The exact number of accounts … |
 | N-30a | [Peoples of Sumatra and Java: Acehnese, Batak, Minangkabau, Javanese, Sundanese](N-30a-peoples-of-sumatra-and-java.md) | N-09; N-09a | every other order of group B but N-30a to N-30d: these four run one after the other … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page, with the sources open: neither … | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the labels in section 1 of the … |
-| N-30b | [Peoples from Madura to Makassar: Madurese, Balinese, Dayak, Bugis, Makassar](N-30b-peoples-from-madura-to-makassar.md) | N-09; N-09a | every other order of group B but N-30a to N-30d: these four run one after the other … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page, with the sources open: neither … | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the labels in section 1 of the … |
-| N-30c | [Peoples of the east and of the towns: Moluccan, Wandan, Papuan, Chinese Indonesian, Hadrami Arab, Indo-European](N-30c-peoples-of-the-east-and-of-the-towns.md) | N-09; N-09a | every other order of group B but N-30a to N-30d: these four run one after the other … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page, with the sources open: neither … | 6 pages, each of 400 to 700 words and at least 5 citations. Counted from the labels in section 1 of the … |
-| N-30d | [Followers of the indigenous beliefs, Ahmadi, Shi'i](N-30d-beliefs-and-communities-of-faith.md) | N-09; N-09a | every other order of group B but N-30a to N-30d: these four run one after the other … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page, with the sources open: neither … | 3 pages, each of 400 to 700 words and at least 5 citations. Counted from the labels in section 1 of the … |
+| N-30b | [Peoples from Madura to Makassar: Madurese, Balinese, Dayak, Bugis, Makassar](N-30b-peoples-from-madura-to-makassar.md) | N-09; N-09a; N-30a | every other order of group B but N-30a to N-30d: these four run one after the other … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page, with the sources open: neither … | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the labels in section 1 of the … |
+| N-30c | [Peoples of the east and of the towns: Moluccan, Wandan, Papuan, Chinese Indonesian, Hadrami Arab, Indo-European](N-30c-peoples-of-the-east-and-of-the-towns.md) | N-09; N-09a; N-30b | every other order of group B but N-30a to N-30d: these four run one after the other … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page, with the sources open: neither … | 6 pages, each of 400 to 700 words and at least 5 citations. Counted from the labels in section 1 of the … |
+| N-30d | [Followers of the indigenous beliefs, Ahmadi, Shi'i](N-30d-beliefs-and-communities-of-faith.md) | N-09; N-09a; N-30c | every other order of group B but N-30a to N-30d: these four run one after the other … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page, with the sources open: neither … | 3 pages, each of 400 to 700 words and at least 5 citations. Counted from the labels in section 1 of the … |
 | N-31 | [Scripts and languages](N-31-scripts-and-languages.md) | N-08; N-09; N-09a | every other order of group B; it shares `ingest/order.json`, `ingest/own-manifest.jsonl` … | Opus for the texts; Sonnet for the records | no; each text in a script is compared with its source letter by … | 10 scripts and 14 languages: 24 new pages. The scripts are counted from `docs/engineering/01-concept.md` … |
 | N-32 | [Verse](N-32-verse.md) | N-08; N-31 | every other order of group B; it shares `ingest/order.json`, `ingest/own-manifest.jsonl` … | Opus; the reader Opus | yes: every poem against both printed pages, letter by letter | the number of rows of `docs/work-orders/free-verse.md`, which N-08 makes. Four pairs of text and translation … |
 | N-40 | [Picture stories: the choice of the next nineteen](N-40-stories.md) | N-09; N-07 for the routes | every other order of group B; it shares `site/addresses.lock` | Opus | no: no story touches a subject of the frames | a list of 30 candidates; 19 are chosen, because the plan asks for 20 stories and the slice has one (`grep -n … |
@@ -59,7 +59,7 @@ kinds, the first letter is the kind of the record.
 | N-50a | [The killings of 1965 and 1966, and the years of detention](N-50a-the-killings-of-1965.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 3 pages and 2 cards; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the … |
 | N-50b | [Batavia in 1740, the Java War, the cultivation system, Lombok in 1894, Bali in 1906 and 1908](N-50b-colonial-wars-and-forced-crops.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 5 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the rows of the … |
 | N-50c | [The war of independence, 1945 to 1949; South Sulawesi; Rawagede](N-50c-the-war-of-1945-to-1949.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 3 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the … |
-| N-50d | [Aceh, 1873 to 2005; the Japanese occupation, 1942 to 1945](N-50d-aceh-and-the-japanese-occupation.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 3 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the rows of the … |
+| N-50d | [Aceh, 1873 to 2005; Japanese rule, 1942 to 1945](N-50d-aceh-and-japanese-rule.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 3 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the rows of the … |
 | N-50e | [May 1998; the laws on Chinese Indonesians; the transmigration](N-50e-may-1998-and-the-transmigration.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 3 pages; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from the rows of the … |
 | N-50f | [Maluku, Poso, Sambas and Sampit, Tanjung Priok](N-50f-maluku-poso-kalimantan-tanjung-priok.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 5 pages; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from the rows of the … |
 | N-51 | [Papua since 1962, the vote of 1969; East Timor, 1975 to 2002, the vote of 1999](N-51-papua-and-east-timor.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 4 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the … |
@@ -69,7 +69,7 @@ kinds, the first letter is the kind of the record.
 | N-54b | [How Islam came to the islands; the Padri War; traditionalists and modernists](N-54b-how-islam-came-and-the-padri-war.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 3 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from the … |
 | N-54c | [The Ahmadis and the Shi'a in the law of Indonesia; Aceh's religious law](N-54c-ahmadis-shia-and-religious-law.md) | N-09; N-09a; N-30d | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 3 pages; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from the rows of the … |
 | N-55 | [The Lombok treasure and its return; things taken in war; ancient human fossils; the dead in the customs of Toraja, Trunyan and Sumba](N-55-collections-remains-and-the-lombok-treasure.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from the … |
-| N-60 | [Maps of land and water](N-60-maps.md) | N-02; E-09 | every order of groups A and B after N-02; it changes no record | Sonnet | no | frame `[94.5,-11.5,141.5,6.5]` of `museum.json`, zooms 4 to 12; the number of tiles comes from the plan of … |
+| N-60 | [Maps of land and water](N-60-maps.md) | N-02; E-09; E-15 | every order of groups A and B after N-02; it changes `geop` of a few records of the slice … | Sonnet; Opus for the page | yes: a fresh reader looks at the moving map at four places, and uses … | the frame `[94.5,-11.5,141.5,6.5]` of `museum.json` with an edge of 2° and 1.5°, zooms 4 to 12: 11,778 tiles … |
 | N-61 | [The finding page: names, spellings, guides](N-61-search.md) | N-09; N-31 for the names of languages and scripts | every other order of group B; it changes `schema/search.json` and … | Sonnet | no | 45 guides, 20 typed queries, 40 known people (the plan of this museum; the floors of the slice are 1, 20 and … |
 | N-62 | [The passage service and its limits](N-62-graph.md) | N-09 | every other order of group B; it writes no file that they share but … | Haiku | no | the number of records after N-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and 289,000). … |
 | N-63 | [The chart, the landing pages and the crossings](N-63-landing-pages-and-home.md) | N-10, N-11, N-12, N-13, N-14, N-15, N-16, N-17, N-18, N-19, N-19a; N-20, N-21, N-22, N-23, N-24, N-25, N-26; N-09a | N-50a to N-55, N-61, N-62; it shares `site/strings/en.json` with N-64 | Opus for the words; Sonnet for the templates | no; a fresh reader comes in N-71 | the ten landing pages of `docs/engineering/03-information-architecture.md`, sections 2.1 to 2.6 and 2.28 to … |
@@ -195,7 +195,9 @@ Counted on 27 December 2026 at 01:15 UTC, in 34 manifest files, while the harves
 | `natural-earth`, `geoboundaries` | 9, 3 | for the map; `pd`; 2 `odbl`, 1 `cc-by` |
 | `jdih-kemenkeu`, `wipolex`, `un`, `government.nl`, `world-bank` | 5, 2, 5, 2, 2 | laws and official papers; the five of `un` are `read-only` |
 
-No line yet for `archive-org` (426 books are queued), Wikimedia Commons, OpenStreetMap as a whole, or any scanned book.
+| `openstreetmap` | 1 | the extract of Indonesia, `/Volumes/LaCie/country-museums/osm/extracts/indonesia.osm.pbf`, 2,367,359,975 bytes, planet of 21 December 2026; `odbl`. Its line came an hour after the count above |
+
+No line yet for `archive-org` (426 books are queued), Wikimedia Commons, or any scanned book.
 
 ### Read the state first
 
@@ -224,7 +226,8 @@ archive.org. So:
 ### What was asked of the ground work
 
 The list goes to the ground work with the pull request that brought this folder; no order waits for a row of it. An order asks again, by “Ask the ground
-work”, for what has not come. By subject:
+work”, for what has not come. The orders of the frames name each document with its author or office, its title and its date, in the table “Each account and its document”; for a paper that was asked, these come from
+general knowledge and are a help for the search: the paper itself decides. By subject:
 
 | Subject | What the harvest lacked on 27 December 2026 | Orders |
 |---|---|---|
@@ -234,6 +237,8 @@ work”, for what has not come. By subject:
 | 1942 to 1945 | dated statements of Japan; published words of forced labourers, of women forced into military brothels, and of internees | N-19, N-50d |
 | Aceh, Tanjung Priok, Maluku, Poso | findings of the National Commission on Human Rights; the agreements of Malino, December 2001 and February 2002 | N-50d, N-50f |
 | May 1998 | the report of the joint fact-finding team; the decision of 2014 on the word for Chinese Indonesians | N-50e |
+| The cultivation system | a study by a scholar, with an open licence or for reading; a published text of Javanese authors on the forced crops, if one is known | N-18, N-50b |
+| Colonial wars | a study of the war on Lombok in 1894, of Bali in 1906 and 1908, of the Aceh War and of the Padri War, for reading | N-18, N-50b, N-50d, N-54b |
 | Transmigration | the law of 1997, the reports of the World Bank, a published account of people who moved | N-50e |
 | Papua | a published account by Papuans of the vote of 1969; the laws on the new provinces | N-26, N-51 |
 | East Timor | Chega!; the report of the Commission of Truth and Friendship; the papers of the next passage | N-51 |
@@ -241,7 +246,9 @@ work”, for what has not come. By subject:
 | Faith and law | the decision 97/PUU-XIV/2016 of the Constitutional Court, the decision of 1965, the joint decree of 9 June 2008; dated opinions of Sunni bodies; own publications of Ahmadis, Shi'a and followers of the beliefs | N-30d, N-54b, N-54c |
 | Collections | the advice of the Dutch committee on colonial collections; Indonesia's statements on returns and on the Dubois collection | N-55 |
 | Own voices | Batak, Madurese, Dayak, Moluccan, Papuan, Hadrami Arab, Indo-European, Toraja, Sumba, Sasak, and the peoples of N-53 | N-30a to N-30d, N-53, N-55 |
-| Data | the 426 books; the sets of Commons; GLOBALISE and Dutch-Asiatic Shipping; the inscriptions of Aceh; an extract of OpenStreetMap; labels for the occupations of Wikidata; items for the Company, the spice trade and the coffee trade | N-02 to N-09, N-60 |
+| Data | the 426 books; the sets of Commons; GLOBALISE and Dutch-Asiatic Shipping; the inscriptions of Aceh; labels for the occupations of Wikidata; items for the Company, the spice trade and the coffee trade | N-02 to N-09, N-60 |
+| Typefaces | a face for the Makasar script (Noto Serif Makasar) with its licence file: the harvest has none | N-31 |
+| Texts of Wikisource | the harvest has only the index page, and not the text, of `ban/Babad_Bali_Dwipa`, `jv/Babad_Tanah_Jawi`, `ms/Karya_Hikayat_Raja-Raja_Pasai` and `ms/Karya_Sulalatus_Salatin` | N-16, N-24, N-50b, N-54a, N-54b |
 | Verse | free translations of the Gurindam, the Syair Perahu, the Wedhatama; the rights in Chairil Anwar's poems | N-32 |
 | Today | the lines of the passenger ships and ferries between the islands | N-19a |
 
@@ -249,7 +256,7 @@ work”, for what has not come. By subject:
 
 `un.org`, `documents.un.org`, `undocs.org` and `whc.unesco.org` are closed to our programs. Nobody opens them by a machine. The founder saves papers by hand from a
 list that the ground work keeps. An order names a paper by its number, asks the ground work for it, **and never waits for it.** The page says what it can say
-without the paper, and its closing part names the gap: “The museum has not read <number> yet.” A finding of the United Nations may stand on a page through another open source that prints it, and the
+without the paper, and its closing part names the paper: “The museum has not read <number> yet.” (That is a missing paper of the core. A missing account has the sentence of “A framed page”, step 4.) A finding of the United Nations may stand on a page through another open source that prints it, and the
 page then names both.
 
 | Paper | On 27 December 2026 | Orders | What the page tells without it |
@@ -263,7 +270,7 @@ page then names both.
 | S/RES/384 (1975), S/RES/389 (1976) | held | N-51 | - |
 | S/1999/944, the result of 30 August 1999; E/CN.4/2000/44 | held, `sources-raw/read-only/un/` | N-51 | - |
 | S/RES/1338, 1410, 1599, 1704 | held | N-51 | - |
-| The agreements of 5 May 1999; S/RES/1236, 1246, 1257, 1262, 1264, 1272 (1999), 1319 (2000), 1392 (2002) | asked | N-51 | N-51, step 6, says it for each |
+| The agreements of 5 May 1999; S/RES/1236, 1246, 1257, 1262, 1264, 1272 (1999), 1319 (2000), 1392 (2002) | asked | N-51 | N-51, step 9, says it for each |
 | S/RES/1438 (2002), on the bombing at Kuta | asked | N-52 | the day, the place and the count, from the judgment |
 
 `modern/un/indonesia-un-read-and-cite.json` holds addresses. They are links for a visitor and no sources.
@@ -311,7 +318,7 @@ answer: finish the order without the material, or take the next one. Never start
 
 ### Run an import
 
-1. `node .engine/bin/museum.ts private:check`. If a list is missing, stop: an import without the lists does not run.
+1. `node .engine/bin/museum.ts private:check --on <today>`. If a list is missing, stop: an import without the lists does not run.
 2. Write the settings file of the order, and add its step to `ingest/order.json` at the place that the order names.
 3. `node .engine/bin/museum.ts ingest --plan --blocked-report "$MUSEUM_WORK/blocked.json"`. Compare the plan with the
    numbers of the order. A plan writes no record.
@@ -320,7 +327,7 @@ answer: finish the order without the material, or take the next one. Never start
    work folder and is never copied, quoted or committed.
 6. Run the same import again. It must change no file (`git status --short` prints the same list).
 7. `node .engine/bin/museum.ts flags:lock`, and commit `schema/flags.lock.json`.
-8. `npm run check`, then `node .engine/bin/museum.ts private:check` once more; commit `ingest/reports/private-lists.json`.
+8. `npm run check`, and before it `node .engine/bin/museum.ts private:check --on <today>` once more; commit `ingest/reports/private-lists.json`.
    The report gives **one number** for all private lists together, and never an id or a name.
 9. A row of `schema/former.json` that an order asks for is written now, after the import, because the import writes rows of its own into the same file.
 
@@ -330,14 +337,17 @@ A record under `data/` is never changed by hand. A wrong group, voyage, name or 
 
 | The record comes from | The row stands in |
 |---|---|
-| `ingest/places` | `keep`, `leave_out` or `contested` of `ingest/places.json` |
-| `ingest/wikidata` | `keep`, `leave_out` or `contested` of `ingest/wikidata.json` |
+| `ingest/places` | `keep`, `leave_out` (places alone) or `contested` of `ingest/places.json` |
+| `ingest/wikidata` | `keep` or `contested` of `ingest/wikidata.json`; `leave_out` for a state, a monument or a work alone |
 | an importer of objects | `places`, `home` or `elsewhere` of `ingest/objects.json` |
 | a list by hand (`ingest/selected-…`) | that list in `ingest/selected/` |
 | any of them, for one label, name, date or relation that a book or a page proves | `schema/record-fixes.json`, with its evidence (the keys stand in the engine's `tools/ingest/lib/fixes.ts`) |
 
 `prov.by` of the record names its importer. Then run the import as “Run an import” says, and commit the settings and the changed records together: these are the
-only lines of `data/` that an order of group B changes. More than ten repairs of one kind are one fault of a setting: write it as one row for `museum` into
+only lines of `data/` that an order of group B changes. **Nobody reads from this repository who was left out.** The engine leaves out whom it must. No settings file, table, question, report, proof, commit message or pull request names a person who has no
+record, by name, by number or by label, with a reason or without one; the same holds for an organisation and for an attack. `leave_out` never holds a person. A person who is tied wrongly to this land is
+repaired by the tie, in `schema/record-fixes.json`, with the source that shows it; if that does not suffice, one neutral row for `engine` in `docs/work-orders/QUESTIONS.md` says that a record of this order needs a
+look, and the number stays in `$MUSEUM_WORK`. A list of what is missing names states, places, buildings and works; all others are one number without a reason. More than ten repairs of one kind are one fault of a setting: write it as one row for `museum` into
 `docs/work-orders/QUESTIONS.md` instead.
 
 ### Files that several orders write
@@ -348,13 +358,20 @@ The engine's README has a part with this name; it binds. In this museum these fi
 |---|---|---|
 | `ingest/order.json`, `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json` | N-02 to N-09, N-30a to N-30d, N-31, N-32, N-50a to N-55, N-65, N-80, and an order that repairs a record | the later one merges `main`, keeps every step, and runs the import and `flags:lock` again; the last three files are never merged by hand |
 | `ingest/own-manifest.jsonl` | N-01 makes it; every order that opens a page outside the harvest | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
-| `ingest/maps.json` | N-02 begins it, N-60 | N-60 adds keys and leaves the three of N-02 |
+| `ingest/maps.json` | N-02 begins it, N-60 | N-60 adds keys, keeps `zooms` and `units`, and takes `frame` out |
+| `ingest/frames.json` | N-30a to N-30d, N-50a to N-55 | `{"<id>":"<slug of the frame>"}`: a line for each imported record whose page goes in; sorted by id; add lines, change no other |
+| `ingest/reports/private-lists.json` | every order that changes something in `content/`, `data/`, `schema/`, `ingest/` or `site/` | never merged by hand: merge `main`, then `private:check --on <today>` |
+| `schema/sources.json`, `data/source/` | N-01, and every order that cites a new source | add rows, sorted by id; then the step `base` of the import, again after `main` was merged |
+| `schema/own-voice.json` | N-04 writes it first; every order that needs a settled name | add rows, sorted by `name`; merged row by row |
+| `ingest/selected/first.json` | N-03, N-05, N-60 | each its own rows; the later one merges `main` first |
+| `site/check-pages.json` | N-05, N-09a, N-60, N-70 | add lines |
+| `site/promises.json` | N-07, N-09a, N-30a to N-30d, N-31, N-60 | each its own line: “What the museum promises” |
 | `schema/former.json` | N-03, N-05, N-80, and an order that renames an id | add rows, after the import; no row is ever taken out |
 | `ingest/selected/communities.json`, `data/group/` | N-30a, N-30b, N-30c, N-30d | one after the other, in this order |
-| `ingest/places.json`, `ingest/wikidata.json`, `schema/record-fixes.json` | N-02, N-04, N-05, N-09, then any repair | add rows, change no other row; an order of the frames takes its own rows out of `contested` |
+| `ingest/places.json`, `ingest/wikidata.json`, `schema/record-fixes.json` | N-02, N-04, N-05, N-09, then any repair | add rows, change no other row; nobody takes a row out of `contested` |
 | `schema/voyages.json` | N-10 to N-19a | each its own row |
 | `schema/perspectives.json`, `content/reviews/pages.json` | N-30a to N-30d, N-50a to N-55 | add rows, change no other row |
-| `site/data/pages.json` | N-09a makes it; the voyages and the frames; N-63 | add rows; N-63 comes last |
+| `site/data/pages.json` | the pull request 18 of this museum brings it, N-09a adds `quiet`; the voyages and the frames; N-63 | add rows; N-63 comes last |
 | `site/addresses.lock` | every order that makes a page | never merged by hand: merge `main`, build, `addresses:lock` |
 | `site/strings/en.json` | N-01, N-02, N-09a, N-63, N-70 | add lines |
 | `docs/work-orders/STATE.md`, `docs/work-orders/QUESTIONS.md` | every order | its own line or row |
@@ -374,7 +391,8 @@ node docs/work-orders/waiting.mjs met            # the pictures of one source
   citations. `wc -w` counts all of these and is not used.
 - **A source** in `proof.py cited` is one record of `data/source/`: ten articles of one encyclopedia are one source.
 - **A table that “Done when” names** stands in `docs/work-orders/proof/`, in the file that the row names, not in the pull request. Its last column holds the answer, and
-  an empty last cell is an open row. Such a table names records by id. It holds no name of a private list and no name that the hard block catches.
+  an empty last cell is an open row. Such a table names records that are there, by id. It holds no name of a private list, no name that the hard block catches, and nobody who has no record.
+- **A page that waits** (“A framed page”, step 4) is passed over by `words`, `cited`, `views`, `parts` and `table` when its id with the class has a row in `docs/work-orders/QUESTIONS.md`; without the row they fail. `table <file> <n> <text> …` asks for n rows for each text that goes in.
 
 ### The look at a picture
 
@@ -402,6 +420,12 @@ text is written for it, and no check says so (the engine's `site/lib/floor.ts`).
 `dist/<class>/<slug>/index.html` is there for each page that it writes. A page that was opened alone gets its line in `ingest/own-manifest.jsonl` and its
 file in `MUSEUM_OWN_RAW`; its host's `robots.txt` is read first. `schema/closed-sites.json` names the hosts
 that are closed to us. No identifier is typed: it is read from the file that stands beside it.
+
+**A new source is three things in one commit:** its row in `schema/sources.json` (`id`, `kind`, `label`, `desc`, `lic`, `publisher`, `url`, `terms`), the import of the step `base` (`node .engine/bin/museum.ts ingest base --on
+<today>`), which writes `data/source/schema-00.jsonl`, `ingest/stamps.json` and `ingest/state.json`, and `private:check --on <today>`. After `main` was merged the step runs again. An article of Wikipedia is no new
+source: `source/wikipedia-en` is one row for all.
+
+**A record under a frame** has its frame in its own row: `"x":{"frame":"<slug>"}`; a record of an importer gets a line in `ingest/frames.json` instead, and then an import. Only a page that goes in gets either.
 
 **A record by hand is complete:** `id`, `kind`, `label`, `desc`, its `tie` or its other bond to the land, and `src`. The order gives them. A source has also `lic`, `publisher` and `url`. **The rule for the
 licence of a page that an order opens itself:** the class is what the page or its work states in words; a page that states nothing is `read-only`, and nothing of it is copied; a law, a judgment or an official speech of
@@ -457,15 +481,16 @@ Every order N-10 to N-19a makes these, for one voyage. The pages are the types o
 1. **The years.** Read the row of the voyage in `schema/periods.json`, as N-01 wrote it. If the records of the first import contradict a limit, stop and ask: the years of the
    voyages are the concept's.
 2. **The harbours,** in `schema/voyages.json`, under the id of the voyage. The shape is that of the slice's row: `harbours` with `place`, `why`, `src`, and `carried` and `days` where a source
-   gives them; `order` with the sentence that says whose order it is, and its source. A harbour without a source for its cargo has no `carried`. No distance or number of
+   gives them; `order` with the sentence that says whose order it is, and its source. A harbour without a source for its cargo has no `carried`. Three harbours or more; where the sources name fewer, one row in
+   `docs/work-orders/QUESTIONS.md` has the id of the voyage and the reason. No distance or number of
    days is worked out by us.
 3. **The text of the voyage,** 600 to 900 words by `proof.py words`, at least 10 citations from at least 4 sources (the floors are 300 words and 5 citations). In this order: what
    changed at the beginning; what sailed, and with which wind; how people lived; who ruled, and where; what was made and what remains; what is not known; what came next. It names at least one
    place in each island group that has records of the voyage, from west to east, and says which groups have “nothing recorded yet”. **The first words are never “The era”:** the page sets them after a year.
 4. **The accounts** of this order in `docs/work-orders/accounts.md`, all of them.
-5. **The names that the page must hold.** Each name of the order has a page, or a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason, and stands in the
-   pull request under “Not in the import”. Nobody adds one from memory. A name that a frame governs has no page until its framed page is read: its row says so.
-6. **The tension cards** that the order names, in `content/tensions/<slug>.json`, and their place in `cards` of `site/data/pages.json`. A card waits until its line stands in
+5. **The names that the page must hold.** Each name of the order has a page, or a row in `docs/work-orders/QUESTIONS.md` with the id of its record. A state, a place, a building or a work without a record may stand there by its name. **A person or an event without a
+   record stands nowhere;** the pull request gives one number for all of them. Nobody adds a name from memory. A record that a frame governs has no page until its framed page is read: its row says so.
+6. **The tension cards** that the order names, in `content/tensions/<slug>.json`, and their place in `cards` of `site/data/pages.json`, by the full id of the record. A card waits until its line stands in
    `content/reviews/pages.json`.
 7. **The lead picture,** at most one: a picture that passed its look, of a place or an object, never under a frame, never a person who is never shown. Without one the page is complete.
    This museum has no seals and no notes in a margin.
@@ -488,17 +513,25 @@ Every order N-20 to N-26 makes these, for one island group. The pages are the ty
 The orders N-30a to N-30d and N-50a to N-55 make framed pages (`docs/engineering/03-information-architecture.md`, sections 2.25 and 2.26). The pattern for kind A, for its form and not for its
 lengths, is `content/en/event/banda-1621.md`, its frame in `schema/perspectives.json` and its line in `content/reviews/pages.json`. The slice has no finished card.
 
-1. **Write the frame** into `frames` of `schema/perspectives.json`: `frame`; `kind`; `order` as the table of the order gives it (`modern` for the kinds A, B and C, `ancient` or `islamic` for E, none for D, F and G); `labels`: only the accounts that the page has, because the check
-   asks for each label of the frame, in the order of the row; `left_to_others`, `way_out`. Add each label that is new to `labels`; only labels of
-   `docs/engineering/05-editorial-frames.md`, section 1.
+1. **Write the frame** into `frames` of `schema/perspectives.json`: `frame`; `kind`; `order` as the table of the order gives it (`modern` for the kinds A, B and C, `ancient` or `islamic` for E, none for D, F and G); `labels`: each label of the row that has an account on the page, and
+   the needed one whose account is a stated gap, in the order of the row; `left_to_others`, `way_out`. Add each label that is new to `labels`; only labels of `docs/engineering/05-editorial-frames.md`, section 1. **Then give the record its frame:** a record by hand has `"x":{"frame":"<slug>"}` in its
+   row; a record of an importer gets one line in `ingest/frames.json`, `{"<id>":"<slug>"}`, and then an import. While the page waits for its readers it has the flag `below-floor` too. The flag `contested` is never taken away.
 2. **The agreed core:** 300 to 600 words of dated facts and counted figures, each figure with who counted it and when,
    and the range where counts differ. Its last paragraph says how the subject is remembered.
-3. **The accounts,** each under `:: view <label>`, 100 to 200 words each, the longest at most one and a half times the
-   shortest, as an aim (19). Each has its own `{cite:…}`, from a source **of its holder**: a published statement of that state with its
-   date, or a publication of that community.
-4. After `:: end`: **every account of the row that is missing, by its label, and why** ("The museum has read no source of
-   its own for the … account yet"). A missing account is never filled from another's words. A page with fewer than two
-   accounts is not published; it stays a branch, and the question goes to `docs/work-orders/QUESTIONS.md`.
+3. **The accounts,** each under `:: view <label>`, 100 to 200 words each, the longest at most one and a half times the shortest, as an aim (19). **Each has its document,** which the order names: a published statement of that
+   state with its date, a judgment, a study, a text of that community. Its first sentence names and dates the text: “In the Babad Dipanegara, which the prince wrote in Manado in 1831 and 1832 and which Peter Carey translates, …”. The writer
+   opened the document; a position that is known only through another's words is no position.
+4. **Whose words are they?** An own account of a community comes from a text whose author or publisher belongs to it, also when a scholar prints it: then the page names both. The words of a colonial officer, a traveller, a
+   missionary or a novelist from outside are never one. The order says yes or no for each source. **What is missing:**
+   - **Three kinds of account are needed:** the academic view; the official position of the state whose act or claim the page tells; the own account of each people that suffered it. A finding of a court or a commission is needed only
+     where it is the only source of the core. Every other label of the row is **wished**: a third state, a second community, a holder, a neighbour. The order says which is which, with the document of each.
+   - **The first step of the order looks for each missing needed account, for real,** before anything is written, and the pull request says where.
+   - **One needed account without a source** is the one gap that may be stated. It stands under its label, in its place, with one sentence that begins exactly “The museum has found no published text of”, for example: “The museum has found
+     no published text of Papuans on the vote of 1969.” It has no citation, the readers answer `gap-stated`, and nothing fills it from another's words.
+   - **A wished account without a source** is no gap and never makes a page wait: its label is not in the frame of this page, and the closing part says in one sentence whose account the museum has not read. A card leaves out its reading.
+   - **Two needed accounts without a source,** fewer than two accounts with a source, or a missing own account on a page of kind D: **the page waits, and it leaves nothing half done.** No text, no row in `frames`, no `x.frame`, no line in
+     `ingest/frames.json`, no card and no `x.tensions` is committed. The record keeps `below-floor` and `contested`; it has no page and no link. One row in `docs/work-orders/QUESTIONS.md` has its id with the class
+     (`event/batavia-in-1740`) and names the document that is wanted. The other pages of the order are merged without it. The proofs of `proof.py` pass over a page with such a row.
 5. **The words that people use:** each word that the row leaves to others, with who uses it and a source.
 6. **A doubt that a cited source states** about the page's central fact is told in the core and attributed.
 7. **A source is read to its outcome.** A judgment is cited with its appeal, a claim with its answer, a count with its
@@ -521,7 +554,7 @@ lengths, is `content/en/event/banda-1621.md`, its frame in `schema/perspectives.
     - **Test 4:** a card, and a sentence, gives the weight that its source gives. Two names against two is a claim about weight.
     - **Test 5:** a scholar or a speaker who is known only through another book is given as such.
 14. **From the readers of other framed pages:**
-    - What a historian reports of a chronicle stands under the academic label. The account of a community stands only on that community's own published words.
+    - What a historian reports of a chronicle, in the historian's own words, stands under the academic label.
     - One historian is no consensus: with one, the label is `Academic debate`, or the sentence names the historian in the core.
     - The person who gave an order, the deed itself, and those who survived are named when a source names them.
     - A day that only a statement of Wikidata without a reference gives is no fact.
@@ -530,16 +563,56 @@ lengths, is `content/en/event/banda-1621.md`, its frame in `schema/perspectives.
 16. The own account of a people is labelled “The <people> community's own account”, in the exact words of the order's table.
 17. **The eight questions on violence** stand in every order whose page tells of killing, war or forced labour, with a table in which each answer is shown. They come from the readers of `event/banda-1621`: who gave the
     order; what was done, torture included, in plain words; who counted each number; how many were left; what came after; where the descendants live and what they say in their own published words; “genocide” only in the
-    mouth of the one who uses it; a gap for each official position that the museum has not read.
+    mouth of the one who uses it; the date of each official position, and the one gap that is stated.
 18. The slice's page shows the form. Its accounts have 244 and 132 words, and it stays as it is: two readers passed it.
 19. **The lengths of the accounts are an aim, not a gate.** 100 to 200 words, and no account more than 1.5 times as long as another. An account may be shorter when its sources say no more, and the page then says so. `proof.py views` prints
-    WARNING and does not fail; the pull request gives the reason for each warning. The length of the core, a citation in each account and two accounts or more stay gates.
+    WARNING and does not fail; the pull request gives the reason for each warning. The length of the core, a citation in each account (or the sentence of the gap) and two accounts or more stay gates.
+
+### Which framed pages would wait today
+
+Counted from the tables of the orders on 27 December 2026. **It is a warning and no decision:** the first step of each order looks for what is missing, and may fill it.
+
+- **Would wait,** 25 of the 42 pages of N-50a to N-52 and N-54a to N-55: `event/the-night-of-30-september-1965`, `event/batavia-in-1740`, `topic/the-cultivation-system`, `event/the-war-on-lombok-in-1894`, `event/bali-in-1906-and-1908`, `event/rawagede-on-9-december-1947`, `event/the-aceh-war`, `event/japanese-rule-1942-to-1945`, `topic/the-laws-on-chinese-indonesians-1959-to-1967`, `topic/the-transmigration-programme`, `event/maluku-1999-to-2002`, `event/poso-1998-to-2001`, `event/sambas-in-1999`, `event/sampit-in-2001`, `event/tanjung-priok-in-1984`, `event/the-bombing-at-kuta-on-12-october-2002`, `topic/bombings-since-2000`, `topic/borobudur-and-prambanan-in-faith-and-story`, `topic/the-queen-of-the-south-sea`, `event/the-padri-war`, `topic/traditionalists-and-modernists`, `topic/ahmadis-in-indonesian-law`, `event/the-lombok-treasure-and-its-return`, `topic/things-taken-in-war`, `topic/ancient-human-fossils-of-java`.
+- **Go on,** 17, some with one stated gap: `event/the-killings-of-1965-and-1966`, `topic/the-years-of-detention-after-1965`, `event/the-java-war`, `event/the-war-of-independence-1945-to-1949`, `event/south-sulawesi-in-1946-and-1947`, `event/the-conflict-in-aceh-1976-to-2005`, `event/may-1998`, `event/the-vote-of-1969-in-papua`, `topic/papua-since-1962`, `event/east-timor-1975-to-1999`, `event/the-vote-of-30-august-1999`, `topic/the-nine-saints-of-java`, `topic/the-first-kings-of-the-chronicles`, `topic/how-islam-came-to-the-islands`, `topic/shia-in-indonesian-law`, `topic/religious-law-in-aceh`, `topic/the-dead-in-the-customs-of-toraja-trunyan-and-sumba`.
+- **Of the 19 pages of N-30a to N-30d,** 6 would wait for an own account: `group/madurese`, `group/dayak`, `group/moluccans`, `group/hadrami-arab-indonesians`, `group/indo-europeans`, `group/ahmadis-of-indonesia`. The pages on the Batak and the Minangkabau go on when a source says that the author of their novel belongs to them.
+- The pages of N-53 are chosen by their own published text, so none is on this list.
 
 ### The readings of a tension card
 
-The check of a card wants each reading under a label of the closed list, and asks for no order. What section 5 of the frames calls a “holder's statement”, the poem of 1365 or the
-transfer of 1949 is no label: it stands in `agreed`, attributed and dated. A count stands under the label of who counted. A card is a file `content/tensions/<slug>.json` with `by`, `written`, `question`,
-`agreed`, `open` and `readings`; each reading has `label`, `text` and its citation, as the engine's check of the cards reads them.
+A card is a file `content/tensions/<slug>.json`. `agreed` and `open` are plain texts. Each reading has `label`, `says` and `sources`, and no other key; one label may stand twice. **The readings stand in the order in which the accounts stand on the
+page of the card.** What section 5 of the frames calls a “holder's statement”, the poem of 1365 or the transfer of 1949 is no label: it stands in `agreed`, attributed and dated. A count stands under the label of who counted. One whole example, for
+the form and not for its words:
+
+```json
+{"by":"Claude Opus 5.6","written":"2027-01-05",
+ "question":"How did Islam come to the islands?",
+ "agreed":"The oldest dated Muslim gravestones of the islands that the museum has read stand on the north coast of Sumatra. The first sultan of Pasai died in 1297.",
+ "open":"Who brought the faith, from which land, and why rulers took it up.",
+ "readings":[
+  {"label":"As Sunni tradition tells it","says":"The chronicle of the kings of Pasai tells that the first ruler took up Islam after a dream.","sources":["source/wikisource"]},
+  {"label":"Academic debate","says":"One scholar reads the stones as a sign of traders from Gujarat; another finds older stones and points to South India.","sources":["source/biostor-283431"]}]}
+```
+
+The ids in `sources` stand in `data/source/`. The card is tied to its page in `cards` of `site/data/pages.json`, by the full id: `{"cards":{"topic/how-islam-came-to-the-islands":["how-islam-came-to-the-islands"]}}`. Its checks are `check frames`
+and `check second-reader`; there is no `check tensions`. A card of a page that waits is not committed.
+
+### Settled names that hold a refused word
+
+The engine refuses 16 words in the museum's own voice, also in the label of a record: genocide, massacre, martyr, terrorist, traitor, liberation, occupation, conquest, uprising, rebellion, revolution, regime, coup, invasion, pacification,
+relocation (`schema/own-voice.json` of the engine). `check own-voice` stops the build at one. For every order:
+
+- **An official name** of a state, a party, an army, a treaty, a holiday or an institution that holds such a word goes into the museum's own `schema/own-voice.json`: `{"names":[{"name":"<letter for letter>","why":"<whose official name it is>"}]}`.
+  N-04 writes the file first; later orders add rows.
+- **The label of an event** that merely needs the word gets plain words, by a row in `labels` of `schema/record-fixes.json`: who did what, where, when. N-04 has the list for the events of the import.
+- **A name that one side gives to an event** is no settled name: it stands inside the labelled account of that side.
+- Such a word is not repeated in `left_to_others` of a frame when a settled name on that page holds it.
+- “Occupation” in the frame “The Japanese occupation” is the name of a row and stands on no page: the page is called “Japanese rule, 1942 to 1945”.
+
+### What the museum promises
+
+`site/promises.json` says what the smoke test of a deploy asks for: the families of pages, the search, the map, the pictures, the texts, the graph. An order that adds or takes away a family of pages, or a file that a page reads, changes its
+line in the same pull request, and `node .engine/tools/deploy/smoke.mjs --files-only` passes after the build. N-09a adds `event`, N-07 `route`, the first page of N-30a to N-30d `group`, N-31 `script` and `topic`, N-60 the map. A family is
+added with its first page and never before: the test asks for one page of each.
 
 ### Papua and East Timor on a map
 
@@ -563,8 +636,12 @@ A builder opens no issue in another repository. A finding about the engine goes 
 
 ### The proof of a content order
 
+**A change in `content/`, `data/`, `schema/`, `ingest/` or `site/` makes `npm run check` fail** (its check `private-lists`) until the mark is new. So every order runs `private:check` first, commits `ingest/reports/private-lists.json`, and runs both
+again after `main` was merged in. The command reads the private lists; the order does not, and no order “needs” them.
+
 | Command | Result |
 |---|---|
+| `node .engine/bin/museum.ts private:check --on <today>` | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check` | passes |
 | `npm run build`, then `npm run check:built` | both pass |
 | `npm run check:browser` | passes |
@@ -575,6 +652,6 @@ A builder opens no issue in another repository. A finding about the engine goes 
 ### Hand back, in every order
 
 The pull request in `amado2k5/indonesia-museum` from the branch `wo/<id>-<short-name>`: the state of the harvest and the day;
-the numbers of "Done when", each copied from a command; what the second reader found and what was repaired; what is "Not in
-the import"; the request that was sent to `ground-work`. In the same pull request, the order's line in
+the numbers of "Done when", each copied from a command; what the second reader found and what was repaired; how many names
+of the order have no record, as one number; the request that was sent to `ground-work`. In the same pull request, the order's line in
 `docs/work-orders/STATE.md`: state, pull request, and the numbers in one line.
