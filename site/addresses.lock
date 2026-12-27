@@ -59,10 +59,15 @@
 /pile/place/s/
 /pile/route/
 /pile/source/
+/pile/source/a/
+/pile/source/c/
 /pile/source/g/
+/pile/source/h/
 /pile/source/i/
+/pile/source/kind/article/
 /pile/source/kind/book/
 /pile/source/kind/dataset/
+/pile/source/kind/document/
 /pile/source/kind/museum-collection/
 /pile/source/kind/reference/
 /pile/source/kind/web-page/

@@ -12,6 +12,7 @@
   "work": "/work/",
   "story": "/story/",
   "pile": "/pile/",
+  "group": "/group/",
   "about": "/about/"
  },
  "search": ["/search/index.json"],

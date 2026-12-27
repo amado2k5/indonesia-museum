@@ -11,6 +11,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "first"
+  },
+  {
+   "name": "communities",
+   "run": "selected",
+   "stage": "library",
+   "list": "communities"
   }
  ]
 }

@@ -99,6 +99,36 @@
    "url": "http://www.saburomedia.com/2022/06/22/hijrah-orang-wandan-400-tahun-meningalkan-fukarndan/",
    "publisher": "SABUROmedia",
    "terms": "No licence stated. Read and cited, not copied."
+  },
+  {
+   "id": "source/mk-97-2016",
+   "kind": "document",
+   "label": "Constitutional Court of Indonesia: decision 97/PUU-XIV/2016 (7 November 2017)",
+   "desc": "The decision on “religion” and “belief” in the law on the registration of residents, in Indonesian; pages 1, 2, 4 to 9 and 152 to 155; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://www.mkri.id/public/content/persidangan/putusan/97_PUU-XIV_2016.pdf",
+   "publisher": "Mahkamah Konstitusi Republik Indonesia",
+   "terms": "No licence stated. Read and cited, not copied."
+  },
+  {
+   "id": "source/mackowiak-2024",
+   "kind": "article",
+   "label": "Anna M. Mackowiak: Christian and Indigenous, article 1112 in Religions (2024)",
+   "desc": "A study of funerals in Toraja and of who calls them religion or culture; pages 3, 4 and 10 to 12. The author writes the name with an accent on the first c, which the typefaces of this museum do not hold; read on 26 December 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel15091112",
+   "publisher": "MDPI",
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/van-der-veen-1966",
+   "kind": "book",
+   "label": "H. van der Veen: The Sa’dan Toradja Chant for the Deceased (1966)",
+   "desc": "The chants in Toraja with an English translation; pages 1 to 12, 29 and 34 to 36; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://library.oapen.org/handle/20.500.12657/32229",
+   "publisher": "Martinus Nijhoff, for the Koninklijk Instituut voor Taal-, Land- en Volkenkunde",
+   "terms": "Open access in the OAPEN library; read and cited only"
   }
  ]
 }

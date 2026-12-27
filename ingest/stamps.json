@@ -4,13 +4,18 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "f15d0ae1f9f4714c64e14fdb6c535b66a0dafe585e5599a79c52913730d0f54b",
+   "inputs": "e77fb45653aeb6d4bc55973b2c820d894a3d0649a703b7ad1dac1ecd3f41caf7",
    "after": ""
   },
   {
    "name": "first-records",
-   "inputs": "3f76d4439d9de26b9a6ad0a17aeb6c1da6d24fba47394845d70078cf7c711eb8",
-   "after": "b5d5bfa307d76cd738adcb9118817bb326f5992fb8828ac4c60494a0ca03c77f"
+   "inputs": "35c6374212a279d7ce66f02cc4631506508d9eb3c42d6f9d6985ce49fcdd7ee1",
+   "after": "23af89e7953ec0d468df1c6c0a8394ae296859174a14c43cf134aa35740e1ef9"
+  },
+  {
+   "name": "communities",
+   "inputs": "bc0394ff8fb124d52a7ce65df2e7701cb8110e5c2125242c41fb1c6c53ddcd80",
+   "after": "8d667554d230b81c3693ce3a4c2cda115ac7d59bc5203098444e8a528baee69f"
   }
  ]
 }

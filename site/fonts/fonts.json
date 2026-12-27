@@ -4,9 +4,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/literata-regular-latin-530ddefc8f.woff2",
-  "bytes": 12556,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+201C-201D",
+  "file": "text/literata-regular-latin-f5920cbf71.woff2",
+  "bytes": 12552,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -17,9 +17,9 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/literata-italic-latin-46536ee23d.woff2",
-  "bytes": 13120,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+201C-201D",
+  "file": "text/literata-italic-latin-b7a1f62f83.woff2",
+  "bytes": 13140,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -30,9 +30,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/literata-bold-latin-c46194661c.woff2",
-  "bytes": 13416,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+201C-201D",
+  "file": "text/literata-bold-latin-bd796ff4ce.woff2",
+  "bytes": 13468,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -43,9 +43,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/plus-jakarta-sans-regular-latin-9b501aebfa.woff2",
-  "bytes": 6700,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+201C-201D",
+  "file": "text/plus-jakarta-sans-regular-latin-f991f06d7f.woff2",
+  "bytes": 6736,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -56,9 +56,9 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/plus-jakarta-sans-600-latin-ed653805bc.woff2",
+  "file": "text/plus-jakarta-sans-600-latin-1a8da13c24.woff2",
   "bytes": 6972,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+201C-201D",
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
