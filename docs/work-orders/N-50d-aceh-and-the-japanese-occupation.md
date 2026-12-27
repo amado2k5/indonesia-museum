@@ -23,14 +23,14 @@ The Aceh War, the later conflict in Aceh and the Japanese occupation have their 
 
 - **The frames of this order:**
 
-1. **The row “Aceh, 1873 to 2005”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “Aceh, 1873 to 2005”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: A.
    - The agreed core is taken from: Dutch and Indonesian official records; the agreement signed at Helsinki in August 2005; counts with who counted.
    - Perspectives, in this order: Findings of the National Commission on Human Rights; Academic consensus; Official positions of Indonesia and the Netherlands; Acehnese account.
    - The museum's own words: "the Aceh War" for 1873 to the 1910s; "the conflict in Aceh, 1976 to 2005"; the Free Aceh Movement is named, because the state signed the agreement of 2005 with it and it became a legal party.
    - Left to those who use them: "separatist"; "rebel"; "holy war" in the museum's voice; "pacification".
 
-2. **The row “The Japanese occupation, 1942 to 1945”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+2. **The row “The Japanese occupation, 1942 to 1945”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: A.
    - The agreed core is taken from: Japanese, Dutch and Indonesian records; counts of forced labourers and of the camps, with who counted.
    - Perspectives, in this order: Academic consensus; Official positions of Indonesia, Japan and the Netherlands; accounts of the forced labourers, of the women forced into military brothels, and of the internees.
@@ -68,7 +68,7 @@ The Aceh War, the later conflict in Aceh and the Japanese occupation have their 
    |---|---|---|---|
    | `event/the-aceh-war` | `war` | The war of the Netherlands on Aceh, from 1873 to the 1910s | `["separatist", "rebel", "holy war", "pacification"]` |
    | `event/the-conflict-in-aceh-1976-to-2005` | `event` | The conflict between the state and the Free Aceh Movement | `["separatist", "rebel", "holy war", "pacification"]` |
-   | `event/the-japanese-occupation-1942-to-1945` | `occupation` | The years in which Japan ruled the islands | `["comfort women", "liberation from the Dutch"]` |
+   | `event/the-japanese-occupation-1942-to-1945` | `event` | The years in which Japan ruled the islands | `["comfort women", "liberation from the Dutch"]` |
 5. **The eight questions of a page on violence.** They come from the readers of `event/banda-1621`. Answer them for each page in the table `docs/work-orders/proof/N-50d-violence.md`: page, question, the sentence of the page that answers it with its source, or the sentence that names the gap, and last the second reader's word.
 
    1. Who gave the order, by name and office, and with which paper?

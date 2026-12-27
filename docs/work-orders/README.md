@@ -9,6 +9,9 @@ its words are used to the letter. An order that begins writes its line in `STATE
 **What binds an order is its own text and this file.** A year, a name or a title that stands in an order without a source beside it is a help for the search, not a
 fact: it goes onto a page only from a source that was read.
 
+**The rows of the frames in these orders** are copied from the pull request 16 (branch `align-docs`, commit `a0fc271`), which was open on 27 December 2026. Where the file on `main` has another word on
+the day of the work, the file's word holds. Where a row has two kinds, the first letter is the kind of the record.
+
 ## All orders, in the order of work
 
 “Needs” names orders of this folder (N) and orders of the engine (E). The full wording stands in the head of each order.
@@ -479,7 +482,7 @@ Every order N-20 to N-26 makes these, for one island group. The pages are the ty
 The orders N-30a to N-30d and N-50a to N-55 make framed pages (`docs/engineering/03-information-architecture.md`, sections 2.25 and 2.26). The pattern for kind A, for its form and not for its
 lengths, is `content/en/event/banda-1621.md`, its frame in `schema/perspectives.json` and its line in `content/reviews/pages.json`. The slice has no finished card.
 
-1. **Write the frame** into `frames` of `schema/perspectives.json`: `frame`; `kind`; `order` only for the kinds A (`modern`) and E (`ancient` or `islamic`); `labels`: only the accounts that the page has, because the check
+1. **Write the frame** into `frames` of `schema/perspectives.json`: `frame`; `kind`; `order` as the table of the order gives it (`modern` for the kinds A, B and C, `ancient` or `islamic` for E, none for D, F and G); `labels`: only the accounts that the page has, because the check
    asks for each label of the frame, in the order of the row; `left_to_others`, `way_out`. Add each label that is new to `labels`; only labels of
    `docs/engineering/05-editorial-frames.md`, section 1.
 2. **The agreed core:** 300 to 600 words of dated facts and counted figures, each figure with who counted it and when,

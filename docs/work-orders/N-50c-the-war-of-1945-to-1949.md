@@ -23,14 +23,14 @@ The war of independence can be read with both governments, all the communities t
 
 - **The frames of this order:**
 
-1. **The row “The war of 1945 to 1949”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “The war of 1945 to 1949”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: A.
    - The agreed core is taken from: The proclamation of 17 August 1945; the agreements of Linggadjati, Renville and the Round Table; the Dutch research programme published in 2022; counts with who counted.
    - Perspectives, in this order: Academic consensus; Official positions of Indonesia and the Netherlands, dated; accounts of the communities (Indonesian, Indo-European, Moluccan, Chinese Indonesian).
    - The museum's own words: "the war of independence, 1945 to 1949"; "the Dutch military offensives of 1947 and 1948".
    - Left to those who use them: "police actions"; "military aggression"; "bersiap" as a name for a period; "extremists"; "terrorists".
 
-2. **The row “Colonial violence: Banda in 1621, the Java War, the cultivation system, Lombok in 1894, Bali in 1906 and 1908, South Sulawesi in 1946 and 1947, Rawagede in 1947”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+2. **The row “Colonial violence: Banda in 1621, the Java War, the cultivation system, Lombok in 1894, Bali in 1906 and 1908, South Sulawesi in 1946 and 1947, Rawagede in 1947”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: A.
    - The agreed core is taken from: Company and colonial records; court judgments in the Netherlands; counts with who counted.
    - Perspectives, in this order: Academic consensus or debate; Official position of the Netherlands, dated; account of the community concerned.
@@ -71,8 +71,8 @@ The war of independence can be read with both governments, all the communities t
    | Record | `kind` of the record | `desc` | `left_to_others`, as a list |
    |---|---|---|---|
    | `event/the-war-of-independence-1945-to-1949` | `war` | The war between the Republic of Indonesia and the Netherlands | `["police actions", "military aggression", "bersiap", "extremists", "terrorists"]` |
-   | `event/south-sulawesi-in-1946-and-1947` | `massacre` | The killings by Dutch troops in South Sulawesi | `["expedition", "pacification", "punishment", "excesses", "police actions", "extremists", "terrorists"]` |
-   | `event/rawagede-on-9-december-1947` | `massacre` | The killing of men of the village of Rawagede by Dutch troops | `["expedition", "pacification", "punishment", "excesses", "police actions", "extremists", "terrorists"]` |
+   | `event/south-sulawesi-in-1946-and-1947` | `event` | The killings by Dutch troops in South Sulawesi | `["expedition", "pacification", "punishment", "excesses", "police actions", "extremists", "terrorists"]` |
+   | `event/rawagede-on-9-december-1947` | `event` | The killing of men of the village of Rawagede by Dutch troops | `["expedition", "pacification", "punishment", "excesses", "police actions", "extremists", "terrorists"]` |
 5. **The eight questions of a page on violence.** They come from the readers of `event/banda-1621`. Answer them for each page in the table `docs/work-orders/proof/N-50c-violence.md`: page, question, the sentence of the page that answers it with its source, or the sentence that names the gap, and last the second reader's word.
 
    1. Who gave the order, by name and office, and with which paper?

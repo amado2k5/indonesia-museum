@@ -23,7 +23,7 @@ Each community of this order has its page under the name that it uses for itself
 
 - **The frame of this order:**
 
-1. **The row “Each people and faith of the islands”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “Each people and faith of the islands”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: D.
    - The agreed core is taken from: each community's own published sources.
    - Perspectives, in this order: The community's own account first; Academic consensus beside it.

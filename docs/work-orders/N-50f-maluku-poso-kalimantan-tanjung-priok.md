@@ -23,7 +23,7 @@ Five times of violence between neighbours, or between the state and people of a 
 
 - **The frame of this order:**
 
-1. **The row “Maluku and Poso, 1999 to 2002; Sambas and Sampit; Tanjung Priok in 1984”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “Maluku and Poso, 1999 to 2002; Sambas and Sampit; Tanjung Priok in 1984”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: A.
    - The agreed core is taken from: The Malino agreements; reports of the National Commission on Human Rights; counts with who counted.
    - Perspectives, in this order: Findings of the commission; Academic consensus; Official position of Indonesia; Christian and Muslim accounts, or Dayak, Malay and Madurese accounts.

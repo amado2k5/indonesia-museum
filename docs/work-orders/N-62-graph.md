@@ -28,7 +28,7 @@ The ties of the museum fit into the graph database with room to spare, and “A 
 
 1. Branch `wo/N-62-graph` from `main`. `node .engine/bin/museum.ts graph:plan --summary "$MUSEUM_WORK/graph.md"`. Write down nodes, relations and the largest classes.
 2. If a number is above 85%: leave out of the projection first the villages without a relation of their own beyond `in_area`, then the works without a page, through `schema/graph.json`. Plan again.
-3. Write the planned numbers into `docs/work-orders/STATE.md` as the proposal for `floors.min_nodes`: 80% of the planned nodes, rounded down to a thousand, and never below the 40 of today. `museum.json` is not changed here: N-71 sets the floors.
+3. Write the planned numbers into `docs/work-orders/STATE.md` as the proposal for `floors.min_nodes`: 80% of the planned nodes, rounded down to a thousand, and never below the number that `museum.json` has. `museum.json` is not changed here: N-71 sets the floors.
 4. Choose twelve pairs that a visitor would think far apart, of different voyages and groups, with a path of three to six steps. No pair has a page under a frame at an end, and no step leads through one. Read each path aloud: every step is a true sentence with a source. One row for each pair in `docs/work-orders/proof/N-62-pairs.md`: the two ids, the path as `/passage/` prints it, its steps, and last “true, each step has a source”. The page `/passage/` prints no chosen pairs: the table is a proof, and nothing goes to the site.
 5. Check, build, look at `/passage/` with and without scripts, and at “Find a passage from here” on a record: a quiet page does not have it.
 

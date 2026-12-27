@@ -23,7 +23,7 @@ The Lombok treasure can be followed from the palace to Leiden and back, in the w
 
 - **The frame of this order:**
 
-1. **The row “Collections abroad and returns; ancient human fossils; the dead in the customs of Toraja, Trunyan and Sumba”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “Collections abroad and returns; ancient human fossils; the dead in the customs of Toraja, Trunyan and Sumba”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: G.
    - The agreed core is taken from: each holder's statement; the reports of the Dutch committee on colonial collections; records of returns.
    - Perspectives, in this order: Holder's statement, in the agreed core; Academic consensus; Official positions of Indonesia and the Netherlands; for burial customs, the community's own account.

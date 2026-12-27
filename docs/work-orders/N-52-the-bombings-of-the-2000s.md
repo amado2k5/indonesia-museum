@@ -23,7 +23,7 @@ The bombings in Bali and Jakarta can be read as what was done, where, when and t
 
 - **The frame of this order:**
 
-1. **The row “The bombings of the 2000s”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “The bombings of the 2000s”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: C.
    - The agreed core is taken from: Court judgments; counts from official sources.
    - Perspectives, in this order: Finding of the court; Official position of Indonesia.

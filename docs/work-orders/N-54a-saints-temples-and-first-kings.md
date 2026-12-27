@@ -23,10 +23,10 @@ Four subjects of belief and story have their pages of accounts: what stands at t
 
 - **The frame of this order:**
 
-1. **The row “The nine saints of Java; Borobudur and Prambanan; the Queen of the South Sea; the first kings of each island's chronicles”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “The nine saints of Java; Borobudur and Prambanan; the Queen of the South Sea; the first kings of each island's chronicles”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: E.
    - The agreed core is taken from: what stands at the place, and since when the story is attested.
-   - Perspectives, in this order: Academic consensus on the texts and the sites; As each tradition tells it.
+   - Perspectives, in this order: Before Islam: Academic consensus on the texts and the sites; As each tradition tells it. The Islamic era, the nine saints among it: Sunni sources first; Academic consensus or debate; As each other tradition tells it.
    - The museum's own words: "is told", "the chronicle says", "pilgrims visit".
    - Left to those who use them: "myth", "really", "proved".
 

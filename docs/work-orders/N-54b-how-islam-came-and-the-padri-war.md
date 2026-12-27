@@ -23,7 +23,7 @@ How Islam came, a war among Muslims in Minangkabau that became a colonial war, a
 
 - **The frame of this order:**
 
-1. **The row “How Islam came to the islands; the Padri War; traditionalists and modernists; the Ahmadis and the Shi'a of Indonesia; Aceh's religious law”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “How Islam came to the islands; the Padri War; traditionalists and modernists; the Ahmadis and the Shi'a of Indonesia; Aceh's religious law”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: F.
    - The agreed core is taken from: dated inscriptions, gravestones, laws and decrees.
    - Perspectives, in this order: Sunni sources first; Academic consensus or debate; each other view under its label.
@@ -75,7 +75,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 - The words of the row are the museum's words. No synonym is chosen for them.
 - No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
-- **The label `As Sunni tradition tells it`** is not written out in section 1 of the frames, which has “Islamic tradition”; the row asks for “Sunni sources first”, and the engine knows a Sunni account only by the word. The first of N-54a, N-54b and N-54c that runs adds it to `labels` of `schema/perspectives.json` and the word “Sunni” to that line of section 1, in one pull request; the other two find it.
+- **The label `As Sunni tradition tells it`** is in section 1 of the frames, since the pull request 16. The first of N-54a, N-54b and N-54c that runs adds it to `labels` of `schema/perspectives.json`; the other two find it.
 - “came, taught, ruled, banned, permitted, attacked”. “Deviant”, “heresy”, “pure”, “mixed” and “syncretic” are left to those who use them.
 - The Padri War: who was killed and by whom is told on both sides, among them the family of Pagaruyung, by a source; the eight questions of N-50a, step 5, are answered for it.
 - No sentence that Islam came “peacefully” or “by the sword”: each case has its place, its century and its source.

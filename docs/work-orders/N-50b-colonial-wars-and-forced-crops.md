@@ -23,7 +23,7 @@ Four histories of the colonial state can be read with their orders, deeds and co
 
 - **The frame of this order:**
 
-1. **The row “Colonial violence: Banda in 1621, the Java War, the cultivation system, Lombok in 1894, Bali in 1906 and 1908, South Sulawesi in 1946 and 1947, Rawagede in 1947”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “Colonial violence: Banda in 1621, the Java War, the cultivation system, Lombok in 1894, Bali in 1906 and 1908, South Sulawesi in 1946 and 1947, Rawagede in 1947”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: A.
    - The agreed core is taken from: Company and colonial records; court judgments in the Netherlands; counts with who counted.
    - Perspectives, in this order: Academic consensus or debate; Official position of the Netherlands, dated; account of the community concerned.

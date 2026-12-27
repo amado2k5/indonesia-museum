@@ -24,10 +24,10 @@ The killings of 1965 and 1966 can be read without a verdict of the museum: what 
 
 - **The frame of this order:**
 
-1. **The row “The killings of 1965 and 1966, and the years of detention”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “The killings of 1965 and 1966, and the years of detention”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
    - Kind: A.
    - The agreed core is taken from: The events of the night of 30 September 1965; decrees and laws; the report of the National Commission on Human Rights; counts of the dead and the detained, which differ widely, each with who counted.
-   - Perspectives, in this order: Finding of the National Commission on Human Rights; Academic consensus; Official position of Indonesia, dated; account of the survivors and their families; accounts of the religious and other organisations whose members took part.
+   - Perspectives, in this order: Finding of the National Commission on Human Rights; Academic consensus or debate; Official position of Indonesia, dated; account of the survivors and their families; accounts of the religious and other organisations whose members took part.
    - The museum's own words: "the killings of 1965 and 1966"; killed, detained without trial, exiled to Buru; "members of the Communist Party and people accused of being members".
    - Left to those who use them: "coup" and "counter-coup" as settled facts; "crushing"; "cleansing"; "traitor"; "genocide" (the page says which scholars use it); the abbreviation that joins the party's name to the events of 30 September, which is a claim.
 
@@ -66,7 +66,7 @@ The killings of 1965 and 1966 can be read without a verdict of the museum: what 
    | Record | `kind` of the record | `desc` | `left_to_others`, as a list |
    |---|---|---|---|
    | `event/the-night-of-30-september-1965` | `event` | What happened in Jakarta in the night of 30 September 1965 | `["coup", "counter-coup", "crushing", "cleansing", "traitor", "genocide"]` |
-   | `event/the-killings-of-1965-and-1966` | `massacre` | The killing of members of the Communist Party and of people accused of being members | `["coup", "counter-coup", "crushing", "cleansing", "traitor", "genocide"]` |
+   | `event/the-killings-of-1965-and-1966` | `event` | The killing of members of the Communist Party and of people accused of being members | `["coup", "counter-coup", "crushing", "cleansing", "traitor", "genocide"]` |
    | `topic/the-years-of-detention-after-1965` | `history` | The years in which people were held without trial after 1965 | `["coup", "counter-coup", "crushing", "cleansing", "traitor", "genocide"]` |
 5. **The eight questions of a page on violence.** They come from the readers of `event/banda-1621`. Answer them for each page in the table `docs/work-orders/proof/N-50a-violence.md`: page, question, the sentence of the page that answers it with its source, or the sentence that names the gap, and last the second reader's word.
 
