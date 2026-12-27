@@ -1,0 +1,4 @@
+{
+ "about": "What a person ties to a page by hand (docs/engineering/03-information-architecture.md, section 2.25). `cards`: for the full id of a record, the slugs of its tension cards in content/tensions/, in the order in which the page shows them.",
+ "cards": {}
+}

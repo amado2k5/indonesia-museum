@@ -27,6 +27,16 @@ The closed list for `schema/perspectives.json`:
 - `As <tradition> tells it`: Sunni, Islamic, Hindu, Buddhist, Christian, Confucian tradition, and the tradition of a
   named people
 
+Three accounts are **needed** on a framed page: the academic view; the official position of the state whose act or
+claim the page tells; and the own account of each people that the page names as a victim. A finding of a court, a
+commission or a UN body is needed when it is the only source of the core. Every other account of the row is
+**wished**: when the museum has no text of it, its label is left off that page, and the closing part says in one
+sentence whose account the museum has not read. At least two accounts always have a source.
+
+One needed account of a page may say openly that the museum found no published text of it. It then stands under its
+label with that one sentence, which begins "The museum has found no published text of". With two such gaps, or without
+the own account on the page of a community itself (kind D), the page waits.
+
 ## 2. The frames
 Where a row has two kinds, the first letter is the kind that the record carries, and the accounts follow its order
 (decision E28 of the engine); the second letter says only which further accounts are collected.
@@ -96,17 +106,17 @@ These are the forms. The figures and their sources are filled in from cited docu
 
 | Card | Readings |
 |---|---|
-| Who was behind the night of 30 September 1965 | Official position of Indonesia, dated; Academic debate (several positions, each with its evidence) |
+| Who was behind the night of 30 September 1965 | Academic debate (several positions, each with its evidence); Official position of Indonesia, dated |
 | How many were killed in 1965 and 1966 | each count with who counted and how |
-| Was the vote of 1969 free | Finding of the UN's representative; Official position of Indonesia; Papuan account; Academic consensus |
+| Was the vote of 1969 free | Finding of the UN's representative; Academic consensus; Official position of Indonesia; Papuan account |
 | When did Indonesia become independent: 1945 or 1949 | Official positions of Indonesia and the Netherlands, dated |
-| How Islam came: by traders, by Sufis, by rulers; from Arabia, India or China | Academic debate; as the chronicles tell it |
+| How Islam came: by traders, by Sufis, by rulers; from Arabia, India or China | as the chronicles tell it (Sunni sources); Academic debate |
 | Was Majapahit an empire of the whole archipelago | the Nagarakretagama; Academic debate; Official position of Indonesia in the nationalist telling |
-| Whose are the things taken in war: Lombok, Bali, Aceh | Holder's statement; Official positions of Indonesia and the Netherlands; the Dutch committee's advice |
+| Whose are the things taken in war: Lombok, Bali, Aceh | Holder's statement and the Dutch committee's advice, in the agreed core; Official positions of Indonesia and the Netherlands |
 
 ## 6. What the check says, and what the writer does
 
-`check hard-block` prints the file and the line, and never the name it matched.
+`check safety` prints the file and the line, and never the name it matched.
 
 | The writer meets | The writer does |
 |---|---|

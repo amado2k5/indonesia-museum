@@ -600,7 +600,8 @@ region, so a screen reader says the change once. It has its height kept, so the 
   4. The accounts, in equal blocks, one under the other, in the order of the frame. Each has its label as a heading,
      its text, and its sources directly under it. After the last one stands "A second reader read this page", with
      the words that this reader is an AI model.
-  5. "Where one fact is read in two ways": the tension cards.
+  5. "Where one fact is read in two ways": the tension cards. `site/data/pages.json` ties each card to the full id of
+     its page.
   6. "The words that people use": each word that the frame leaves to others, with who uses it.
   7. The way out: one line, "Go ashore: <land>".
 - **The public sentence,** word for word from the frames, section 4: "This museum names an armed group of the modern
@@ -614,7 +615,8 @@ region, so a screen reader says the change once. It has its height kept, so the 
 - **Kit:** `recordView`, `Notes` and `sourceRows` for each block, `sourceLine`, `cites`, `tensionView`, `figure`.
 - **Fields:** `flags`; `x.frame`, the row of the frames; `schema/perspectives.json`; `content/tensions/<slug>.json`;
   its line in `content/reviews/pages.json`.
-- **Words:** only the frame's own words in the museum's voice. No kind word of the engine is printed.
+- **Words:** only the frame's own words in the museum's voice. Above the title stands the name of the record's own
+  class ("Event", "Subject"). No kind word of the engine is printed.
 - **Pictures:** a map, a document, a building, a memorial or a published list of names, inside the block that speaks
   of it. Never first on the page. Nobody who is dead, wounded or detained.
 - **The note on a map (kind B):** every map of Papua carries this sentence and nothing more: "How this land became part
@@ -627,7 +629,9 @@ region, so a screen reader says the change once. It has its height kept, so the 
   Indonesian administration, declared for remaining with Indonesia. The General Assembly took note of the report on it
   in resolution 2504. Many Papuans reject that consultation."
 - **Look:** no binding dot, no turmeric mark, no slide, no leaf margin.
-- **It exists only** when a second reader has read it, and when every account has a source. For the bombings of the
+- **It exists only** when a second reader has read it, and when every account on it has a source. One needed account
+  (`05-editorial-frames.md`, section 1) may say openly that the museum found no published text of it. With two such
+  gaps, or without the own account on the page of a community itself (kind D), the page waits. For the bombings of the
   2000s the founder decided the sentences on 26 December 2026. Until the page exists, no page, no strip and no list
   names the subject.
 - **Title and description:** the title from the record; the description from the first sentence of block 2. **Card:**
@@ -732,6 +736,18 @@ region, so a screen reader says the change once. It has its height kept, so the 
   the seven, each with its still map, `<n>` places and a link; "Seas and straits"; the note on the map's sources and
   licences.
 - **Kit:** the engine's atlas (raster tiles and its reader); `areaView`; `store.areas`; records with `geo`.
+- **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
+  `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
+  The still map and the lists stand first, and the page is complete with them. The script lays the moving map over the
+  still one only when the tiles, the index and the points are there. Nothing is asked of another host.
+- **Its files.** The index is `/map/index.json`: `{ "frame", "tiles": { "light", "dark" }, "first", "files": [{
+  "file", "box", "group" }], "groups", "notes", "credits" }`. A point is `[lat, lon, id, name, group, step 1 to 3,
+  rank 0 to 99, name in its own script or null, its language or null]`. The order of the map says how the points are
+  cut into files. No file is above 100 KB. The files hold only records with a sure position, and none that `no_points`
+  of `ingest/maps.json` names.
+- **Its address** is `#<zoom>/<lat>/<lon>`. A function of the museum reads its own form, `#<group>`.
+- **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
+  date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Lines on the map:** none at first. A visitor may turn boundaries on. Each has its source and its date. With Papua
   in view, the note stands there: "How this land became part of Indonesia is told on its own page, with the
   account of each side and the documents of the United Nations." It becomes a link when that page exists.
@@ -981,7 +997,8 @@ the concept.
   own for it.
 - The note on a map of Papua is the sentence of decision D9. For East Timor no text gives a note, so its maps carry the
   frame's own words.
-- An account without a source keeps the page back.
+- One needed account may say openly that no published text of it was found. With two, or without the own account on
+  the page of a community itself (kind D), the page waits.
 - A picture story never leads to a quiet page.
 
 **Where the inputs differ, and which side this document follows**
