@@ -179,7 +179,25 @@ Running text (step 0) grows with the width of the screen, and every other size g
   words: Sail on, Go ashore.
 - The caption that says where a thing is kept: "In the collection of <holder>, <city>". It never has "From here."
   before it.
-- The footer has this museum's own words: "About Tanah Air", "Sources and licences", "Open data".
+- The footer has this museum's own words: "About Tanah Air", "Sources and licences", "Open data". After them, and
+  after the five words of the header, stand the ways to help: Volunteer, Shop, Donate.
+
+### 3.2 The emblem
+
+**What it shows.** Three golden islands over two pale bands of water, on an indigo tile: land and water, the two words of
+the museum's name.
+
+**Who drew it.** ChatGPT, in two rounds; the lead of the build chose the drawing (decision D13).
+
+- One drawing, `site/static/emblem.svg`, on a tile of its own, so that it serves both themes. No tool and no style
+  changes it.
+- It stands before the name in the header (2.2 rem), beside "About Tanah Air" in the menu of a phone (1.5 rem), above
+  the words of the footer (2.7 rem), large at the head of About, Volunteer and Donate (7 rem), in the browser tab,
+  as the touch icon and on the preview card. The name stands beside it as text, so its `alt` is empty.
+- On a narrow phone (under 30 rem) it is 1.9 rem in the header. On a phone on its side (lower than 30 rem) the large one
+  is 5 rem and stands beside the title, so that it adds no height.
+- In the header and the footer it stands on quiet pages too. It is never in the text of such a page.
+- `tools/static.mjs` makes `favicon.svg`, `apple-touch-icon.png` and `share.jpg` from it.
 
 ## 4. Motion
 
@@ -245,8 +263,8 @@ A page about painful history carries `data-tone="quiet"`. On it:
 
 ## 9. The preview card
 
-`/share.jpg`, a JPEG of 1200 by 630 px: Cotton ground, one strip with its binding dot, the name in Literata, and a
-line of five harbours with one in turmeric. A record with a picture that may be shown uses that picture, cut by the
+`/share.jpg`, a JPEG of 1200 by 630 px: Cotton ground, one strip with its binding dot, the name in Literata, the emblem
+at the end of the strip, and a line of five harbours with one in turmeric. A record with a picture that may be shown uses that picture, cut by the
 engine. A record under a frame, or with a caution flag, uses `/share.jpg`.
 
 ## 10. What this design does not use

@@ -145,3 +145,24 @@ AA.
 
 **To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.
+
+## D13 · The emblem, and the pages Volunteer and Donate
+
+**Decided.** On 27 December 2026 the founder asked for an emblem of the museum's own everywhere, for the address
+`indonesia@islam.museum` on the page about the museum, for a Volunteer page and a Donate page of the museum's own,
+and for links to Volunteer, Shop and Donate on every page. The header shows the three links at the end of the line of the five parts, and on a
+phone inside "Parts of the museum". `site/design.json` is unchanged: the five words of the header are still the five
+parts of the museum.
+
+**The drawing.** ChatGPT drew the emblem, as the founder asked. It answered in text, the lines of an SVG file, and that
+text was written into the file as it came. The lead of the build, an AI agent, sent remarks back after the first
+round and chose the drawing after the second. Round one had two groups of land with one
+wave between them; round two has three islands above two bands of water, and it is the drawing in use. It has nothing of the emblem of islam.museum.
+
+**Why.** A visitor must be able to recognise the museum, to write to it and to help it from any page. The gaps on the
+Volunteer page are read from the records, so the page stays true while the museum is being filled. The ways to give
+belong to islam.museum, and the page says that the money serves the whole family.
+
+**To reverse.** Take `HELP`, `emblem` and `EMAIL` out of `site/theme/shell.ts`, the two pages out of `ABOUT` in
+`site/theme/about.ts`, and `site/static/emblem.svg` out of the site; draw the older icons again from the commit before
+this one. Both addresses then need a row in the redirect table, because they were published.

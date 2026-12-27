@@ -3,21 +3,27 @@
 @media (min-width: 48rem) { .site-head, .site-foot, main { width: min(100% - 2 * var(--space-32), var(--column)); } }
 .site-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4) var(--space-16); padding-block: var(--space-12); border-block-end: 1px solid var(--rule); font-family: var(--face-interface); font-size: var(--step-0); }
 .site-head a { color: var(--ink); }
-.site-head .home { font-family: var(--face-reading); font-weight: 700; font-size: var(--step-1); text-decoration: none; padding-block: var(--space-8); margin-inline-end: auto; }
+.site-head .home { font-family: var(--face-reading); font-weight: 700; font-size: var(--step-1); text-decoration: none; padding-block: var(--space-4); margin-inline-end: auto; display: inline-flex; align-items: center; gap: var(--space-8); }
+/* The emblem stands on its own tile, so one drawing serves both themes. Its size grows with the text. */
+.emblem { flex: none; display: block; width: 2.2rem; height: 2.2rem; }
 .site-head ul { list-style: none; margin: 0; padding: 0; }
 .site-head li { max-width: none; }
 .site-head nav a, .site-head details a, .find-link { display: inline-block; padding: var(--space-12) var(--space-4); }
 .site-head [aria-current="page"] { font-weight: 600; text-decoration-thickness: 3px; text-decoration-color: var(--ink); }
 
-/* A phone: one line with the name, the way to the finding page and the parts of the museum behind one word. */
+/* A phone: the emblem and the name with the way to the finding page, and the parts of the museum behind one word. */
+@media (max-width: 29.99rem) { .site-head { column-gap: var(--space-12); } .find-link { font-size: var(--interface-size); } .site-head .home { gap: var(--space-4); } .site-head .home .emblem { width: 1.9rem; height: 1.9rem; } }
 .parts-wide, .site-head .find { display: none; }
 .parts-small { position: relative; }
 .parts-small summary { cursor: pointer; padding: var(--space-12) var(--space-4); list-style-position: inside; }
 .parts-small[open] { flex-basis: 100%; }
 .parts-small ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-16); padding-block-end: var(--space-8); }
+.parts-small .help { border-block-start: 1px solid var(--rule); }
+.site-head .menu-about { display: inline-flex; align-items: center; gap: var(--space-8); }
+.menu-about .emblem { width: 1.5rem; height: 1.5rem; }
 @media (min-width: 62rem) {
   .parts-small, .find-link { display: none; }
-  .parts-wide { display: block; flex-basis: 100%; order: 3; }
+  .parts-wide { display: flex; justify-content: space-between; gap: 0 var(--space-24); flex-basis: 100%; order: 3; }
   .parts-wide ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-24); }
   .site-head .find { display: flex; flex-wrap: nowrap; gap: var(--space-8); align-items: center; flex: 0 1 24rem; }
   .site-head .find input { flex: 1 1 0; min-width: 0; }
@@ -42,6 +48,7 @@ main:has(.leaf-find) { min-height: 100vh; }
 .find-az summary { cursor: pointer; padding-block: var(--space-12); font-family: var(--face-interface); font-weight: 600; }
 .site-foot { border-block-start: 1px solid var(--rule); padding-block: var(--space-24) var(--space-48); font-family: var(--face-interface); font-size: var(--interface-size); color: var(--ink2); }
 .site-foot ul { list-style: none; margin: 0 0 var(--space-12); padding: 0; display: flex; flex-wrap: wrap; gap: 0 var(--space-16); }
+.site-foot .emblem { width: 2.6667rem; height: 2.6667rem; margin-block-end: var(--space-8); }
 .site-foot li { max-width: none; }
 .site-foot a { display: inline-block; padding-block: var(--space-12); color: var(--ink); }
 .site-foot .colophon { max-width: var(--measure); }

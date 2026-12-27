@@ -30,7 +30,9 @@
   "passage": "/passage/",
   "map": "/map/",
   "about": "/about/",
-  "method": "/about/method/"
+  "method": "/about/method/",
+  "volunteer": "/about/volunteer/",
+  "donate": "/about/donate/"
  },
  "also": [
   "/about/privacy/",

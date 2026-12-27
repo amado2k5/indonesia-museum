@@ -52,6 +52,8 @@ are patterns or examples. The import sets the real ones.
 /map/                                   the map of land and water
 
 /about/                                 About Tanah Air
+/about/volunteer/                       Volunteer
+/about/donate/                          Donate
 /about/method/                          how it was made
 /about/sources/                         Sources and licences
 /about/licences/                        the licences in full
@@ -138,7 +140,7 @@ A label changes words on a page. It never changes an address.
 | 29 | The finding page | `/search/` | `search` |
 | 30 | A passage between two | `/passage/` | `passage` |
 | 31 | The map | `/map/` | `map` |
-| 32 | The pages about the museum | `/about/…` | `about` |
+| 32 | The pages about the museum | `/about/…` | `about`, `method`, `volunteer`, `donate` |
 | 33 | The page for a wrong address | `/404.html` | none |
 
 ### 2.0 What holds for every page type
@@ -764,18 +766,27 @@ region, so a screen reader says the change once. It has its height kept, so the 
 
 | Address | Title on the page | What it holds |
 |---|---|---|
-| `/about/` | About Tanah Air | the idea, `<n>` records, links to all pages below |
+| `/about/` | About Tanah Air | the emblem, the idea, `<n>` records, the address for letters, the ways to help, links to all pages below |
+| `/about/volunteer/` | Volunteer | what the museum lacks today, what a visitor can do, the address for letters |
+| `/about/donate/` | Donate | who receives a gift, the seven ways to give, what a gift does not buy |
 | `/about/method/` | How it was made | how this museum was made: AI agents built it under the direction of the founder of islam.museum; how a fact gets its source; the frames; the second reader, which is an AI model |
 | `/about/sources/` | Sources and licences | the collections of data, each with its licence |
 | `/about/licences/` | The licences in full | the terms of the texts, the data and the pictures |
 | `/about/cite/` | How to cite | one example for a page, one for an object |
 | `/about/data/` | Open data | the files of the records, their terms, the repository |
 | `/about/accessibility/` | Accessibility | what works, what does not yet, how to report |
-| `/about/privacy/` | Privacy | no cookies, no accounts; the script that the host adds |
+| `/about/privacy/` | Privacy | no cookies, no accounts; the script that the host adds; letters; the links to the shop and the ways to give |
 | `/about/last-leaf/` | The last leaf | who made the museum, its typefaces, its thanks |
 
 - **Blocks of each:** the title; the text; the figures from data; "Pages about the museum", the list above; "By water
   and by land": Islands and Voyages.
+- **The address for letters** is `indonesia@islam.museum`: for questions, comments, concerns, outreach and
+  volunteering. It stands on About, Volunteer, Donate, Privacy, "How it was made" and Accessibility.
+- **The volunteer page** reads what is missing from the records: the records of each island group from west to east
+  (`data-claim="all:area:<slug>"`), the seas and straits that have a page, the scripts, and the places with no name
+  besides their title. A part goes when its gap is closed.
+- **The donate page** has the seven ways that islam.museum lists at `https://islam.museum/en/support/`, from
+  `site/theme/give.ts`. It says that the money serves the whole family.
 - **The method page** holds the public sentence about names of armed groups, the same as in 2.25, and no other
   sentence about it. It says that Indonesia's heritage registers are cited by link only.
 - **Kit:** `sourceLine`, `licenceOf`, `repositoryUrl`, `num`.
@@ -797,18 +808,24 @@ region, so a screen reader says the change once. It has its height kept, so the 
 
 | Order | Word | Address |
 |---|---|---|
-| 1 | Tanah Air (the name) | `/` |
+| 1 | the emblem and Tanah Air (the name), one link | `/` |
 | 2 | Islands | `/island/` |
 | 3 | Voyages | `/voyage/` |
 | 4 | Things | `/things/` |
 | 5 | People | `/people/` |
 | 6 | Aksara | `/script/` |
-| 7 | the field "Find an island or a town" | `/search/` |
+| 7 | Volunteer | `/about/volunteer/` |
+| 8 | Shop | `https://shop.islam.museum/` |
+| 9 | Donate | `/about/donate/` |
+| 10 | the field "Find an island or a town" | `/search/` |
 
 - The word of the part that a visitor is in carries `aria-current`. A record of a place marks "Islands"; an object, a
   work or a monument marks "Things"; a person, a state or a group marks "People". An event marks "Voyages".
-- **On a phone** the header is one line: the name, the link "Find an island or a town", and "Parts of the museum". The
-  last is a `<details>` block with the five words. It works without scripts.
+- The Shop is no page of this museum: the link goes to the shop that all the museums of islam.museum share.
+- Volunteer, Shop and Donate are the ways to help. They stand at the other end of the line of the five parts.
+- **On a phone** the header is one line: the emblem, the name, the link "Find an island or a town", and "Parts of the museum". The
+  last is a `<details>` block with the five words and, under a thin rule, About Tanah Air with the emblem and the ways
+  to help. It works without scripts.
 - The header is not fixed. It scrolls away with the page.
 - A name in the header is set in the reading face.
 
@@ -819,8 +836,11 @@ region, so a screen reader says the change once. It has its height kept, so the 
 | 1 | About Tanah Air | `/about/` |
 | 2 | Sources and licences | `/about/sources/` |
 | 3 | Open data | `/about/data/` |
+| 4 | Volunteer | `/about/volunteer/` |
+| 5 | Shop | `https://shop.islam.museum/` |
+| 6 | Donate | `/about/donate/` |
 
-Under them stand islam.museum and each sister that is live, as links. The last line gives the licence of the texts and
+The emblem stands above them. Under them stand islam.museum and each sister that is live, as links. The last line gives the licence of the texts and
 of the data. The list of sisters comes from `family()`, so a sister that is not live has no link. The other pages
 about the museum are one step away, on `/about/`. The theme switch is the last thing in the footer.
 
