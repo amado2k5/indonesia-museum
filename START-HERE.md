@@ -17,7 +17,7 @@ This is the ground work for the museum of Indonesia: the sources, the lists and 
 **Ready**
 
 - Wikidata: 720,684 items in `index/wikidata/compact.jsonl.gz`, 600,031 of them with an Indonesian name.
-- Check lists in `index/must-not-miss/`: 235 states and dynasties (48 with rulers, 11,703 ruler rows), 1,493 people, 1,000 places, 800 buildings and sites, 263 events, 500 works. 11 rows were left out by the hard block.
+- Check lists in `index/must-not-miss/`: 233 states and dynasties (47 with rulers, 11,692 ruler rows), 1,493 people, 1,000 places, 800 buildings and sites, 605 events (repaired on 27 December: decision 9), 500 works. 11 rows were left out by the hard block.
 - Places: 132,807 in `index/gazetteer/`; 129,242 have coordinates.
 - Objects: 1,453 pictures of the Met, 142 of Cleveland and 87 of Wellcome. Records of the Rijksmuseum (10,348), the Walters, Penn, Chicago, Minneapolis, Wellcome and the Smithsonian.
 - Land: heights, land cover, rivers, climate stations, coastal floods. Maps: 776 of the Perry-Castañeda collection.
