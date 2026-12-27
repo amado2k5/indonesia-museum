@@ -5,7 +5,8 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   words [600-900] <text> …      words of each text, without its head, headings, citations and directives; with limits: which text is outside
   cited [10/4] <text> …         citations, and the number of different sources; with limits: the least of each
   views [core=300-600] [account=100-200] [page=400-700] <text> …
-                                words of the agreed core and of each `:: view`; the longest account against the shortest, at most 1.5
+                                words of the agreed core and of each `:: view`; the longest account against the shortest.
+                                The length of an account and the proportion of 1.5 are an aim: they print WARNING and are no fault
   parts <story> …               words (at most 120) and citations of each leaf, and the stops without a record
   road <text or list>           the distance in km between one stop and the next, from the positions of the records
   accounts <order>              the rows of docs/work-orders/accounts.md of that order: no text, outside the form (120 to 300 words, 3 citations,
@@ -207,18 +208,18 @@ def c_views(args):
         say = [(n, 'agreed core', out(n, 'core'))]
         for label, lines in views:
             body = '\n'.join(lines)
-            wrong = out(words(body), 'account') or ('' if CITE.search(body) else 'NO CITATION')
+            wrong = 'NO CITATION' if not CITE.search(body) else out(words(body), 'account').replace('OUTSIDE', 'WARNING: outside')
             say.append((words(body), label, wrong))
         whole = words(text(f))
         say.append((whole, 'the whole page', out(whole, 'page')))
         sizes = [words('\n'.join(x)) for _, x in views]
         ratio = max(sizes) / max(min(sizes), 1) if sizes else 0
-        say.append((f'{ratio:.2f}', 'longest against shortest', 'MORE THAN 1.5' if ratio > 1.5 else ''))
+        say.append((f'{ratio:.2f}', 'longest against shortest', 'WARNING: more than 1.5' if ratio > 1.5 else ''))
         say.append((len(views), 'accounts', 'FEWER THAN 2' if len(views) < 2 else ''))
         print(f)
         for row in say:
             print('', *row, sep='\t')
-            bad |= bool(row[2])
+            bad |= bool(row[2]) and not row[2].startswith('WARNING')
     return bad
 
 

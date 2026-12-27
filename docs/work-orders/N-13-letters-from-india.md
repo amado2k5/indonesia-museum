@@ -44,6 +44,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - “Indianisation”, “Hindu colony” and “Greater India” stand only in the mouth of the scholar who uses them, with the year.
 - A reading of an inscription is quoted from the edition of `dharma` with its editor; nobody corrects one.
 - The Sanskrit text is copied from the edition, never typed.
+- The articles below `articles/brin/` may be cited, each at its address on `ejournal.brin.go.id`: the ground work's newer word (`HARVEST-STATUS.md`, line 67 on 27 December 2026) holds against the old row of `schema/closed-sites.json`, which N-01 takes out.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 

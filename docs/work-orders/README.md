@@ -57,7 +57,7 @@ the day of the work, the file's word holds. Where a row has two kinds, the first
 | N-40b | [Picture stories 7 to 12](N-40b-stories-7-to-12.md) | N-40; N-06 for the pictures | every other order of group B, the other two orders of stories among them; it shares … | Opus | no: no story touches a subject of the frames | Six stories of 350 to 900 words, each with four to eight leaves of at most 120 words |
 | N-40c | [Picture stories 13 to 19](N-40c-stories-13-to-19.md) | N-40; N-06 for the pictures | every other order of group B, the other two orders of stories among them; it shares … | Opus | no: no story touches a subject of the frames | Seven stories of 350 to 900 words, each with four to eight leaves of at most 120 words |
 | N-50a | [The killings of 1965 and 1966, and the years of detention](N-50a-the-killings-of-1965.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 3 pages and 2 cards; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the … |
-| N-50b | [The Java War, the cultivation system, Lombok in 1894, Bali in 1906 and 1908](N-50b-colonial-wars-and-forced-crops.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 4 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the rows of the … |
+| N-50b | [Batavia in 1740, the Java War, the cultivation system, Lombok in 1894, Bali in 1906 and 1908](N-50b-colonial-wars-and-forced-crops.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 5 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the rows of the … |
 | N-50c | [The war of independence, 1945 to 1949; South Sulawesi; Rawagede](N-50c-the-war-of-1945-to-1949.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 3 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the … |
 | N-50d | [Aceh, 1873 to 2005; the Japanese occupation, 1942 to 1945](N-50d-aceh-and-the-japanese-occupation.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 3 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the rows of the … |
 | N-50e | [May 1998; the laws on Chinese Indonesians; the transmigration](N-50e-may-1998-and-the-transmigration.md) | N-09; N-09a | every other order of group B; it shares `schema/perspectives.json` … | Opus; reader A Opus, reader B Sonnet | yes, two fresh readers for every page and every card, with the … | 3 pages; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from the rows of the … |
@@ -101,21 +101,26 @@ the day of the work, the file's word holds. Where a row has two kinds, the first
 
 ## Open for the founder
 
-Six questions. The founder's decisions of 26 December 2026 (E25 in the engine) are not asked again; the seven sentences of section 4 of the frames are among them.
+Two questions, 1 and 3. The founder's decisions of 26 December 2026 (E25 in the engine) are not asked again; the seven sentences of section 4 of the frames are among them.
 Until an answer is there, the stricter reading holds, as each row says.
 
 | No. | Question | Answers to choose from | Waits | Until the answer |
 |---|---|---|---|---|
 | 1 | From which source are the lines drawn that states dispute, on land in Papua, Timor and Borneo and on the sea? | (a) From geodata of the United Nations, after its terms are cleared in writing. (b) From the public-domain boundary data of the United States Department of State, named beside the map. (c) No line, for good: the sentence alone. | N-60, for the lines only | No line is drawn. The sentence of N-60 stands beside the map. |
-| 2 | Does the row “The bombings of the 2000s” also cover later attacks, from 2010 on? | (a) Yes, under the same words. (b) No: each later one gets a row of its own. (c) Nothing after 2009 is told. | N-52, for later events only | A record of a later attack carries `contested` and has no page. |
 | 3 | Does the founder write to the holders whose collections are closed to programs, or free only with a permission: the National Archives (ANRI), DREAMSEA, the Wereldmuseum, the courts of Java, the heritage registers? And does a person download by hand the data of GLOBALISE and of Dutch-Asiatic Shipping, which their hosts give to browsers alone? | (a) Both. (b) The downloads, and no letters. (c) Neither. | nothing | All of them are links only. Nobody writes to anybody. |
-| 4 | Does Article 42 of the copyright law free the speech of 1 June 1945 and the charter of 22 June 1945, as it frees laws and official speeches? | (a) Yes: both texts may stand whole. (b) No: they are read and cited, with short quotations. (c) The founder asks a lawyer. | nothing; N-08 and N-19 go on | (b). |
-| 5 | The killing of the Chinese of Batavia in 1740 has no row in the frames. Does it get one? | (a) Yes, kind A, with the account of Chinese Indonesians. (b) It stays one dated sentence with who counted the dead. | N-17, for this event only | One dated sentence with its source, no account, no picture; the record carries `contested`. |
-| 6 | The row on 1942 to 1945 asks for accounts of the forced labourers, of the women forced into military brothels and of the internees. Section 1 of the frames has no label for them. Which labels do they get? | (a) `The survivors' own account`, one for each of the three, with the group named. (b) No label: their published words stay in the core, by name and book. | N-50d, for one page | (b), and the page names the gap. |
 
-**Settled, and written into the orders:** the first language after English is Indonesian (the founder's decision 3; N-81); the armed Papuan independence movement is described and not
+**Decided by the lead on 27 December 2026, and written into the orders** (the numbers 2, 4, 5 and 6 of the first list):
+
+- **2.** The frame “The bombings of the 2000s” covers the bombings from 2000 to the present, in one neutral form (N-52).
+- **4.** The speech of 1 June 1945 and the charter of 22 June 1945 are not published whole: cited, at most 40 words quoted from each, with a link to a page of the state (N-08, N-19).
+- **5.** The killing of the Chinese of Batavia in 1740 gets a row in the frames, kind A, by the pattern of Banda 1621. N-50b writes the page.
+- **6.** The forced labourers, the women forced into military brothels and the internees of 1942 to 1945 each speak under a label of their own (N-50d).
+
+**The frames file does not hold 5 and 6 yet.** The row and the three labels are written into `docs/engineering/05-editorial-frames.md` after the pull request 16 is merged; the order has the row word for word. N-50b and N-50d look first that they are there.
+
+**Settled before, and written into the orders:** the first language after English is Indonesian (the founder's decision 3; N-81); the armed Papuan independence movement is described and not
 named (the founder, 26 December 2026); the order of the accounts follows the rows of the frames; the stories are chosen by count (N-40); a people with a published
-source of its own gets a label (N-53); the host of the journals of BRIN is free again (N-01); “CC BY-IGO” without a version is a link only; an Arabic book printed in 1931 or later is cited, and no
+source of its own gets a label (N-53); the articles from the host of the journals of BRIN may be cited (N-01, and each order that uses them); “CC BY-IGO” without a version is a link only; an Arabic book printed in 1931 or later is cited, and no
 page of it is shown.
 
 ## Passages that several orders share
@@ -225,6 +230,7 @@ work”, for what has not come. By subject:
 |---|---|---|
 | 1965 and 1966 | the report of the National Commission on Human Rights, 2012; the President's words of January 2023; the laws on the ban and its repeal | N-50a |
 | The Netherlands | dated statements of the Dutch government on 1945 to 1949 (2005, 2013, 2020, 2022, 2023) and on Banda in 1621; the judgment on Rawagede, The Hague, 14 September 2011 | N-17, N-50c |
+| Batavia, 1740 | a scholar's study with an open licence or for reading; a dated position of the Netherlands; a publication of Chinese Indonesians on it | N-17, N-50b |
 | 1942 to 1945 | dated statements of Japan; published words of forced labourers, of women forced into military brothels, and of internees | N-19, N-50d |
 | Aceh, Tanjung Priok, Maluku, Poso | findings of the National Commission on Human Rights; the agreements of Malino, December 2001 and February 2002 | N-50d, N-50f |
 | May 1998 | the report of the joint fact-finding team; the decision of 2014 on the word for Chinese Indonesians | N-50e |
@@ -488,7 +494,7 @@ lengths, is `content/en/event/banda-1621.md`, its frame in `schema/perspectives.
 2. **The agreed core:** 300 to 600 words of dated facts and counted figures, each figure with who counted it and when,
    and the range where counts differ. Its last paragraph says how the subject is remembered.
 3. **The accounts,** each under `:: view <label>`, 100 to 200 words each, the longest at most one and a half times the
-   shortest. Each has its own `{cite:…}`, from a source **of its holder**: a published statement of that state with its
+   shortest, as an aim (19). Each has its own `{cite:…}`, from a source **of its holder**: a published statement of that state with its
    date, or a publication of that community.
 4. After `:: end`: **every account of the row that is missing, by its label, and why** ("The museum has read no source of
    its own for the … account yet"). A missing account is never filled from another's words. A page with fewer than two
@@ -525,7 +531,9 @@ lengths, is `content/en/event/banda-1621.md`, its frame in `schema/perspectives.
 17. **The eight questions on violence** stand in every order whose page tells of killing, war or forced labour, with a table in which each answer is shown. They come from the readers of `event/banda-1621`: who gave the
     order; what was done, torture included, in plain words; who counted each number; how many were left; what came after; where the descendants live and what they say in their own published words; “genocide” only in the
     mouth of the one who uses it; a gap for each official position that the museum has not read.
-18. The slice's page shows the form. Its accounts have 244 and 132 words, so it is no measure of length: `proof.py views` is, and it refuses the slice's page.
+18. The slice's page shows the form. Its accounts have 244 and 132 words, and it stays as it is: two readers passed it.
+19. **The lengths of the accounts are an aim, not a gate.** 100 to 200 words, and no account more than 1.5 times as long as another. An account may be shorter when its sources say no more, and the page then says so. `proof.py views` prints
+    WARNING and does not fail; the pull request gives the reason for each warning. The length of the core, a citation in each account and two accounts or more stay gates.
 
 ### The readings of a tension card
 

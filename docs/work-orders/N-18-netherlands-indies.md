@@ -45,6 +45,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - Every act of violence that this page itself tells follows “Colonial violence” of the frames: who gave the order; what was done, in plain words; who counted; what came after.
 - “Coolie”, “native”, “inlander” and “ethical policy” stand in quotation marks with the one who used them; “the ethical policy” is named as the name that the Dutch government gave it, once it has a source.
 - The Hajj is told by pilgrims' numbers and pilgrims' words, not by the fear of officials.
+- The articles below `articles/brin/` may be cited, each at its address on `ejournal.brin.go.id`: the ground work's newer word (`HARVEST-STATUS.md`, line 67 on 27 December 2026) holds against the old row of `schema/closed-sites.json`, which N-01 takes out.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 

@@ -45,6 +45,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - Every age is given as a span with its method and its study: “at least 51,200 years, by dating the crust on top of the painting”, never “51,200 years old” alone.
 - “Primitive”, “ape-man” and “missing link” are never the museum's words; they stand only in the title of an old book.
 - A hand stencil is a hand of a person, not “graffiti”.
+- The articles below `articles/brin/` may be cited, each at its address on `ejournal.brin.go.id`: the ground work's newer word (`HARVEST-STATUS.md`, line 67 on 27 December 2026) holds against the old row of `schema/closed-sites.json`, which N-01 takes out.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 

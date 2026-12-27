@@ -42,14 +42,14 @@ The page “The spice race and the Company” at `/voyage/spice-race-and-the-com
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
 - `event/banda-1621` is written and read. This order does not retell it: one dated line and the link.
-- **Batavia 1740 Q1150578** is a killing of thousands of people. It has a record of a kind that needs a frame: its row is question 5 of this folder's README; until the answer it has one dated sentence with its source, no account and no picture.
+- **Batavia 1740 Q1150578** is a killing of thousands of people. It has a row of its own in the frames, and N-50b writes its page, `event/batavia-in-1740`. Here stands one dated sentence with its source, the link when the page is read, no account and no picture.
 - Every other act of violence is told as “Colonial violence” of the frames asks: who gave the order; what was done, torture included, in plain words; who counted each number; what came after. “Expedition”, “pacification” and “punishment” stay in the mouth of the source.
 - “Enslaved people”, never “slaves” as a class; how many, by whose count.
 - The Company is “the Dutch East India Company”, a company; “the Dutch” is not its name.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
-- an act of violence has 100 dead or more and no row in the frames: Batavia 1740 has its question already;
+- an act of violence has 100 dead or more and no row in the frames;
 - a number of the dead has one source, and this source is the side that killed: say so in the sentence, and ask if there is no second;
 
 ## Done when

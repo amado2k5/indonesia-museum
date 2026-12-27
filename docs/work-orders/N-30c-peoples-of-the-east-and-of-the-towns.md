@@ -72,6 +72,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - Moluccan: the Republic of South Maluku has its years; whether it should have been is told by its people, not by the museum.
 - “Indo”, “half-blood” and “inlander” stand with who used them; “Indo” is also a name that people use for themselves.
 - The Wandan page and `event/banda-1621` do not contradict each other in one number.
+- The articles below `articles/brin/` may be cited, each at its address on `ejournal.brin.go.id`: the ground work's newer word (`HARVEST-STATUS.md`, line 67 on 27 December 2026) holds against the old row of `schema/closed-sites.json`, which N-01 takes out.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
@@ -82,7 +83,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `ls content/en/group/*.md` piped to `wc -l` | 16 (the texts of the orders before are among them), or fewer with one row each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200` with the texts of this order | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200` with the texts of this order | 400 to 700 words on the whole page; two accounts or more, each account with a citation. 100 to 200 words, and the longest at most 1.5 times the shortest, is an aim: a line with WARNING has its reason in the pull request, and an account that is shorter because its sources say no more says so on the page |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/N-30c-five.md 30` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: Miske 2025 is told to its conclusion, with whom the author asked in Banda Eli and Elat. |
 | `for p in group/moluccans group/wandan group/papuans group/chinese-indonesians group/hadrami-arab-indonesians group/indo-europeans; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where N-04 made the record, use its id |
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |

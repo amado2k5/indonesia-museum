@@ -44,6 +44,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - People “came”, “settled”, “traded”. No “race”, no “wave of conquest”, no “Proto-Malay” and “Deutero-Malay” but as terms of old scholarship, named so.
 - No arrow on a map that a study does not draw.
 - The people who were here before are never “displaced” unless a study shows it for that island.
+- The articles below `articles/brin/` may be cited, each at its address on `ejournal.brin.go.id`: the ground work's newer word (`HARVEST-STATUS.md`, line 67 on 27 December 2026) holds against the old row of `schema/closed-sites.json`, which N-01 takes out.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 

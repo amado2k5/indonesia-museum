@@ -43,10 +43,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 - A source whose title or address the hard block catches has no record and is not cited. The report gives the number of the entry.
 - Read and cite only, no copy of text or picture: every licence with NC or ND; the documents of the United Nations; an Arabic, Malay or Javanese book of 1931 or later whose author has not been dead for seventy years; a book that is free in the United States alone. An Arabic book printed in 1931 or later: a record and citations by page, no quotation over 40 words, no picture of a page.
-- The two texts of `id-wikisource` that are `read-only`, the speech of 1 June 1945 and the charter of 22 June 1945: a record and citations; whether Article 42 of the copyright law frees them is question 4 of this folder's README.
+- The two texts of `id-wikisource` that are `read-only`, the speech of 1 June 1945 and the charter of 22 June 1945: a record, citations, at most 40 words quoted from each, and a link to a page of the state. They are never published whole. If a court or the text of the law makes them free beyond doubt, that is a row in `docs/work-orders/QUESTIONS.md` for later.
 - A transcription by a third party is a citation only. “CC BY-IGO” without a version is a link only.
 - The text of the Qur'an is never typed.
 - No contact with a library, an archive or an author: that is the founder's.
+- The articles below `articles/brin/` may be cited, each at its address on `ejournal.brin.go.id`: the ground work's newer word (`HARVEST-STATUS.md`, line 67 on 27 December 2026) holds against the old row of `schema/closed-sites.json`, which N-01 takes out.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 

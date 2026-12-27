@@ -44,6 +44,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - “Prehistoric art” of a people of today is not dated into this age. A drum of Alor from 1900 belongs to the age in which it was made.
 - What a frog or a star “means” is said only by a named scholar or community.
 - Graves: things from them are shown when a holder shows them; the dead are not (D10).
+- The articles below `articles/brin/` may be cited, each at its address on `ejournal.brin.go.id`: the ground work's newer word (`HARVEST-STATUS.md`, line 67 on 27 December 2026) holds against the old row of `schema/closed-sites.json`, which N-01 takes out.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 

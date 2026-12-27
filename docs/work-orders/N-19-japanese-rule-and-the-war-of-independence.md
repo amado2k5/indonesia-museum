@@ -45,7 +45,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - The two military operations are “the Dutch military offensives of 1947 and 1948”. The names that each side gave them stand in quotation marks with the side.
 - The people of the years 1945 and 1946 who were killed for being Dutch, Indo-European, Chinese or Moluccan stand in the page of N-50c, not in a half sentence here.
 - No picture of a dead, a wounded or a detained person.
-- The speech of 1 June 1945 and the charter of 22 June 1945 are cited, not copied.
+- The speech of 1 June 1945 and the charter of 22 June 1945 are cited and never printed whole (the lead, 27 December 2026): at most 40 words are quoted from each on the whole site, with a link to a page of the state that has the text, opened after its host's robots file. Without such a page the citation stands and the link is missing.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
