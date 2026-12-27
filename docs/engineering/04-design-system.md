@@ -194,6 +194,8 @@ the museum's name.
 - It stands before the name in the header (2.2 rem), beside "About Tanah Air" in the menu of a phone (1.5 rem), above
   the words of the footer (2.7 rem), large at the head of About, Volunteer and Donate (7 rem), in the browser tab,
   as the touch icon and on the preview card. The name stands beside it as text, so its `alt` is empty.
+- On a narrow phone (under 30 rem) it is 1.9 rem in the header. On a phone on its side (lower than 30 rem) the large one
+  is 5 rem and stands beside the title, so that it adds no height.
 - In the header and the footer it stands on quiet pages too. It is never in the text of such a page.
 - `tools/static.mjs` makes `favicon.svg`, `apple-touch-icon.png` and `share.jpg` from it.
 

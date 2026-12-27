@@ -821,6 +821,7 @@ region, so a screen reader says the change once. It has its height kept, so the 
 
 - The word of the part that a visitor is in carries `aria-current`. A record of a place marks "Islands"; an object, a
   work or a monument marks "Things"; a person, a state or a group marks "People". An event marks "Voyages".
+- The Shop is no page of this museum: the link goes to the shop that all the museums of islam.museum share.
 - Volunteer, Shop and Donate are the ways to help. They stand at the other end of the line of the five parts.
 - **On a phone** the header is one line: the emblem, the name, the link "Find an island or a town", and "Parts of the museum". The
   last is a `<details>` block with the five words and, under a thin rule, About Tanah Air with the emblem and the ways
