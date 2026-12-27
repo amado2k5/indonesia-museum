@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "about": "The nine saints of Java, the example page of kind E.",
+ "by": "Claude, for the example pages",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "topic/the-nine-saints-of-java",
+   "kind": "belief",
+   "label": "The nine saints of Java",
+   "imp": 2,
+   "names": [
+    {
+     "t": "Wali Songo",
+     "lang": "id",
+     "s": 0
+    },
+    {
+     "t": "Wali Sanga",
+     "lang": "jv",
+     "s": 2
+    }
+   ],
+   "desc": "Nine men who are remembered as the first teachers of Islam on Java",
+   "tie": "Their graves are visited in Java.",
+   "flags": [
+    "contested"
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/java-and-madura",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "frame": "the-nine-saints-of-java",
+    "s": {
+     "desc": 2,
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/nu-ziarah-2012",
+     "loc": "the whole article"
+    },
+    {
+     "id": "source/muhaimin-cirebon",
+     "loc": "the introduction and chapter six"
+    },
+    {
+     "id": "source/christomy-wali",
+     "loc": "pages 88, 89, 100 and 101"
+    },
+    {
+     "id": "source/babad-winter",
+     "loc": "pages 17 to 20"
+    }
+   ]
+  }
+ ]
+}

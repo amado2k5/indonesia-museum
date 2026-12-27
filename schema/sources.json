@@ -129,6 +129,66 @@
    "url": "https://library.oapen.org/handle/20.500.12657/32229",
    "publisher": "Martinus Nijhoff, for the Koninklijk Instituut voor Taal-, Land- en Volkenkunde",
    "terms": "Open access in the OAPEN library; read and cited only"
+  },
+  {
+   "id": "source/muhaimin-cirebon",
+   "kind": "book",
+   "label": "A. G. Muhaimin: The Islamic Traditions of Cirebon (2006)",
+   "desc": "A study of worship and custom among Muslims of Cirebon; the introduction, the part on Rebo Wekasan and chapter six; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://library.oapen.org/handle/20.500.12657/33710",
+   "publisher": "ANU E Press",
+   "terms": "Open access in the OAPEN library; read and cited only"
+  },
+  {
+   "id": "source/christomy-wali",
+   "kind": "book",
+   "label": "Tommy Christomy: Signs of the Wali (2008)",
+   "desc": "A study of the stories told at the holy places of Pamijahan in West Java; pages 53 to 60, 67 to 82 and 88 to 101; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://library.oapen.org/handle/20.500.12657/33624",
+   "publisher": "ANU E Press",
+   "terms": "Open access in the OAPEN library; read and cited only"
+  },
+  {
+   "id": "source/babad-winter",
+   "kind": "book",
+   "label": "Babad Tanah Jawi, the prose version of C. F. Winter Sr., translated by Willem Remmelink (2022)",
+   "desc": "The chronicle of Java in Javanese and English; the introduction and pages 17 to 20 and 28; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://library.oapen.org/handle/20.500.12657/52935",
+   "publisher": "Leiden University Press",
+   "terms": "CC BY-NC-ND 4.0; read and cited only"
+  },
+  {
+   "id": "source/nu-ziarah-2012",
+   "kind": "web-page",
+   "label": "NU Online: Ziarah Walisongo (25 August 2012)",
+   "desc": "An article in Indonesian on the visits to the nine graves, from the encyclopedia of Nahdlatul Ulama; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://nu.or.id/nasional/ziarah-walisongo-bUMJf",
+   "publisher": "Nahdlatul Ulama",
+   "terms": "No licence stated. Read and cited, not copied."
+  },
+  {
+   "id": "source/nu-dakwah-2019",
+   "kind": "web-page",
+   "label": "NU Online: Serpihan Kisah Cara Dakwah Wali Songo (14 December 2019)",
+   "desc": "An article in Indonesian on how the nine saints taught; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://islam.nu.or.id/hikmah/serpihan-kisah-cara-dakwah-wali-songo-stH7l",
+   "publisher": "Nahdlatul Ulama",
+   "terms": "No licence stated. Read and cited, not copied."
+  },
+  {
+   "id": "source/nu-atlas-2012",
+   "kind": "web-page",
+   "label": "NU Online: Wali Songo, Lebih dari Sekedar Keyakinan Masyarakat (24 July 2012)",
+   "desc": "An editorial in Indonesian on the atlas of Agus Sunyoto; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://www.nu.or.id/risalah-redaksi/wali-songo-lebih-dari-sekedar-keyakinan-masyarakat-rofdU",
+   "publisher": "Nahdlatul Ulama",
+   "terms": "No licence stated. Read and cited, not copied."
   }
  ]
 }

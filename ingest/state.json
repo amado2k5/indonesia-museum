@@ -4,7 +4,8 @@
  "shards": {
   "schema": "base",
   "selected-communities": "communities",
-  "selected-first": "first-records"
+  "selected-first": "first-records",
+  "selected-saints-temples-and-first-kings": "saints-temples-and-first-kings"
  },
  "heirs": {},
  "open": {}

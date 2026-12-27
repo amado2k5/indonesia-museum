@@ -4,7 +4,9 @@
   "Academic debate",
   "Official position of the Netherlands",
   "The Wandan community's own account",
-  "The followers of the indigenous beliefs' own account"
+  "The followers of the indigenous beliefs' own account",
+  "As Sunni tradition tells it",
+  "As Javanese tradition tells it"
  ],
  "frames": {
   "event/banda-1621": {
@@ -39,6 +41,22 @@
     "astray"
    ],
    "way_out": "area/sulawesi"
+  },
+  "topic/the-nine-saints-of-java": {
+   "frame": "the-nine-saints-of-java",
+   "kind": "E",
+   "order": "islamic",
+   "labels": [
+    "As Sunni tradition tells it",
+    "Academic debate",
+    "As Javanese tradition tells it"
+   ],
+   "left_to_others": [
+    "myth",
+    "really",
+    "proved"
+   ],
+   "way_out": "area/java-and-madura"
   }
  }
 }

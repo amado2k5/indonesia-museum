@@ -17,6 +17,12 @@
    "run": "selected",
    "stage": "library",
    "list": "communities"
+  },
+  {
+   "name": "saints-temples-and-first-kings",
+   "run": "selected",
+   "stage": "library",
+   "list": "saints-temples-and-first-kings"
   }
  ]
 }

@@ -13,6 +13,7 @@
   "story": "/story/",
   "pile": "/pile/",
   "group": "/group/",
+  "topic": "/topic/",
   "about": "/about/"
  },
  "search": ["/search/index.json"],
