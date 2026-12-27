@@ -4,23 +4,23 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "379cd95914e6633da8ad678ffdb5df764a17957a6414d203f9ff97ecf1fa9310",
+   "inputs": "bc99601532c8ad0dddea91814334c84302c24f970b13408296265041e46c67a9",
    "after": ""
   },
   {
    "name": "first-records",
-   "inputs": "215c307d0439c4fa4970bcd2d3c65f47b7ff291f05a11f50fd39689013ce9164",
-   "after": "fe6d1c2d0dad859f9cd7520aff3b905a7b19607828b0961c48e675ec2dbaa0bd"
+   "inputs": "06e92926517180871c73074e666426cb5dd1b05d0d8a9ad85529663b873c26c7",
+   "after": "905c4c55d68fb4bf88c924ab5c5f7ca0c1d49ea76f6ef395dda26a3f2c428387"
   },
   {
    "name": "communities",
-   "inputs": "c6eb2635acdc88aa6729e7653223d8d8166e67d30ab9f5bb9842ca9c905cf96c",
-   "after": "f1dc22f139ca97d87f4d09dd5e08358bd32a3d056b959bc5b761baa3b6cf1bcb"
+   "inputs": "23f7a108df8f888b76da4876e382ee912a0f8fd7e5aff6ffdab333eb5aaddc1b",
+   "after": "9782b58f25ee838c0c7a17cd46d9a3195ea7f91873a5e8e097db329d8a21331e"
   },
   {
    "name": "saints-temples-and-first-kings",
-   "inputs": "e03fa649c154339b87e5a417e1b69937230e8bd305402784c45b625bc6297f3e",
-   "after": "7d7e2cf651b53bc195399a8d09c824015463653276ab12f1513b62fcc8b08a6e"
+   "inputs": "9347f832a2f0589b2fa448932b3c42c24f5b3cc3781fb70a558d5f08df7e0bd6",
+   "after": "70edc263b9165deac2acd8659a2bd9c579fae7ce2fd38ad9c267e2025f34f1da"
   }
  ]
 }
