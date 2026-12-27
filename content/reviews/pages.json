@@ -18,6 +18,42 @@
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"
    }
+  },
+  {
+   "id": "group/followers-of-the-indigenous-beliefs",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "ee8558d29ebdba3fe27bf63e2bc4722ec6edf0753ebcb8d4b8da41efe39c0fa3",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Opened for this reading: Constitutional Court 97/PUU-XIV/2016 pages 2 to 4, van der Veen 1966 pages 5, 6 and 36 in the saved copy, Mackowiak 2024 in saved text. Pages 5 to 11 and 152 to 155 of the decision were opened in the first reading and compared by notes. All old faults are gone.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "topic/the-nine-saints-of-java",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "cb885eb8c58896de436f5f3cf3b5bc517a5401f3263f22c1d7524b28f881af21",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Opened for this reading in the saved copies: Muhaimin 2006 (Introduction, pages 125, 126, 162, 168), Christomy 2008 (pages 88, 89, 100, 101), the Babad edition 2022 (Introduction, pages 16, 18, 23). The three texts of Nahdlatul Ulama were opened in the first reading and compared by notes. All old faults are gone.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
   }
  ]
 }

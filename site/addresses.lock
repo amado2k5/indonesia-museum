@@ -24,6 +24,7 @@
 /pile/event/
 /pile/event/b/
 /pile/group/
+/pile/group/f/
 /pile/holder/
 /pile/holder/a/
 /pile/holder/m/
@@ -59,10 +60,16 @@
 /pile/place/s/
 /pile/route/
 /pile/source/
+/pile/source/a/
+/pile/source/b/
+/pile/source/c/
 /pile/source/g/
+/pile/source/h/
 /pile/source/i/
+/pile/source/kind/article/
 /pile/source/kind/book/
 /pile/source/kind/dataset/
+/pile/source/kind/document/
 /pile/source/kind/museum-collection/
 /pile/source/kind/reference/
 /pile/source/kind/web-page/
@@ -76,6 +83,7 @@
 /pile/state/s/
 /pile/story/
 /pile/topic/
+/pile/topic/n/
 /pile/work/
 /pile/work/h/
 /script/
