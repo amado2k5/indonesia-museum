@@ -31,12 +31,17 @@ WORK = {"Q7725634", "Q571", "Q47461344", "Q87167", "Q1371849", "Q5185279", "Q333
 # The hard block (islam.museum AGENTS.md): a row whose label or description names a blocked organisation or its media is
 # left out of every list, word-bounded so that "Parthamaspates" or "Marj Dabiq" stay. Only the count is kept.
 import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-from hard_block_lists import screen   # the names are not in this public file
+from hard_block_lists import by_office_only, screen, tied_ids   # the names are not in this public file
 BLOCKED = re.compile(screen("must_not_miss:BLOCKED-2"))
 NOT_BLOCKED = re.compile(r"Marj Dabiq|Ibn Hamas|Tafsir al-Manar|Islamic State of Afghanistan", re.I)
 
 
+ABBR = re.compile(screen("must_not_miss:ABBR"))
+TIED = tied_ids()   # members of a listed organisation and pages about them: their own label does not name it
+
+
 def blocked(r):
+    if r.get("id") in TIED: return True
     t = " ".join(str(r.get(k) or "") for k in ("en", "desc", "fr", "position"))
     return bool(BLOCKED.search(NOT_BLOCKED.sub(" ", t)))
 
@@ -141,6 +146,71 @@ def main():
         for f in ids(e, "family"):
             if f in state_ids:
                 rulers["family:" + f].append(row(e, {"born": year(e.get("born", [])), "died": year(e.get("died", []))}))
+    # Many rulers carry no formal link to their state: Wikidata says it only in words ("third Rasulid sultan") or through
+    # a crowned father or son. Such rows are added with `linked_by`, so that a reader can tell them apart (Yemen's lesson).
+    RULER_IDS = {"Q12097", "Q116", "Q1097498", "Q43292", "Q39018", "Q166382"}   # king, monarch, ruler, sultan, emperor, emir
+    RULER_WORDS = re.compile(r"^(?:(?!(?:of|to|for|in|under|by|with|from|at)\b)[\w'’.-]+\s+){0,5}(?:sultan|king|queen(?! consort)|ruler|emir|amir|imam|monarch|emperor|founder|(?:shah|khan)(?= of\b))\b(?!\s+[\w-]+['’]s)|"
+                             r"^(?:(?:أول|ثاني|ثالث|رابع|خامس|سادس|سابع|ثامن|تاسع|عاشر|آخر|أحد|من)\s+)?(?:ملوك|ملك|ملكة|سلاطين|سلطان|حاكم|حكام|أمراء|أئمة|مؤسس)\s", re.I)
+    NOT_RULER = re.compile(r"\b(?:wife|mother|daughter|consort|son|brother|vizier|general|poet of|physician|nurse|prince|princess|consort|padshah begum|president|minister)\b|زوجة|والدة|ابنة|وزير|شاعر البلاط|قائد|أمير في الدولة", re.I)
+    NEVER_RULER = re.compile(r"\b(?:valide|haseki|client (?:king|queen|ruler)|spiritual founder|vassal|eunuch|consort|provincial governor)\b", re.I)
+    def core_names(e):
+        out = set()
+        for lang in ("en", "ar"):
+            for n in [(e.get("label") or {}).get(lang)] + list((e.get("aliases") or {}).get(lang) or []):
+                if not n: continue
+                if lang == "en":
+                    m = re.fullmatch(r"(?:The )?([A-Z][\w'’ʽ-]{4,}?)s?(?: (?:dynasty|sultanate|emirate|kingdom|state|imamate|caliphate|empire))?", n, re.I)
+                    if m: out.add(m.group(1)); out.add(n)
+                elif len(n.split()) >= 2:
+                    out.add(n); out.add(n.replace("بنو ", "بني "))
+        return out
+    broad = core_names(items.get(modern, {})) if modern else set()
+    DEMONYMS = {"Indian", "British", "Persian", "Arabian", "Yemeni", "Pakistani", "Ottoman Turkish", "Turkish", "Iranian"}
+    # a state that shares its name with a region ("Sindh"): the words may mean any age of the region, so the row goes to the region
+    region = {}
+    for x in items.values():
+        n = (x.get("label") or {}).get("en")
+        if n and (x.get("coord") or x.get("located_in")) and x.get("sitelinks", 0) >= 40 and not (set(ids(x, "instance_of")) & (DYNASTY | {HUMAN})) and x["id"] not in state_ids:
+            if x.get("sitelinks", 0) > region.get(n, ("", -1))[1]: region[n] = (x["id"], x.get("sitelinks", 0))
+    name_rx = {}
+    for e in states + dynasties:
+        if e["id"] == modern: continue
+        ns = {n for n in core_names(e) if n not in broad and n not in DEMONYMS}
+        if ns: name_rx[e["id"]] = re.compile("(?<!\\w)(?:" + "|".join(sorted(map(re.escape, ns), key=len, reverse=True)) + ")(?!\\w)")
+    have = {(k.split(":")[-1], r["id"]) for k, v in rulers.items() for r in v}
+    span = {e["id"]: (year(e.get("inception", [])) or year(e.get("start", [])), year(e.get("dissolved", [])) or year(e.get("end", []))) for e in states + dynasties}
+    def fits(sid, e):
+        a, b = span.get(sid, (None, None)); d = year(e.get("died", []))
+        return d is None or ((a is None or d >= a - 5) and (b is None or d <= b + 60))
+    def crowned(e): return bool(RULER_IDS & set(ids(e, "occupation") + ids(e, "position") + ids(e, "noble_title")))
+    def add(sid, e, how):
+        have.add((sid, e["id"]))
+        rulers[sid].append(row(e, {"born": year(e.get("born", [])), "died": year(e.get("died", [])), "linked_by": how}))
+    humans = [e for e in items.values() if HUMAN in ids(e, "instance_of")]
+    for e in humans:
+        ds = [x for k, x in (e.get("description") or {}).items() if k in ("en", "ar")]
+        if any(NEVER_RULER.search(x) for x in ds): continue
+        if any(NOT_RULER.search(x) and not RULER_WORDS.search(x) for x in ds): continue
+        if any(re.match(r"أمير(?: و\S+(?: \S+)?)? في الدولة", x) for x in ds): continue   # an officer of the state, not its ruler
+        for sid, rx in name_rx.items():
+            if (sid, e["id"]) in have or not fits(sid, e): continue
+            hit = next((rx.search(x) for x in ds if rx.search(x) and RULER_WORDS.search(x)), None)
+            if not hit: continue
+            if hit.group(0) in region:
+                key = "region:" + region[hit.group(0)][0]
+                if (key, e["id"]) not in have: add(key, e, "description")
+            else: add(sid, e, "description")
+    for _ in range(6):   # crowned fathers and sons of a ruler found by words, as far as the line goes
+        found = False
+        for sid in name_rx:
+            line = {r["id"] for r in rulers.get(sid, []) if r.get("linked_by")}
+            if not line: continue
+            for e in humans:
+                if (sid, e["id"]) in have or not crowned(e) or not fits(sid, e) or year(e.get("died", [])) is None: continue
+                ds = [x for k, x in (e.get("description") or {}).items() if k in ("en", "ar")]
+                if ds and not any(RULER_WORDS.search(x) for x in ds): continue
+                if line & set(ids(e, "father") + ids(e, "child")): add(sid, e, "father or son of a listed ruler"); found = True
+        if not found: break
     def sort_key(r):
         s = r.get("start") or ""
         return (s[0:1] != "+", s.replace("+", "").replace("-", "") if s else str(r.get("born") or 9999))
@@ -153,6 +223,7 @@ def main():
                                   "capital": [label(c) for c in ids(e, "capital")][:4],
                                   "rulers_found": len(rulers.get(e["id"], [])) + len(rulers.get("family:" + e["id"], []))}))
     os.makedirs(OUT, exist_ok=True)
+    out_states = [r for r in out_states if not blocked(r)]
     json.dump(out_states, open(os.path.join(OUT, "states-and-dynasties.json"), "w"), ensure_ascii=False, indent=1)
     life = {e["id"]: (year(e.get("inception", [])) or year(e.get("start", [])),
                       year(e.get("dissolved", [])) or year(e.get("end", []))) for e in states + dynasties}
@@ -180,20 +251,27 @@ def main():
         return [row(e, {"kind": [label(c) for c in ids(e, "instance_of")][:3], "coord": e.get("coord")}) for e in sel[:n]]
     people = [e for e in items.values() if HUMAN in ids(e, "instance_of") and (not LAND or person_in_land(e))]
     people.sort(key=lambda e: -e.get("sitelinks", 0))
+    listed_states = {r["id"] for r in json.load(open(os.path.join(OUT, "states-and-dynasties.json")))}
     lists = {
         "people-top-1500.json": [row(e, {"born": year(e.get("born", [])), "died": year(e.get("died", [])),
                                          "occupation": [label(c) for c in ids(e, "occupation")][:4]}) for e in people[:1500]],
         "places-top-1000.json": top(PLACE, 1000),
         "buildings-and-sites-top-800.json": top(BUILDING, 800),
-        "events-top-800.json": top(EVENT, 800),
+        "events-top-800.json": top(EVENT, 800, lambda e: e["id"] not in listed_states),   # a former state is not an event
         "works-top-500.json": top(WORK, 500),
     }
     screened = 0
     for f in list(lists):
         keep = [r for r in lists[f] if not blocked(r)]; screened += len(lists[f]) - len(keep); lists[f] = keep
     for k in list(rul):
-        keep = [r for r in rul[k]["rulers"] if not blocked(r)]; screened += len(rul[k]["rulers"]) - len(keep); rul[k]["rulers"] = keep
+        keep = [r for r in rul[k]["rulers"] if not blocked(r)]; screened += len(rul[k]["rulers"]) - len(keep); rul[k]["rulers"] = by_office_only(keep)
     json.dump(rul, open(os.path.join(OUT, "rulers-by-state.json"), "w"), ensure_ascii=False, indent=1)
+    lists = {f: by_office_only(v) for f, v in lists.items()}
+    for v in [*lists.values(), *[x["rulers"] for x in rul.values()], out_states]:   # innocent rows whose description names an organisation by its initials
+        for r in v:
+            if ABBR.search(r.get("desc") or ""): r["desc"] = None
+    json.dump(rul, open(os.path.join(OUT, "rulers-by-state.json"), "w"), ensure_ascii=False, indent=1)
+    json.dump(out_states, open(os.path.join(OUT, "states-and-dynasties.json"), "w"), ensure_ascii=False, indent=1)
     for f, v in lists.items():
         json.dump(v, open(os.path.join(OUT, f), "w"), ensure_ascii=False, indent=1)
     summ = {"states_and_dynasties": len(out_states), "state_keys_with_rulers": len(rul),

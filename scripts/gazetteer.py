@@ -28,8 +28,9 @@ def norm(s):
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = re.sub(r"[\u064b-\u0652\u0640]", "", s)  # Arabic diacritics and tatweel
     s = s.replace("أ", "ا").replace("إ", "ا").replace("آ", "ا").replace("ة", "ه").replace("ى", "ي")
+    s = s.replace("ک", "ك").replace("ی", "ي").replace("ے", "ي").replace("ہ", "ه").replace("ھ", "ه").replace("ۃ", "ه")  # Urdu and Persian letters
     s = re.sub(r"^(al|el|el-|al-|ال)\s*", "", s)
-    return re.sub(r"[^a-z0-9\u0621-\u064a]+", "", s)
+    return re.sub(r"[^a-z0-9\u0621-\u064a\u0671-\u06d3]+", "", s)
 
 
 def km(a, b):
@@ -119,8 +120,16 @@ def geonames(path, member):
     return out
 
 
-def osm(path):
-    import osmium  # tools/pylib
+def osm(path, outline=None, local=None):
+    """Places of the extract. The extract is a box, so with an outline (a GeoJSON file of the country's own boundary in
+    OpenStreetMap) only places inside it are kept: one source's line on one date, never a ruling on a border."""
+    import osmium  # uv run --with osmium --with shapely
+    inside = None
+    if outline:
+        import shapely
+        from shapely.geometry import shape
+        g = [shape(f["geometry"]) for f in json.load(open(outline))["features"]]
+        g = shapely.union_all(g); shapely.prepare(g); inside = lambda lon, lat: shapely.contains_xy(g, lon, lat)
 
     rows = []
 
@@ -128,9 +137,9 @@ def osm(path):
         def node(self, n):
             p = n.tags.get("place")
             if p in ("city", "town", "village", "hamlet", "suburb", "quarter", "neighbourhood", "isolated_dwelling",
-                     "locality", "island") and n.location.valid():
+                     "locality", "island") and n.location.valid() and (inside is None or inside(n.location.lon, n.location.lat)):
                 rows.append({"osm": f"node/{n.id}", "place": p, "name": n.tags.get("name"),
-                             "en": n.tags.get("name:en"), "ar": n.tags.get("name:ar"),
+                             "en": n.tags.get("name:en"), "ar": n.tags.get("name:ar"), "local": n.tags.get("name:" + local) if local else None,
                              "wikidata": n.tags.get("wikidata"), "coord": [n.location.lat, n.location.lon],
                              "population": n.tags.get("population")})
 
@@ -159,7 +168,8 @@ def main():
     print("wikidata settlements", len(wd["items"]), flush=True)
     gn = geonames(os.path.join(ROOT, cfg["geonames"]), cfg["geonames_member"]) if cfg.get("geonames") else []   # Turkey: GeoNames' dump host disallows robots
     print("geonames P/A", len(gn), flush=True)
-    om = osm(os.path.join(ROOT, cfg["osm"])) if cfg.get("osm") else []; print("osm places", len(om), flush=True)
+    loc = cfg.get("local_lang"); fld = {"id": "label_id"}.get(loc, loc)   # Indonesian's code is also the name of the id column
+    om = osm(os.path.join(ROOT, os.path.expanduser(cfg["osm"])), os.path.expanduser(cfg["osm_outline"]) if cfg.get("osm_outline") else None, loc) if cfg.get("osm") else []; print("osm places", len(om), flush=True)
     dv = divisions(os.path.join(ROOT, cfg["divisions"])) if cfg.get("divisions") else {}
     print("divisions", {k: len(v) for k, v in dv.items()}, flush=True)
 
@@ -167,7 +177,7 @@ def main():
     by_gn, by_wd = {}, {}
     for it in wd["items"]:
         pid = "wd:" + it["wikidata"]
-        places[pid] = {"id": pid, "en": it.get("en"), "ar": it.get("ar"), "tr": it.get("tr"), "coord": it.get("coord"),
+        places[pid] = {"id": pid, "en": it.get("en"), "ar": it.get("ar"), "tr": it.get("tr"), **({fld: it.get(fld)} if loc else {}), "coord": it.get("coord"),
                        "population": it.get("population"), "sources": {"wikidata": it["wikidata"]},
                        "wikidata_types": it["types"], "wikidata_parents": it["parents"]}
         by_wd[it["wikidata"]] = pid
@@ -191,7 +201,7 @@ def main():
             for dy in (-0.1, 0, 0.1):
                 for pid in grid.get((round(k0[0] + dx, 1), round(k0[1] + dy, 1)), []):
                     p = places[pid]
-                    keys = {norm(p.get("en")), norm(p.get("ar"))} - {""}
+                    keys = {norm(p.get("en")), norm(p.get("ar")), norm(p.get(fld)) if loc else ""} - {""}
                     if keys & name_keys:
                         d = km(coord, p["coord"])
                         if d <= limit and (best is None or d < best[0]):
@@ -214,20 +224,26 @@ def main():
             p["ar"] = g["ar"]
     for o in om:
         pid = (by_wd.get(o["wikidata"]) if o.get("wikidata") else None) or \
-              near({norm(o["name"]), norm(o["en"]), norm(o["ar"])} - {""}, o["coord"])
+              near({norm(o["name"]), norm(o["en"]), norm(o["ar"]), norm(o["local"])} - {""}, o["coord"])
         if not pid:
             pid = "osm:" + o["osm"]
             places[pid] = {"id": pid, "en": o["en"] or (o["name"] if not re.search(r"[\u0600-\u06ff]", o["name"] or "")
                                                           else None),
-                           "ar": o["ar"] or (o["name"] if re.search(r"[\u0600-\u06ff]", o["name"] or "") else None),
+                           "ar": o["ar"] or (o["name"] if not loc and re.search(r"[\u0600-\u06ff]", o["name"] or "") else None),
+                           **({fld: o["local"] or (o["name"] if loc in ("ur", "fa") and re.search(r"[\u0600-\u06ff]", o["name"] or "") else None)} if loc else {}),
                            "coord": o["coord"], "sources": {}}
             add_grid(pid)
         p = places[pid]
         p["sources"]["osm"] = o["osm"]; p.setdefault("osm_place", o["place"])
         if not p.get("ar") and o["ar"]:
             p["ar"] = o["ar"]
+        if loc and not p.get(fld) and o["local"]: p[fld] = o["local"]
+        if not p.get("coord"): p["coord"] = o["coord"]; p["coord_source"] = "osm"
+    assert all(k == p["id"] for k, p in places.items())
     with open(os.path.join(od, f"{country}-places.jsonl"), "w") as f:
         for p in places.values():
+            for k, v in p.items():
+                if isinstance(v, str): p[k] = re.sub(r"[\u200e\u200f\u202a-\u202e\u2066-\u2069]", "", v).strip()  # stray direction marks
             if p.get("coord"): p["lat"], p["lon"] = p["coord"]   # coord is [lat, lon]; GeoJSON wants [lon, lat]
             f.write(json.dumps(p, ensure_ascii=False) + "\n")
     json.dump(dv, open(os.path.join(od, f"{country}-divisions.json"), "w"), ensure_ascii=False)
