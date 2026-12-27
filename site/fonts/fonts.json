@@ -4,118 +4,106 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/literata-regular-latin-f5920cbf71.woff2",
-  "bytes": 12552,
+  "file": "text/literata-regular-latin-b64b619ecc.woff2",
+  "bytes": 12616,
   "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
-  "source": "f55f163ae06fd253"
+  "source": "f55f163ae06fd253",
+  "licence": "text/OFL-literata.txt",
+  "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },
  {
   "family": "Literata",
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/literata-italic-latin-b7a1f62f83.woff2",
-  "bytes": 13140,
+  "file": "text/literata-italic-latin-16e26209ef.woff2",
+  "bytes": 13236,
   "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
-  "source": "9ba9cb4a5815dc32"
+  "source": "9ba9cb4a5815dc32",
+  "licence": "text/OFL-literata.txt",
+  "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },
  {
   "family": "Literata",
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/literata-bold-latin-bd796ff4ce.woff2",
-  "bytes": 13468,
+  "file": "text/literata-bold-latin-4e6397a079.woff2",
+  "bytes": 13496,
   "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
-  "source": "983e58c1bc25e342"
+  "source": "983e58c1bc25e342",
+  "licence": "text/OFL-literata.txt",
+  "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },
  {
   "family": "Plus Jakarta Sans",
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/plus-jakarta-sans-regular-latin-f991f06d7f.woff2",
-  "bytes": 6736,
+  "file": "text/plus-jakarta-sans-regular-latin-01cd5d1fd9.woff2",
+  "bytes": 6788,
   "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
-  "source": "827f49e4319df430"
+  "source": "827f49e4319df430",
+  "licence": "text/OFL-plus-jakarta-sans.txt",
+  "copyright": "Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)"
  },
  {
   "family": "Plus Jakarta Sans",
   "weight": "600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/plus-jakarta-sans-600-latin-1a8da13c24.woff2",
-  "bytes": 6972,
+  "file": "text/plus-jakarta-sans-600-latin-1f418784d8.woff2",
+  "bytes": 7052,
   "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E8, U+00EB, U+00F4, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
-  "source": "37911ba54e0c5eb4"
- },
- {
-  "family": "Noto Sans Arabic",
-  "weight": "400",
-  "style": "normal",
-  "subset": "latin",
-  "file": "text/noto-sans-arabic-regular-latin-9562219b4c.woff2",
-  "bytes": 520,
-  "range": "U+0020",
-  "scripts": [
-   "arab"
-  ],
-  "source": "fe72a05bf7e3e97f"
+  "source": "37911ba54e0c5eb4",
+  "licence": "text/OFL-plus-jakarta-sans.txt",
+  "copyright": "Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)"
  },
  {
   "family": "Noto Sans Arabic",
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/noto-sans-arabic-regular-arab-b62a38d69a.woff2",
-  "bytes": 7248,
-  "range": "U+0622, U+0625, U+0627-062D, U+062F, U+0631-0637, U+0639, U+0641-064A, U+200C-200E",
+  "file": "text/noto-sans-arabic-regular-arab-a57945ae12.woff2",
+  "bytes": 7320,
+  "range": "U+0020, U+0622, U+0625, U+0627-062D, U+062F, U+0631-0637, U+0639, U+0641-064A, U+200C-200E",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "fe72a05bf7e3e97f"
- },
- {
-  "family": "Noto Sans Arabic",
-  "weight": "700",
-  "style": "normal",
-  "subset": "latin",
-  "file": "text/noto-sans-arabic-bold-latin-acb0a08ded.woff2",
-  "bytes": 524,
-  "range": "U+0020",
-  "scripts": [
-   "arab"
-  ],
-  "source": "993dff1bab3fdeb9"
+  "source": "fe72a05bf7e3e97f",
+  "licence": "text/OFL-noto-sans-arabic.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)"
  },
  {
   "family": "Noto Sans Arabic",
   "weight": "700",
   "style": "normal",
   "subset": "arab",
-  "file": "text/noto-sans-arabic-bold-arab-3585a27980.woff2",
-  "bytes": 7640,
-  "range": "U+0622, U+0625, U+0627-062D, U+062F, U+0631-0637, U+0639, U+0641-064A, U+200C-200E",
+  "file": "text/noto-sans-arabic-bold-arab-c76a430f6c.woff2",
+  "bytes": 7728,
+  "range": "U+0020, U+0622, U+0625, U+0627-062D, U+062F, U+0631-0637, U+0639, U+0641-064A, U+200C-200E",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "993dff1bab3fdeb9"
+  "source": "993dff1bab3fdeb9",
+  "licence": "text/OFL-noto-sans-arabic.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)"
  }
 ]

@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "indonesia",
- "rev": "c3fe67b9f6769cbe",
+ "rev": "9b63a0c0d80b02d1",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,14 +11,15 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 42,
- "nodes": 24,
- "relationships": 28,
+ "records": 57,
+ "nodes": 25,
+ "relationships": 29,
  "used_percent": {
   "nodes": 0.01,
   "relationships": 0.01
  },
  "labels": {
+  "Event": 1,
   "Holder": 3,
   "Monument": 2,
   "Object": 4,
@@ -36,6 +37,7 @@
   "IN_REIGN_OF": 1,
   "LOCATED_IN": 3,
   "MADE_IN": 3,
+  "OCCURRED_AT": 1,
   "PART_OF": 1,
   "RELATED_TO": 1,
   "RULER_OF": 4,
@@ -47,8 +49,8 @@
  "steps": [
   {
    "name": "states, rulers and what happened",
-   "records": 7,
-   "loaded": 7,
+   "records": 8,
+   "loaded": 8,
    "left_out": 0
   },
   {
@@ -73,7 +75,7 @@
  "left_out": {
   "never": {
    "media": 3,
-   "source": 5
+   "source": 19
   },
   "no_step": 10,
   "cut": 0,
@@ -81,7 +83,7 @@
   "relationships": 0
  },
  "properties": {
-  "in_area": 21,
+  "in_area": 22,
   "in_period": 5
  }
 }

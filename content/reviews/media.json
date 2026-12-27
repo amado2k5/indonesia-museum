@@ -1,4 +1,29 @@
 {
  "v": 1,
- "reviewed": []
+ "reviewed": [
+  {
+   "id": "media/met-26824",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "A round shield of woven cane with seven pierced brass stars on a plain grey ground; no person is in the photograph.",
+   "saw": "226c8e284faeb680a5d76fb09435a965b5e89e6ad36a8d92b139d5391eee758d"
+  },
+  {
+   "id": "media/met-27387",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "A dagger and its wooden sheath side by side on grey; the hilt is carved as a small crouching figure with a round-eyed head, and no living person is in the photograph.",
+   "saw": "d39ef778fd931ad67b236a8b079dcc3e91e05d986f25833156f657659093b99d"
+  },
+  {
+   "id": "media/met-30631",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "A short gun with a wide muzzle and a wooden stock with a pale flower pattern on a grey ground; no person is in the photograph.",
+   "saw": "3251b45d56e5cb6e673ad7722de020e2e25726b3cc1a8e36521811b1e83117c2"
+  }
+ ]
 }
