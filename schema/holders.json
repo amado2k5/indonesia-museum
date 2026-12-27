@@ -25,7 +25,7 @@
    "short": "Cleveland",
    "city": "Cleveland",
    "country": "United States",
-   "url": "https://www.clevelandart.org/",
+   "url": "https://www.clevelandart.org/home",
    "source": "source/cleveland"
   },
   {
@@ -99,6 +99,42 @@
    "country": "United Kingdom",
    "url": "https://wellcomecollection.org/",
    "source": "source/wellcome"
+  },
+  {
+   "id": "holder/national-museum-of-indonesia",
+   "label": "National Museum of Indonesia",
+   "short": "Museum Nasional",
+   "city": "Jakarta",
+   "country": "Indonesia",
+   "url": "https://www.museumnasional.or.id/",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/national-library-of-indonesia",
+   "label": "National Library of Indonesia",
+   "short": "Perpusnas",
+   "city": "Jakarta",
+   "country": "Indonesia",
+   "url": "https://www.perpusnas.go.id",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/sonobudoyo-museum",
+   "label": "Sonobudoyo Museum",
+   "short": "Sonobudoyo",
+   "city": "Yogyakarta",
+   "country": "Indonesia",
+   "url": "https://www.wikidata.org/wiki/Q4271636",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/bali-museum",
+   "label": "Bali Museum",
+   "short": "Bali Museum",
+   "city": "Denpasar",
+   "country": "Indonesia",
+   "url": "https://disbud.baliprov.go.id/museum-bali/",
+   "source": "source/wikidata"
   }
  ]
 }

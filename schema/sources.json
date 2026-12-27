@@ -196,7 +196,7 @@
    "label": "Cleveland Museum of Art Open Access",
    "desc": "The open records of the Cleveland Museum of Art",
    "lic": "cc0",
-   "url": "https://www.clevelandart.org/",
+   "url": "https://www.clevelandart.org/home",
    "publisher": "The Cleveland Museum of Art",
    "terms": "CC0 1.0 (Cleveland Museum of Art Open Access)"
   },
@@ -256,7 +256,7 @@
    "label": "Wikimedia Commons",
    "desc": "Free pictures; each file states its own maker and licence",
    "lic": "read-only",
-   "url": "https://commons.wikimedia.org/",
+   "url": "https://commons.wikimedia.org/wiki/Main_Page",
    "publisher": "Wikimedia Foundation",
    "terms": "The licence stands on each file and in each picture's own record; none holds for all"
   },
@@ -286,7 +286,7 @@
    "label": "ESA WorldCover 2021",
    "desc": "What covers the land, for the map",
    "lic": "cc-by",
-   "url": "https://esa-worldcover.org/",
+   "url": "https://esa-worldcover.org/en",
    "publisher": "ESA WorldCover consortium",
    "terms": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium; CC BY 4.0"
   },
@@ -346,7 +346,7 @@
    "label": "Wikisource",
    "desc": "Old texts, typed by volunteers",
    "lic": "cc-by-sa",
-   "url": "https://wikisource.org/",
+   "url": "https://wikisource.org/wiki/Wikisource:Main_Page",
    "publisher": "Wikimedia Foundation",
    "terms": "CC BY-SA 4.0 for the transcription; the text below it is free or official, as its page says"
   },
@@ -366,7 +366,7 @@
    "label": "Wikipedia, the English edition",
    "desc": "Single articles. A text that cites one names its title and the number of the revision that was read",
    "lic": "cc-by-sa",
-   "url": "https://en.wikipedia.org/",
+   "url": "https://en.wikipedia.org/wiki/Main_Page",
    "publisher": "Wikimedia Foundation",
    "terms": "CC BY-SA 4.0"
   },
