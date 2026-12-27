@@ -60,7 +60,11 @@
  ],
  "gazetteer": {
   "wikidata_country": "Q252",
-  "note": "Wikidata only: GeoNames' dump host and Geofabrik's extracts are disallowed by robots.txt (Turkey's check); geoBoundaries IDN ADM1/ADM2 go to places/admin-divisions/; OCHA and HOT place lists on HDX for the coordinates join (Iraq's lesson). Pleiades barely reaches the archipelago: the box is kept only so the scripts run."
+  "note": "Wikidata only: GeoNames' dump host and Geofabrik's extracts are disallowed by robots.txt (Turkey's check); geoBoundaries IDN ADM1/ADM2 go to places/admin-divisions/; OCHA and HOT place lists on HDX for the coordinates join (Iraq's lesson). Pleiades barely reaches the archipelago: the box is kept only so the scripts run.",
+  "local_lang": "id",
+  "osm": "~/.cache/gaz/id-places.osm.pbf",
+  "osm_outline": "~/.cache/gaz/id-border.geojson",
+  "osm_note": "place=* nodes of osm/extracts/indonesia.osm.pbf inside relation 304751 (Indonesia as OpenStreetMap drew it on 21 December 2026): one source, one date, no ruling."
  },
  "position_states": {
   "Q11755916": "Q252",

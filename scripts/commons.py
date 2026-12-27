@@ -26,6 +26,17 @@ def api(**p):
     return json.loads(d)
 
 
+def templates(ids):
+    """{pageid: [template names of the file page]}: the licence templates (PD-..., Cc-by-...) decide what "public domain" rests on."""
+    out, cont = {str(i): set() for i in ids}, {}
+    while True:
+        r = api(action="query", pageids="|".join(map(str, ids)), prop="templates", tlnamespace="10", tllimit="max", **cont)
+        for pid, pg in r["query"]["pages"].items():
+            out.setdefault(str(pid), set()).update(t["title"].split(":", 1)[1] for t in pg.get("templates", []))
+        if "continue" not in r: return {k: sorted(v) for k, v in out.items()}
+        cont = r["continue"]
+
+
 def named(listfile, cap):
     """Exact file titles, one per line, in scripts/countries/<listfile> (a set whose category is "@<listfile>")."""
     titles = [t.strip() for t in open(os.path.join(os.path.dirname(__file__), "countries", listfile)) if t.strip().startswith("File:")]
@@ -161,6 +172,7 @@ def run(name, cat, depth, cap, done, opts=None):
         if opts.get("test") and saved + kept >= cap: break
         r = api(action="query", pageids="|".join(map(str, ids[i:i + 50])), prop="imageinfo",
                 iiprop="url|size|mime|extmetadata", iiurlwidth="3000")
+        tpl = templates(ids[i:i + 50])
         for pid, p in r["query"]["pages"].items():
             ii = (p.get("imageinfo") or [{}])[0]
             em = ii.get("extmetadata", {})
@@ -181,7 +193,7 @@ def run(name, cat, depth, cap, done, opts=None):
                     "artist": strip(em.get("Artist", {}).get("value")), "credit": strip(em.get("Credit", {}).get("value")),
                     "date": strip(em.get("DateTimeOriginal", {}).get("value")),
                     "description": strip(em.get("ImageDescription", {}).get("value"))[:4000],
-                    "categories": strip(em.get("Categories", {}).get("value")), "set": name}
+                    "categories": strip(em.get("Categories", {}).get("value")), "set": name, "templates": tpl.get(str(pid), [])}
             if opts.get("test"):
                 mt = country_test(p["title"], meta["description"], meta["categories"])
                 if not mt["keep"]: SCREEN["not-" + COUNTRY] += 1; skipped += 1; continue
@@ -212,7 +224,7 @@ def run(name, cat, depth, cap, done, opts=None):
             write_file(base + ext, img)
             write_file(base + ".json", json.dumps(meta, ensure_ascii=False, indent=1).encode())
             record("wikimedia-commons", pid, base + ext, src, lic, {"kind": "image", "set": name, "title": p["title"],
-                   "artist": meta["artist"][:200], **({"match_tier": meta["match"].get("tier")} if meta.get("match") else {})})
+                   "artist": meta["artist"][:200], "templates": meta["templates"], **({"match_tier": meta["match"].get("tier")} if meta.get("match") else {})})
             saved += 1
             if _PIDS is not None: _PIDS.add(str(pid))
     print(json.dumps({"set": name, "saved": saved, "kept": kept, "skipped_licence_or_screen": skipped, **({"screens_so_far": dict(SCREEN)} if COUNTRY in ("iraq", "syria", "indonesia") else {})}), flush=True)
