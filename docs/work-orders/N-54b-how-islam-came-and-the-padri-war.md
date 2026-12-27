@@ -23,7 +23,7 @@ How Islam came, a war among Muslims in Minangkabau that became a colonial war, a
 
 - **The frame of this order:**
 
-1. **The row “How Islam came to the islands; the Padri War; traditionalists and modernists; the Ahmadis and the Shi'a of Indonesia; Aceh's religious law”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
+1. **The row “How Islam came to the islands; the Padri War; traditionalists and modernists; the Ahmadis and the Shi'a of Indonesia; Aceh's religious law”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: F.
    - The agreed core is taken from: dated inscriptions, gravestones, laws and decrees.
    - Perspectives, in this order: Sunni sources first; Academic consensus or debate; each other view under its label.

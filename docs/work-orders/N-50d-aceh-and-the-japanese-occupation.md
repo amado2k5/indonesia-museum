@@ -23,14 +23,14 @@ The Aceh War, the later conflict in Aceh and the Japanese occupation have their 
 
 - **The frames of this order:**
 
-1. **The row “Aceh, 1873 to 2005”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
+1. **The row “Aceh, 1873 to 2005”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
    - The agreed core is taken from: Dutch and Indonesian official records; the agreement signed at Helsinki in August 2005; counts with who counted.
    - Perspectives, in this order: Findings of the National Commission on Human Rights; Academic consensus; Official positions of Indonesia and the Netherlands; Acehnese account.
    - The museum's own words: "the Aceh War" for 1873 to the 1910s; "the conflict in Aceh, 1976 to 2005"; the Free Aceh Movement is named, because the state signed the agreement of 2005 with it and it became a legal party.
    - Left to those who use them: "separatist"; "rebel"; "holy war" in the museum's voice; "pacification".
 
-2. **The row “The Japanese occupation, 1942 to 1945”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
+2. **The row “The Japanese occupation, 1942 to 1945”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
    - The agreed core is taken from: Japanese, Dutch and Indonesian records; counts of forced labourers and of the camps, with who counted.
    - Perspectives, in this order: Academic consensus; Official positions of Indonesia, Japan and the Netherlands; accounts of the forced labourers, of the women forced into military brothels, and of the internees.
@@ -90,8 +90,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
 - “the Aceh War” for 1873 to the 1910s, “the conflict in Aceh, 1976 to 2005” for the later one. The Free Aceh Movement is named, because the state signed the agreement of 2005 with it and it became a legal party.
 - “Holy war” stands in the Acehnese account, in the words of the poem or the letter that uses it, never in the museum's voice.
-- **Each of the three speaks under a label of its own** (the lead, 27 December 2026), from words that its people published. `The forced labourers' own account` and `The internees' own account` have the engine's form for a community (`{0}' own account` in its `schema/perspectives.json`). `The own account of women forced into military brothels` has no form there yet: `docs/work-orders/QUESTIONS.md` asks the engine for it. If `check frames` still refuses it, that account waits, the page names the gap, and no other wording is made up.
-- “Romusha” and “comfort women” stand only with the one who uses them, and each is explained once, where it first stands: the museum's own words are “forced labourers” and “women forced into military brothels”.
+- **Each of the three speaks under a label of its own** (the lead, 27 December 2026), from words that its people published. `The forced labourers' own account` and `The internees' own account` have the engine's form for a community (`{0}' own account` in its `schema/perspectives.json`). `The own account of women forced into military brothels` has the form `The own account of {0}`, which the engine takes from its first version on. The three stand in section 1 of the frames.
+- “Romusha” and “comfort women” stand only with the one who uses them, and each is explained once, where it first stands; the brackets in the row, “forced labourers (romusha)”, are that one explanation. After it the museum's own words are “forced labourers” and “women forced into military brothels”.
 - No name of a woman who did not publish under it.
 - The tsunami of 2004 and the agreement of 2005 are tied only by a source that ties them.
 - A photograph of the dead of Aceh, however well known, is not shown, not linked and not described.

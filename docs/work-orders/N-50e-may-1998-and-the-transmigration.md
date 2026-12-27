@@ -23,14 +23,14 @@ May 1998 can be read with what the fact-finding team stated and what Chinese Ind
 
 - **The frames of this order:**
 
-1. **The row “May 1998 in Jakarta and other cities; the anti-Chinese laws of 1959 to 1967”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
+1. **The row “May 1998 in Jakarta and other cities; the anti-Chinese laws of 1959 to 1967”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
    - The agreed core is taken from: The report of the joint fact-finding team of 1998; laws and their repeal.
    - Perspectives, in this order: Finding of the fact-finding team; Academic consensus; Official position of Indonesia, dated; Chinese Indonesian account.
    - The museum's own words: killed, burned, raped, as the report states; "Chinese Indonesians".
    - Left to those who use them: "non-native"; the old official word for Chinese that the state withdrew in 2014.
 
-2. **The row “The transmigration programme”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
+2. **The row “The transmigration programme”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
    - The agreed core is taken from: Laws, World Bank and official reports; counts of the people moved.
    - Perspectives, in this order: Academic debate; Official position of Indonesia; accounts of the people who moved and of the peoples of the receiving islands.

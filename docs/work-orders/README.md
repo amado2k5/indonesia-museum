@@ -9,8 +9,8 @@ its words are used to the letter. An order that begins writes its line in `STATE
 **What binds an order is its own text and this file.** A year, a name or a title that stands in an order without a source beside it is a help for the search, not a
 fact: it goes onto a page only from a source that was read.
 
-**The rows of the frames in these orders** are copied from the pull request 16 (branch `align-docs`, commit `a0fc271`), which was open on 27 December 2026. Where the file on `main` has another word on
-the day of the work, the file's word holds. Where a row has two kinds, the first letter is the kind of the record.
+**The rows of the frames in these orders** are copied from `docs/engineering/05-editorial-frames.md` as this folder was merged with it. Where the file has another word on the day of the work, the file's word holds. Where a row has two
+kinds, the first letter is the kind of the record.
 
 ## All orders, in the order of work
 
@@ -116,7 +116,7 @@ Until an answer is there, the stricter reading holds, as each row says.
 - **5.** The killing of the Chinese of Batavia in 1740 gets a row in the frames, kind A, by the pattern of Banda 1621. N-50b writes the page.
 - **6.** The forced labourers, the women forced into military brothels and the internees of 1942 to 1945 each speak under a label of their own (N-50d).
 
-**The frames file does not hold 5 and 6 yet.** The row and the three labels are written into `docs/engineering/05-editorial-frames.md` after the pull request 16 is merged; the order has the row word for word. N-50b and N-50d look first that they are there.
+The row of 5 and the labels of 6 stand in `docs/engineering/05-editorial-frames.md`, sections 1 and 2.
 
 **Settled before, and written into the orders:** the first language after English is Indonesian (the founder's decision 3; N-81); the armed Papuan independence movement is described and not
 named (the founder, 26 December 2026); the order of the accounts follows the rows of the frames; the stories are chosen by count (N-40); a people with a published

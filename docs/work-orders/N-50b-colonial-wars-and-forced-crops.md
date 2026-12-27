@@ -23,14 +23,14 @@ Five histories of the Company and the colonial state can be read with their orde
 
 - **The frames of this order:**
 
-1. **The row “Batavia, 1740”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the lead decided it on 27 December 2026; it is written into the file after the pull request 16.
+1. **The row “Batavia, 1740”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
    - The agreed core is taken from: the ordinances and resolutions of the Company of October and November 1740, volume 4 of the printed ordinances; counts of the dead and of those who were left, each with who counted.
    - Perspectives, in this order: Academic consensus or debate; Official position of the Netherlands, dated, or a gap; Chinese Indonesian account.
    - The museum's own words: who gave the order, what was done, who counted, what came after; "killed"; "massacre" when the scholars cited say it.
    - Left to those who use them: "troubles"; "revolt" as the whole story.
 
-2. **The row “Colonial violence: Banda in 1621, the Java War, the cultivation system, Lombok in 1894, Bali in 1906 and 1908, South Sulawesi in 1946 and 1947, Rawagede in 1947”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
+2. **The row “Colonial violence: Banda in 1621, the Java War, the cultivation system, Lombok in 1894, Bali in 1906 and 1908, South Sulawesi in 1946 and 1947, Rawagede in 1947”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
    - The agreed core is taken from: Company and colonial records; court judgments in the Netherlands; counts with who counted.
    - Perspectives, in this order: Academic consensus or debate; Official position of the Netherlands, dated; account of the community concerned.

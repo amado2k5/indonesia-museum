@@ -24,7 +24,7 @@ The killings of 1965 and 1966 can be read without a verdict of the museum: what 
 
 - **The frame of this order:**
 
-1. **The row “The killings of 1965 and 1966, and the years of detention”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
+1. **The row “The killings of 1965 and 1966, and the years of detention”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
    - The agreed core is taken from: The events of the night of 30 September 1965; decrees and laws; the report of the National Commission on Human Rights; counts of the dead and the detained, which differ widely, each with who counted.
    - Perspectives, in this order: Finding of the National Commission on Human Rights; Academic consensus or debate; Official position of Indonesia, dated; account of the survivors and their families; accounts of the religious and other organisations whose members took part.

@@ -23,14 +23,14 @@ The war of independence can be read with both governments, all the communities t
 
 - **The frames of this order:**
 
-1. **The row “The war of 1945 to 1949”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
+1. **The row “The war of 1945 to 1949”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
    - The agreed core is taken from: The proclamation of 17 August 1945; the agreements of Linggadjati, Renville and the Round Table; the Dutch research programme published in 2022; counts with who counted.
    - Perspectives, in this order: Academic consensus; Official positions of Indonesia and the Netherlands, dated; accounts of the communities (Indonesian, Indo-European, Moluccan, Chinese Indonesian).
    - The museum's own words: "the war of independence, 1945 to 1949"; "the Dutch military offensives of 1947 and 1948".
    - Left to those who use them: "police actions"; "military aggression"; "bersiap" as a name for a period; "extremists"; "terrorists".
 
-2. **The row “Colonial violence: Banda in 1621, the Java War, the cultivation system, Lombok in 1894, Bali in 1906 and 1908, South Sulawesi in 1946 and 1947, Rawagede in 1947”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
+2. **The row “Colonial violence: Banda in 1621, the Java War, the cultivation system, Lombok in 1894, Bali in 1906 and 1908, South Sulawesi in 1946 and 1947, Rawagede in 1947”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
    - The agreed core is taken from: Company and colonial records; court judgments in the Netherlands; counts with who counted.
    - Perspectives, in this order: Academic consensus or debate; Official position of the Netherlands, dated; account of the community concerned.

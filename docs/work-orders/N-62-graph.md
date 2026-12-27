@@ -6,7 +6,7 @@
 | Needs | N-09 |
 | May run beside | every other order of group B; it writes no file that they share but `docs/work-orders/STATE.md` |
 | Model | Haiku |
-| Size | the number of records after N-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and 289,000). `min_nodes` 40 in `museum.json` is the floor of the slice; N-71 sets the floors |
+| Size | the number of records after N-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and 289,000). `min_nodes` 19 in `museum.json` is the floor of the slice, whose plan has 24 nodes; N-71 sets the floors |
 | Second reader | no |
 
 ## Goal

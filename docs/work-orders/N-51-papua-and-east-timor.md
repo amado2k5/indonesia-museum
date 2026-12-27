@@ -23,14 +23,14 @@ Two histories that states still tell differently have their pages: how the weste
 
 - **The frames of this order:**
 
-1. **The row “Papua since 1962”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
+1. **The row “Papua since 1962”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: B and A.
    - The agreed core is taken from: The New York Agreement of 1962; the Act of Free Choice of 1969 and resolution 2504 of the General Assembly; laws on special autonomy and on the new provinces; counts with who counted.
    - Perspectives, in this order: Findings of UN bodies; Academic consensus or debate; Official position of Indonesia; Official position of the Netherlands for the years to 1962; Papuan account.
    - The museum's own words: "the western half of New Guinea, today six provinces of Indonesia"; each name with its years (Netherlands New Guinea, West Irian, Irian Jaya, Papua); "an armed Papuan independence movement", not named.
    - Left to those who use them: "integration" and "annexation" as settled facts; "separatist"; "terrorist"; "liberation"; "West Papua" as the name of a state.
 
-2. **The row “East Timor, 1975 to 2002”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, as the pull request 16 has it.
+2. **The row “East Timor, 1975 to 2002”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A and B.
    - The agreed core is taken from: UN Security Council resolutions 384 and 389; the vote of 30 August 1999; the reports of the two commissions; counts with who counted.
    - Perspectives, in this order: Findings of Timor-Leste's commission and of the joint commission; Findings of UN bodies; Academic consensus; Official positions of Indonesia, Portugal and Timor-Leste; East Timorese account.
