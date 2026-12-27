@@ -1,0 +1,2880 @@
+[
+ {
+  "id": "Q1794655",
+  "en": "Kutai",
+  "ar": "كوتاي",
+  "fr": "Royaume de Kutai",
+  "desc": "ancient former kingdom in East Kalimantan, Indonesia",
+  "sitelinks": 18,
+  "wiki_en": "Kutai",
+  "kind": [
+   "Q82794",
+   "Indonesian monarchy",
+   "Q3024240"
+  ],
+  "from": 400,
+  "to": 1844,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q13199309",
+  "en": "Holotan",
+  "fr": "Holotan",
+  "desc": "ancient kingdom",
+  "sitelinks": 1,
+  "kind": [
+   "Q7275",
+   "Q3024240"
+  ],
+  "from": 420,
+  "to": 480,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2247225",
+  "en": "Tarumanagara",
+  "ar": "تاروماناجارا",
+  "fr": "Royaume de Tarumanagara",
+  "desc": "former kingdom in Indonesia",
+  "sitelinks": 21,
+  "wiki_en": "Tarumanagara",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 450,
+  "to": 669,
+  "rulers_found": 1
+ },
+ {
+  "id": "Q132127774",
+  "en": "Suwawa Kingdom",
+  "desc": "former kingdom in Southeast Asia",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 500,
+  "to": 1885,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11237141",
+  "en": "Heling",
+  "fr": "Royaume de Kalingga",
+  "desc": "6-7th century Javanese kingdom",
+  "sitelinks": 13,
+  "wiki_en": "Kalingga kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 600,
+  "to": 700,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q20465038",
+  "fr": "Royaume de Keritang",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": 600,
+  "to": 1437,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q234197",
+  "en": "Srivijaya",
+  "ar": "سريفيجايا",
+  "fr": "Sriwijaya",
+  "desc": "empire based on the island of Sumatra from 650 to around 1025",
+  "sitelinks": 70,
+  "wiki_en": "Srivijaya",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 650,
+  "to": 1377,
+  "capital": [
+   "Palembang"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q1469742",
+  "en": "Sunda Kingdom",
+  "ar": "مملكة سوندا",
+  "fr": "Royaume de Sunda",
+  "desc": "former kingdom in Indonesia",
+  "sitelinks": 30,
+  "wiki_en": "Sunda Kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 669,
+  "to": 1579,
+  "capital": [
+   "Pakuan Pajajaran",
+   "Kawali"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q5519387",
+  "en": "Galuh Kingdom",
+  "ar": "مملكة غالوه",
+  "fr": "Royaume de Galuh",
+  "desc": "former kingdom in Indonesia",
+  "sitelinks": 11,
+  "wiki_en": "Galuh Kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 669,
+  "to": 1482,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q402580",
+  "en": "Mataram kingdom",
+  "ar": "مملكة ماتارام",
+  "fr": "royaume de Mataram",
+  "desc": "former Hindu-Buddhist kingdom in Java",
+  "sitelinks": 35,
+  "wiki_en": "Mataram kingdom",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": 716,
+  "to": 1016,
+  "capital": [
+   "Q97368681"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q12491027",
+  "en": "Bali Kingdom",
+  "ar": "مملكة بالي",
+  "fr": "Royaume de Bali",
+  "desc": "series of Hindu-Buddhist kingdoms that once ruled some parts of the volcanic island of Bali",
+  "sitelinks": 16,
+  "wiki_en": "Bali Kingdom",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": 914,
+  "to": 1908,
+  "rulers_found": 1
+ },
+ {
+  "id": "Q12491034",
+  "en": "Kahuripan",
+  "fr": "Kahuripan",
+  "desc": "11th century Javanese kingdom",
+  "sitelinks": 12,
+  "wiki_en": "Kahuripan",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1019,
+  "to": 1045,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q756895",
+  "en": "Kediri",
+  "fr": "Royaume de Kediri",
+  "desc": "former country",
+  "sitelinks": 30,
+  "wiki_en": "Kediri kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1045,
+  "to": 1221,
+  "capital": [
+   "Kediri"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q13093931",
+  "en": "Janggala",
+  "fr": "Royaume de Janggala",
+  "desc": "11th and 12th century Javanese Kingdom",
+  "sitelinks": 8,
+  "wiki_en": "Janggala",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": 1100,
+  "to": 1200,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3112053",
+  "en": "Melayu",
+  "ar": "ملايو",
+  "fr": "Malayu",
+  "desc": "kingdom in Southeast Asia",
+  "sitelinks": 15,
+  "wiki_en": "Melayu Kingdom",
+  "kind": [
+   "Q417175",
+   "Q48349",
+   "Q8432",
+   "Q3024240"
+  ],
+  "from": 1183,
+  "to": 1347,
+  "capital": [
+   "Dharmasraya"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5269336",
+  "en": "Dharmasraya",
+  "fr": "Royaume de Dharmasraya",
+  "desc": "capital of the Melayu Kingdom",
+  "sitelinks": 10,
+  "wiki_en": "Dharmasraya",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1183,
+  "to": 1347,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2060657",
+  "en": "Singhasari Kingdom",
+  "ar": "سينغاساري",
+  "fr": "royaume de Singasari",
+  "desc": "Javanese kingdom (1222–1292)",
+  "sitelinks": 32,
+  "wiki_en": "Singhasari",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": 1222,
+  "to": 1292,
+  "capital": [
+   "Malang"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q2029522",
+  "en": "Ternate Sultanate",
+  "ar": "سلطنة ترناتي",
+  "fr": "Sultanat de Ternate",
+  "desc": "former sultanate in North Moluccan",
+  "sitelinks": 22,
+  "wiki_en": "Sultanate of Ternate",
+  "kind": [
+   "Q12759805",
+   "Q3024240",
+   "Indonesian monarchy"
+  ],
+  "from": 1257,
+  "to": 1946,
+  "capital": [
+   "Ternate"
+  ],
+  "rulers_found": 12
+ },
+ {
+  "id": "Q122118517",
+  "en": "Kingdom of Gelgel",
+  "sitelinks": 1,
+  "kind": [
+   "Q417175"
+  ],
+  "from": 1265,
+  "capital": [
+   "Gelgel"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3284315",
+  "en": "Samudra Pasai",
+  "ar": "سلطنة ساموديرا باساي",
+  "fr": "Sultanat de Pasai",
+  "desc": "former kingdom in northern Sumatra",
+  "sitelinks": 32,
+  "wiki_en": "Samudera Pasai Sultanate",
+  "kind": [
+   "Q11815167",
+   "Q112099",
+   "Q3024240"
+  ],
+  "from": 1267,
+  "to": 1521,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19727609",
+  "en": "Landak Kingdom",
+  "fr": "Principauté de Landak",
+  "desc": "former kingdom in Indonesia",
+  "sitelinks": 3,
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": 1292,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q49326",
+  "en": "Majapahit",
+  "ar": "ماجاباهيت",
+  "fr": "Majapahit",
+  "desc": "Javanese Hindu-Buddhist empire based on Java",
+  "sitelinks": 70,
+  "wiki_en": "Majapahit",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1293,
+  "to": 1527,
+  "capital": [
+   "Trowulan Temple"
+  ],
+  "rulers_found": 9
+ },
+ {
+  "id": "Q12491026",
+  "en": "Haru",
+  "ar": "مملكة آرو",
+  "fr": "royaume d'Aru",
+  "desc": "one of Karo monarchies",
+  "sitelinks": 9,
+  "wiki_en": "Aru kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1300,
+  "to": 1600,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q20427320",
+  "en": "Soppeng Sultanate",
+  "fr": "sultanat de Soppeng",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240",
+   "Q12759805"
+  ],
+  "from": 1300,
+  "to": 1940,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19752216",
+  "fr": "Principauté de Sanggau",
+  "sitelinks": 3,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1310,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1408641",
+  "en": "Sultanate of Gowa",
+  "ar": "سلطنة جوا",
+  "fr": "Royaume de Gowa",
+  "desc": "former kingdom in South Sulawesi, Indonesia",
+  "sitelinks": 13,
+  "wiki_en": "Sultanate of Gowa",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1320,
+  "to": 1911,
+  "capital": [
+   "Sungguminasa"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q127237209",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1330,
+  "to": 1863,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491396",
+  "en": "Sultanate of Buton",
+  "ar": "سلطنة بوتون",
+  "desc": "former sultanate in Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "Sultanate of Buton",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1332,
+  "capital": [
+   "Bau Bau"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2040947",
+  "sitelinks": 5,
+  "kind": [
+   "Q208500",
+   "Q3024240"
+  ],
+  "from": 1347,
+  "to": 1945,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3177715",
+  "en": "Pagaruyung Kingdom",
+  "ar": "مملكة باجارويونغ",
+  "fr": "Royaume de Pagaruyung",
+  "desc": "old kingdom in Sumatra, Indonesia",
+  "sitelinks": 14,
+  "wiki_en": "Pagaruyung kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1347,
+  "to": 1833,
+  "capital": [
+   "Batusangkar"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6637073",
+  "en": "Sultanate of Sintang",
+  "fr": "Sultanat de Sintang",
+  "desc": "former sultanate in Kalimantan, Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "Sultanate of Sintang",
+  "kind": [
+   "Q12759805"
+  ],
+  "from": 1365,
+  "to": 1950,
+  "capital": [
+   "Sintang"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491044",
+  "en": "Negara Dipa",
+  "desc": "Indonesia kingdom",
+  "sitelinks": 3,
+  "wiki_en": "Negara Dipa",
+  "kind": [
+   "Q3624078",
+   "Q3024240"
+  ],
+  "from": 1387,
+  "to": 1495,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q85992093",
+  "en": "Manado Kingdom",
+  "desc": "former kingdom in Indonesia",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1399,
+  "to": 1670,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q124618640",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1401,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q422065",
+  "en": "Sultanate of Sulu",
+  "ar": "سلطنة سولك",
+  "fr": "Sultanat de Soulou",
+  "desc": "historic sultanate state based on the islands of Sulu, Palawan, and northeastern Borneo",
+  "sitelinks": 40,
+  "wiki_en": "Sultanate of Sulu",
+  "kind": [
+   "Q12759805",
+   "Q3024240"
+  ],
+  "from": 1405,
+  "to": 1915,
+  "capital": [
+   "Maimbung"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q112963228",
+  "en": "Kingdom of Palembang",
+  "fr": "Palembang",
+  "desc": "historical kingdom founded by Prince Sido Ing Lautan (nobles of the Sultanate of Demak) in southeast Sumatra",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": 1445,
+  "to": 1659,
+  "capital": [
+   "Palembang"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2077648",
+  "en": "Sultanate of Cirebon",
+  "ar": "سلطنة سيربون",
+  "fr": "Sultanat de Cirebon",
+  "desc": "15th century Sultanate in Java",
+  "sitelinks": 13,
+  "wiki_en": "Sultanate of Cirebon",
+  "kind": [
+   "Q3024240",
+   "Q12759805"
+  ],
+  "from": 1447,
+  "to": 1677,
+  "capital": [
+   "Cirebon"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4118614",
+  "en": "Sultanate of Tidore",
+  "ar": "سلطنة تيدور",
+  "fr": "Sultanat de Tidore",
+  "desc": "sultanate in Southeast Asia",
+  "sitelinks": 14,
+  "wiki_en": "Sultanate of Tidore",
+  "kind": [
+   "Q12759805",
+   "Q3024240"
+  ],
+  "from": 1450,
+  "to": 1904,
+  "capital": [
+   "Tidore Islands"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q49322",
+  "en": "Sultanate of Demak",
+  "ar": "سلطنة ديماك",
+  "fr": "Sultanat de Demak",
+  "desc": "sultanate in Central Java",
+  "sitelinks": 28,
+  "wiki_en": "Demak Sultanate",
+  "kind": [
+   "Q3024240",
+   "Q12759805"
+  ],
+  "from": 1475,
+  "to": 1548,
+  "rulers_found": 2
+ },
+ {
+  "id": "Q125659289",
+  "en": "Bolango Sultanate",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1482,
+  "to": 1862,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1061057",
+  "en": "Aceh Sultanate",
+  "ar": "سلطنة آتشيه",
+  "fr": "Sultanat d'Aceh",
+  "desc": "former sultanate in Southeast Asia",
+  "sitelinks": 41,
+  "wiki_en": "Aceh Sultanate",
+  "kind": [
+   "Q43702",
+   "Q12759805",
+   "Q112099",
+   "Q3024240"
+  ],
+  "from": 1496,
+  "to": 1903,
+  "capital": [
+   "Banda Aceh"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3106846",
+  "en": "Wajo Kingdom",
+  "fr": "Principauté de Wajo",
+  "desc": "former state in South Sulawesi, Indonesia",
+  "sitelinks": 8,
+  "wiki_en": "Wajoq",
+  "kind": [
+   "Q208500",
+   "Q3024240"
+  ],
+  "from": 1500,
+  "to": 1906,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q18524206",
+  "en": "Kingdom of Tallo",
+  "fr": "Royaume de Tallo",
+  "desc": "kingdom",
+  "sitelinks": 6,
+  "wiki_en": "Kingdom of Tallo",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1500,
+  "to": 1856,
+  "capital": [
+   "Tallo"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q25459957",
+  "en": "Kingdom of Banggai",
+  "ar": "مملكة_بانغاي",
+  "fr": "royaume du Banggai",
+  "desc": "bekas kerajaan di Indonesia",
+  "sitelinks": 6,
+  "wiki_en": "Kingdom of Banggai",
+  "kind": [
+   "Q3024240",
+   "Q1798550"
+  ],
+  "from": 1500,
+  "to": 1907,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q16188096",
+  "en": "Kingdom of Larantuka",
+  "ar": "مملكة لارانتوكا",
+  "fr": "royaume de Larantuka",
+  "desc": "former kingdom in East Nusa Tenggara",
+  "sitelinks": 7,
+  "wiki_en": "Kingdom of Larantuka",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": 1515,
+  "to": 1904,
+  "capital": [
+   "Larantuka"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3446211",
+  "en": "Paser Sultanate",
+  "fr": "sultanat de Paser",
+  "desc": "sultanate of Paser people in East Kalimantan",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1516,
+  "to": 1908,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1660566",
+  "en": "Sultanate of Banjar",
+  "ar": "سلطنة بنجر",
+  "fr": "sultanat de Banjar",
+  "desc": "sultanate based in South Kalimantan (1520–1860/1905), restored in 2010",
+  "sitelinks": 15,
+  "wiki_en": "Sultanate of Banjar",
+  "kind": [
+   "Q3024240",
+   "Q12759805"
+  ],
+  "from": 1526,
+  "to": 1860,
+  "capital": [
+   "North Kuin",
+   "Pemakuan",
+   "Martapura",
+   "Banjarmasin"
+  ],
+  "rulers_found": 20
+ },
+ {
+  "id": "Q734867",
+  "en": "Banten Sultanate",
+  "ar": "سلطنة بنتن",
+  "fr": "sultanat de Banten",
+  "desc": "sultanate located in north west Java, which functioned as one of the main hubs of the early modern spice trade",
+  "sitelinks": 29,
+  "wiki_en": "Banten Sultanate",
+  "kind": [
+   "Q3024240",
+   "Q12759805"
+  ],
+  "from": 1527,
+  "to": 1813,
+  "capital": [
+   "Serang",
+   "Banten"
+  ],
+  "rulers_found": 16
+ },
+ {
+  "id": "Q1150344",
+  "en": "Johor Sultanate",
+  "ar": "سلطنة جوهر",
+  "fr": "sultanat de Johor",
+  "desc": "Malay sultanate founded in 1528",
+  "sitelinks": 27,
+  "wiki_en": "Johor Sultanate",
+  "kind": [
+   "Q12759805",
+   "Q3024240"
+  ],
+  "from": 1528,
+  "to": 1946,
+  "capital": [
+   "Johor Bahru",
+   "Bintan Island"
+  ],
+  "rulers_found": 19
+ },
+ {
+  "id": "Q2390716",
+  "en": "Kingdom of Pajang",
+  "ar": "سلطنة باجانج",
+  "fr": "Principauté de Pajang",
+  "desc": "short-lived Muslim state in Java",
+  "sitelinks": 10,
+  "wiki_en": "Kingdom of Pajang",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1568,
+  "to": 1586,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q107743968",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1570,
+  "to": 1942,
+  "capital": [
+   "Tulusan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q402145",
+  "en": "Mataram Sultanate",
+  "ar": "سلطنة ماتارام",
+  "fr": "Sultanat de Mataram",
+  "desc": "former sovereign state in Java",
+  "sitelinks": 29,
+  "wiki_en": "Mataram Sultanate",
+  "kind": [
+   "Q3624078",
+   "Q12759805",
+   "Q3024240",
+   "Q6256"
+  ],
+  "from": 1586,
+  "to": 1755,
+  "capital": [
+   "Kotagede",
+   "Kerto",
+   "Pleret",
+   "Kartasura"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q138454591",
+  "en": "Tambusai",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1600,
+  "to": 1945,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3109927",
+  "en": "Sultanate of Sambas",
+  "ar": "سلطنة سمباس",
+  "fr": "sultanat de Sambas",
+  "desc": "1609–1956 Malay state in western Borneo",
+  "sitelinks": 12,
+  "wiki_en": "Sultanate of Sambas",
+  "kind": [
+   "Q12759805"
+  ],
+  "from": 1609,
+  "to": 1956,
+  "capital": [
+   "Sambas"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1679856",
+  "en": "Jambi Sultanate",
+  "ar": "سلطنة جمبي",
+  "desc": "sultanate located in Sumatra from 1615 to 1904",
+  "sitelinks": 11,
+  "wiki_en": "Jambi Sultanate",
+  "kind": [
+   "Q12759805"
+  ],
+  "from": 1615,
+  "to": 1904,
+  "capital": [
+   "Jambi"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2817348",
+  "en": "Bima Sultanate",
+  "ar": "سلطنة بيما",
+  "fr": "Sultanat de Bima",
+  "desc": "precolonial state of Indonesia",
+  "sitelinks": 9,
+  "wiki_en": "Bima Sultanate",
+  "kind": [
+   "Q12759805",
+   "Q3024240"
+  ],
+  "from": 1621,
+  "to": 1958,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q15824305",
+  "fr": "sultanat de Kota Pinang",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240",
+   "Q12759805"
+  ],
+  "from": 1630,
+  "to": 1864,
+  "capital": [
+   "Kota Pinang"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2030015",
+  "en": "Sultanate of Deli",
+  "ar": "سلطنة دلي",
+  "fr": "Sultanat de Deli",
+  "desc": "Malay state in eastern Sumatra (1632–1946)",
+  "sitelinks": 16,
+  "wiki_en": "Sultanate of Deli",
+  "kind": [
+   "Q12759805",
+   "Q3024240",
+   "Indonesian monarchy"
+  ],
+  "from": 1632,
+  "to": 1946,
+  "capital": [
+   "Medan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q25460197",
+  "en": "Kasepuhan Sultanate",
+  "desc": "sultanate in Java",
+  "sitelinks": 1,
+  "kind": [
+   "Q12759805"
+  ],
+  "from": 1679,
+  "capital": [
+   "Cirebon"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11240305",
+  "en": "Kartosuro",
+  "fr": "Kartasura Sunanate",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240",
+   "Q1798550"
+  ],
+  "from": 1680,
+  "to": 1742,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q120239797",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1680,
+  "to": 1745,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q454941",
+  "en": "Amarasi",
+  "fr": "Amarasi",
+  "desc": "historical kingdom",
+  "sitelinks": 4,
+  "wiki_en": "Amarasi",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1700,
+  "to": 1752,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2988765",
+  "en": "Sultanate of Siak Sri Indrapura",
+  "ar": "سلطنة سياك سري إندرابورا",
+  "fr": "sultanat de Siak",
+  "desc": "sultanate that was located in the Siak Regency, Riau (1722-1946) (Present)",
+  "sitelinks": 16,
+  "wiki_en": "Sultanate of Siak Sri Indrapura",
+  "kind": [
+   "Q3024240",
+   "Q1250464",
+   "Q12759805",
+   "Indonesian monarchy"
+  ],
+  "from": 1723,
+  "to": 1946,
+  "capital": [
+   "Pekanbaru"
+  ],
+  "rulers_found": 7
+ },
+ {
+  "id": "Q3503559",
+  "en": "Sultanate of Serdang",
+  "fr": "Sultanat de Serdang",
+  "desc": "ancient Indonesian monarchy",
+  "sitelinks": 6,
+  "wiki_en": "Sultanate of Serdang",
+  "kind": [
+   "Q3024240",
+   "Q12759805",
+   "Indonesian monarchy"
+  ],
+  "from": 1723,
+  "to": 1946,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491400",
+  "en": "Pelalawan Sultanate",
+  "fr": "Principauté de Pelalawan",
+  "sitelinks": 3,
+  "kind": [
+   "Q12759805",
+   "Q3024240",
+   "Indonesian monarchy"
+  ],
+  "from": 1725,
+  "capital": [
+   "Pangkalan Kerinci"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3503548",
+  "en": "Sultanate of Bulungan",
+  "ar": "سلطنة بولونغان",
+  "fr": "Sultanat de Bulungan",
+  "desc": "1731–1959 state in Southeast Asia",
+  "sitelinks": 11,
+  "wiki_en": "Sultanate of Bulungan",
+  "kind": [
+   "Q3024240",
+   "Indonesian monarchy"
+  ],
+  "from": 1731,
+  "to": 1964,
+  "capital": [
+   "Bulungan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19746028",
+  "en": "Mempawah Kingdom",
+  "fr": "Principauté de Mempawah",
+  "desc": "Islamic Dayak kingdom",
+  "sitelinks": 4,
+  "wiki_en": "Mempawah Kingdom",
+  "kind": [
+   "Q3024240",
+   "Indonesian monarchy"
+  ],
+  "from": 1740,
+  "to": 1945,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2122499",
+  "en": "Surakarta Sunanate",
+  "ar": "سلطنة سوراكارتا",
+  "fr": "royaume de Surakarta",
+  "desc": "kingdom-level entity in Java, ruled by a Sunan, the jurisdiction is called Sunanate",
+  "sitelinks": 14,
+  "wiki_en": "Surakarta Sunanate",
+  "kind": [
+   "Q12759805",
+   "Q3024240",
+   "Q164950"
+  ],
+  "from": 1745,
+  "to": 1946,
+  "capital": [
+   "Surakarta"
+  ],
+  "rulers_found": 10
+ },
+ {
+  "id": "Q2114397",
+  "en": "Yogyakarta Sultanate",
+  "ar": "سلطنة يوجياكرتا",
+  "fr": "sultanat de Yogyakarta",
+  "desc": "Javanese monarchy in Yogyakarta Special Region, Indonesia",
+  "sitelinks": 24,
+  "wiki_en": "Yogyakarta Sultanate",
+  "kind": [
+   "Q12759805",
+   "Q3024240",
+   "Indonesian monarchy"
+  ],
+  "from": 1755,
+  "to": 1950,
+  "capital": [
+   "Yogyakarta"
+  ],
+  "rulers_found": 13
+ },
+ {
+  "id": "Q120088504",
+  "en": "Meliau Kingdom",
+  "desc": "1762-1960",
+  "sitelinks": 1,
+  "kind": [
+   "Q6256",
+   "Q3024240"
+  ],
+  "from": 1762,
+  "to": 1960,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3048747",
+  "en": "Pontianak Sultanate",
+  "ar": "سلطنة بونتياناك",
+  "fr": "Sultanat de Pontianak",
+  "desc": "former state in Indonesia",
+  "sitelinks": 14,
+  "wiki_en": "Pontianak Sultanate",
+  "kind": [
+   "Q12759805"
+  ],
+  "from": 1771,
+  "to": 1950,
+  "capital": [
+   "Pontianak"
+  ],
+  "rulers_found": 9
+ },
+ {
+  "id": "Q3233989",
+  "en": "Lanfang Republic",
+  "fr": "République de Lanfang",
+  "desc": "one of the early modern republics in the world, it was a kongsi federation and one of many tributary states of Qing China, in Western Borneo",
+  "sitelinks": 20,
+  "wiki_en": "Lanfang Republic",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1777,
+  "to": 1884,
+  "capital": [
+   "Mandor"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q25462868",
+  "en": "Badung Kingdom",
+  "desc": "balinese Kingdom",
+  "sitelinks": 2,
+  "kind": [
+   "Q12759805"
+  ],
+  "from": 1788,
+  "to": 1906,
+  "rulers_found": 2
+ },
+ {
+  "id": "Q55",
+  "en": "Netherlands",
+  "ar": "هولندا",
+  "fr": "Pays-Bas",
+  "zgh": "ⵀⵓⵍⴰⵏⴷⴰ",
+  "desc": "one of the four autonomous countries of the Kingdom of the Netherlands; with territories in the Caribbean",
+  "sitelinks": 375,
+  "wiki_en": "Netherlands",
+  "kind": [
+   "Q15304003",
+   "Q6256"
+  ],
+  "from": 1795,
+  "capital": [
+   "Amsterdam"
+  ],
+  "rulers_found": 87
+ },
+ {
+  "id": "Q25459967",
+  "fr": "royaume de Palu",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1796,
+  "to": 1960,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q188161",
+  "en": "Dutch East Indies",
+  "ar": "الهند الشرقية الهولندية",
+  "fr": "Indes orientales néerlandaises",
+  "desc": "Dutch colony in Southeast Asia and Oceania (1800–1949)",
+  "sitelinks": 83,
+  "wiki_en": "Dutch East Indies",
+  "kind": [
+   "Q3024240",
+   "Q133156"
+  ],
+  "from": 1800,
+  "to": 1945,
+  "capital": [
+   "Batavia"
+  ],
+  "rulers_found": 535
+ },
+ {
+  "id": "Q3503553",
+  "en": "Riau-Lingga Sultanate",
+  "ar": "سلطنة رياو-لينجا",
+  "fr": "sultanat de Lingga-Riau",
+  "desc": "Malay Sultanate existing from 1824-1911",
+  "sitelinks": 11,
+  "wiki_en": "Riau-Lingga Sultanate",
+  "kind": [
+   "Indonesian monarchy",
+   "Q12759805"
+  ],
+  "from": 1819,
+  "to": 1911,
+  "rulers_found": 3
+ },
+ {
+  "id": "Q141804637",
+  "en": "Kingdom of Manggarai",
+  "desc": "former kingdom in East Nusa Tenggara",
+  "sitelinks": 2,
+  "wiki_en": "Kingdom of Manggarai",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": 1924,
+  "to": 1960,
+  "capital": [
+   "Ruteng"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q252",
+  "en": "Indonesia",
+  "ar": "إندونيسيا",
+  "fr": "Indonésie",
+  "zgh": "ⴰⵏⴷⵓⵏⵉⵙⵢⴰ",
+  "desc": "island country in Southeast Asia and Oceania",
+  "sitelinks": 366,
+  "wiki_en": "Indonesia",
+  "kind": [
+   "Q3624078",
+   "Q11815167",
+   "Q1520223",
+   "Q112099"
+  ],
+  "from": 1945,
+  "capital": [
+   "Jakarta",
+   "Bukittinggi",
+   "Yogyakarta",
+   "Jakarta"
+  ],
+  "rulers_found": 11522
+ },
+ {
+  "id": "Q2625496",
+  "en": "State of East Indonesia",
+  "ar": "دولة شرق إندونيسيا",
+  "fr": "État de l'Indonésie orientale",
+  "desc": "post-WWII federal state of the Dutch East Indies (1946–1950)",
+  "sitelinks": 17,
+  "wiki_en": "State of East Indonesia",
+  "kind": [
+   "Q3024240",
+   "Negara"
+  ],
+  "from": 1946,
+  "to": 1950,
+  "capital": [
+   "Makassar",
+   "Singaraja"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q976099",
+  "en": "Malayan Union",
+  "ar": "اتحاد الملايو",
+  "fr": "Union malaise",
+  "desc": "federation of the Malay states and the Straits Settlements of Penang and Malacca",
+  "sitelinks": 33,
+  "wiki_en": "Malayan Union",
+  "kind": [
+   "Q3624078",
+   "Q3024240"
+  ],
+  "from": 1946,
+  "to": 1948,
+  "capital": [
+   "Kuala Lumpur"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1192437",
+  "en": "State of East Sumatra",
+  "desc": "former state in United States of Indonesia",
+  "sitelinks": 9,
+  "wiki_en": "State of East Sumatra",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1947,
+  "to": 1950,
+  "capital": [
+   "Medan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7143131",
+  "en": "Pasundan",
+  "desc": "State of Indonesia from 1947 to 1950",
+  "sitelinks": 9,
+  "wiki_en": "State of Pasundan",
+  "kind": [
+   "Q107390"
+  ],
+  "from": 1947,
+  "to": 1950,
+  "capital": [
+   "Bandung"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q2382633",
+  "en": "State of Madura",
+  "ar": "الجمهوريه مادورا مالك الماك مادوراي مدوراي مادورى مادورشى مادورس مادوايرا باروا",
+  "desc": "1948–1950 Dutch on state then state on Indonesia",
+  "sitelinks": 8,
+  "wiki_en": "State of Madura",
+  "kind": [
+   "Q7275"
+  ],
+  "from": 1948,
+  "to": 1950,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12500249",
+  "en": "State of South Sumatra",
+  "desc": "1948–1950 Dutch client state then state of Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "State of South Sumatra",
+  "kind": [
+   "Q107390"
+  ],
+  "from": 1948,
+  "to": 1950,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19729673",
+  "en": "State of East Java",
+  "desc": "1948–1950 Dutch client state then state of Indonesia",
+  "sitelinks": 6,
+  "wiki_en": "State of East Java",
+  "kind": [
+   "Q7275"
+  ],
+  "from": 1948,
+  "to": 1950,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q523435",
+  "en": "United States of Indonesia",
+  "ar": "الولايات المتحدة الإندونيسية",
+  "fr": "République des États-Unis d'Indonésie",
+  "desc": "former country (1949–1950)",
+  "sitelinks": 31,
+  "wiki_en": "United States of Indonesia",
+  "kind": [
+   "Q3024240",
+   "Q43702"
+  ],
+  "from": 1949,
+  "to": 1950,
+  "capital": [
+   "Jakarta"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q941881",
+  "en": "Netherlands New Guinea",
+  "ar": "غينيا الجديدة الهولندية",
+  "fr": "Nouvelle-Guinée néerlandaise",
+  "desc": "1949–1962 Dutch possession in Southeast Asia",
+  "sitelinks": 32,
+  "wiki_en": "Dutch New Guinea",
+  "kind": [
+   "Q3024240",
+   "Q133156"
+  ],
+  "from": 1949,
+  "to": 1962,
+  "capital": [
+   "Jayapura"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q1414395",
+  "en": "Republic of South Maluku",
+  "ar": "جمهورية جنوب مالوكو",
+  "fr": "République des Moluques du Sud",
+  "desc": "former country",
+  "sitelinks": 27,
+  "wiki_en": "Republic of South Maluku",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1950,
+  "to": 1963,
+  "capital": [
+   "Ambon"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q180573",
+  "en": "South Vietnam",
+  "ar": "فيتنام الجنوبية",
+  "fr": "république du Vietnam",
+  "desc": "former state in Southeast Asia",
+  "sitelinks": 99,
+  "wiki_en": "South Vietnam",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1955,
+  "to": 1975,
+  "capital": [
+   "Saigon"
+  ],
+  "rulers_found": 11
+ },
+ {
+  "id": "Q47676",
+  "en": "Isyana dynasty",
+  "desc": "A Hindu dynasty of Java",
+  "sitelinks": 4,
+  "wiki_en": "Ishana dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q287996",
+  "en": "Kingdom of Blambangan",
+  "fr": "Principauté de Blambangan",
+  "desc": "Javanese Hindu kingdom (c. 13th-18th centuries CE)",
+  "sitelinks": 9,
+  "wiki_en": "Blambangan Kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "to": 1743,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q734024",
+  "en": "Sultanate of Langkat",
+  "ar": "سلطنة لانغكات",
+  "fr": "Sultanat de Langkat",
+  "desc": "sultanate",
+  "sitelinks": 11,
+  "wiki_en": "Sultanate of Langkat",
+  "kind": [
+   "Q12759805"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1050326",
+  "en": "Hamengkubuwono",
+  "ar": "هامنجكوبونو",
+  "desc": "royal dynasty in Yogyakarta, Java, Indonesia",
+  "sitelinks": 11,
+  "wiki_en": "Hamengkubuwono",
+  "kind": [
+   "Q164950",
+   "Q13406463"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q1995514",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2300884",
+  "en": "Sonbai",
+  "desc": "Indonesian princely dynasty",
+  "sitelinks": 4,
+  "wiki_en": "Sonbai",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2673941",
+  "en": "Salakanagara",
+  "fr": "Royaume de Salakanagara",
+  "desc": "mythological kingdom",
+  "sitelinks": 11,
+  "wiki_en": "Salakanagara",
+  "kind": [
+   "Q1250464"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3177663",
+  "en": "Pakualaman",
+  "ar": "باكوالامان",
+  "fr": "Principauté du Pakualaman",
+  "desc": "Javanese princely state",
+  "sitelinks": 10,
+  "wiki_en": "Pakualaman",
+  "kind": [
+   "Q3024240",
+   "Indonesian monarchy"
+  ],
+  "to": 1950,
+  "rulers_found": 7
+ },
+ {
+  "id": "Q3177676",
+  "en": "Pakuan Pajajaran",
+  "ar": "باكوان باجاجاران",
+  "fr": "royaume de Pajajaran",
+  "desc": "historical city in Sunda Kingdom",
+  "sitelinks": 8,
+  "wiki_en": "Pakuan Pajajaran",
+  "kind": [
+   "Q3024240",
+   "Q15661340"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3264649",
+  "fr": "Lubis",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3285643",
+  "fr": "Maneo",
+  "desc": "Indonesian tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3446232",
+  "en": "Tanjungpura Kingdom",
+  "fr": "Royaume de Tanjungpura",
+  "desc": "Malay kingdom in West Kalimantan, Indonesia",
+  "sitelinks": 7,
+  "wiki_en": "Tanjungpura Kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "capital": [
+   "Sukadana",
+   "Simpang Hilir",
+   "Muara Pawan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3503555",
+  "en": "Palembang Sultanate",
+  "ar": "سلطنة فاليمبانغ",
+  "fr": "sultanat de Palembang",
+  "desc": "Malay Sultanate in Southeast Asia",
+  "sitelinks": 10,
+  "wiki_en": "Palembang Sultanate",
+  "kind": [
+   "Q208500",
+   "Q3024240"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q4348096",
+  "en": "Pekat",
+  "desc": "historical country in Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5268007",
+  "en": "Dewa Agung",
+  "sitelinks": 4,
+  "wiki_en": "Dewa Agung",
+  "kind": [
+   "Q355567",
+   "Q164950"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6382548",
+  "en": "Kedatuan",
+  "desc": "historical city-states or principalities (could be described as kingdoms) led by datus throughout Maritime Southeast Asia in present-day Indonesia, Malaysia, and parts of the Philippines",
+  "sitelinks": 4,
+  "wiki_en": "Kedatuan",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6412603",
+  "en": "Kingdom of Iha",
+  "desc": "pre-colonial polity in the Moluccas",
+  "sitelinks": 3,
+  "wiki_en": "Kingdom of Iha",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6849895",
+  "en": "Lamuri Sultanate",
+  "desc": "Kingdom in northern Sumatra",
+  "sitelinks": 9,
+  "wiki_en": "Lambri",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6987126",
+  "en": "Negara Daha",
+  "ar": "نيجارا داها",
+  "desc": "Empire in Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "Negara Daha",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7418495",
+  "en": "Sanjaya dynasty",
+  "ar": "سلالة_سانجايا",
+  "desc": "Hindu kingdom in Java",
+  "sitelinks": 8,
+  "wiki_en": "Sanjaya dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7689209",
+  "en": "Tawalisi",
+  "desc": "legendary Asian kingdom claimed to have been visited by Ibn Battuta",
+  "sitelinks": 2,
+  "wiki_en": "Tawalisi",
+  "kind": [
+   "Q1250464"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q10997467",
+  "en": "Kotawaringin",
+  "desc": "autonomous community of the United States of Indonesia on 1949–1950 and the sultanate in southwest Borneo",
+  "sitelinks": 6,
+  "wiki_en": "Kotawaringin Sultanate",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q11179744",
+  "en": "Black tooth country",
+  "desc": "former country",
+  "sitelinks": 3,
+  "wiki_en": "Black tooth country",
+  "kind": [
+   "Q3024240",
+   "Q3238337"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11299497",
+  "en": "Kingdom of Klungkung",
+  "sitelinks": 5,
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "capital": [
+   "Semarapura"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12488402",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12490901",
+  "en": "Kepaksian Sekala Brak",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491028",
+  "en": "Kingdom of Bangkalaan",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491030",
+  "en": "Kingdom of Bedahulu",
+  "sitelinks": 2,
+  "kind": [
+   "Q417175"
+  ],
+  "capital": [
+   "Pejeng",
+   "Bedulu"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491031",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491035",
+  "en": "Kalinyamat Sultanate",
+  "fr": "Sultanat de Kalinyamat",
+  "desc": "16th-century Javanese Islamic polity",
+  "sitelinks": 6,
+  "wiki_en": "Kalinyamat Sultanate",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491037",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491039",
+  "en": "Kingdom of Kubu",
+  "ar": "سلطنة كوبو",
+  "desc": "kingdom in Western Borneo",
+  "sitelinks": 4,
+  "kind": [
+   "Q3024240",
+   "sultan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491043",
+  "en": "Kingdom of Mori",
+  "desc": "historical kingdom in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Kingdom of Mori",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491045",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491047",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491053",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491059",
+  "en": "Kingdom of Sumedang Larang",
+  "desc": "former Islamic kingdom in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "Sumedang Larang Kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491060",
+  "en": "Kingdom of Pasundan",
+  "desc": "The Kingdom in West Java",
+  "sitelinks": 2,
+  "kind": [
+   "Q1250464"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491061",
+  "sitelinks": 1,
+  "kind": [
+   "Q417175"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491062",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491395",
+  "sitelinks": 3,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491397",
+  "sitelinks": 3,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12491399",
+  "en": "Kutai Sultanate",
+  "desc": "historical state in Indonesia",
+  "sitelinks": 5,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q12502383",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12504651",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12520053",
+  "en": "Tasifeto",
+  "desc": "former kingdom in Indonesia",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q15243157",
+  "en": "Luwu",
+  "ar": "مملكة لوو",
+  "fr": "Royaume de Luwu",
+  "desc": "kingdom in Sulawesi, Indonesia",
+  "sitelinks": 7,
+  "wiki_en": "Kingdom of Luwu",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q16171688",
+  "sitelinks": 3,
+  "kind": [
+   "Q417175"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q16178404",
+  "en": "Giri Sunanate",
+  "desc": "former sunanate in Java island",
+  "sitelinks": 3,
+  "wiki_en": "Giri Kedaton",
+  "kind": [
+   "Q3024240",
+   "kraton"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q16187700",
+  "en": "Kingdom of Muna",
+  "desc": "kingdom in Sulawesi, Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q16770423",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q18210669",
+  "en": "Maluka",
+  "desc": "small, former independent state on the island of Borneo",
+  "sitelinks": 2,
+  "wiki_en": "Maluka",
+  "kind": [
+   "Q7275"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19727607",
+  "en": "Jambu Lipo Kingdom",
+  "desc": "former kingdom in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Jambu Lipo Kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "capital": [
+   "Lubuk Tarok"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19727688",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19746032",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19746546",
+  "en": "Nan Sarunai",
+  "desc": "Ancient kingdom in Borneo",
+  "sitelinks": 3,
+  "wiki_en": "Nan Sarunai",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19748973",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19840305",
+  "en": "Kongsi federation",
+  "desc": "political entities of Southeast Asia that functioned like self-governing states",
+  "sitelinks": 11,
+  "wiki_en": "Kongsi republics",
+  "kind": [
+   "Q3024240",
+   "Q3241965",
+   "Q19953632"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q20426557",
+  "en": "Kacirebonan Sultanate",
+  "sitelinks": 1,
+  "kind": [
+   "Q12759805"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q20581158",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q20581170",
+  "en": "Kingdom of Gowa",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q25459956",
+  "en": "Kingdom of Bungku",
+  "desc": "historical kingdom in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Kingdom of Bungku",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q25463226",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q25463267",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q26242348",
+  "en": "Bajawa",
+  "desc": "ethnic group from East Nusa Tenggara, Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "ethnic groups in Indonesia",
+   "Q41710",
+   "native Indonesians",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q26726727",
+  "en": "Insana",
+  "desc": "former kingdom in Indonesia",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q28163856",
+  "en": "Duchy of Surabaya",
+  "fr": "duché de Surabaya",
+  "desc": "Javanese principality in the 16th and 17th centuries",
+  "sitelinks": 2,
+  "wiki_en": "Duchy of Surabaya",
+  "kind": [
+   "Q3024240"
+  ],
+  "to": 1625,
+  "capital": [
+   "Surabaya"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q28725642",
+  "en": "Napu people",
+  "desc": "ethnic group in Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311",
+   "Q41710"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q31173391",
+  "en": "Kingdom of Suppa",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228967",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228968",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228969",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228970",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228971",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228972",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228973",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228974",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228975",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228976",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228977",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228979",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228980",
+  "fr": "Kerajaan Bojong Galuh",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228981",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228982",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228983",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228984",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228985",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228986",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228987",
+  "en": "Jembrana Kingdom",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228988",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228989",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228990",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228991",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228993",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228994",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228997",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56228999",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229000",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229001",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229002",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229003",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229004",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229005",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229006",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229007",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229008",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229009",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229010",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229011",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229012",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229013",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56229014",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56389709",
+  "en": "Poso",
+  "desc": "former kingdom in Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "capital": [
+   "Poso"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q57981049",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q57981050",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q57981051",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q57981052",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q65211360",
+  "en": "Wawonii people",
+  "desc": "Indonesian ethnic group",
+  "sitelinks": 2,
+  "kind": [
+   "Q41710",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q85992100",
+  "en": "Kingdom of Siau",
+  "desc": "Kingdom in Sulawesi, now Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Kingdom of Siau",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q104720744",
+  "en": "Kingdom of Kaimana",
+  "ar": "مملكة_كايمانا",
+  "desc": "islamic Kingdom in West Papua, Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "Kingdom of Kaimana",
+  "kind": [
+   "Q417175"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q109090457",
+  "en": "Bajo",
+  "desc": "indigenous ethnic group originally from the Bajo Island in West Nusa Tenggara",
+  "sitelinks": 11,
+  "wiki_en": "Bajo",
+  "kind": [
+   "Q41710",
+   "Q133311",
+   "Q103817",
+   "ethnic groups in Indonesia"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q109435757",
+  "en": "Kingdom of Mengwi",
+  "desc": "balinese Kingdom",
+  "sitelinks": 2,
+  "wiki_en": "Kingdom of Mengwi",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q111569629",
+  "en": "Lodaya",
+  "fr": "Lodaya",
+  "desc": "ancient kingdom located in Blitar, East Java",
+  "sitelinks": 0,
+  "kind": [
+   "Q417175",
+   "Q7269"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q111650663",
+  "en": "Minanga",
+  "desc": "ancient kingdom located in the Minangkabau Highlands, West Sumatra",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "to": 700,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q113222289",
+  "en": "Malayu",
+  "sitelinks": 4,
+  "kind": [
+   "Q211503",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q115515660",
+  "en": "Salawati Kingdom",
+  "desc": "islamic kingdom in Salawati Island, Southwest Papua",
+  "sitelinks": 3,
+  "wiki_en": "Salawati Kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q125668212",
+  "en": "Kingdom of Sekar",
+  "desc": "kingdom in Papua",
+  "sitelinks": 4,
+  "wiki_en": "Kingdom of Sekar",
+  "kind": [
+   "Q417175"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q126362486",
+  "en": "Kerajaan Patipi",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q134268374",
+  "en": "Ambawang Sultanate",
+  "desc": "former kingdom in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Kingdom of Ambawang",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q134600581",
+  "en": "Hē Luó Dàn Kingdom",
+  "desc": "ancient kingdom in Indonesia",
+  "sitelinks": 1,
+  "wiki_en": "Hē Luó Dàn Kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q135184658",
+  "en": "Bentan",
+  "sitelinks": 2,
+  "wiki_en": "Bentan",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q135273967",
+  "en": "Kingdom of Moutong",
+  "desc": "historical kingdom in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "Kingdom of Moutong",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q135298076",
+  "en": "Kingdom of Sahulau",
+  "desc": "Asian state",
+  "sitelinks": 3,
+  "wiki_en": "Kingdom of Sahulau",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q136525733",
+  "en": "Tolinggula Kingdom",
+  "desc": "former kingdom in Gorontalo, Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q138031100",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q139542837",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "capital": [
+   "Arguni"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3530046",
+  "en": "Tjondronegoro",
+  "fr": "Tjondronegoro",
+  "desc": "noble family in Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12480651",
+  "en": "List of Indonesian women",
+  "desc": "list",
+  "sitelinks": 2,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12524045",
+  "en": "House of Mataram",
+  "sitelinks": 3,
+  "wiki_en": "House of Mataram",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q12524046",
+  "en": "Rajasa dynasty",
+  "ar": "سلالة راجاسا",
+  "desc": "13th–15th-century dynasty in Java",
+  "sitelinks": 8,
+  "wiki_en": "Rajasa dynasty",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q14933730",
+  "en": "Wiranatakoesoema",
+  "fr": "Wiranatakoesoema",
+  "desc": "family",
+  "sitelinks": 2,
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56391558",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q63384199",
+  "en": "Joko Widodo's family",
+  "fr": "famille de Joko Widodo",
+  "desc": "President Joko Widodo's family",
+  "sitelinks": 2,
+  "wiki_en": "Family of Joko Widodo",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q110952544",
+  "en": "Lie family of Pasilian",
+  "fr": "Lie family of Pasilian",
+  "desc": "Chinese-Indonesian family of landlords",
+  "sitelinks": 1,
+  "wiki_en": "Lie family of Pasilian",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q136505284",
+  "en": "Mintaredja family",
+  "desc": "family descending from Mohammad Syafaat Mintaredja",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436",
+   "first family of the United Development Party",
+   "Q952037",
+   "Q13417114"
+  ],
+  "rulers_found": 21
+ }
+]

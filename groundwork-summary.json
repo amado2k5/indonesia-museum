@@ -1,0 +1,753 @@
+{
+ "written": "2026-12-27T05:30:38+00:00",
+ "manifest_lines": 23633,
+ "manifest_counted_from": "manifests/harvest_manifest.classified.jsonl",
+ "manifest_by_source": {
+  "rijksmuseum": 7266,
+  "mendeley": 6494,
+  "met": 2907,
+  "usgs": 1686,
+  "wikidata": 1447,
+  "pcl-maps": 776,
+  "frus": 762,
+  "dharma": 511,
+  "copernicus-dem-glo30": 419,
+  "wikisource": 370,
+  "aic": 131,
+  "copernicus-dem": 122,
+  "noaa-ghcn": 110,
+  "zenodo": 109,
+  "globalise": 94,
+  "hdx": 84,
+  "esa-worldcover": 74,
+  "nusax": 54,
+  "id-wikisource": 26,
+  "anu": 24,
+  "google-fonts": 22,
+  "unicode": 20,
+  "noaa-ncei-hazards": 20,
+  "article": 17,
+  "brin": 15,
+  "ground-work-index": 14,
+  "natural-earth": 9,
+  "pmc-oa": 9,
+  "smithsonian": 9,
+  "un": 5,
+  "jdih-kemenkeu": 5,
+  "geoboundaries": 3,
+  "world-bank": 2,
+  "wipolex": 2,
+  "beltim": 2,
+  "government.nl": 2,
+  "volkstelling1930": 2,
+  "walters": 2,
+  "penn-museum": 1,
+  "rembang": 1,
+  "awm": 1,
+  "gutenberg": 1,
+  "mcp-anu": 1,
+  "un-list": 1,
+  "link-list": 1
+ },
+ "manifest_by_license_class": {
+  "cc0": 12546,
+  "cc-by": 7066,
+  "pd": 1707,
+  "us-gov": 896,
+  "cc-by-sa": 785,
+  "copernicus": 541,
+  "official": 30,
+  "ofl": 22,
+  "unicode": 20,
+  "read-only": 11,
+  "odbl": 8,
+  "withdrawn": 1
+ },
+ "folders": {
+  "_withdrawn": {
+   "files": 1,
+   "gb": 0.026,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".zip": 1
+   },
+   "sub": {
+    "robots-closed-hosts": {
+     "files": 1,
+     "gb": 0.026,
+     "images": 0
+    }
+   }
+  },
+  "articles": {
+   "files": 67,
+   "gb": 0.499,
+   "images": 0,
+   "pdf": 59,
+   "top_ext": {
+    ".pdf": 59,
+    ".xml": 3,
+    ".json": 3,
+    ".html": 2
+   },
+   "sub": {
+    "anu": {
+     "files": 24,
+     "gb": 0.291,
+     "images": 0
+    },
+    "brin": {
+     "files": 15,
+     "gb": 0.028,
+     "images": 0
+    },
+    "official": {
+     "files": 2,
+     "gb": 0.0,
+     "images": 0
+    },
+    "open-access": {
+     "files": 17,
+     "gb": 0.146,
+     "images": 0
+    },
+    "pmc": {
+     "files": 9,
+     "gb": 0.034,
+     "images": 0
+    }
+   }
+  },
+  "catalogue": {
+   "files": 1,
+   "gb": 0.0,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".jsonl": 1
+   }
+  },
+  "cleveland-open-access": {
+   "files": 286,
+   "gb": 0.028,
+   "images": 142,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 143,
+    ".jpg": 142,
+    ".jsonl": 1
+   },
+   "sub": {
+    "images": {
+     "files": 142,
+     "gb": 0.028,
+     "images": 142
+    },
+    "metadata": {
+     "files": 143,
+     "gb": 0.001,
+     "images": 0
+    }
+   }
+  },
+  "datasets": {
+   "files": 15672,
+   "gb": 4.73,
+   "images": 14120,
+   "pdf": 9,
+   "top_ext": {
+    ".jpg": 14048,
+    ".xml": 1413,
+    ".png": 72,
+    ".csv": 66,
+    ".json": 25,
+    ".zip": 24
+   },
+   "sub": {
+    "github": {
+     "files": 58,
+     "gb": 0.004,
+     "images": 0
+    },
+    "hdx": {
+     "files": 4,
+     "gb": 0.003,
+     "images": 0
+    },
+    "mendeley": {
+     "files": 15498,
+     "gb": 2.699,
+     "images": 14120
+    },
+    "regional": {
+     "files": 3,
+     "gb": 0.0,
+     "images": 0
+    },
+    "zenodo": {
+     "files": 109,
+     "gb": 2.024,
+     "images": 0
+    }
+   }
+  },
+  "docs": {
+   "files": 91,
+   "gb": 0.001,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".md": 91
+   },
+   "sub": {
+    "kickoff": {
+     "files": 88,
+     "gb": 0.001,
+     "images": 0
+    }
+   }
+  },
+  "existing-museum": {
+   "files": 1,
+   "gb": 0.003,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".jsonl": 1
+   }
+  },
+  "images": {
+   "files": 3,
+   "gb": 0.002,
+   "images": 3,
+   "pdf": 0,
+   "top_ext": {
+    ".jpg": 3
+   },
+   "sub": {
+    "res": {
+     "files": 3,
+     "gb": 0.002,
+     "images": 3
+    }
+   }
+  },
+  "index": {
+   "files": 14,
+   "gb": 0.076,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 12,
+    ".gz": 1,
+    ".jsonl": 1
+   },
+   "sub": {
+    "gazetteer": {
+     "files": 3,
+     "gb": 0.039,
+     "images": 0
+    },
+    "must-not-miss": {
+     "files": 9,
+     "gb": 0.004,
+     "images": 0
+    },
+    "wikidata": {
+     "files": 2,
+     "gb": 0.033,
+     "images": 0
+    }
+   }
+  },
+  "land": {
+   "files": 752,
+   "gb": 12.366,
+   "images": 614,
+   "pdf": 1,
+   "top_ext": {
+    ".tif": 614,
+    ".dly": 104,
+    ".json": 22,
+    ".txt": 5,
+    ".gpkg": 3,
+    ".pdf": 1
+   },
+   "sub": {
+    "bmkg-coastal-inundation": {
+     "files": 2,
+     "gb": 0.001,
+     "images": 0
+    },
+    "climate": {
+     "files": 110,
+     "gb": 0.138,
+     "images": 0
+    },
+    "copernicus-dem-glo30": {
+     "files": 541,
+     "gb": 10.632,
+     "images": 541
+    },
+    "esa-worldcover-2021": {
+     "files": 74,
+     "gb": 1.177,
+     "images": 73
+    },
+    "hazards": {
+     "files": 20,
+     "gb": 0.001,
+     "images": 0
+    },
+    "hydroatlas-idn": {
+     "files": 5,
+     "gb": 0.417,
+     "images": 0
+    }
+   }
+  },
+  "manifests": {
+   "files": 35,
+   "gb": 0.039,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".jsonl": 35
+   }
+  },
+  "maps": {
+   "files": 793,
+   "gb": 3.405,
+   "images": 772,
+   "pdf": 4,
+   "top_ext": {
+    ".jpg": 771,
+    ".html": 16,
+    ".pdf": 4,
+    "": 1,
+    ".gif": 1
+   },
+   "sub": {
+    "pcl": {
+     "files": 793,
+     "gb": 3.405,
+     "images": 772
+    }
+   }
+  },
+  "met-open-access": {
+   "files": 2910,
+   "gb": 1.224,
+   "images": 1453,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 1455,
+    ".jpg": 1453,
+    ".txt": 1,
+    ".jsonl": 1
+   },
+   "sub": {
+    "images": {
+     "files": 1453,
+     "gb": 1.219,
+     "images": 1453
+    },
+    "metadata": {
+     "files": 1453,
+     "gb": 0.003,
+     "images": 0
+    }
+   }
+  },
+  "modern": {
+   "files": 2538,
+   "gb": 2.962,
+   "images": 438,
+   "pdf": 83,
+   "top_ext": {
+    ".xml": 1023,
+    ".json": 223,
+    ".png": 201,
+    ".jpg": 177,
+    ".kmz": 150,
+    ".covjson": 147
+   },
+   "sub": {
+    "disasters": {
+     "files": 7,
+     "gb": 0.001,
+     "images": 0
+    },
+    "founding-texts": {
+     "files": 6,
+     "gb": 0.0,
+     "images": 0
+    },
+    "frus": {
+     "files": 762,
+     "gb": 0.126,
+     "images": 0
+    },
+    "indicators": {
+     "files": 12,
+     "gb": 0.005,
+     "images": 0
+    },
+    "law": {
+     "files": 27,
+     "gb": 0.006,
+     "images": 0
+    },
+    "population": {
+     "files": 38,
+     "gb": 0.406,
+     "images": 18
+    },
+    "un": {
+     "files": 1,
+     "gb": 0.0,
+     "images": 0
+    },
+    "usgs": {
+     "files": 1683,
+     "gb": 2.417,
+     "images": 420
+    },
+    "world-bank": {
+     "files": 2,
+     "gb": 0.001,
+     "images": 0
+    }
+   }
+  },
+  "museums": {
+   "files": 10844,
+   "gb": 0.388,
+   "images": 87,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 10730,
+    ".jpg": 87,
+    ".jsonl": 24,
+    ".csv": 3
+   },
+   "sub": {
+    "aic": {
+     "files": 127,
+     "gb": 0.005,
+     "images": 0
+    },
+    "mia": {
+     "files": 164,
+     "gb": 0.0,
+     "images": 0
+    },
+    "penn": {
+     "files": 2,
+     "gb": 0.001,
+     "images": 0
+    },
+    "rijksmuseum": {
+     "files": 10351,
+     "gb": 0.218,
+     "images": 0
+    },
+    "smithsonian": {
+     "files": 18,
+     "gb": 0.03,
+     "images": 0
+    },
+    "walters": {
+     "files": 3,
+     "gb": 0.035,
+     "images": 0
+    },
+    "wellcome": {
+     "files": 179,
+     "gb": 0.098,
+     "images": 87
+    }
+   }
+  },
+  "places": {
+   "files": 27,
+   "gb": 0.618,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".zip": 17,
+    ".json": 6,
+    ".xlsx": 2,
+    ".html": 2
+   },
+   "sub": {
+    "admin-divisions": {
+     "files": 3,
+     "gb": 0.144,
+     "images": 0
+    },
+    "hdx": {
+     "files": 15,
+     "gb": 0.442,
+     "images": 0
+    },
+    "natural-earth": {
+     "files": 9,
+     "gb": 0.032,
+     "images": 0
+    }
+   }
+  },
+  "scripts": {
+   "files": 113,
+   "gb": 0.002,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".py": 79,
+    ".json": 18,
+    ".sh": 10,
+    ".txt": 6
+   },
+   "sub": {
+    "__pycache__": {
+     "files": 0,
+     "gb": 0.0,
+     "images": 0
+    },
+    "countries": {
+     "files": 24,
+     "gb": 0.001,
+     "images": 0
+    },
+    "run": {
+     "files": 7,
+     "gb": 0.0,
+     "images": 0
+    }
+   }
+  },
+  "scripts-and-languages": {
+   "files": 42,
+   "gb": 0.011,
+   "images": 0,
+   "pdf": 17,
+   "top_ext": {
+    ".pdf": 17,
+    ".txt": 14,
+    ".ttf": 11
+   },
+   "sub": {
+    "fonts": {
+     "files": 22,
+     "gb": 0.006,
+     "images": 0
+    },
+    "unicode": {
+     "files": 20,
+     "gb": 0.006,
+     "images": 0
+    }
+   }
+  },
+  "sources-raw": {
+   "files": 20,
+   "gb": 0.005,
+   "images": 0,
+   "pdf": 5,
+   "top_ext": {
+    ".jsonl": 7,
+    ".md": 5,
+    ".pdf": 5,
+    ".json": 1,
+    ".txt": 1,
+    ".html": 1
+   },
+   "sub": {
+    "chatgpt-parts": {
+     "files": 2,
+     "gb": 0.0,
+     "images": 0
+    },
+    "gemini-parts": {
+     "files": 2,
+     "gb": 0.0,
+     "images": 0
+    },
+    "read-only": {
+     "files": 6,
+     "gb": 0.004,
+     "images": 0
+    }
+   }
+  },
+  "texts": {
+   "files": 974,
+   "gb": 0.062,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".xml": 413,
+    ".wiki": 185,
+    ".html": 185,
+    ".txt": 97,
+    ".md": 94
+   },
+   "sub": {
+    "dharma": {
+     "files": 511,
+     "gb": 0.036,
+     "images": 0
+    },
+    "globalise-portal": {
+     "files": 92,
+     "gb": 0.001,
+     "images": 0
+    },
+    "gutenberg": {
+     "files": 1,
+     "gb": 0.001,
+     "images": 0
+    },
+    "wikisource": {
+     "files": 370,
+     "gb": 0.024,
+     "images": 0
+    }
+   }
+  },
+  "video": {
+   "files": 1,
+   "gb": 0.081,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".mp4": 1
+   },
+   "sub": {
+    "res": {
+     "files": 1,
+     "gb": 0.081,
+     "images": 0
+    }
+   }
+  },
+  "wikidata": {
+   "files": 1477,
+   "gb": 0.794,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".gz": 1447,
+    ".json": 28,
+    ".txt": 2
+   },
+   "sub": {
+    "entities": {
+     "files": 1433,
+     "gb": 0.736,
+     "images": 0
+    },
+    "entities-extra": {
+     "files": 10,
+     "gb": 0.025,
+     "images": 0
+    },
+    "labels": {
+     "files": 4,
+     "gb": 0.001,
+     "images": 0
+    },
+    "queries": {
+     "files": 12,
+     "gb": 0.024,
+     "images": 0
+    },
+    "queries-extra": {
+     "files": 16,
+     "gb": 0.0,
+     "images": 0
+    }
+   }
+  }
+ },
+ "index/gazetteer/indonesia-summary.json": {
+  "places": 132807,
+  "divisions": {},
+  "with_wikidata": 87612,
+  "with_geonames": 0,
+  "with_osm": 110022,
+  "with_arabic_name": 1280,
+  "with_coordinates": 129242,
+  "coord_order": "lat, lon",
+  "osm_place_kinds": {
+   "city": 277,
+   "town": 1658,
+   "village": 73320,
+   "suburb": 1696,
+   "hamlet": 26348,
+   "neighbourhood": 2954,
+   "locality": 1880,
+   "isolated_dwelling": 413,
+   "quarter": 188,
+   "island": 1288
+  },
+  "built": "2026-12-27T01:53:04Z",
+  "licences": {
+   "wikidata": "CC0",
+   "geonames": "CC BY 4.0",
+   "osm": "ODbL 1.0 (credit OpenStreetMap contributors; share-alike on derived databases)",
+   "divisions": "CC BY 4.0 (openadmindata.org)"
+  }
+ },
+ "index/wikidata/compact-summary.json": {
+  "items": 720684,
+  "labels_by_language": {
+   "en": 654920,
+   "id": 600031,
+   "fr": 105769,
+   "es": 94614,
+   "de": 85737,
+   "tr": 17292,
+   "ar": 9292,
+   "arz": 4098,
+   "ur": 3233,
+   "fa": 2906,
+   "he": 2221,
+   "el": 1453,
+   "ku": 1239,
+   "hy": 1230,
+   "kab": 1136,
+   "diq": 1119,
+   "lad": 981,
+   "ka": 972,
+   "lzz": 883,
+   "rif": 876,
+   "ckb": 420,
+   "hyw": 308,
+   "ary": 172,
+   "arc": 56,
+   "zgh": 51,
+   "shi": 39,
+   "ady": 39,
+   "kbd": 35,
+   "apc": 9,
+   "ota": 5
+  },
+  "source": "Wikidata (CC0), fetched by scripts/wikidata.py",
+  "file": "index/wikidata/compact.jsonl.gz",
+  "dates": "Wikidata time values kept as given, with precision and calendar (julian or gregorian)"
+ },
+ "index/must-not-miss/summary.json": {
+  "states_and_dynasties": 235,
+  "state_keys_with_rulers": 48,
+  "ruler_rows": 11703,
+  "people-top-1500.json": 1493,
+  "places-top-1000.json": 1000,
+  "buildings-and-sites-top-800.json": 800,
+  "events-top-800.json": 263,
+  "works-top-500.json": 500,
+  "rows_left_out_by_the_hard_block": 11
+ }
+}
