@@ -166,3 +166,19 @@ belong to islam.museum, and the page says that the money serves the whole family
 **To reverse.** Take `HELP`, `emblem` and `EMAIL` out of `site/theme/shell.ts`, the two pages out of `ABOUT` in
 `site/theme/about.ts`, and `site/static/emblem.svg` out of the site; draw the older icons again from the commit before
 this one. Both addresses then need a row in the redirect table, because they were published.
+
+## D14 · The base lists (order N-01)
+
+**Decided.** On 27 December 2026 the museum got its eleven voyages with their years, seven island groups, fifteen holders and
+39 sources, as the order prints them. No person and no event is left out by a word of a description. The closed hosts are
+`volcano.si.edu` and the hosts of the United Nations; the row of `ejournal.brin.go.id` is gone.
+
+**Where the order could not be followed.** The order counted 10 sources of the first records; there were 19, so there are 39.
+`source/geoboundaries` is `read-only` and not `odbl`, because its two files have two licences. Where a holder's address led
+on, the last address is written. The National Library's site blocked the visit, and the address of the Sonobudoyo Museum in
+Wikidata does not resolve (`docs/work-orders/QUESTIONS.md`).
+
+**The pages behind the first records.** Five were opened once in Chrome and saved for reading, outside git, with a line each
+in `ingest/own-manifest.jsonl`. The sixth, `source/globalise-portal`, is in the harvest (`texts/globalise-portal/`).
+
+**To reverse.** Take the rows out of the files of `schema/` and run the import again.

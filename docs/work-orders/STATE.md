@@ -5,7 +5,7 @@ The last column holds the numbers of “Hand back” in one line.
 
 | ID | State | Pull request | Numbers |
 |---|---|---|---|
-| N-01 | taken (helper of phase B, since 2026-12-27) | | waits: four holders, own pages, addresses and the import need the drives and the browser |
+| N-01 | in review | wo/N-01-base-lists | 11 voyages, 7 island groups, 15 holders, 39 sources; 5 own pages saved, 1 in the harvest |
 | N-02 | open | | |
 | N-03 | open | | |
 | N-04 | open | | |
