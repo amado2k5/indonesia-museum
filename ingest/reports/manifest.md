@@ -4,10 +4,10 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 34 files, 55520 lines, 31882 different paths
+- 34 files, 55581 lines, 31943 different paths
 - 1 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 31881 paths are left to import
+- 31942 paths are left to import
 - 0 lines cannot be read
 
 ## Not copied, by the class of the ground work

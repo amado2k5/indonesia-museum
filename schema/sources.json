@@ -81,16 +81,6 @@
    "terms": "© Westfries Museum 2024. Read and cited, not copied."
   },
   {
-   "id": "source/pala-echo",
-   "kind": "web-page",
-   "label": "PALA: “Echo”, a theme page of the Westfries Museum",
-   "desc": "A page on the memory of 1621, with a count of the dead",
-   "lic": "read-only",
-   "url": "https://pala.westfriesmuseum.nl/echo/?lang=en",
-   "publisher": "Westfries Museum",
-   "terms": "© Westfries Museum 2024. Read and cited, not copied."
-  },
-  {
    "id": "source/mostert-spice-war",
    "kind": "book",
    "label": "Tristan Mostert, “Spice War” (doctoral thesis, Leiden, 2023)",
