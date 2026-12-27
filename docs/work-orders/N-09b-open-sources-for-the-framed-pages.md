@@ -96,7 +96,7 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
    | `group/indo-europeans` | N-30c | `The Indo-European community's own account` | associations and magazines of Indo-European people in the Netherlands; oral histories with a name |
    | `group/ahmadis-of-indonesia` | N-30d | `The Ahmadi community's own account` | the community's own site and magazine in Indonesia |
 
-   **Begin with the leads:** `/Volumes/country-build/work/design/leads/indonesia-chatgpt.md`. ChatGPT and Gemini named them on 27 December 2026; nobody has opened them. A lead is no source: titles, authors and addresses can be wrong, and a row marked `closed` is a link at most. Each one passes the same test as every other text.
+   **Begin with the leads:** `/Volumes/country-build/work/design/leads/indonesia-chatgpt.md`. ChatGPT and Gemini named them on 27 December 2026; nobody has opened them. A lead is no source: titles, authors and addresses can be wrong. Each one passes the same test as every other text.
 
    **Then the rows that already count as in hand,** in every framed order of this folder, files of the harvest included: open each one, and write into `## Found` with page or paragraph what it says on the subject. A document that does not speak of its subject, that nobody can read, or that speaks for somebody else counts as missing from then on, and is looked for like the others. An official position never rests on a text that is silent on the matter. One study alone is no consensus.
 
