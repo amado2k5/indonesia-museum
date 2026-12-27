@@ -1,0 +1,37 @@
+{
+ "about": "The seven island groups are the units of this museum; the provinces and regencies are places inside them.",
+ "unit_key": "unit",
+ "levels": [
+  {
+   "kind": "country",
+   "rank": 6
+  },
+  {
+   "kind": "region",
+   "rank": 5
+  },
+  {
+   "kind": "province",
+   "rank": 4,
+   "words": [
+    "Province"
+   ]
+  },
+  {
+   "kind": "regency",
+   "rank": 3,
+   "words": [
+    "Regency"
+   ]
+  },
+  {
+   "kind": "city",
+   "rank": 3
+  },
+  {
+   "kind": "subdistrict",
+   "rank": 2
+  }
+ ],
+ "units": []
+}

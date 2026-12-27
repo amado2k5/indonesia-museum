@@ -1,10 +1,132 @@
 {
- "about": "The voyages of Tanah Air that the thin slice needs, with the source of each boundary year. The working table of docs/engineering/01-concept.md, section 4, lists eleven; the others are added with their sources when their records are imported. Voyages overlap, as the routes did. `first_dated_year` is 682: the inscription of Kedukan Bukit, Saka 604 (682 or 683), is the oldest dated text of the islands. `first_sure_year` is 1297: the gravestone of the first sultan of Samudra Pasai bears that year, and 1267 is a year of tradition, so that chapter begins \"circa\".",
+ "about": "The eleven voyages of Tanah Air, each with the source of each boundary year. The cut into voyages is the museum’s own. first_sure_year, 1297, is the year on the gravestone of the first sultan of Samudra Pasai: a limit of a voyage before it prints with “c.”, so the harbour sultanates begin “c. 1267”. first_dated_year, 682, is the year of the stone of Kedukan Bukit by the reading Saka 604: a bare year before it prints with “c.”. first_days: 1950 begins on 17 August, the day of the note on the United States of Indonesia, so an event of January to July 1950 stays in voyage 10. Voyages overlap, as the routes did: 1267 to 1526 lie in voyages 6 and 7, and 1511 to 1699 in voyages 7 and 8. A bare year goes to the shorter voyage (voyage 7 has 433 years, voyage 6 has 508, voyage 8 has 289), so by its year alone a thing of Majapahit falls into the harbour sultanates, and a sultan of 1511 or later into the voyage of the Company. N-04 and N-05 repair this with the edge in_period and with words.",
  "first_sure_year": 1297,
  "first_dated_year": 682,
  "chapters": [
   {
    "n": 1,
+   "id": "period/before-the-sailors",
+   "label": "Before the sailors",
+   "long": "The age in which the first people lived in these islands, hunted and gathered, and painted the walls of caves.",
+   "start": -1500000,
+   "end": -2000,
+   "deep": true,
+   "shown_start": "the first people",
+   "src": {
+    "start": {
+     "wikidata": "Q842328",
+     "label": "Sangiran",
+     "note": "Zanolli 2013 (https://doi.org/10.1371/journal.pone.0067233) writes that the zone in which the first human fossils of Sangiran lie is usually said to be older than 1.5 million years, and its upper end about 0.9 million; that other dating gives younger ages; and that the question is open. The museum takes 1.5 million years as a round year of the usual report."
+    },
+    "end": {
+     "wikidata": "Q83067",
+     "label": "Timor",
+     "note": "Grimes and Edwards 2026 (https://doi.org/10.5281/zenodo.18323007), page 37, write of eastern Indonesia and Timor that the speakers of Austronesian languages arrived around 2,000 to 1,500 BC, after Bellwood 2007. The museum takes the first of the two years; it is no date for one island."
+    }
+   }
+  },
+  {
+   "n": 2,
+   "id": "period/first-sailors",
+   "label": "The first sailors",
+   "long": "The age in which people who spoke Austronesian languages came by sea and settled beside those who lived here already.",
+   "start": -2000,
+   "end": -500,
+   "src": {
+    "start": {
+     "wikidata": "Q83067",
+     "label": "Timor",
+     "note": "Grimes and Edwards 2026 (https://doi.org/10.5281/zenodo.18323007), page 37, write of eastern Indonesia and Timor that the speakers of Austronesian languages arrived around 2,000 to 1,500 BC, after Bellwood 2007. The museum takes the first of the two years; it is no date for one island."
+    },
+    "end": {
+     "wikidata": "Q4269382",
+     "label": "Moon of Pejeng",
+     "note": "The drum of Pejeng is one bronze drum of the islands; its own year is not known. Grimes and Edwards 2026 (https://doi.org/10.5281/zenodo.18323007), page 51, put the age of metal in eastern Indonesia and Timor from about 3,000 to 1,500 years ago. The museum takes 500 BCE, a round year inside that span."
+    }
+   }
+  },
+  {
+   "n": 3,
+   "id": "period/bronze-drums",
+   "label": "Bronze drums",
+   "long": "The age in which bronze drums and axes travelled from harbour to harbour, from Sumatra to the islands off New Guinea.",
+   "start": -500,
+   "end": 400,
+   "src": {
+    "start": {
+     "wikidata": "Q4269382",
+     "label": "Moon of Pejeng",
+     "note": "The drum of Pejeng is one bronze drum of the islands; its own year is not known. Grimes and Edwards 2026 (https://doi.org/10.5281/zenodo.18323007), page 51, put the age of metal in eastern Indonesia and Timor from about 3,000 to 1,500 years ago. The museum takes 500 BCE, a round year inside that span."
+    },
+    "end": {
+     "wikidata": "Q1794655",
+     "label": "Kutai",
+     "note": "Wikidata gives 400 as the year in which the kingdom of Kutai began. The oldest inscriptions of the islands were set up for one of its kings, Mulawarman; they bear no year."
+    }
+   }
+  },
+  {
+   "n": 4,
+   "id": "period/letters-from-india",
+   "label": "Letters from India",
+   "long": "The age of the first inscriptions of the islands, cut in letters that came from India, in Kutai and in Tarumanagara.",
+   "start": 400,
+   "end": 683,
+   "src": {
+    "start": {
+     "wikidata": "Q1794655",
+     "label": "Kutai",
+     "note": "Wikidata gives 400 as the year in which the kingdom of Kutai began. The oldest inscriptions of the islands were set up for one of its kings, Mulawarman; they bear no year."
+    },
+    "end": {
+     "wikidata": "Q6382635",
+     "label": "Kedukan Bukit inscription",
+     "note": "The article “Kedukan Bukit inscription” of the English Wikipedia gives 1 May 683 as its day. It is the oldest dated inscription of the voyage."
+    }
+   }
+  },
+  {
+   "n": 5,
+   "id": "period/srivijaya-and-the-temple-builders-of-java",
+   "label": "Srivijaya and the temple builders of Java",
+   "long": "The age in which Srivijaya held harbours on the straits, and Borobudur and Prambanan were built in Java.",
+   "start": 683,
+   "end": 1019,
+   "src": {
+    "start": {
+     "wikidata": "Q6382635",
+     "label": "Kedukan Bukit inscription",
+     "note": "The article “Kedukan Bukit inscription” of the English Wikipedia gives 1 May 683 as its day. It is the oldest dated inscription of the voyage."
+    },
+    "end": {
+     "wikidata": "Q12491034",
+     "label": "Kahuripan",
+     "note": "Wikidata gives 1019 to 1045 for the kingdom of Airlangga in East Java. The article “Kahuripan” of the English Wikipedia (revision 1357530535) has the same first year."
+    }
+   }
+  },
+  {
+   "n": 6,
+   "id": "period/kingdoms-of-east-java",
+   "label": "The kingdoms of East Java",
+   "long": "The age of the kingdoms of Kediri, Singhasari and Majapahit and of their harbours on the Java Sea.",
+   "start": 1019,
+   "end": 1527,
+   "src": {
+    "start": {
+     "wikidata": "Q12491034",
+     "label": "Kahuripan",
+     "note": "Wikidata gives 1019 to 1045 for the kingdom of Airlangga in East Java. The article “Kahuripan” of the English Wikipedia (revision 1357530535) has the same first year."
+    },
+    "end": {
+     "wikidata": "Q49326",
+     "label": "Majapahit",
+     "note": "Wikidata gives 1293 to 1527 for Majapahit."
+    }
+   }
+  },
+  {
+   "n": 7,
    "id": "period/harbour-sultanates",
    "label": "The harbour sultanates",
    "long": "The age of the sultanates that grew in harbour towns of the islands, Samudra Pasai and Aceh among them.",
@@ -14,27 +136,32 @@
     "start": {
      "wikidata": "Q3284315",
      "label": "Samudra Pasai",
-     "note": "Wikidata gives 1267 as the year in which the sultanate of Samudra Pasai began. The last year, 1700, is a round year of the museum's own."
+     "note": "Wikidata gives 1267 as the year in which the sultanate of Samudra Pasai began. The voyage begins before the one before it ends: Pasai and the kings of East Java lived in the same centuries. The last year, 1700, is a round year of the museum's own."
     }
    }
   },
   {
-   "n": 2,
+   "n": 8,
    "id": "period/spice-race-and-the-company",
    "label": "The spice race and the Company",
    "long": "The age in which ships from Europe came for the spices of Maluku, and the Dutch East India Company took harbours and islands.",
    "start": 1511,
    "end": 1800,
    "src": {
+    "start": {
+     "wikidata": "Q185221",
+     "label": "Malacca",
+     "note": "The article “Capture of Malacca (1511)” of the English Wikipedia (revision 1393031040) says that Afonso de Albuquerque took the city for Portugal in 1511. The voyage begins before the one before it ends: the sultanates went on beside the Company."
+    },
     "end": {
      "wikidata": "Q188161",
      "label": "Dutch East Indies",
-     "note": "Wikidata dates the rule of the Dutch state over the colony from 1 January 1800. The first year, 1511, is the museum's own working year from its concept."
+     "note": "Wikidata dates the rule of the Dutch state over the colony from 1 January 1800."
     }
    }
   },
   {
-   "n": 3,
+   "n": 9,
    "id": "period/netherlands-indies",
    "label": "The Netherlands Indies",
    "long": "The age of the Dutch colonial state in the islands.",
@@ -44,10 +171,97 @@
     "start": {
      "wikidata": "Q188161",
      "label": "Dutch East Indies",
-     "note": "Wikidata dates the rule of the Dutch state over the colony from 1 January 1800. The last year, 1942, is the museum's own working year from its concept."
+     "note": "Wikidata dates the rule of the Dutch state over the colony from 1 January 1800."
+    },
+    "end": {
+     "wikidata": "Q301300",
+     "label": "Battle of Java",
+     "note": "Wikidata gives 28 February to 12 March 1942. The Japanese army landed on Java on the first of these days."
+    }
+   }
+  },
+  {
+   "n": 10,
+   "id": "period/japanese-rule-and-the-war-of-independence",
+   "label": "Japanese rule and the war of independence",
+   "long": "The age in which Japan ruled the islands, and in which the republic that was proclaimed in 1945 fought for its independence.",
+   "start": 1942,
+   "end": 1950,
+   "src": {
+    "start": {
+     "wikidata": "Q301300",
+     "label": "Battle of Java",
+     "note": "Wikidata gives 28 February to 12 March 1942. The Japanese army landed on Java on the first of these days."
+    },
+    "end": {
+     "wikidata": "Q523435",
+     "label": "United States of Indonesia",
+     "note": "Wikidata gives 27 December 1949 to 17 August 1950. On the last of these days the federal state became the Republic of Indonesia."
+    }
+   }
+  },
+  {
+   "n": 11,
+   "id": "period/republic",
+   "label": "The Republic",
+   "long": "The age of the Republic of Indonesia, from 17 August 1950 to the present.",
+   "start": 1950,
+   "end": null,
+   "src": {
+    "start": {
+     "wikidata": "Q523435",
+     "label": "United States of Indonesia",
+     "note": "Wikidata gives 27 December 1949 to 17 August 1950. On the last of these days the federal state became the Republic of Indonesia."
     }
    }
   }
  ],
- "words": []
+ "words": [
+  [
+   "pal(a)?eolithic|pleistocene",
+   "period/before-the-sailors"
+  ],
+  [
+   "neolithic|austronesian settlement",
+   "period/first-sailors"
+  ],
+  [
+   "dong ?son|metal age|bronze age|bronze-iron age",
+   "period/bronze-drums"
+  ],
+  [
+   "tarumanagara",
+   "period/letters-from-india"
+  ],
+  [
+   "srivijaya|[sś]ailendra|shailendra|central javanese period",
+   "period/srivijaya-and-the-temple-builders-of-java"
+  ],
+  [
+   "majapahit|sing(h)?asari|kediri|kadiri|east(ern)? javanese period",
+   "period/kingdoms-of-east-java"
+  ],
+  [
+   "sultanate period",
+   "period/harbour-sultanates"
+  ],
+  [
+   "dutch east india company|\\bvoc\\b",
+   "period/spice-race-and-the-company"
+  ],
+  [
+   "dutch east indies|netherlands (east )?indies",
+   "period/netherlands-indies"
+  ],
+  [
+   "japanese occupation",
+   "period/japanese-rule-and-the-war-of-independence"
+  ]
+ ],
+ "first_days": {
+  "1950": [
+   8,
+   17
+  ]
+ }
 }

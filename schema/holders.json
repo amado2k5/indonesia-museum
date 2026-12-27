@@ -18,6 +18,87 @@
    "country": "Netherlands",
    "url": "https://www.rijksmuseum.nl/",
    "source": "source/rijksmuseum"
+  },
+  {
+   "id": "holder/cleveland-museum-of-art",
+   "label": "The Cleveland Museum of Art",
+   "short": "Cleveland",
+   "city": "Cleveland",
+   "country": "United States",
+   "url": "https://www.clevelandart.org/",
+   "source": "source/cleveland"
+  },
+  {
+   "id": "holder/walters-art-museum",
+   "label": "The Walters Art Museum",
+   "short": "Walters",
+   "city": "Baltimore",
+   "country": "United States",
+   "url": "https://thewalters.org/",
+   "source": "source/walters"
+  },
+  {
+   "id": "holder/art-institute-of-chicago",
+   "label": "Art Institute of Chicago",
+   "short": "Chicago",
+   "city": "Chicago",
+   "country": "United States",
+   "url": "https://www.artic.edu/",
+   "source": "source/aic"
+  },
+  {
+   "id": "holder/minneapolis-institute-of-art",
+   "label": "Minneapolis Institute of Art",
+   "short": "Minneapolis",
+   "city": "Minneapolis",
+   "country": "United States",
+   "url": "https://new.artsmia.org/",
+   "source": "source/mia"
+  },
+  {
+   "id": "holder/national-museum-of-american-history",
+   "label": "National Museum of American History",
+   "short": "American History",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://americanhistory.si.edu/",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/cooper-hewitt",
+   "label": "Cooper Hewitt, Smithsonian Design Museum",
+   "short": "Cooper Hewitt",
+   "city": "New York",
+   "country": "United States",
+   "url": "https://www.cooperhewitt.org/",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/smithsonian-american-art-museum",
+   "label": "Smithsonian American Art Museum",
+   "short": "American Art",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://americanart.si.edu/",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/national-museum-of-asian-art",
+   "label": "National Museum of Asian Art",
+   "short": "Asian Art",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://asia.si.edu/",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/wellcome-collection",
+   "label": "Wellcome Collection",
+   "short": "Wellcome",
+   "city": "London",
+   "country": "United Kingdom",
+   "url": "https://wellcomecollection.org/",
+   "source": "source/wellcome"
   }
  ]
 }
