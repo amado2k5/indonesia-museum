@@ -1,7 +1,7 @@
 {
- "about": "The voyages of Tanah Air that the thin slice needs, with the source of each boundary year. The working table of docs/engineering/01-concept.md, section 4, lists eleven; the others are added with their sources when their records are imported. Voyages overlap, as the routes did.",
- "first_sure_year": 1500,
- "first_dated_year": 1200,
+ "about": "The voyages of Tanah Air that the thin slice needs, with the source of each boundary year. The working table of docs/engineering/01-concept.md, section 4, lists eleven; the others are added with their sources when their records are imported. Voyages overlap, as the routes did. `first_dated_year` is 682: the inscription of Kedukan Bukit, Saka 604 (682 or 683), is the oldest dated text of the islands. `first_sure_year` is 1297: the gravestone of the first sultan of Samudra Pasai bears that year, and 1267 is a year of tradition, so that chapter begins \"circa\".",
+ "first_sure_year": 1297,
+ "first_dated_year": 682,
  "chapters": [
   {
    "n": 1,
