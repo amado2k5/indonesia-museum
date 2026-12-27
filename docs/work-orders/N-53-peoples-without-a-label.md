@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Tanah Air, the museum of Indonesia (`amado2k5/indonesia-museum`) |
-| Needs | N-30a; N-30b; N-30c; N-30d |
+| Needs | N-09b; N-30a; N-30b; N-30c; N-30d |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; reader A Opus, reader B Sonnet |
 | Size | a list of 40 or more peoples, counted from the items below; a page only for those with a published source of their own: estimated 3 to 8, from the harvest of 27 December 2026 |

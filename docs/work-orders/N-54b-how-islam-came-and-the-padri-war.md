@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Tanah Air, the museum of Indonesia (`amado2k5/indonesia-museum`) |
-| Needs | N-09; N-09a |
+| Needs | N-09; N-09a; N-09b |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; reader A Opus, reader B Sonnet |
 | Size | 3 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames, section 2, and from their sections 5 and 7 |
@@ -43,11 +43,11 @@ How Islam came, a war among Muslims in Minangkabau that became a colonial war, a
   | `articles/brin/jmb-10341-8000.pdf` | the academic label | yes only for the papers of Muhammadiyah that it prints |
   | statutes and pages of the two associations | `As Sunni tradition tells it` | yes, each for itself; asked |
 - **Example, for the form and not for the lengths:** `content/en/event/banda-1621.md`, the finished page of kind A (its core has 598 words and is in order; its accounts have 244 and 132 words, so `proof.py views` warns, and the page stays), its entry in `frames` of `schema/perspectives.json`, its lines in `content/reviews/pages.json`. The slice has no card: “The readings of a tension card” of this folder's README gives the shape.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `ingest/frames.json`; `site/addresses.lock`; `ingest/reports/private-lists.json`. A page without a record gets it by “Records by hand”, in `ingest/selected/how-islam-came-and-the-padri-war.json` with the step `{ "name": "how-islam-came-and-the-padri-war", "run": "selected", "stage": "library", "list": "how-islam-came-and-the-padri-war" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `ingest/frames.json`; `site/addresses.lock`; `ingest/reports/private-lists.json`; for each source that has no record yet its row in `schema/sources.json`, and what the step `base` then writes: `data/source/schema-00.jsonl`, `ingest/stamps.json` and `ingest/state.json`. A page without a record gets it by “Records by hand”, in `ingest/selected/how-islam-came-and-the-padri-war.json` with the step `{ "name": "how-islam-came-and-the-padri-war", "run": "selected", "stage": "library", "list": "how-islam-came-and-the-padri-war" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
 
 ## Steps
 
-1. Branch `wo/N-54b-how-islam-came-and-the-padri-war` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Look first, and really, for each needed account that has no document** (the table “What is missing today”), before anything is written: the community's own associations, churches, mosques, foundations, newspapers and archives; the site of the ministry and the official journal of the state; open books and theses. Each host's `robots.txt` is read first, in a command of its own; a host of `schema/closed-sites.json` and every host of the United Nations stay closed; nobody is written to. A page that was opened gets its line in `ingest/own-manifest.jsonl`. The pull request says where was looked: host, words, day, result. **Only then does a page wait.**
+1. Branch `wo/N-54b-how-islam-came-and-the-padri-war` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Look first, and really, for each needed account that is not in hand** (the table “What is missing today”), before anything is written: first in `docs/work-orders/accounts-found.md`, where N-09b wrote what it found and where it looked in vain; then where it did not look, by “Where an open source is looked for” of this folder's README. Nobody is written to. A page that was opened gets its line in `ingest/own-manifest.jsonl`. The pull request says where was looked: host, words, day, result. **Only then does a page wait.**
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |
@@ -57,7 +57,7 @@ How Islam came, a war among Muslims in Minangkabau that became a colonial war, a
    | `topic/traditionalists-and-modernists`, “Traditionalists and modernists in Indonesian Islam” | F | `As Sunni tradition tells it`, with both associations in their own words, at the same length; `Academic consensus` or `Academic debate` | `period/netherlands-indies` |
 
    **`Academic consensus` or `Academic debate`** in the table is no free choice: the label is `Academic debate`, unless a source that was read says itself that scholars agree on the point; then it is `Academic consensus`, and that sentence is cited. `frame` is the slug of the record: `the-java-war` for `event/the-java-war`. `labels` has each label that has an account on the page, and the needed one whose account is a stated gap. A wished label without a source is not in it.
-3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, and tie each to its page in `cards` of `site/data/pages.json`, by the full id of the record: `{"cards":{"event/<slug>":["<card>"]}}` (the pull request 18 of this museum brings the file; the readings stand in the order of the accounts of the page):
+3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, and tie each to its page in `cards` of `site/data/pages.json`, by the full id of the record: `{"cards":{"event/<slug>":["<card>"]}}` (the file is on `main`; the readings stand in the order of the accounts of the page):
 
    | Card | Readings, by the row of section 5 | Stands on |
    |---|---|---|
@@ -79,32 +79,33 @@ How Islam came, a war among Muslims in Minangkabau that became a colonial war, a
    | `event/the-padri-war` | `war` | A war among Muslims in Minangkabau that became a war with the Netherlands | `["deviant", "heresy", "pure Islam", "mixed Islam", "syncretic", "pacification"]` |
    | `topic/traditionalists-and-modernists` | `history` | Two broad ways of Islam in Indonesia in the twentieth century | `["deviant", "heresy", "pure Islam", "mixed Islam", "syncretic"]` |
 
-5. **Each account and its document.** This is the paper that the account is written from; no other wording of an official position is used. “Asked” stands in “What was asked of the ground work”. The writer opens the paper after its host's robots file and reads it; a title, a number or a year that stands here for an asked paper is a help for the search, and the paper itself decides. A paper that proves empty counts as missing. **Needed** are the academic view, the state whose act or claim the page tells, and each people that suffered it; every other label is **wished**, and never makes a page wait.
+5. **Each account and its document.** This is the paper that the account is written from; no other wording of an official position is used. The last column says where the paper was on 27 December 2026. **In hand** is only what can be opened: “harvest”, “opened on …” and “in the museum”. “Has to come”, “none known” and “not proved” are not in hand. **When this table and `accounts-found.md` both have a paper for one account,** the open one that speaks most directly on the subject comes first, and both may be cited. An academic account never rests on a book in copyright alone. The writer opens the paper after its host's robots file and reads it; a title, a number or a year that stands here for an asked paper is a help for the search, and the paper itself decides. A page of a paper that was opened is found by the writer. A paper that proves empty counts as missing. **Needed** are the academic view, the state whose act or claim the page tells, and each people that suffered it; every other label is **wished**, and never makes a page wait.
 
    | Page | Label | Needed or wished | The document | On 27 December 2026 |
    |---|---|---|---|---|
-   | `topic/how-islam-came-to-the-islands` | `As Sunni tradition tells it` | wished | the Sejarah Melayu, `texts/wikisource/id/Sejarah_Melayu/`: Marah Silu and his dream; the chronicle of the kings of Pasai as `biostor-283431` prints it | held |
-   |  | `Academic debate` | needed | the gravestones of Pasai in `biostor-283431`; “The Struggle of Islam in Modern Indonesia”, 1971, `oapen-20.500.12657-32225`, only where it speaks of the beginnings; “The Islamic Traditions of Cirebon”, 2006, `oapen-20.500.12657-33710` | held; the book by its number is queued |
-   | `event/the-padri-war` | `As Sunni tradition tells it` | wished | the memoir of Shaykh Jalaluddin, a scholar of the time | asked; until one is read, the label is not in the frame, and the closing part names it |
-   |  | `Academic consensus` or `Academic debate` | needed | a scholar's study, for example Christine Dobbin, “Islamic Revivalism in a Changing Peasant Economy”, 1983 | asked; until one is read, the gap sentence |
-   |  | `The Minangkabau community's own account` | needed | the memoir of Tuanku Imam Bonjol | asked; until one is read, the gap sentence |
-   |  | `Official position of the Netherlands` | needed | looked for: a dated statement of the Dutch government that names this war | none known; until one is read, the gap sentence |
-   | `topic/traditionalists-and-modernists` | `As Sunni tradition tells it` | wished | the statutes of Muhammadiyah and of Nahdlatul Ulama, each by its congress and year; for Muhammadiyah in the 1930s also `articles/brin/jmb-10341-8000.pdf` | asked; until one is read, the label is not in the frame, and the closing part names it |
-   |  | `Academic consensus` or `Academic debate` | needed | “Islamisation and Its Opponents in Java”, 2012, `oapen-20.500.12657-26105`; “Islam and Politics in Indonesia”, 2015, `oapen-20.500.12657-26106` | queued: its pages can be read (“A book that is queued”) |
+   | `topic/how-islam-came-to-the-islands` | `As Sunni tradition tells it` | wished | the Sejarah Melayu, `texts/wikisource/id/Sejarah_Melayu/`: Marah Silu and his dream; the chronicle of the kings of Pasai as `biostor-283431` prints it | harvest |
+   | `topic/how-islam-came-to-the-islands` | `Academic debate` | needed | the gravestones of Pasai in `biostor-283431`; “The Struggle of Islam in Modern Indonesia”, 1971, `oapen-20.500.12657-32225`, only where it speaks of the beginnings; “The Islamic Traditions of Cirebon”, 2006, `oapen-20.500.12657-33710` | harvest; the book by its number: opened on 27 December 2026 at archive.org |
+   | `event/the-padri-war` | `As Sunni tradition tells it` | wished | the memoir of Shaykh Jalaluddin, a scholar of the time | has to come; until one is read, the label is not in the frame, and the closing part names it |
+   | `event/the-padri-war` | `Academic consensus` or `Academic debate` | needed | an open study: none known yet; also, when it can be read, Christine Dobbin, “Islamic Revivalism in a Changing Peasant Economy”, 1983 | has to come; until one is read, the gap sentence |
+   | `event/the-padri-war` | `The Minangkabau community's own account` | needed | the memoir of Tuanku Imam Bonjol | has to come; until one is read, the gap sentence |
+   | `event/the-padri-war` | `Official position of the Netherlands` | needed | none known: the gap sentence. Looked for: a dated statement of the Dutch government that names this war | none known; until one is read, the gap sentence |
+   | `topic/traditionalists-and-modernists` | `As Sunni tradition tells it` | wished | the statutes of Muhammadiyah and of Nahdlatul Ulama, each by its congress and year; for Muhammadiyah in the 1930s also `articles/brin/jmb-10341-8000.pdf` | has to come; until one is read, the label is not in the frame, and the closing part names it |
+   | `topic/traditionalists-and-modernists` | `Academic consensus` or `Academic debate` | needed | “Islamisation and Its Opponents in Java”, 2012, `oapen-20.500.12657-26105`; “Islam and Politics in Indonesia”, 2015, `oapen-20.500.12657-26106` | opened on 27 December 2026 at archive.org |
 
    **What is missing today:**
 
-   | Page | Needed, without a document | Wished, without a document | So |
+   | Page | Needed, and not in hand | Wished, and not in hand | So |
    |---|---|---|---|
    | `topic/how-islam-came-to-the-islands` | none | none | goes on |
-   | `event/the-padri-war` | `Academic consensus` or `Academic debate`; `The Minangkabau community's own account`; `Official position of the Netherlands` | `As Sunni tradition tells it` | would wait today: 3 needed accounts missing, 0 accounts with a source |
-   | `topic/traditionalists-and-modernists` | none | `As Sunni tradition tells it` | would wait today: 0 needed accounts missing, 1 account with a source |
+   | `event/the-padri-war` | `Academic consensus` or `Academic debate`; `The Minangkabau community's own account`; `Official position of the Netherlands` | `As Sunni tradition tells it` | would wait today: 3 needed accounts not in hand, 0 accounts in hand |
+   | `topic/traditionalists-and-modernists` | none | `As Sunni tradition tells it` | would wait today: 0 needed accounts not in hand, 1 account in hand |
 
-   This is a warning and no decision: the search of step 1 may fill a gap, and whatever has come changes the last column. Count again after it.
+   This is a warning and no decision, counted by `python3 -I docs/work-orders/proof.py sources`: N-09b and the search of step 1 may fill a gap, and whatever has come changes the last column. Count again after it.
 6. **Gaps and waiting,** by “A framed page”, step 4. **One needed account is missing:** it stands under its label with one sentence that begins exactly “The museum has found no published text of”, and the readers answer `gap-stated`. **A wished account is missing:** its label is not in the frame, and the closing part says in one sentence whose account the museum has not read; that is no gap. **Two needed accounts are missing, or fewer than two accounts have a source:** the page waits. Then nothing of it is committed: no text, no row in `frames`, no `x.frame`, no row in `ingest/frames.json`, no card. Its record keeps `below-floor` and `contested`. One row in `docs/work-orders/QUESTIONS.md` has the id with its class, for example `topic/how-islam-came-to-the-islands`, and names the document that is wanted. The other pages of this order are merged without it.
 7. **The record under the frame.** A record that you write by hand carries `"x":{"frame":"<slug of the frame>"}` in its row. A record that N-04 imported gets one line in `ingest/frames.json`, `{"<id>":"<slug of the frame>"}`, and then an import (“Run an import”). Only a page that goes in gets either. While it waits for its readers it has the flag `below-floor` as well; the line of the readers takes that flag away. The flag `contested` stays for ever.
-8. Ask `ground-work` once for the documents that are missing, with the table of this order. No page that can go on waits for the answer.
-9. Two fresh readers for each page and each card, one after the other, with the names that “A framed page”, step 10, gives. Repair, read again, and write the lines into `content/reviews/pages.json`. Then import, build and `addresses:lock`, and `private:check --on <today>`.
+8. **Each new source is a record before it is cited.** For every paper of this order that `data/source/` does not have: its row in `schema/sources.json`, then the step `base`, `node .engine/bin/museum.ts ingest base --on <today>`, then `private:check --on <today>`, and all of it in the same commit (“Records by hand”: “A new source is three things in one commit”).
+9. Ask `ground-work` once for the documents that are missing, with the table of this order. No page that can go on waits for the answer.
+10. Two fresh readers for each page and each card, one after the other, with the names that “A framed page”, step 10, gives. Repair, read again, and write the lines into `content/reviews/pages.json`. Then import, build and `addresses:lock`, and `private:check --on <today>`.
 
 ## Rules of this order
 
@@ -114,7 +115,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
 - **The label `As Sunni tradition tells it`** is in section 1 of the frames, since the pull request 16. The first of N-54a, N-54b and N-54c that runs adds it to `labels` of `schema/perspectives.json`; the other two find it.
 - “came, taught, ruled, banned, permitted, attacked”. “Deviant”, “heresy”, “pure”, “mixed” and “syncretic” are left to those who use them.
-- The Padri War: who was killed and by whom is told on both sides, among them the family of Pagaruyung, by a source; the eight questions of N-50a, step 8, are answered for it.
+- The Padri War: who was killed and by whom is told on both sides, among them the family of Pagaruyung, by a source; the eight questions of N-50a, step 9, are answered for it.
 - No sentence that Islam came “peacefully” or “by the sword”: each case has its place, its century and its source.
 - Muhammadiyah and Nahdlatul Ulama have the same number of words, within a tenth.
 - A prophet's name stands with respect as the engine's method says; no image.

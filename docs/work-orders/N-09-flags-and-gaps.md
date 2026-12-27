@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Tanah Air, the museum of Indonesia (`amado2k5/indonesia-museum`) |
 | Needs | N-03; N-04; N-05; N-06; N-07; N-08 |
-| May run beside | nothing: it reads every record; N-09a may still run, because it writes no record |
+| May run beside | nothing: it reads every record; N-09a and N-09b may still run, because they write no record |
 | Model | Sonnet; the second reader Opus |
 | Size | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 30,000 to 90,000 after N-05, from the ceilings of N-02, N-04 and N-05. The slice has 39 records without its lists |
 | Second reader | yes: every record that is flagged never shown, human remains, modern dead or contested, and a sample of 200 that were not flagged |

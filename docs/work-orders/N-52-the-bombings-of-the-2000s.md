@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Tanah Air, the museum of Indonesia (`amado2k5/indonesia-museum`) |
-| Needs | N-09; N-09a |
+| Needs | N-09; N-09a; N-09b |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; reader A Opus, reader B Sonnet |
 | Size | 2 pages; the core of each page 150 to 400 words, each account 100 to 200 words. Counted from the rows of the frames, section 2, and from their sections 5 and 7 |
@@ -38,11 +38,11 @@ The bombings from 2000 to the present can be read as what was done, where, when 
   | a judgment | the finding of the court | no community has a label on these pages |
   | a statement or a law of the state, dated | `Official position of Indonesia` | the same |
 - **Example, for the form and not for the lengths:** `content/en/event/banda-1621.md`, the finished page of kind A (its core has 598 words and is in order; its accounts have 244 and 132 words, so `proof.py views` warns, and the page stays), its entry in `frames` of `schema/perspectives.json`, its lines in `content/reviews/pages.json`. The slice has no card: “The readings of a tension card” of this folder's README gives the shape.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; `ingest/frames.json`; `site/addresses.lock`; `ingest/reports/private-lists.json`. A page without a record gets it by “Records by hand”, in `ingest/selected/the-bombings-of-the-2000s.json` with the step `{ "name": "the-bombings-of-the-2000s", "run": "selected", "stage": "library", "list": "the-bombings-of-the-2000s" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; `ingest/frames.json`; `site/addresses.lock`; `ingest/reports/private-lists.json`; for each source that has no record yet its row in `schema/sources.json`, and what the step `base` then writes: `data/source/schema-00.jsonl`, `ingest/stamps.json` and `ingest/state.json`. A page without a record gets it by “Records by hand”, in `ingest/selected/the-bombings-of-the-2000s.json` with the step `{ "name": "the-bombings-of-the-2000s", "run": "selected", "stage": "library", "list": "the-bombings-of-the-2000s" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
 
 ## Steps
 
-1. Branch `wo/N-52-the-bombings-of-the-2000s` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Look first, and really, for each needed account that has no document** (the table “What is missing today”), before anything is written: the community's own associations, churches, mosques, foundations, newspapers and archives; the site of the ministry and the official journal of the state; open books and theses. Each host's `robots.txt` is read first, in a command of its own; a host of `schema/closed-sites.json` and every host of the United Nations stay closed; nobody is written to. A page that was opened gets its line in `ingest/own-manifest.jsonl`. The pull request says where was looked: host, words, day, result. **Only then does a page wait.**
+1. Branch `wo/N-52-the-bombings-of-the-2000s` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Look first, and really, for each needed account that is not in hand** (the table “What is missing today”), before anything is written: first in `docs/work-orders/accounts-found.md`, where N-09b wrote what it found and where it looked in vain; then where it did not look, by “Where an open source is looked for” of this folder's README. Nobody is written to. A page that was opened gets its line in `ingest/own-manifest.jsonl`. The pull request says where was looked: host, words, day, result. **Only then does a page wait.**
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |
@@ -66,28 +66,29 @@ The bombings from 2000 to the present can be read as what was done, where, when 
    | `event/the-bombing-at-kuta-on-12-october-2002` | `event` | The bombing at Kuta on Bali | `["terrorist", "terrorism"]` |
    | `topic/bombings-since-2000` | `history` | Bombings and other attacks in Indonesia since 2000 | `["terrorist", "terrorism"]` |
 
-5. **Each account and its document.** This is the paper that the account is written from; no other wording of an official position is used. “Asked” stands in “What was asked of the ground work”. The writer opens the paper after its host's robots file and reads it; a title, a number or a year that stands here for an asked paper is a help for the search, and the paper itself decides. A paper that proves empty counts as missing. **Needed** are the academic view, the state whose act or claim the page tells, and each people that suffered it; every other label is **wished**, and never makes a page wait.
+5. **Each account and its document.** This is the paper that the account is written from; no other wording of an official position is used. The last column says where the paper was on 27 December 2026. **In hand** is only what can be opened: “harvest”, “opened on …” and “in the museum”. “Has to come”, “none known” and “not proved” are not in hand. **When this table and `accounts-found.md` both have a paper for one account,** the open one that speaks most directly on the subject comes first, and both may be cited. An academic account never rests on a book in copyright alone. The writer opens the paper after its host's robots file and reads it; a title, a number or a year that stands here for an asked paper is a help for the search, and the paper itself decides. A page of a paper that was opened is found by the writer. A paper that proves empty counts as missing. **Needed** are the academic view, the state whose act or claim the page tells, and each people that suffered it; every other label is **wished**, and never makes a page wait.
 
    | Page | Label | Needed or wished | The document | On 27 December 2026 |
    |---|---|---|---|---|
-   | `event/the-bombing-at-kuta-on-12-october-2002` | `Finding of the District Court of Denpasar` | needed | one of its judgments of 2003 on the bombing, by number and date; the citation says number and date alone when the title holds a name | asked; until one is read, the gap sentence |
-   |  | `Official position of Indonesia` | needed | the two government regulations in lieu of law of 18 October 2002, numbers 1 and 2; the second applies the first to Bali | asked; until one is read, the gap sentence |
-   | `topic/bombings-since-2000` | `Finding of the District Court of South Jakarta` | needed | the judgment on each attack, by number and date | asked; until one is read, the gap sentence |
-   |  | `Finding of the District Court of Denpasar` | needed | the judgment of the page on Kuta | asked; until one is read, the gap sentence |
-   |  | `Official position of Indonesia` | needed | Law 15 of 2003 and Law 5 of 2018 | asked; until one is read, the gap sentence |
+   | `event/the-bombing-at-kuta-on-12-october-2002` | `Finding of the District Court of Denpasar` | needed | one of its judgments of 2003 on the bombing, by number and date; the citation says number and date alone when the title holds a name | has to come; until one is read, the gap sentence |
+   | `event/the-bombing-at-kuta-on-12-october-2002` | `Official position of Indonesia` | needed | the two government regulations in lieu of law of 18 October 2002, numbers 1 and 2; the second applies the first to Bali | has to come; until one is read, the gap sentence |
+   | `topic/bombings-since-2000` | `Finding of the District Court of South Jakarta` | needed | the judgment on each attack, by number and date | has to come; until one is read, the gap sentence |
+   | `topic/bombings-since-2000` | `Finding of the District Court of Denpasar` | needed | the judgment of the page on Kuta | has to come; until one is read, the gap sentence |
+   | `topic/bombings-since-2000` | `Official position of Indonesia` | needed | Law 15 of 2003 and Law 5 of 2018 | has to come; until one is read, the gap sentence |
 
    **What is missing today:**
 
-   | Page | Needed, without a document | Wished, without a document | So |
+   | Page | Needed, and not in hand | Wished, and not in hand | So |
    |---|---|---|---|
-   | `event/the-bombing-at-kuta-on-12-october-2002` | `Finding of the District Court of Denpasar`; `Official position of Indonesia` | none | would wait today: 2 needed accounts missing, 0 accounts with a source |
-   | `topic/bombings-since-2000` | `Finding of the District Court of South Jakarta`; `Finding of the District Court of Denpasar`; `Official position of Indonesia` | none | would wait today: 3 needed accounts missing, 0 accounts with a source |
+   | `event/the-bombing-at-kuta-on-12-october-2002` | `Finding of the District Court of Denpasar`; `Official position of Indonesia` | none | would wait today: 2 needed accounts not in hand, 0 accounts in hand |
+   | `topic/bombings-since-2000` | `Finding of the District Court of South Jakarta`; `Finding of the District Court of Denpasar`; `Official position of Indonesia` | none | would wait today: 3 needed accounts not in hand, 0 accounts in hand |
 
-   This is a warning and no decision: the search of step 1 may fill a gap, and whatever has come changes the last column. Count again after it.
+   This is a warning and no decision, counted by `python3 -I docs/work-orders/proof.py sources`: N-09b and the search of step 1 may fill a gap, and whatever has come changes the last column. Count again after it.
 6. **Gaps and waiting,** by “A framed page”, step 4. **One needed account is missing:** it stands under its label with one sentence that begins exactly “The museum has found no published text of”, and the readers answer `gap-stated`. **A wished account is missing:** its label is not in the frame, and the closing part says in one sentence whose account the museum has not read; that is no gap. **Two needed accounts are missing, or fewer than two accounts have a source:** the page waits. Then nothing of it is committed: no text, no row in `frames`, no `x.frame`, no row in `ingest/frames.json`, no card. Its record keeps `below-floor` and `contested`. One row in `docs/work-orders/QUESTIONS.md` has the id with its class, for example `event/the-bombing-at-kuta-on-12-october-2002`, and names the document that is wanted. The other pages of this order are merged without it.
 7. **The record under the frame.** A record that you write by hand carries `"x":{"frame":"<slug of the frame>"}` in its row. A record that N-04 imported gets one line in `ingest/frames.json`, `{"<id>":"<slug of the frame>"}`, and then an import (“Run an import”). Only a page that goes in gets either. While it waits for its readers it has the flag `below-floor` as well; the line of the readers takes that flag away. The flag `contested` stays for ever.
-8. Ask `ground-work` once for the documents that are missing, with the table of this order. No page that can go on waits for the answer.
-9. Two fresh readers for each page and each card, one after the other, with the names that “A framed page”, step 10, gives. Repair, read again, and write the lines into `content/reviews/pages.json`. Then import, build and `addresses:lock`, and `private:check --on <today>`.
+8. **Each new source is a record before it is cited.** For every paper of this order that `data/source/` does not have: its row in `schema/sources.json`, then the step `base`, `node .engine/bin/museum.ts ingest base --on <today>`, then `private:check --on <today>`, and all of it in the same commit (“Records by hand”: “A new source is three things in one commit”).
+9. Ask `ground-work` once for the documents that are missing, with the table of this order. No page that can go on waits for the answer.
+10. Two fresh readers for each page and each card, one after the other, with the names that “A framed page”, step 10, gives. Repair, read again, and write the lines into `content/reviews/pages.json`. Then import, build and `addresses:lock`, and `private:check --on <today>`.
 
 ## Rules of this order
 

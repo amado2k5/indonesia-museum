@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Tanah Air, the museum of Indonesia (`amado2k5/indonesia-museum`) |
-| Needs | N-09; N-09a |
+| Needs | N-09; N-09a; N-09b |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; reader A Opus, reader B Sonnet |
 | Size | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames, section 2, and from their sections 5 and 7 |
@@ -41,11 +41,11 @@ The Lombok treasure can be followed from the palace to Leiden and back, in the w
   | `articles/open-access/sumba-villages-fire.pdf`, 2022 | the academic label | yes only if a source says that Setya Tantra, who works on Sumba, belongs to its people; else no |
   | `oapen-20.500.12657-32229`; `in.ernet.dli.2015.54934` | the core | yes for the words of the chant; no for the book of Kaudern |
 - **Example, for the form and not for the lengths:** `content/en/event/banda-1621.md`, the finished page of kind A (its core has 598 words and is in order; its accounts have 244 and 132 words, so `proof.py views` warns, and the page stays), its entry in `frames` of `schema/perspectives.json`, its lines in `content/reviews/pages.json`. The slice has no card: “The readings of a tension card” of this folder's README gives the shape.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `ingest/frames.json`; `site/addresses.lock`; `ingest/reports/private-lists.json`. A page without a record gets it by “Records by hand”, in `ingest/selected/collections-remains-and-the-lombok-treasure.json` with the step `{ "name": "collections-remains-and-the-lombok-treasure", "run": "selected", "stage": "library", "list": "collections-remains-and-the-lombok-treasure" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `ingest/frames.json`; `site/addresses.lock`; `ingest/reports/private-lists.json`; for each source that has no record yet its row in `schema/sources.json`, and what the step `base` then writes: `data/source/schema-00.jsonl`, `ingest/stamps.json` and `ingest/state.json`. A page without a record gets it by “Records by hand”, in `ingest/selected/collections-remains-and-the-lombok-treasure.json` with the step `{ "name": "collections-remains-and-the-lombok-treasure", "run": "selected", "stage": "library", "list": "collections-remains-and-the-lombok-treasure" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
 
 ## Steps
 
-1. Branch `wo/N-55-collections-remains-and-the-lombok-treasure` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Look first, and really, for each needed account that has no document** (the table “What is missing today”), before anything is written: the community's own associations, churches, mosques, foundations, newspapers and archives; the site of the ministry and the official journal of the state; open books and theses. Each host's `robots.txt` is read first, in a command of its own; a host of `schema/closed-sites.json` and every host of the United Nations stay closed; nobody is written to. A page that was opened gets its line in `ingest/own-manifest.jsonl`. The pull request says where was looked: host, words, day, result. **Only then does a page wait.**
+1. Branch `wo/N-55-collections-remains-and-the-lombok-treasure` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Look first, and really, for each needed account that is not in hand** (the table “What is missing today”), before anything is written: first in `docs/work-orders/accounts-found.md`, where N-09b wrote what it found and where it looked in vain; then where it did not look, by “Where an open source is looked for” of this folder's README. Nobody is written to. A page that was opened gets its line in `ingest/own-manifest.jsonl`. The pull request says where was looked: host, words, day, result. **Only then does a page wait.**
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |
@@ -56,7 +56,7 @@ The Lombok treasure can be followed from the palace to Leiden and back, in the w
    | `topic/the-dead-in-the-customs-of-toraja-trunyan-and-sumba`, “The dead in the customs of Toraja, Trunyan and Sumba” | G | `Academic consensus`; `The Balinese community's own account`, for Trunyan; an own account of Toraja and of Sumba, by the test of N-53, step 3: with a yes its label is added as N-53, step 5, says, and with a no the page names the gap | `period/republic` |
 
    **`Academic consensus` or `Academic debate`** in the table is no free choice: the label is `Academic debate`, unless a source that was read says itself that scholars agree on the point; then it is `Academic consensus`, and that sentence is cited. `frame` is the slug of the record: `the-java-war` for `event/the-java-war`. `labels` has each label that has an account on the page, and the needed one whose account is a stated gap. A wished label without a source is not in it.
-3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, and tie each to its page in `cards` of `site/data/pages.json`, by the full id of the record: `{"cards":{"event/<slug>":["<card>"]}}` (the pull request 18 of this museum brings the file; the readings stand in the order of the accounts of the page):
+3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, and tie each to its page in `cards` of `site/data/pages.json`, by the full id of the record: `{"cards":{"event/<slug>":["<card>"]}}` (the file is on `main`; the readings stand in the order of the accounts of the page):
 
    | Card | Readings, by the row of section 5 | Stands on |
    |---|---|---|
@@ -80,38 +80,39 @@ The Lombok treasure can be followed from the palace to Leiden and back, in the w
    | `topic/ancient-human-fossils-of-java` | `history` | The bones of ancient humans that were dug up on Java | `["gift", "collected", "discovered"]` |
    | `topic/the-dead-in-the-customs-of-toraja-trunyan-and-sumba` | `custom` | How families of three places keep their dead | `["gift", "collected", "discovered"]` |
 
-5. **Each account and its document.** This is the paper that the account is written from; no other wording of an official position is used. “Asked” stands in “What was asked of the ground work”. The writer opens the paper after its host's robots file and reads it; a title, a number or a year that stands here for an asked paper is a help for the search, and the paper itself decides. A paper that proves empty counts as missing. **Needed** are the academic view, the state whose act or claim the page tells, and each people that suffered it; every other label is **wished**, and never makes a page wait.
+5. **Each account and its document.** This is the paper that the account is written from; no other wording of an official position is used. The last column says where the paper was on 27 December 2026. **In hand** is only what can be opened: “harvest”, “opened on …” and “in the museum”. “Has to come”, “none known” and “not proved” are not in hand. **When this table and `accounts-found.md` both have a paper for one account,** the open one that speaks most directly on the subject comes first, and both may be cited. An academic account never rests on a book in copyright alone. The writer opens the paper after its host's robots file and reads it; a title, a number or a year that stands here for an asked paper is a help for the search, and the paper itself decides. A page of a paper that was opened is found by the writer. A paper that proves empty counts as missing. **Needed** are the academic view, the state whose act or claim the page tells, and each people that suffered it; every other label is **wished**, and never makes a page wait.
 
    | Page | Label | Needed or wished | The document | On 27 December 2026 |
    |---|---|---|---|---|
-   | `event/the-lombok-treasure-and-its-return` | `Academic consensus` | needed | the advice of the Dutch committee on colonial collections on the treasure, 2023, and its study of provenance | asked; until one is read, the gap sentence |
-   |  | `Official position of Indonesia` | needed | the statement of the ministry of education and culture on the return, July 2023 | asked; until one is read, the gap sentence |
-   |  | `Official position of the Netherlands` | needed | the statement of 6 July 2023, `articles/official/dutch-restitution-2023.html` | held |
-   | `topic/things-taken-in-war` | `Academic consensus` | needed | the advice of the same committee, 2023 and 2024 | asked; until one is read, the gap sentence |
-   |  | `Official position of Indonesia` | needed | the statement of the ministry of culture on the return of September 2024 | asked; until one is read, the gap sentence |
-   |  | `Official position of the Netherlands` | needed | the statements of 6 July 2023 and of 20 September 2024, `articles/official/` | held |
-   | `topic/ancient-human-fossils-of-java` | `Academic consensus` | needed | Zanolli 2013 on the fossils of Sangiran, `articles/open-access/sangiran-erectus.pdf`; Dubois 1894, `Pithecanthropus00Dubo`, for the find | held; the book by its number is queued |
-   |  | `Official position of Indonesia` | needed | its request for the Dubois collection, by date | asked; until one is read, the gap sentence |
-   |  | `Official position of the Netherlands` | needed | its decision on the Dubois collection, by date | asked; until one is read, the gap sentence |
-   | `topic/the-dead-in-the-customs-of-toraja-trunyan-and-sumba` | `Academic consensus` | needed | Maćkowiak 2024 on Toraja, `articles/open-access/toraja-funerals.pdf`; Setya Tantra and others 2022 on Sumba, `articles/open-access/sumba-villages-fire.pdf` | held |
-   |  | `The Balinese community's own account` | wished | looked for: a text of people of Trunyan | none known; until one is read, the label is not in the frame, and the closing part names it |
-   |  | the own account of Toraja | wished | the people whom Maćkowiak quotes; the chant, `oapen-20.500.12657-32229` | queued: its pages can be read (“A book that is queued”) |
-   |  | the own account of Sumba | wished | words of people of Sumba in the article of 2022, only if it prints them | held |
+   | `event/the-lombok-treasure-and-its-return` | `Academic consensus` | needed | the advice of the Dutch committee on colonial collections on the treasure, 2023, and its study of provenance | has to come; until one is read, the gap sentence |
+   | `event/the-lombok-treasure-and-its-return` | `Official position of Indonesia` | needed | the statement of the ministry of education and culture on the return, July 2023 | has to come; until one is read, the gap sentence |
+   | `event/the-lombok-treasure-and-its-return` | `Official position of the Netherlands` | needed | the statement of 6 July 2023, `articles/official/dutch-restitution-2023.html` | harvest |
+   | `topic/things-taken-in-war` | `Academic consensus` | needed | the advice of the same committee, 2023 and 2024 | has to come; until one is read, the gap sentence |
+   | `topic/things-taken-in-war` | `Official position of Indonesia` | needed | the statement of the ministry of culture on the return of September 2024 | has to come; until one is read, the gap sentence |
+   | `topic/things-taken-in-war` | `Official position of the Netherlands` | needed | the statements of 6 July 2023 and of 20 September 2024, `articles/official/` | harvest |
+   | `topic/ancient-human-fossils-of-java` | `Academic consensus` | needed | Zanolli 2013 on the fossils of Sangiran, `articles/open-access/sangiran-erectus.pdf`; Dubois 1894, `Pithecanthropus00Dubo`, for the find | harvest; the book by its number: opened on 27 December 2026 at archive.org |
+   | `topic/ancient-human-fossils-of-java` | `Official position of Indonesia` | needed | the request of the ministry of education and culture for the return of collections, the Dubois collection among them, 2022 | has to come; until one is read, the gap sentence |
+   | `topic/ancient-human-fossils-of-java` | `Official position of the Netherlands` | needed | the decision of the minister of education, culture and science to return the Dubois collection, September 2025 | has to come; until one is read, the gap sentence |
+   | `topic/the-dead-in-the-customs-of-toraja-trunyan-and-sumba` | `Academic consensus` | needed | Maćkowiak 2024 on Toraja, `articles/open-access/toraja-funerals.pdf`; Setya Tantra and others 2022 on Sumba, `articles/open-access/sumba-villages-fire.pdf` | harvest |
+   | `topic/the-dead-in-the-customs-of-toraja-trunyan-and-sumba` | `The Balinese community's own account` | wished | none known. Looked for: a text of people of Trunyan | none known; until one is read, the label is not in the frame, and the closing part names it |
+   | `topic/the-dead-in-the-customs-of-toraja-trunyan-and-sumba` | the own account of Toraja | wished | the people whom Maćkowiak quotes; the chant, `oapen-20.500.12657-32229` | opened on 27 December 2026 at archive.org |
+   | `topic/the-dead-in-the-customs-of-toraja-trunyan-and-sumba` | the own account of Sumba | wished | words of people of Sumba in the article of 2022, only if it prints them | not proved: nobody has seen that it carries this account; until one is read, the label is not in the frame, and the closing part names it |
 
    **What is missing today:**
 
-   | Page | Needed, without a document | Wished, without a document | So |
+   | Page | Needed, and not in hand | Wished, and not in hand | So |
    |---|---|---|---|
-   | `event/the-lombok-treasure-and-its-return` | `Academic consensus`; `Official position of Indonesia` | none | would wait today: 2 needed accounts missing, 1 account with a source |
-   | `topic/things-taken-in-war` | `Academic consensus`; `Official position of Indonesia` | none | would wait today: 2 needed accounts missing, 1 account with a source |
-   | `topic/ancient-human-fossils-of-java` | `Official position of Indonesia`; `Official position of the Netherlands` | none | would wait today: 2 needed accounts missing, 1 account with a source |
-   | `topic/the-dead-in-the-customs-of-toraja-trunyan-and-sumba` | none | `The Balinese community's own account` | goes on |
+   | `event/the-lombok-treasure-and-its-return` | `Academic consensus`; `Official position of Indonesia` | none | would wait today: 2 needed accounts not in hand, 1 account in hand |
+   | `topic/things-taken-in-war` | `Academic consensus`; `Official position of Indonesia` | none | would wait today: 2 needed accounts not in hand, 1 account in hand |
+   | `topic/ancient-human-fossils-of-java` | `Official position of Indonesia`; `Official position of the Netherlands` | none | would wait today: 2 needed accounts not in hand, 1 account in hand |
+   | `topic/the-dead-in-the-customs-of-toraja-trunyan-and-sumba` | none | `The Balinese community's own account`; the own account of Sumba | goes on |
 
-   This is a warning and no decision: the search of step 1 may fill a gap, and whatever has come changes the last column. Count again after it.
+   This is a warning and no decision, counted by `python3 -I docs/work-orders/proof.py sources`: N-09b and the search of step 1 may fill a gap, and whatever has come changes the last column. Count again after it.
 6. **Gaps and waiting,** by “A framed page”, step 4. **One needed account is missing:** it stands under its label with one sentence that begins exactly “The museum has found no published text of”, and the readers answer `gap-stated`. **A wished account is missing:** its label is not in the frame, and the closing part says in one sentence whose account the museum has not read; that is no gap. **Two needed accounts are missing, or fewer than two accounts have a source:** the page waits. Then nothing of it is committed: no text, no row in `frames`, no `x.frame`, no row in `ingest/frames.json`, no card. Its record keeps `below-floor` and `contested`. One row in `docs/work-orders/QUESTIONS.md` has the id with its class, for example `event/the-lombok-treasure-and-its-return`, and names the document that is wanted. The other pages of this order are merged without it.
 7. **The record under the frame.** A record that you write by hand carries `"x":{"frame":"<slug of the frame>"}` in its row. A record that N-04 imported gets one line in `ingest/frames.json`, `{"<id>":"<slug of the frame>"}`, and then an import (“Run an import”). Only a page that goes in gets either. While it waits for its readers it has the flag `below-floor` as well; the line of the readers takes that flag away. The flag `contested` stays for ever.
-8. Ask `ground-work` once for the documents that are missing, with the table of this order. No page that can go on waits for the answer.
-9. Two fresh readers for each page and each card, one after the other, with the names that “A framed page”, step 10, gives. Repair, read again, and write the lines into `content/reviews/pages.json`. Then import, build and `addresses:lock`, and `private:check --on <today>`.
+8. **Each new source is a record before it is cited.** For every paper of this order that `data/source/` does not have: its row in `schema/sources.json`, then the step `base`, `node .engine/bin/museum.ts ingest base --on <today>`, then `private:check --on <today>`, and all of it in the same commit (“Records by hand”: “A new source is three things in one commit”).
+9. Ask `ground-work` once for the documents that are missing, with the table of this order. No page that can go on waits for the answer.
+10. Two fresh readers for each page and each card, one after the other, with the names that “A framed page”, step 10, gives. Repair, read again, and write the lines into `content/reviews/pages.json`. Then import, build and `addresses:lock`, and `private:check --on <today>`.
 
 ## Rules of this order
 

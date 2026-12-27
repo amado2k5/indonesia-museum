@@ -27,6 +27,9 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   voyages N-04                  the Q numbers of step "The voyage of a person" of that order: is the record in the voyage that the step names
   harbours <order>              the row of schema/voyages.json for the voyage of that order: places, reasons, sources, the source of the order;
                                 a row of QUESTIONS.md with the id of the voyage excuses fewer than 3
+  sources                       the framed pages, from the tables "Each account and its document" of the orders and from accounts-found.md of N-09b:
+                                which needed account is not in hand, which page would wait, before and after; the faults of accounts-found.md
+  sources fifth                 the rows 1, 6, 11 ... of accounts-found.md, and whether the reader of N-09b has answered each
   twins                         records that share one Wikidata number
 It ends with 1 when something is missing.
 """
@@ -569,6 +572,114 @@ def c_stories(_):
         print(f'{name}: lie in', *(f'{k.split("/")[1]}:{n}' for k, n in sorted(h.items())))
     print(*faults, sep='\n') if faults else None
     return bad or faults
+
+
+FOUND, READER = 'docs/work-orders/accounts-found.md', 'docs/work-orders/proof/N-09b-reader.md'
+HEAD = '| Page | Label | Needed or wished |'
+CLOSED = re.compile(r'whc\.unesco\.org|[/.]un\.org|undocs\.org|persee\.fr|hal\.science|escholarship\.org|mofa\.go\.jp')
+
+
+def same(label):
+    """The two academic labels are one account."""
+    return 'Academic' if label.startswith('Academic ') else label
+
+
+def cells(line):
+    return [c.strip() for c in line.strip()[1:-1].split('|')]
+
+
+def framed_pages():
+    """page -> its order and its accounts: the labels of each (one account may offer several), needed or not, in hand or not."""
+    out = {}
+    for path in sorted(glob.glob('docs/work-orders/N-*.md')):
+        inside = False
+        with open(path, encoding='utf-8') as f:
+            for line in f:
+                line = line.strip()
+                if line.startswith(HEAD + ' The document | On '):
+                    inside = True
+                elif not line.startswith('|'):
+                    inside = False
+                elif inside and not line.startswith('|---'):
+                    page, label, need, _, where = cells(line)
+                    p = out.setdefault(page.strip('`'), {'order': re.match(r'N-\d\d[a-z]?', os.path.basename(path))[0], 'accounts': []})
+                    p['accounts'].append(({same(x) for x in re.findall(r'`([^`]+)`', label)} or {label}, need == 'needed',
+                                          where.startswith(('harvest', 'opened', 'in the museum'))))
+    return out
+
+
+def state(p, extra):
+    """The needed accounts that are not in hand, and: full, one gap, or waits ("A framed page", step 4)."""
+    hand = [a for a in p['accounts'] if a[2] or a[0] & extra]
+    gaps = [a[0] for a in p['accounts'] if a[1] and a not in hand]
+    return gaps, 'waits' if len(gaps) > 1 or len(hand) < 2 else 'one gap' if gaps else 'full'
+
+
+def found_tables():
+    """The rows of the two tables of accounts-found.md, by their head."""
+    out, now = {9: [], 5: []}, None
+    if os.path.exists(FOUND):
+        with open(FOUND, encoding='utf-8') as f:
+            for line in f:
+                if line.startswith(HEAD):
+                    now = len(cells(line))
+                elif not line.startswith('|'):
+                    now = None
+                elif now in out and not line.startswith('|---'):
+                    out[now].append(cells(line))
+    return out[9], out[5]
+
+
+def c_sources(args):
+    found, lost = found_tables()
+    bad = []
+    if args[:1] == ['fifth']:
+        read = {r[0]: r for r in rows(READER)} if os.path.exists(READER) else {}
+        for n in range(1, len(found) + 1, 5):
+            row, answer = found[n - 1], read.get(str(n))
+            print(n, row[0], row[1], row[4] if len(row) > 4 else '', answer[-1] if answer else 'not read', sep='\t')
+            if not answer or not answer[-1]:
+                bad.append(f'row {n} has no answer of the reader')
+        if not found:
+            bad.append(f'{FOUND} has no row')
+        print(*bad or ['no fault'], sep='\n')
+        return bad
+    pages = framed_pages()
+    extra, asked_for = collections.defaultdict(set), collections.defaultdict(set)
+    for kind, n, tab in (('found', 9, found), ('not found', 5, lost)):
+        for i, r in enumerate(tab, 1):
+            page, label = r[0].strip('`'), same(r[1].strip('`')) if len(r) > 1 else ''
+            if len(r) != n or not all(r):
+                bad.append(f'{kind}, row {i}: {len(r)} cells, or an empty one; {n} are asked')
+            elif page not in pages or not any(label in a[0] for a in pages[page]['accounts']):
+                bad.append(f'{kind}, row {i}: no such page or label in the orders')
+            elif not re.fullmatch(r'\d{4}-\d\d-\d\d', r[-1]) or r[2] not in ('needed', 'wished'):
+                bad.append(f'{kind}, row {i}: the day, or needed or wished')
+            elif n == 9 and CLOSED.search(r[4]):
+                bad.append(f'{kind}, row {i}: its address is on a closed host')
+            else:
+                asked_for[page].add(label)
+                if n == 9:
+                    extra[page].add(label)
+    count, todo = {'before': collections.Counter(), 'after': collections.Counter()}, 0
+    for page, p in pages.items():
+        gaps, was = state(p, set())
+        left, now = state(p, extra[page])
+        count['before'][was] += 1
+        count['after'][now] += 1
+        todo += len(gaps)
+        if left or now == 'waits':
+            print(p['order'], page, now, '; '.join(' or '.join(sorted(x)) for x in left) or 'only one account in hand', sep='\t')
+        bad += [f'{page}: no row for {" or ".join(sorted(x))}' for x in gaps if not x & asked_for[page]]
+        if was == 'waits' and not gaps and not asked_for[page]:
+            bad.append(f'{page}: no row for a second account')
+    if not os.path.exists(FOUND):
+        bad = [f'{FOUND} is not there yet: N-09b writes it']
+    print(*bad or ['no fault'], sep='\n')
+    for when, c in count.items():
+        print(f'{when}: {len(pages)} pages; {c["full"]} have every needed account in hand; {c["one gap"]} go on with one gap; {c["waits"]} would wait')
+    print(f'{todo} needed accounts to look for; {len(found)} rows found, {len(lost)} not found')
+    return bad
 
 
 def goes_in(args):

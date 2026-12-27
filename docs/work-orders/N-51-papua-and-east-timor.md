@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Tanah Air, the museum of Indonesia (`amado2k5/indonesia-museum`) |
-| Needs | N-09; N-09a |
+| Needs | N-09; N-09a; N-09b |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; reader A Opus, reader B Sonnet |
 | Size | 4 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from the rows of the frames, section 2, and from their sections 5 and 7 |
@@ -51,11 +51,11 @@ Two histories that states still tell differently have their pages: how the weste
   | `articles/open-access/timorese-displaced-families.pdf`, Sakti 2023 | the academic label; `The East Timorese community's own account` | yes for the old people from East Timor in West Timor whom it quotes; Victoria Sakti is named as the one to whom they spoke |
   | S/RES/384, S/RES/389, S/RES/1338, S/RES/1410 | `Finding of the UN Security Council` | no |
 - **Example, for the form and not for the lengths:** `content/en/event/banda-1621.md`, the finished page of kind A (its core has 598 words and is in order; its accounts have 244 and 132 words, so `proof.py views` warns, and the page stays), its entry in `frames` of `schema/perspectives.json`, its lines in `content/reviews/pages.json`. The slice has no card: “The readings of a tension card” of this folder's README gives the shape.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `ingest/frames.json`; `site/addresses.lock`; `ingest/reports/private-lists.json`. A page without a record gets it by “Records by hand”, in `ingest/selected/papua-and-east-timor.json` with the step `{ "name": "papua-and-east-timor", "run": "selected", "stage": "library", "list": "papua-and-east-timor" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `ingest/frames.json`; `site/addresses.lock`; `ingest/reports/private-lists.json`; for each source that has no record yet its row in `schema/sources.json`, and what the step `base` then writes: `data/source/schema-00.jsonl`, `ingest/stamps.json` and `ingest/state.json`. A page without a record gets it by “Records by hand”, in `ingest/selected/papua-and-east-timor.json` with the step `{ "name": "papua-and-east-timor", "run": "selected", "stage": "library", "list": "papua-and-east-timor" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
 
 ## Steps
 
-1. Branch `wo/N-51-papua-and-east-timor` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Look first, and really, for each needed account that has no document** (the table “What is missing today”), before anything is written: the community's own associations, churches, mosques, foundations, newspapers and archives; the site of the ministry and the official journal of the state; open books and theses. Each host's `robots.txt` is read first, in a command of its own; a host of `schema/closed-sites.json` and every host of the United Nations stay closed; nobody is written to. A page that was opened gets its line in `ingest/own-manifest.jsonl`. The pull request says where was looked: host, words, day, result. **Only then does a page wait.**
+1. Branch `wo/N-51-papua-and-east-timor` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Look first, and really, for each needed account that is not in hand** (the table “What is missing today”), before anything is written: first in `docs/work-orders/accounts-found.md`, where N-09b wrote what it found and where it looked in vain; then where it did not look, by “Where an open source is looked for” of this folder's README. Nobody is written to. A page that was opened gets its line in `ingest/own-manifest.jsonl`. The pull request says where was looked: host, words, day, result. **Only then does a page wait.**
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |
@@ -66,7 +66,7 @@ Two histories that states still tell differently have their pages: how the weste
    | `event/the-vote-of-30-august-1999`, “The vote of 30 August 1999 in East Timor” | B, `modern` | `Finding of the Commission of Truth and Friendship`; `Finding of the UN Security Council`; `Academic consensus` or `Academic debate`; `Official position of Indonesia`, `Official position of Portugal`; `The East Timorese community's own account` | `period/republic` |
 
    **`Academic consensus` or `Academic debate`** in the table is no free choice: the label is `Academic debate`, unless a source that was read says itself that scholars agree on the point; then it is `Academic consensus`, and that sentence is cited. `frame` is the slug of the record: `the-java-war` for `event/the-java-war`. `labels` has each label that has an account on the page, and the needed one whose account is a stated gap. A wished label without a source is not in it.
-3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, and tie each to its page in `cards` of `site/data/pages.json`, by the full id of the record: `{"cards":{"event/<slug>":["<card>"]}}` (the pull request 18 of this museum brings the file; the readings stand in the order of the accounts of the page):
+3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, and tie each to its page in `cards` of `site/data/pages.json`, by the full id of the record: `{"cards":{"event/<slug>":["<card>"]}}` (the file is on `main`; the readings stand in the order of the accounts of the page):
 
    | Card | Readings, by the row of section 5 | Stands on |
    |---|---|---|
@@ -90,47 +90,48 @@ Two histories that states still tell differently have their pages: how the weste
    | `event/east-timor-1975-to-1999` | `event` | The years of Indonesian rule, 1975 to 1999 | `["integration", "occupation", "the twenty-seventh province", "liberation"]` |
    | `event/the-vote-of-30-august-1999` | `event` | The vote on the future of East Timor | `["integration", "occupation", "the twenty-seventh province", "liberation"]` |
 
-5. **Each account and its document.** This is the paper that the account is written from; no other wording of an official position is used. “Asked” stands in “What was asked of the ground work”. The writer opens the paper after its host's robots file and reads it; a title, a number or a year that stands here for an asked paper is a help for the search, and the paper itself decides. A paper that proves empty counts as missing. **Needed** are the academic view, the state whose act or claim the page tells, and each people that suffered it; every other label is **wished**, and never makes a page wait.
+5. **Each account and its document.** This is the paper that the account is written from; no other wording of an official position is used. The last column says where the paper was on 27 December 2026. **In hand** is only what can be opened: “harvest”, “opened on …” and “in the museum”. “Has to come”, “none known” and “not proved” are not in hand. **When this table and `accounts-found.md` both have a paper for one account,** the open one that speaks most directly on the subject comes first, and both may be cited. An academic account never rests on a book in copyright alone. The writer opens the paper after its host's robots file and reads it; a title, a number or a year that stands here for an asked paper is a help for the search, and the paper itself decides. A page of a paper that was opened is found by the writer. A paper that proves empty counts as missing. **Needed** are the academic view, the state whose act or claim the page tells, and each people that suffered it; every other label is **wished**, and never makes a page wait.
 
    | Page | Label | Needed or wished | The document | On 27 December 2026 |
    |---|---|---|---|---|
-   | `event/the-vote-of-1969-in-papua` | `Finding of the UN General Assembly` | wished | A/RES/2504 (XXIV), 19 November 1969, `texts/wikisource/en/`; for the core A/7723, the report of the representative of the Secretary-General, 6 November 1969, `sources-raw/read-only/un/A-7723.pdf` | held |
-   |  | `Academic consensus` or `Academic debate` | needed | Hatib Abdul Kadir 2022, `articles/open-access/papuan-women-land.pdf`, its passage on the Act of Free Choice: one scholar, so `Academic debate`; a study of the vote itself was asked, for example John Saltford, “The United Nations and the Indonesian Takeover of West Papua”, 2003 | held |
-   |  | `Official position of Indonesia` | needed | “Report of the Indonesian Government to the Secretary-General” on the vote, Annex II of A/7723, 6 November 1969, `sources-raw/read-only/un/A-7723.pdf` | held |
-   |  | `The Papuan community's own account` | needed | a published text of Papuans on the vote; the gap sentence until it comes | asked; until one is read, the gap sentence |
-   | `topic/papua-since-1962` | `Finding of the UN General Assembly` | wished | A/RES/2504 (XXIV), 19 November 1969 | held |
-   |  | `Academic consensus` or `Academic debate` | needed | “Flowers in the Wall”, 2018, `oapen-20.500.12657-57512`, its chapters on Papua | queued: its pages can be read (“A book that is queued”) |
-   |  | `Official position of Indonesia` | needed | Law 21 of 2001, `modern/law/uu-21-2001-papua-autonomy.html`; Law 2 of 2021 and the laws of 2022 on the new provinces were asked | held |
-   |  | `Official position of the Netherlands` | wished | the agreement of 15 August 1962, which the Netherlands signed, `texts/wikisource/en/New_York_Agreement/`; the notes of Dutch ministers in Foreign Relations of the United States 1961–63, vol. XXIII, are the notes of another | held |
-   |  | `The Papuan community's own account` | needed | the women and the film makers of Papuan Voices whom Hatib Abdul Kadir quotes, 2022, `articles/open-access/papuan-women-land.pdf`, on the land today | held |
-   | `event/east-timor-1975-to-1999` | `Finding of Timor-Leste's Commission for Reception, Truth and Reconciliation` | wished | “Chega!”, its final report, 2005 | asked; until one is read, the label is not in the frame, and the closing part names it |
-   |  | `Finding of the Commission of Truth and Friendship` | wished | “Per Memoriam ad Spem”, its final report, 2008 | asked; until one is read, the label is not in the frame, and the closing part names it |
-   |  | `Finding of the UN Security Council` | wished | S/RES/384, 22 December 1975; S/RES/389, 22 April 1976 | held |
-   |  | `Academic consensus` or `Academic debate` | needed | “Three Centuries of Conflict in East Timor”, 2015, `oapen-20.500.12657-25919`; “Flowers in the Wall”, 2018, `oapen-20.500.12657-57512` | queued: its pages can be read (“A book that is queued”) |
-   |  | `Official position of Indonesia` | needed | the law of 1976 that made East Timor a province, Law 7 of 1976, and Decision V of 1999 of the People's Consultative Assembly | asked; until one is read, the gap sentence |
-   |  | `Official position of Portugal` | wished | a dated statement at the United Nations | asked; until one is read, the label is not in the frame, and the closing part names it |
-   |  | `Official position of Timor-Leste` | wished | the preamble of its constitution, 2002 | asked; until one is read, the label is not in the frame, and the closing part names it |
-   |  | `The East Timorese community's own account` | needed | the old people whom Victoria Sakti quotes, 2023, `articles/open-access/timorese-displaced-families.pdf`; an East Timorese author of `oapen-20.500.12657-57512` | held; the book by its number is queued |
-   | `event/the-vote-of-30-august-1999` | `Finding of the Commission of Truth and Friendship` | wished | “Per Memoriam ad Spem”, its final report, 2008 | asked; until one is read, the label is not in the frame, and the closing part names it |
-   |  | `Finding of the UN Security Council` | wished | S/RES/1338, 31 January 2001; for the core S/1999/944, the result of 3 September 1999 | held |
-   |  | `Academic consensus` or `Academic debate` | needed | “Out of the Ashes”, 2003, `oapen-20.500.12657-33671` | queued: its pages can be read (“A book that is queued”) |
-   |  | `Official position of Indonesia` | needed | Decision V of 1999 of the People's Consultative Assembly, on the vote | asked; until one is read, the gap sentence |
-   |  | `Official position of Portugal` | wished | the agreements of 5 May 1999, which Portugal signed | asked; until one is read, the label is not in the frame, and the closing part names it |
-   |  | `The East Timorese community's own account` | needed | the same two sources as on the page before | held |
+   | `event/the-vote-of-1969-in-papua` | `Finding of the UN General Assembly` | wished | A/RES/2504 (XXIV), 19 November 1969, `texts/wikisource/en/`; for the core A/7723, the report of the representative of the Secretary-General, 6 November 1969, `sources-raw/read-only/un/A-7723.pdf` | harvest |
+   | `event/the-vote-of-1969-in-papua` | `Academic consensus` or `Academic debate` | needed | Hatib Abdul Kadir 2022, `articles/open-access/papuan-women-land.pdf`, its passage on the Act of Free Choice, and “Flowers in the Wall”, 2018, `oapen-20.500.12657-57512`, its page on the 1,022 electors: `Academic debate`. Also, when it can be read: John Saltford, “The United Nations and the Indonesian Takeover of West Papua”, 2003 | harvest; the book by its number: opened on 27 December 2026 at archive.org |
+   | `event/the-vote-of-1969-in-papua` | `Official position of Indonesia` | needed | “Report of the Indonesian Government to the Secretary-General” on the vote, Annex II of A/7723, 6 November 1969, `sources-raw/read-only/un/A-7723.pdf` | harvest |
+   | `event/the-vote-of-1969-in-papua` | `The Papuan community's own account` | needed | none known: the gap sentence. Looked for: a published text of Papuans on the vote | none known; until one is read, the gap sentence |
+   | `topic/papua-since-1962` | `Finding of the UN General Assembly` | wished | A/RES/2504 (XXIV), 19 November 1969, `texts/wikisource/en/` | harvest |
+   | `topic/papua-since-1962` | `Academic consensus` or `Academic debate` | needed | “Flowers in the Wall”, 2018, `oapen-20.500.12657-57512`, its chapters on Papua | opened on 27 December 2026 at archive.org |
+   | `topic/papua-since-1962` | `Official position of Indonesia` | needed | Law 21 of 2001, `modern/law/uu-21-2001-papua-autonomy.html`; Law 2 of 2021 and the laws of 2022 on the new provinces were asked | harvest |
+   | `topic/papua-since-1962` | `Official position of the Netherlands` | wished | the agreement of 15 August 1962, which the Netherlands signed, `texts/wikisource/en/New_York_Agreement/`; the notes of Dutch ministers in Foreign Relations of the United States 1961–63, vol. XXIII, are the notes of another | harvest |
+   | `topic/papua-since-1962` | `The Papuan community's own account` | needed | the women and the film makers of Papuan Voices whom Hatib Abdul Kadir quotes, 2022, `articles/open-access/papuan-women-land.pdf`, on the land today | harvest |
+   | `event/east-timor-1975-to-1999` | `Finding of Timor-Leste's Commission for Reception, Truth and Reconciliation` | wished | “Chega!”, its final report, 2005 | has to come; until one is read, the label is not in the frame, and the closing part names it |
+   | `event/east-timor-1975-to-1999` | `Finding of the Commission of Truth and Friendship` | wished | “Per Memoriam ad Spem”, its final report, 2008 | has to come; until one is read, the label is not in the frame, and the closing part names it |
+   | `event/east-timor-1975-to-1999` | `Finding of the UN Security Council` | wished | S/RES/384, 22 December 1975; S/RES/389, 22 April 1976, `texts/wikisource/en/` | harvest |
+   | `event/east-timor-1975-to-1999` | `Academic consensus` or `Academic debate` | needed | “Three Centuries of Conflict in East Timor”, 2015, `oapen-20.500.12657-25919`; “Flowers in the Wall”, 2018, `oapen-20.500.12657-57512` | opened on 27 December 2026 at archive.org |
+   | `event/east-timor-1975-to-1999` | `Official position of Indonesia` | needed | the law of 1976 that made East Timor a province, Law 7 of 1976, and Decision V of 1999 of the People's Consultative Assembly | has to come; until one is read, the gap sentence |
+   | `event/east-timor-1975-to-1999` | `Official position of Portugal` | wished | none known. Looked for: a dated statement of Portugal on East Timor, on a host that lets us in | none known; until one is read, the label is not in the frame, and the closing part names it |
+   | `event/east-timor-1975-to-1999` | `Official position of Timor-Leste` | wished | the preamble of its constitution, 2002 | has to come; until one is read, the label is not in the frame, and the closing part names it |
+   | `event/east-timor-1975-to-1999` | `The East Timorese community's own account` | needed | the old people whom Victoria Sakti quotes, 2023, `articles/open-access/timorese-displaced-families.pdf`; an East Timorese author of `oapen-20.500.12657-57512` | harvest; the book by its number: opened on 27 December 2026 at archive.org |
+   | `event/the-vote-of-30-august-1999` | `Finding of the Commission of Truth and Friendship` | wished | “Per Memoriam ad Spem”, its final report, 2008 | has to come; until one is read, the label is not in the frame, and the closing part names it |
+   | `event/the-vote-of-30-august-1999` | `Finding of the UN Security Council` | wished | S/RES/1338, 31 January 2001; for the core S/1999/944, the result of 3 September 1999; all in the harvest (“Papers of the United Nations”) | harvest |
+   | `event/the-vote-of-30-august-1999` | `Academic consensus` or `Academic debate` | needed | “Out of the Ashes”, 2003, `oapen-20.500.12657-33671` | opened on 27 December 2026 at archive.org |
+   | `event/the-vote-of-30-august-1999` | `Official position of Indonesia` | needed | Decision V of 1999 of the People's Consultative Assembly, on the vote | has to come; until one is read, the gap sentence |
+   | `event/the-vote-of-30-august-1999` | `Official position of Portugal` | wished | the agreements of 5 May 1999, which Portugal signed | has to come; until one is read, the label is not in the frame, and the closing part names it |
+   | `event/the-vote-of-30-august-1999` | `The East Timorese community's own account` | needed | the old people whom Victoria Sakti quotes, 2023, `articles/open-access/timorese-displaced-families.pdf`; an East Timorese author of `oapen-20.500.12657-57512` | harvest; the book by its number: opened on 27 December 2026 at archive.org |
 
    **What is missing today:**
 
-   | Page | Needed, without a document | Wished, without a document | So |
+   | Page | Needed, and not in hand | Wished, and not in hand | So |
    |---|---|---|---|
    | `event/the-vote-of-1969-in-papua` | `The Papuan community's own account` | none | goes on, with one stated gap |
    | `topic/papua-since-1962` | none | none | goes on |
    | `event/east-timor-1975-to-1999` | `Official position of Indonesia` | `Finding of Timor-Leste's Commission for Reception, Truth and Reconciliation`; `Finding of the Commission of Truth and Friendship`; `Official position of Portugal`; `Official position of Timor-Leste` | goes on, with one stated gap |
    | `event/the-vote-of-30-august-1999` | `Official position of Indonesia` | `Finding of the Commission of Truth and Friendship`; `Official position of Portugal` | goes on, with one stated gap |
 
-   This is a warning and no decision: the search of step 1 may fill a gap, and whatever has come changes the last column. Count again after it.
+   This is a warning and no decision, counted by `python3 -I docs/work-orders/proof.py sources`: N-09b and the search of step 1 may fill a gap, and whatever has come changes the last column. Count again after it.
 6. **Gaps and waiting,** by “A framed page”, step 4. **One needed account is missing:** it stands under its label with one sentence that begins exactly “The museum has found no published text of”, and the readers answer `gap-stated`. **A wished account is missing:** its label is not in the frame, and the closing part says in one sentence whose account the museum has not read; that is no gap. **Two needed accounts are missing, or fewer than two accounts have a source:** the page waits. Then nothing of it is committed: no text, no row in `frames`, no `x.frame`, no row in `ingest/frames.json`, no card. Its record keeps `below-floor` and `contested`. One row in `docs/work-orders/QUESTIONS.md` has the id with its class, for example `event/the-vote-of-1969-in-papua`, and names the document that is wanted. The other pages of this order are merged without it.
 7. **The record under the frame.** A record that you write by hand carries `"x":{"frame":"<slug of the frame>"}` in its row. A record that N-04 imported gets one line in `ingest/frames.json`, `{"<id>":"<slug of the frame>"}`, and then an import (“Run an import”). Only a page that goes in gets either. While it waits for its readers it has the flag `below-floor` as well; the line of the readers takes that flag away. The flag `contested` stays for ever.
-8. **The eight questions of a page on violence.** They come from the readers of `event/banda-1621`. Answer them for each page in the table `docs/work-orders/proof/N-51-violence.md`: page, question, the sentence of the page that answers it with its source, or the sentence that names the gap, and last the second reader's word.
+8. **Each new source is a record before it is cited.** For every paper of this order that `data/source/` does not have: its row in `schema/sources.json`, then the step `base`, `node .engine/bin/museum.ts ingest base --on <today>`, then `private:check --on <today>`, and all of it in the same commit (“Records by hand”: “A new source is three things in one commit”).
+9. **The eight questions of a page on violence.** They come from the readers of `event/banda-1621`. Answer them for each page in the table `docs/work-orders/proof/N-51-violence.md`: page, question, the sentence of the page that answers it with its source, or the sentence that names the gap, and last the second reader's word.
 
    1. Who gave the order, by name and office, and with which paper?
    2. What was done, torture and rape included, in plain words?
@@ -140,7 +141,7 @@ Two histories that states still tell differently have their pages: how the weste
    6. Where do the survivors or their descendants live, and what do they say in their own published words?
    7. Does the word “genocide” stand only in the mouth of the one who uses it, or not at all?
    8. Is each official position dated, and is a gap named where the museum has read none?
-9. **The papers of the United Nations.** “Papers of the United Nations” of this folder's README binds: nobody opens `un.org`, `documents.un.org` or `undocs.org` by a machine, and **no page of this order waits for a paper.** What the pages tell with what is held, and without what is not:
+10. **The papers of the United Nations.** “Papers of the United Nations” of this folder's README binds: nobody opens `un.org`, `documents.un.org` or `undocs.org` by a machine, and **no page of this order waits for a paper.** What the pages tell with what is held, and without what is not:
 
    | Paper | On 27 December 2026 | What the page tells without it |
    |---|---|---|
@@ -153,8 +154,8 @@ Two histories that states still tell differently have their pages: how the weste
    | Chega! and the report of the Commission of Truth and Friendship | asked; links; no papers of the United Nations | both labels are wished: they are not in the frame until the report is read, and the closing part names them |
 
    A finding of the United Nations may stand on a page through another open source that prints it, for example a volume of the Foreign Relations of the United States or a book of the harvest. The sentence then names both: “The report A/7723, as <the source> prints it, …”.
-10. Ask `ground-work` once for the documents that are missing, with the table of this order. No page that can go on waits for the answer.
-11. Two fresh readers for each page and each card, one after the other, with the names that “A framed page”, step 10, gives. Repair, read again, and write the lines into `content/reviews/pages.json`. Then import, build and `addresses:lock`, and `private:check --on <today>`.
+11. Ask `ground-work` once for the documents that are missing, with the table of this order. No page that can go on waits for the answer.
+12. Two fresh readers for each page and each card, one after the other, with the names that “A framed page”, step 10, gives. Repair, read again, and write the lines into `content/reviews/pages.json`. Then import, build and `addresses:lock`, and `private:check --on <today>`.
 
 ## Rules of this order
 
