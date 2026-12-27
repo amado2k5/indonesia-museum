@@ -25,6 +25,11 @@ BUILDING = {"Q32815", "Q44613", "Q1081138", "Q16970", "Q23413", "Q57821", "Q3350
             "Q1497364", "Q160742", "Q12518", "Q839954", "Q1195942", "Q2087181", "Q11303"}
 EVENT = {"Q178561", "Q188055", "Q645883", "Q124734", "Q180684", "Q1190554", "Q8465", "Q198", "Q467011",
          "Q350604", "Q3024240", "Q175331", "Q2223653", "Q13418847", "Q831663", "Q1656682", "Q131569"}
+# Found missing on 27 December 2026 (scripts/event_gaps.py): wars of independence and liberation, conquest, expedition, crusade,
+# naval battle, bombardment, blockade, massacre, protest, riot, coup, referendum, peace treaty, congress, expulsion, earthquake.
+# Sport, conferences, clinical trials and single years stay out.
+EVENT |= {"Q21994376", "Q1006311", "Q1361229", "Q1384277", "Q1827102", "Q1261499", "Q27653727", "Q1959141", "Q3199915", "Q273120",
+          "Q124757", "Q45382", "Q43109", "Q2515494", "Q625298", "Q2495862", "Q837556", "Q7944", "Q98607365"}
 WORK = {"Q7725634", "Q571", "Q47461344", "Q87167", "Q1371849", "Q5185279", "Q3331189", "Q838948"}
 
 
@@ -94,17 +99,20 @@ def main():
         cs = set(ids(e, "country"))
         # a place belongs to the land by today's country or by its point, never by a past empire (Rome, Mecca and Cairo
         # all list the Byzantine or Ottoman Empire as a country)
-        ok = (modern in cs) or (in_bbox(e) and not (cs & near)) or \
+        ok = (modern in cs and not (cs & near and e.get("coord") and not in_bbox(e))) or (in_bbox(e) and not (cs & near)) or \
             any(in_land(x, depth + 1) for x in ids(e, "located_in") + ids(e, "location")
                 if not (set(ids(items.get(x, {}), "instance_of")) & STATE_CLASSES))   # never walk through an empire
+        if e.get("coord") and (cs & near) and not in_bbox(e): ok = False   # Pakistan: Chittagong and Dhaka were in Pakistan until 1971
         land_memo[q] = ok
         return ok
+    EVENT.update((LAND or {}).get("event_types", []))   # kinds of event this land needs besides the common ones (scripts/event_gaps.py)
+    ALSO = set((LAND or {}).get("also_items", []))   # looked at by hand: of this land, though Wikidata names no place
     def person_in_land(e):
-        return bool(set(ids(e, "citizenship")) & core) or any(in_land(x) for x in ids(e, "birth_place") + ids(e, "death_place"))
+        return e["id"] in ALSO or bool(set(ids(e, "citizenship")) & core) or any(in_land(x) for x in ids(e, "birth_place") + ids(e, "death_place"))
     def event_in_land(e):
-        return in_land(e["id"]) or bool(set(ids(e, "participant")) & core)
+        return e["id"] in set((LAND or {}).get("also_events", [])) or in_land(e["id"]) or bool(set(ids(e, "participant")) & core)
     def work_in_land(e):
-        return bool(set(ids(e, "origin")) & core) or in_land(e["id"]) or \
+        return e["id"] in ALSO or bool(set(ids(e, "origin")) & core) or in_land(e["id"]) or \
             any(person_in_land(items[a]) for a in ids(e, "author") + ids(e, "creator") + ids(e, "architect") if a in items)
     # Wars and periods carry state-like types on Wikidata (World War I as a "historical period"); the wider pass already
     # leaves them out (wikidata_extra.NOT_STATES), so the state list does too (Iraq's lesson).
@@ -118,6 +126,8 @@ def main():
     if LAND:
         dynasties = [e for e in dynasties if e["id"] in core or in_land(e["id"]) or
                      bool(set(ids(e, "country") + ids(e, "origin")) & core)]
+    drop = set((LAND or {}).get("drop", []))   # looked at by hand: not of this land
+    states, dynasties = [e for e in states if e["id"] not in drop], [e for e in dynasties if e["id"] not in drop]
     state_ids = {e["id"] for e in states} | {e["id"] for e in dynasties}
     # Rulers: anyone whose position has a jurisdiction in the state set, whose family is a dynasty in the set,
     # or who holds a position whose own jurisdiction or 'part of' is in the set.
@@ -244,17 +254,19 @@ def main():
     json.dump(rul, open(os.path.join(OUT, "rulers-by-state.json"), "w"), ensure_ascii=False, indent=1)
 
     def top(classes, n, extra_filter=None):
-        sel = [e for e in items.values() if set(ids(e, "instance_of")) & classes and (not extra_filter or extra_filter(e))
+        sel = [e for e in items.values() if e["id"] not in drop and set(ids(e, "instance_of")) & classes and (not extra_filter or extra_filter(e))
                and (not LAND or (classes is EVENT and event_in_land(e)) or (classes is WORK and work_in_land(e))
                     or (classes not in (EVENT, WORK) and in_land(e["id"])))]
         sel.sort(key=lambda e: -e.get("sitelinks", 0))
-        return [row(e, {"kind": [label(c) for c in ids(e, "instance_of")][:3], "coord": e.get("coord")}) for e in sel[:n]]
-    people = [e for e in items.values() if HUMAN in ids(e, "instance_of") and (not LAND or person_in_land(e))]
+        sel = sel[:n]
+        if classes is WORK: sel += [items[q] for q in sorted(ALSO) if q in items and HUMAN not in ids(items[q], "instance_of") and items[q] not in sel]
+        return [row(e, {"kind": [label(c) for c in ids(e, "instance_of")][:3], "coord": e.get("coord")}) for e in sel]
+    people = [e for e in items.values() if e["id"] not in drop and HUMAN in ids(e, "instance_of") and (not LAND or person_in_land(e))]
     people.sort(key=lambda e: -e.get("sitelinks", 0))
     listed_states = {r["id"] for r in json.load(open(os.path.join(OUT, "states-and-dynasties.json")))}
     lists = {
         "people-top-1500.json": [row(e, {"born": year(e.get("born", [])), "died": year(e.get("died", [])),
-                                         "occupation": [label(c) for c in ids(e, "occupation")][:4]}) for e in people[:1500]],
+                                         "occupation": [label(c) for c in ids(e, "occupation")][:4]}) for e in people[:1500] + [x for x in people[1500:] if x["id"] in ALSO]],
         "places-top-1000.json": top(PLACE, 1000),
         "buildings-and-sites-top-800.json": top(BUILDING, 800),
         "events-top-800.json": top(EVENT, 800, lambda e: e["id"] not in listed_states),   # a former state is not an event

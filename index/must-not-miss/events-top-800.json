@@ -1,5 +1,23 @@
 [
  {
+  "id": "Q130754",
+  "en": "2004 Indian Ocean earthquake",
+  "ar": "زلزال وتسونامي المحيط الهندي 2004",
+  "fr": "séisme et tsunami de 2004 dans l'océan Indien",
+  "desc": "megathrust underwater earthquake and subsequent tsunami in the Indian Ocean",
+  "sitelinks": 87,
+  "wiki_en": "2004 Indian Ocean earthquake and tsunami",
+  "kind": [
+   "Q7944",
+   "Q8070",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 3.295,
+   "lon": 95.982
+  }
+ },
+ {
   "id": "Q1332160",
   "en": "Indonesian National Revolution",
   "ar": "الثورة الوطنية الإندونيسية",
@@ -11,6 +29,23 @@
    "Q10931",
    "Q198"
   ]
+ },
+ {
+  "id": "Q60042839",
+  "en": "2018 Sunda Strait tsunami",
+  "ar": "تسونامي مضيق الصند 2018",
+  "fr": "Tsunami de 2018 dans le détroit de la Sonde",
+  "desc": "tsunami in coastal regions of Banten and Lampung, Indonesia",
+  "sitelinks": 37,
+  "wiki_en": "2018 Sunda Strait tsunami",
+  "kind": [
+   "Q8070",
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": -6.103,
+   "lon": 105.423
+  }
  },
  {
   "id": "Q86584",
@@ -27,6 +62,123 @@
   "coord": {
    "lat": -8.7172222222222,
    "lon": 115.17416666667
+  }
+ },
+ {
+  "id": "Q56768333",
+  "en": "2018 Sulawesi earthquake and tsunami",
+  "ar": "زلزال سولاوسي 2018",
+  "fr": "séisme du 28 septembre 2018 à Célèbes",
+  "desc": "2018 earthquake in Minahassa Peninsula",
+  "sitelinks": 36,
+  "wiki_en": "2018 Sulawesi earthquake and tsunami",
+  "kind": [
+   "Q7944",
+   "Q8070",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -0.18,
+   "lon": 119.85
+  }
+ },
+ {
+  "id": "Q8094772",
+  "en": "1883 eruption of Krakatoa",
+  "ar": "ثوران كراكاتوا سنة 1883",
+  "fr": "Éruption du Krakatoa en 1883",
+  "desc": "catastrophic volcanic eruption",
+  "sitelinks": 33,
+  "wiki_en": "1883 eruption of Krakatoa",
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": -6.102,
+   "lon": 105.423
+  }
+ },
+ {
+  "id": "Q383991",
+  "en": "2012 Indian Ocean earthquakes",
+  "ar": "زلزال آتشيه 2012",
+  "fr": "séismes de 2012 à Sumatra",
+  "desc": "earthquake",
+  "sitelinks": 32,
+  "wiki_en": "2012 Indian Ocean earthquakes",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 2.348,
+   "lon": 93.072
+  }
+ },
+ {
+  "id": "Q263142",
+  "en": "Battle of the Java Sea",
+  "fr": "bataille de la mer de Java",
+  "desc": "1942 naval battle on the Pacific campaign of WWII, in present-day western Indonesia",
+  "sitelinks": 31,
+  "wiki_en": "Battle of the Java Sea",
+  "kind": [
+   "Q1261499"
+  ],
+  "coord": {
+   "lat": -5,
+   "lon": 111
+  }
+ },
+ {
+  "id": "Q799299",
+  "en": "crushing The Rebellions of 1965–1966",
+  "ar": "الإبادة الجماعية الإندونيسية لعام 1965-1966",
+  "fr": "massacres de 1965 en Indonésie",
+  "desc": "large scale political, state-sponsored killings in Indonesia between 30th September 1965, into 1966",
+  "sitelinks": 31,
+  "wiki_en": "Indonesian mass killings of 1965–66",
+  "kind": [
+   "Q56514238",
+   "Q2717573",
+   "Q750215"
+  ]
+ },
+ {
+  "id": "Q867691",
+  "en": "2006 Yogyakarta earthquake",
+  "ar": "زلزال جاوا 2006",
+  "fr": "séisme de mai 2006 à Java",
+  "desc": "earthquake in Java, Indonesia",
+  "sitelinks": 30,
+  "wiki_en": "2006 Yogyakarta earthquake",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -7.962,
+   "lon": 110.458
+  }
+ },
+ {
+  "id": "Q115322003",
+  "en": "2022 Cianjur earthquake",
+  "ar": "زلزال جاوة الغربية 2022",
+  "fr": "séisme de 2022 à Java occidental",
+  "desc": "2022 earthquake centered in Cianjur, West Java, Indonesia",
+  "sitelinks": 30,
+  "wiki_en": "2022 West Java earthquake",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -6.853,
+   "lon": 107.095
   }
  },
  {
@@ -78,6 +230,22 @@
   ]
  },
  {
+  "id": "Q3591483",
+  "en": "1815 eruption of Mount Tambora",
+  "ar": "ثوران جبل تامبورا سنة 1815",
+  "fr": "Éruption du Tambora en 1815",
+  "desc": "catastrophic volcanic eruption in present-day Indonesia",
+  "sitelinks": 26,
+  "wiki_en": "1815 eruption of Mount Tambora",
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": -8.25,
+   "lon": 118
+  }
+ },
+ {
   "id": "Q22067779",
   "en": "2016 Jakarta attacks",
   "ar": "هجمات جاكرتا 2016",
@@ -93,23 +261,6 @@
   "coord": {
    "lat": -6.1868222222222,
    "lon": 106.82316111111
-  }
- },
- {
-  "id": "Q524272",
-  "en": "South-East Asian theater of World War II",
-  "ar": "مسرح عمليات جنوب شرق آسيا في الحرب العالمية الثانية",
-  "fr": "théâtre du sud-est asiatique de la Seconde Guerre mondiale",
-  "desc": "campaigns of the Pacific War in Burma, Ceylon, India, Thailand, Indochina, the Philippines, Malaya and Singapore",
-  "sitelinks": 24,
-  "wiki_en": "South-East Asian theatre of World War II",
-  "kind": [
-   "Q718893",
-   "Q645883"
-  ],
-  "coord": {
-   "lat": 10,
-   "lon": 110
   }
  },
  {
@@ -169,6 +320,22 @@
   ]
  },
  {
+  "id": "Q104828966",
+  "en": "2021 West Sulawesi earthquake",
+  "ar": "زلزال سولاوسي 2021",
+  "fr": "séisme du 15 janvier 2021 à Sulawesi",
+  "desc": "2021 earthquake in Indonesia",
+  "sitelinks": 22,
+  "wiki_en": "2021 West Sulawesi earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -3.005,
+   "lon": 118.924
+  }
+ },
+ {
   "id": "Q339159",
   "en": "Battle of Borneo",
   "ar": "معركة بورنيو (1941–1942)",
@@ -179,6 +346,34 @@
   "kind": [
    "Q467011"
   ]
+ },
+ {
+  "id": "Q1536686",
+  "en": "Battle of Sunda Strait",
+  "ar": "معركة مضيق سوندا",
+  "fr": "bataille du détroit de la Sonde",
+  "desc": "1942 battle",
+  "sitelinks": 21,
+  "wiki_en": "Battle of Sunda Strait",
+  "kind": [
+   "Q1261499"
+  ]
+ },
+ {
+  "id": "Q1049092",
+  "en": "October 2010 Sumatra earthquake and tsunami",
+  "ar": "زلزال سومطرة 2010 ,25 أكتوبر",
+  "fr": "séisme du 25 octobre 2010 à Sumatra",
+  "desc": "magnitude 7.7 earthquake",
+  "sitelinks": 20,
+  "wiki_en": "2010 Mentawai earthquake and tsunami",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -3.464,
+   "lon": 100.084
+  }
  },
  {
   "id": "Q1440764",
@@ -194,6 +389,38 @@
   "coord": {
    "lat": -10.38333333,
    "lon": 123.63333333
+  }
+ },
+ {
+  "id": "Q55974069",
+  "en": "5 August 2018 Lombok earthquake",
+  "ar": "زلزال لمبوك 2018 (أغسطس)",
+  "fr": "Séisme du 5 août 2018 à Lombok",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 19,
+  "wiki_en": "5 August 2018 Lombok earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.287,
+   "lon": 116.452
+  }
+ },
+ {
+  "id": "Q141072401",
+  "en": "2026 Flores earthquake",
+  "ar": "زلزال جزيرة فلوريس 2026",
+  "fr": "séisme des Petites îles de la Sonde orientales de 2026",
+  "desc": "15 August 2026 earthquake off the coast of Flores in Indonesia",
+  "sitelinks": 19,
+  "wiki_en": "2026 Flores earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.309906635074038,
+   "lon": 121.35140213151006
   }
  },
  {
@@ -228,19 +455,86 @@
   }
  },
  {
-  "id": "Q2026016",
-  "en": "Operation Cartwheel",
-  "fr": "opération Cartwheel",
-  "desc": "1943 major military strategy for the Allies in the Pacific theater of World War II",
-  "sitelinks": 17,
-  "wiki_en": "Operation Cartwheel",
+  "id": "Q1348976",
+  "en": "July 2006 Java earthquake",
+  "ar": "زلزال جافا يوليو 2006",
+  "fr": "séisme de juillet 2006 à Java",
+  "desc": "Destructive tsunami earthquake south of Java Island, Indonesia",
+  "sitelinks": 18,
+  "wiki_en": "2006 Pangandaran earthquake and tsunami",
   "kind": [
-   "Q645883",
-   "Q178561"
+   "Q7944",
+   "Q8065",
+   "Q3839081"
   ],
   "coord": {
-   "lat": -4.1961305555556,
-   "lon": 152.17294166667
+   "lat": -9.295,
+   "lon": 107.347
+  }
+ },
+ {
+  "id": "Q109922209",
+  "en": "2021 Semeru eruption",
+  "ar": "ثوران بركان سيمرو 2021",
+  "fr": "Éruption du Semeru de 2021",
+  "desc": "volcanic eruption in East Java, Indonesia",
+  "sitelinks": 18,
+  "wiki_en": "2021 Semeru eruption",
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": -8.107777777777777,
+   "lon": 112.92194444444445
+  }
+ },
+ {
+  "id": "Q111014585",
+  "en": "West Pasaman earthquake 2022",
+  "ar": "زلزال سومطرة 2022",
+  "fr": "séisme de 2022 à Sumatra",
+  "desc": "2022 earthquake in West Sumatra",
+  "sitelinks": 18,
+  "wiki_en": "2022 Sumatra earthquake",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -0.233,
+   "lon": 100.106
+  }
+ },
+ {
+  "id": "Q939106",
+  "en": "2005 Sumatra earthquake",
+  "ar": "زلزال سومطرة 2005",
+  "fr": "séisme du 28 mars 2005 à Sumatra",
+  "desc": "earthquake",
+  "sitelinks": 17,
+  "wiki_en": "2005 Nias–Simeulue earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 2.07638889,
+   "lon": 97.01611111
+  }
+ },
+ {
+  "id": "Q1145882",
+  "en": "Sidoarjo mud flow",
+  "fr": "Volcan de boue de Sidoarjo",
+  "desc": "Mud volcano in the subdistrict of Porong, Sidoarjo in East Java, Indonesia",
+  "sitelinks": 17,
+  "wiki_en": "Sidoarjo mud flow",
+  "kind": [
+   "Q8068"
+  ],
+  "coord": {
+   "lat": -7.5275,
+   "lon": 112.71138888889
   }
  },
  {
@@ -284,6 +578,38 @@
   ]
  },
  {
+  "id": "Q55808122",
+  "en": "July 2018 Lombok earthquake",
+  "ar": "زلزال لمبوك 2018",
+  "fr": "Séisme du 29 juillet 2018 à Lombok",
+  "desc": "earthquake that occurred in July 2018 in Indonesia",
+  "sitelinks": 17,
+  "wiki_en": "July 2018 Lombok earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.274,
+   "lon": 116.491
+  }
+ },
+ {
+  "id": "Q65159662",
+  "en": "youngest Toba eruption",
+  "ar": "نظرية كارثة توبا",
+  "fr": "éruption du Toba",
+  "desc": "volcanic supereruption 74,000 years ago in Indonesia",
+  "sitelinks": 17,
+  "wiki_en": "Youngest Toba eruption",
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": 2.5666666666666664,
+   "lon": 98.88333333333334
+  }
+ },
+ {
   "id": "Q610048",
   "en": "Battle of Balikpapan",
   "fr": "bataille de Balikpapan",
@@ -299,16 +625,35 @@
   }
  },
  {
-  "id": "Q796498",
-  "en": "Third Indochina War",
-  "ar": "حرب الهند الصينية الثالثة",
-  "fr": "troisième guerre d'Indochine",
-  "desc": "series of wars in Indochina following the end of the Vietnam War",
+  "id": "Q2117492",
+  "en": "Battle of Badung Strait",
+  "fr": "bataille du détroit de Badung",
+  "desc": "1942 navel battle",
   "sitelinks": 16,
-  "wiki_en": "Third Indochina War",
+  "wiki_en": "Battle of Badung Strait",
   "kind": [
-   "Q198"
-  ]
+   "Q1261499"
+  ],
+  "coord": {
+   "lat": -8.630555555555556,
+   "lon": 115.38805555555557
+  }
+ },
+ {
+  "id": "Q2535354",
+  "en": "1257 Samalas eruption",
+  "ar": "ثوران جبل سامالاس 1257",
+  "fr": "éruption du Samalas en 1257",
+  "desc": "major eruption of the Samalas volcano in Indonesia",
+  "sitelinks": 16,
+  "wiki_en": "1257 Samalas eruption",
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": -8.41,
+   "lon": 116.40833333
+  }
  },
  {
   "id": "Q2440134",
@@ -320,6 +665,47 @@
   "kind": [
    "Q178561"
   ]
+ },
+ {
+  "id": "Q68746792",
+  "en": "2019 Ambon earthquake",
+  "ar": "زلزال أمبون 2019",
+  "desc": "earthquake on 25 September 2019 in Piru Bay, between the islands of Seram and Ambon, Indonesia",
+  "sitelinks": 15,
+  "wiki_en": "2019 Ambon earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -3.45,
+   "lon": 128.347
+  }
+ },
+ {
+  "id": "Q135989908",
+  "en": "August–September 2025 Indonesian protests",
+  "desc": "protests in Indonesia since August 2025",
+  "sitelinks": 15,
+  "wiki_en": "August 2025 Indonesian protests",
+  "kind": [
+   "Q273120",
+   "Q686984"
+  ]
+ },
+ {
+  "id": "Q80264",
+  "en": "Battle of Makassar Strait",
+  "fr": "bataille du détroit de Makassar",
+  "desc": "1942 conflict",
+  "sitelinks": 14,
+  "wiki_en": "Battle of Makassar Strait",
+  "kind": [
+   "Q1261499"
+  ],
+  "coord": {
+   "lat": -7.5,
+   "lon": 115.5
+  }
  },
  {
   "id": "Q2598930",
@@ -352,6 +738,34 @@
   }
  },
  {
+  "id": "Q43946258",
+  "en": "2017–2018 eruptions of Mount Agung",
+  "ar": "ثوران جبل أغونغ 2017",
+  "desc": "major volcanic eruptions in Bali, Indonesia",
+  "sitelinks": 14,
+  "wiki_en": "2017–2019 eruptions of Mount Agung",
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": -8.3430555555556,
+   "lon": 115.50694444444
+  }
+ },
+ {
+  "id": "Q132473192",
+  "en": "2025 Indonesian protests",
+  "ar": "احتجاجات إندونيسيا 2025",
+  "fr": "Manifestations de 2025 en Indonésie",
+  "desc": "a series of ongoing student-led anti-government demonstrations in Indonesia",
+  "sitelinks": 14,
+  "wiki_en": "2025–2026 Indonesian protests",
+  "kind": [
+   "Q273120",
+   "Q6056014"
+  ]
+ },
+ {
   "id": "Q301300",
   "en": "Battle of Java",
   "fr": "bataille de Java",
@@ -361,6 +775,21 @@
   "kind": [
    "Q178561"
   ]
+ },
+ {
+  "id": "Q1034076",
+  "en": "Bangka Island massacre",
+  "fr": "massacre de Bangka",
+  "desc": "World World II mass killing",
+  "sitelinks": 13,
+  "wiki_en": "Bangka Island massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": -2.25,
+   "lon": 106
+  }
  },
  {
   "id": "Q1331140",
@@ -402,6 +831,21 @@
   ]
  },
  {
+  "id": "Q123668173",
+  "en": "2023 eruption of Mount Marapi",
+  "ar": "ثوران جبل مارابي 2023",
+  "desc": "volcanic eruption in West Sumatra, Indonesia in December 2023",
+  "sitelinks": 13,
+  "wiki_en": "2023 eruption of Mount Marapi",
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": -0.3811,
+   "lon": 100.4726
+  }
+ },
+ {
   "id": "Q31880",
   "en": "Castille War",
   "ar": "الحرب القشتالية",
@@ -412,6 +856,21 @@
   "kind": [
    "Q198"
   ]
+ },
+ {
+  "id": "Q745411",
+  "en": "2009 West Java earthquake",
+  "ar": "زلزال جاوة الغربية 2009",
+  "desc": "earthquake",
+  "sitelinks": 12,
+  "wiki_en": "2009 West Java earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -7.778,
+   "lon": 107.328
+  }
  },
  {
   "id": "Q918132",
@@ -437,6 +896,19 @@
   ]
  },
  {
+  "id": "Q2081717",
+  "en": "Amboyna massacre",
+  "ar": "مذبحة أمبويانا",
+  "fr": "massacre d'Amboyna",
+  "desc": "1623 massacre in Indonesia",
+  "sitelinks": 12,
+  "wiki_en": "Amboyna massacre",
+  "kind": [
+   "Q132781",
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q16957926",
   "en": "Chola invasion of Srivijaya",
   "ar": "غزو تشولا لسريفيجايا",
@@ -447,6 +919,22 @@
   "kind": [
    "Q467011"
   ]
+ },
+ {
+  "id": "Q1636055",
+  "en": "September 2007 Sumatra earthquakes",
+  "ar": "زلازل سومطرة سبتمبر 2007",
+  "fr": "séisme de septembre 2007 en Indonésie",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 11,
+  "wiki_en": "2007 Bengkulu earthquakes",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -4.52,
+   "lon": 101.374
+  }
  },
  {
   "id": "Q2126105",
@@ -490,6 +978,24 @@
   }
  },
  {
+  "id": "Q27970555",
+  "en": "2016 Aceh earthquake",
+  "ar": "زلزال آتشيه 2016",
+  "fr": "tremblement de terre à Aceh en 2016",
+  "desc": "earthquake in Sumatra, Indonesia",
+  "sitelinks": 11,
+  "wiki_en": "2016 Aceh earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 5.283,
+   "lon": 96.168
+  }
+ },
+ {
   "id": "Q663277",
   "en": "Invasion of Sumatra",
   "fr": "invasion de Sumatra",
@@ -516,6 +1022,39 @@
   }
  },
  {
+  "id": "Q2755792",
+  "en": "Rawagede massacre",
+  "ar": "مجزرة رواجيد",
+  "fr": "massacre de Rawagede",
+  "desc": "mass killing of civilians by Dutch forces in West Java",
+  "sitelinks": 10,
+  "wiki_en": "Rawagede massacre",
+  "kind": [
+   "Q3199915",
+   "Q135010"
+  ],
+  "coord": {
+   "lat": -6.25,
+   "lon": 107.28333333
+  }
+ },
+ {
+  "id": "Q3116941",
+  "en": "2010 eruptions of Mount Merapi",
+  "ar": "ثوران جبل ميرابي عام 2010",
+  "fr": "Éruption du Merapi en 2010",
+  "desc": "eruption in Indonesia",
+  "sitelinks": 10,
+  "wiki_en": "2010 eruptions of Mount Merapi",
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": -7.5408333333333335,
+   "lon": 110.44472222222223
+  }
+ },
+ {
   "id": "Q3180568",
   "en": "Luso Sundanese padrão",
   "fr": "traité d'alliance luso-sundanais",
@@ -539,6 +1078,21 @@
   ]
  },
  {
+  "id": "Q4587673",
+  "en": "1992 Flores earthquake",
+  "ar": "زلزال وتسونامي فلوريس 1992",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 10,
+  "wiki_en": "1992 Flores earthquake and tsunami",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.48,
+   "lon": 121.896
+  }
+ },
+ {
   "id": "Q6165029",
   "en": "Java War of 1743-1741",
   "ar": "حرب جاوة (1741-1743)",
@@ -549,6 +1103,23 @@
   "kind": [
    "Q198"
   ]
+ },
+ {
+  "id": "Q13593376",
+  "en": "2013 Aceh earthquake",
+  "ar": "زلزال آتشيه 2013",
+  "desc": "earthquake that struck Aceh, Sumatra, Indonesia in 2013",
+  "sitelinks": 10,
+  "wiki_en": "2013 Aceh earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 4.698,
+   "lon": 96.687
+  }
  },
  {
   "id": "Q28136838",
@@ -578,6 +1149,17 @@
    "lat": -2.986,
    "lon": 104.755
   }
+ },
+ {
+  "id": "Q142379003",
+  "en": "2026 Papua protests",
+  "ar": "أعمال شغب بابوا 2026",
+  "desc": "ongoing protests in Western New Guinea",
+  "sitelinks": 10,
+  "wiki_en": "2026 Papua riots",
+  "kind": [
+   "Q124757"
+  ]
  },
  {
   "id": "Q368594",
@@ -618,6 +1200,23 @@
   ]
  },
  {
+  "id": "Q2329463",
+  "en": "April 2010 Sumatra earthquake",
+  "ar": "زلزال سومطرة أبريل 2010",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 9,
+  "wiki_en": "2010 Banyak Islands earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 2.383,
+   "lon": 97.048
+  }
+ },
+ {
   "id": "Q2583233",
   "en": "Battle of Palembang",
   "fr": "bataille de Palembang",
@@ -644,15 +1243,54 @@
   ]
  },
  {
-  "id": "Q28223779",
-  "en": "South China Sea raid",
-  "fr": "raid en mer de Chine méridionale",
-  "desc": "World War II raid operated by the U.S from Jan 10th to Jan 20th 1945",
+  "id": "Q22988191",
+  "en": "2016 Sumatra earthquake",
+  "ar": "زلزال سومطرة 2016",
+  "fr": "Séisme de 2016 à Sumatra",
+  "desc": "earthquake off the coast of Sumatra, Indonesia",
   "sitelinks": 9,
-  "wiki_en": "South China Sea raid",
+  "wiki_en": "2016 Sumatra earthquake",
   "kind": [
-   "Q645883"
-  ]
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -4.908,
+   "lon": 94.275
+  }
+ },
+ {
+  "id": "Q106449476",
+  "en": "2021 April East Java earthquake",
+  "ar": "زلزال جاوة الشرقية 2021",
+  "desc": "6.1 Mw earthquake in Malang, East Java",
+  "sitelinks": 9,
+  "wiki_en": "2021 East Java earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.562,
+   "lon": 112.519
+  }
+ },
+ {
+  "id": "Q108908194",
+  "en": "2021 Bali earthquake",
+  "ar": "زلزال بالي 2021",
+  "desc": "4.8 Mw earthquake in Karangasem, Bali",
+  "sitelinks": 9,
+  "wiki_en": "2021 Bali earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -8.348,
+   "lon": 115.461
+  }
  },
  {
   "id": "Q2219250",
@@ -690,6 +1328,23 @@
   ]
  },
  {
+  "id": "Q4204647",
+  "en": "1833 Sumatra earthquake",
+  "ar": "زلزال سومطرة 1833",
+  "desc": "seismic event",
+  "sitelinks": 8,
+  "wiki_en": "1833 Sumatra earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -2.5,
+   "lon": 100.5
+  }
+ },
+ {
   "id": "Q29629470",
   "en": "Kediri Campaign",
   "fr": "campagne de Kediri",
@@ -699,6 +1354,36 @@
   "kind": [
    "Q831663"
   ]
+ },
+ {
+  "id": "Q43954977",
+  "en": "Dutch conquest of the Banda Islands",
+  "ar": "الغزو الهولندي لجزر باندا",
+  "fr": "conquête des îles Banda par les Hollandais",
+  "desc": "Military campaign of the Dutch East India Company from 1609 to 1621",
+  "sitelinks": 8,
+  "wiki_en": "Dutch conquest of the Banda Islands",
+  "kind": [
+   "Q1361229"
+  ]
+ },
+ {
+  "id": "Q56193001",
+  "en": "19 August 2018 Lombok earthquake",
+  "ar": "زلزال لومبوك 19 أغسطس 2018",
+  "fr": "Séisme du 19 août 2018 à Lombok",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 8,
+  "wiki_en": "19 August 2018 Lombok earthquake",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -8.324,
+   "lon": 116.626
+  }
  },
  {
   "id": "Q68664291",
@@ -712,6 +1397,32 @@
   ]
  },
  {
+  "id": "Q116152870",
+  "en": "2023 Maluku earthquake",
+  "ar": "زلزال جزر الملوك 2023",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 8,
+  "wiki_en": "2023 Maluku earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -7.085,
+   "lon": 130.939
+  }
+ },
+ {
+  "id": "Q2032681",
+  "en": "Battle of Bantam",
+  "fr": "bataille de Bantam",
+  "desc": "1601 naval battle of the Dutch-Portuguese War",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Bantam",
+  "kind": [
+   "Q1261499"
+  ]
+ },
+ {
   "id": "Q3273940",
   "en": "Malari incident",
   "ar": "حادثة مالاري",
@@ -722,6 +1433,32 @@
    "Q175331",
    "Q124757",
    "Q1679887"
+  ]
+ },
+ {
+  "id": "Q4382257",
+  "en": "2000 Sumatra earthquake",
+  "desc": "Earthquake affecting Indonesia",
+  "sitelinks": 7,
+  "wiki_en": "2000 Enggano earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -4.61,
+   "lon": 102.06
+  }
+ },
+ {
+  "id": "Q4607654",
+  "en": "2006–07 Southeast Asian floods",
+  "desc": "2006-07 floods in Southeast Asia region",
+  "sitelinks": 7,
+  "wiki_en": "2006–2007 Southeast Asian floods",
+  "kind": [
+   "Q8068"
   ]
  },
  {
@@ -740,18 +1477,6 @@
   }
  },
  {
-  "id": "Q4940724",
-  "en": "Bombing of South-East Asia",
-  "fr": "bombardement de l'Asie du Sud-Est",
-  "desc": "1944 strategic bombing of south-east Asia during WWII",
-  "sitelinks": 7,
-  "wiki_en": "Bombing of South-East Asia (1944–1945)",
-  "kind": [
-   "Q831663",
-   "Q715695"
-  ]
- },
- {
   "id": "Q5692233",
   "en": "Heart of Borneo",
   "ar": "قلب بورنيو",
@@ -761,6 +1486,35 @@
   "kind": [
    "Q131569"
   ]
+ },
+ {
+  "id": "Q5941889",
+  "en": "1979 Bali earthquake",
+  "ar": "زلزال بالي 1979",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 7,
+  "wiki_en": "1979 Bali earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.49,
+   "lon": 115.75
+  }
+ },
+ {
+  "id": "Q6559966",
+  "en": "1977 Sumba earthquake",
+  "desc": "Earthquake and tsunami in Indonesia",
+  "sitelinks": 7,
+  "wiki_en": "1977 Sumba earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -11.164,
+   "lon": 118.378
+  }
  },
  {
   "id": "Q7509865",
@@ -837,6 +1591,35 @@
   ]
  },
  {
+  "id": "Q45773452",
+  "en": "2017 Java Earthquake",
+  "desc": "2017 earthquake centered in Tasikmalaya, West Java, Indonesia",
+  "sitelinks": 7,
+  "wiki_en": "2017 Java earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -7.492,
+   "lon": 108.174
+  }
+ },
+ {
+  "id": "Q48178474",
+  "en": "2018 Java earthquake",
+  "ar": "زلزال جاوة الغربية 2018",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 7,
+  "wiki_en": "2018 West Java earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -7.092,
+   "lon": 105.963
+  }
+ },
+ {
   "id": "Q54843126",
   "en": "Indonesia-Japan Economic Partnership Agreement",
   "ar": "اتفاقية الشراكة الاقتصادية بين إندونيسيا واليابان",
@@ -849,6 +1632,22 @@
    "Q131569",
    "Q3536928"
   ]
+ },
+ {
+  "id": "Q81232138",
+  "en": "Rengat massacre",
+  "ar": "مذبحة رينغات",
+  "fr": "massacre de Rengat",
+  "desc": "war crime by Dutch forces",
+  "sitelinks": 7,
+  "wiki_en": "Rengat massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": -0.375,
+   "lon": 102.54694444444445
+  }
  },
  {
   "id": "Q100150977",
@@ -875,6 +1674,22 @@
   ]
  },
  {
+  "id": "Q106859969",
+  "en": "1674 Ambon earthquake and megatsunami",
+  "ar": "زلزال أمبون عام 1674 وموجات تسونامي",
+  "desc": "Earthquake and tsunami in Indonesia",
+  "sitelinks": 7,
+  "wiki_en": "1674 Ambon earthquake and megatsunami",
+  "kind": [
+   "Q7944",
+   "Q583313"
+  ],
+  "coord": {
+   "lat": -3.75,
+   "lon": 127.75
+  }
+ },
+ {
   "id": "Q129565991",
   "en": "2024 Indonesian local election law protests",
   "ar": "احتجاجات قانون الانتخابات الإندونيسي 2024",
@@ -888,6 +1703,130 @@
   ]
  },
  {
+  "id": "Q1789231",
+  "en": "March 2007 Sumatra earthquakes",
+  "ar": "زلازل سومطرة مارس 2007",
+  "fr": "Séisme de mars 2007 en Indonésie",
+  "desc": "Earthquakes in Indonesia",
+  "sitelinks": 6,
+  "wiki_en": "March 2007 Sumatra earthquakes",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -0.53626,
+   "lon": 100.49847
+  }
+ },
+ {
+  "id": "Q2124824",
+  "en": "2010 Papua earthquake",
+  "desc": "2010 magnitude 7.0 earthquake in Papua, province of Indonesia",
+  "sitelinks": 6,
+  "wiki_en": "2010 Papua earthquake",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -2.141,
+   "lon": 136.46
+  }
+ },
+ {
+  "id": "Q2661091",
+  "en": "Dutch intervention in Bali",
+  "fr": "intervention néerlandaise à Bali en 1849",
+  "desc": "military expedition in 1849",
+  "sitelinks": 6,
+  "wiki_en": "Dutch intervention in Bali (1849)",
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q3612290",
+  "en": "2013 Jakarta flood",
+  "fr": "inondation de Jakarta de 2013",
+  "desc": "flood in 2013",
+  "sitelinks": 6,
+  "wiki_en": "2013 Jakarta flood",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q4553469",
+  "en": "1797 Sumatra earthquake",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 6,
+  "wiki_en": "1797 Sumatra earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1,
+   "lon": 99
+  }
+ },
+ {
+  "id": "Q4560327",
+  "en": "1917 Bali earthquake",
+  "fr": "Séisme de 1917 à Bali",
+  "desc": "Earthquake in Indonesia in 1917",
+  "sitelinks": 6,
+  "wiki_en": "1917 Bali earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.3,
+   "lon": 115
+  }
+ },
+ {
+  "id": "Q4600516",
+  "en": "2002 Sumatra earthquake",
+  "desc": "2002 earthquake in Indonesia",
+  "sitelinks": 6,
+  "wiki_en": "2002 Sumatra earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 2.824,
+   "lon": 96.085
+  }
+ },
+ {
+  "id": "Q4608695",
+  "en": "2007 Jakarta flood",
+  "fr": "inondation de Jakarta de 2007",
+  "desc": "severe flooding in 2007",
+  "sitelinks": 6,
+  "wiki_en": "2007 Jakarta flood",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q4614591",
+  "en": "2009 Papua earthquake",
+  "ar": "زلزال بابوا 2009",
+  "fr": "séisme de 2009 en Papouasie",
+  "desc": "very large doublet in West Papua",
+  "sitelinks": 6,
+  "wiki_en": "2009 West Papua earthquakes",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -0.51,
+   "lon": 132.783
+  }
+ },
+ {
   "id": "Q5471529",
   "en": "1 March General Offensive",
   "desc": "Indonesian military offensive during the Indonesian National Revolution",
@@ -895,6 +1834,18 @@
   "wiki_en": "General Offensive of 1 March 1949",
   "kind": [
    "Q831663"
+  ]
+ },
+ {
+  "id": "Q7683431",
+  "en": "Tanjung Priok massacre",
+  "ar": "مذبحة تانجونج بريوك",
+  "fr": "massacre de Tanjung Priok",
+  "desc": "1984 massacre in Tanjung Priok, Jakarta",
+  "sitelinks": 6,
+  "wiki_en": "Tanjung Priok massacre",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -925,6 +1876,16 @@
   }
  },
  {
+  "id": "Q18684465",
+  "en": "2014–15 floods in Southeast Asia and South Asia",
+  "desc": "natural disasters in Asia",
+  "sitelinks": 6,
+  "wiki_en": "2014–2015 floods in Southeast Asia and South Asia",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
   "id": "Q30041275",
   "en": "2017 Jakarta Bombings",
   "fr": "attentat de Jakarta du 24 mai 2017",
@@ -940,15 +1901,41 @@
   }
  },
  {
-  "id": "Q63914227",
-  "en": "2010 Southeast Asian haze",
-  "ar": "ضباب عام 2010 على جنوب شرق آسيا",
-  "desc": "haze over the Southeast Asia region in mid-2010",
+  "id": "Q61040405",
+  "en": "2019 South Sulawesi floods",
+  "desc": "natural disaster in Indonesia",
   "sitelinks": 6,
-  "wiki_en": "2010 Southeast Asian haze",
+  "wiki_en": "2019 South Sulawesi floods",
   "kind": [
-   "Q1190554"
+   "Q8068"
   ]
+ },
+ {
+  "id": "Q62087995",
+  "en": "2019 Jayapura flood and landslide",
+  "ar": "فيضان وانهيار أرضي في جايابورا 2019",
+  "desc": "natural disaster in Indonesia",
+  "sitelinks": 6,
+  "wiki_en": "2019 Jayapura flood and landslide",
+  "kind": [
+   "Q8068",
+   "Q167903"
+  ]
+ },
+ {
+  "id": "Q65557548",
+  "en": "2019 Halmahera earthquake",
+  "ar": "زلزال شمال مالوكو 2019",
+  "desc": "Earthquake on 14 July 2019 in South Halmahera, Indonesia",
+  "sitelinks": 6,
+  "wiki_en": "2019 North Maluku earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -0.566,
+   "lon": 128.056
+  }
  },
  {
   "id": "Q97348258",
@@ -957,6 +1944,28 @@
   "wiki_en": "Acehnese–Portuguese conflicts",
   "kind": [
    "Q180684"
+  ]
+ },
+ {
+  "id": "Q104838517",
+  "en": "2021 South Kalimantan floods",
+  "ar": "فيضانات كليمنتان الجنوبية 2021",
+  "desc": "2021 floods in Indonesia",
+  "sitelinks": 6,
+  "wiki_en": "2021 South Kalimantan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q137143004",
+  "en": "2025 Sumatra floods and landslides",
+  "desc": "hydrological disaster in Sumatra Island, Indonesia",
+  "sitelinks": 6,
+  "wiki_en": "2025 Sumatra floods and landslides",
+  "kind": [
+   "Q8068",
+   "Q8065"
   ]
  },
  {
@@ -1013,6 +2022,43 @@
   ]
  },
  {
+  "id": "Q2237434",
+  "en": "Dutch intervention in Northern Bali",
+  "desc": "1848 military expedition",
+  "sitelinks": 5,
+  "wiki_en": "Dutch intervention in northern Bali (1848)",
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q2852606",
+  "en": "Second expedition to Palembang",
+  "ar": "حملة فلمبان الثانية",
+  "sitelinks": 5,
+  "wiki_en": "Second expedition to Palembang",
+  "kind": [
+   "Q2401485",
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q3267638",
+  "en": "May 2010 Northern Sumatra earthquake",
+  "ar": "زلزال شمال سومطرة مايو 2010",
+  "desc": "natural disaster",
+  "sitelinks": 5,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 3.775,
+   "lon": 96.055
+  }
+ },
+ {
   "id": "Q4201090",
   "en": "Battle of Bubat",
   "ar": "معركة بوبات",
@@ -1022,6 +2068,73 @@
   "kind": [
    "Q178561"
   ]
+ },
+ {
+  "id": "Q4216855",
+  "en": "2008 Sulawesi earthquake",
+  "ar": "زلزال سولاوسي 2008",
+  "fr": "séisme de 2008 à Célèbes",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "2008 Sulawesi earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 1.29,
+   "lon": 122.07
+  }
+ },
+ {
+  "id": "Q4264622",
+  "en": "Pamalayu expedition",
+  "desc": "Military campaign",
+  "sitelinks": 5,
+  "wiki_en": "Pamalayu",
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q4589546",
+  "en": "1994 Liwa earthquake",
+  "ar": "زلزال ليوا 1994",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "1994 Liwa earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -4.967,
+   "lon": 104.302
+  }
+ },
+ {
+  "id": "Q4618839",
+  "en": "2010 West Papua floods",
+  "sitelinks": 5,
+  "wiki_en": "2010 West Papua floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q5908380",
+  "en": "1907 Sumatra Earthquake",
+  "fr": "séisme de 1907 à Sumatra",
+  "desc": "earthquake struck off the west coast of northern Sumatra, Indonesia on January 4, 1907",
+  "sitelinks": 5,
+  "wiki_en": "1907 Sumatra earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 2.5,
+   "lon": 95.5
+  }
  },
  {
   "id": "Q7097676",
@@ -1044,6 +2157,34 @@
   ]
  },
  {
+  "id": "Q10861124",
+  "en": "1943 Central Java earthquake",
+  "ar": "زلزال جاوة الوسطى 1943",
+  "fr": "séisme de 1943 à Java central",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "1943 Central Java earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.59,
+   "lon": 109.8
+  }
+ },
+ {
+  "id": "Q12522229",
+  "en": "Mergosono massacre",
+  "ar": "مذبحة ميرغوسونو",
+  "fr": "massacre de Mergosono",
+  "desc": "1947 anti-Chinese massacre in Malang, East Java, Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "Mergosono massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q13095653",
   "en": "Battle of Ambarawa",
   "fr": "bataille d'Ambarawa",
@@ -1053,6 +2194,57 @@
   "kind": [
    "Q178561"
   ]
+ },
+ {
+  "id": "Q19752412",
+  "en": "1998 Banyuwangi massacre",
+  "ar": "رعب النينجا جاوة الشرقية 1998",
+  "fr": "massacre de Banyuwangi en 1998",
+  "desc": "East Javan mass hysteria",
+  "sitelinks": 5,
+  "wiki_en": "1998–99 East Java killings",
+  "kind": [
+   "Q847836",
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q20011866",
+  "en": "Bali Strait Incident",
+  "desc": "1797 sea battle",
+  "sitelinks": 5,
+  "wiki_en": "Bali Strait incident",
+  "kind": [
+   "Q1261499"
+  ]
+ },
+ {
+  "id": "Q20180189",
+  "en": "1629 Banda Sea earthquake",
+  "desc": "natural disaster in Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "1629 Banda Sea earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -4.6,
+   "lon": 129.9
+  }
+ },
+ {
+  "id": "Q20312641",
+  "en": "1976 Bali earthquake",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "1976 Bali earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.227,
+   "lon": 114.775
+  }
  },
  {
   "id": "Q25245555",
@@ -1076,6 +2268,35 @@
   "kind": [
    "Q198"
   ]
+ },
+ {
+  "id": "Q48723693",
+  "en": "Bulu prison massacre",
+  "ar": "مذبحة سجن بولو",
+  "fr": "massacre de la prison de Bulu",
+  "desc": "1945 Indonesian killing of Japanese WWII POWs",
+  "sitelinks": 5,
+  "wiki_en": "Bulu prison massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q57276707",
+  "en": "2018 East Java earthquake",
+  "ar": "زلزال جاوة الشرقية 2018",
+  "desc": "Earthquake affecting Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "2018 East Java earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -7.42,
+   "lon": 114.47
+  }
  },
  {
   "id": "Q76495389",
@@ -1113,6 +2334,130 @@
   "kind": [
    "Q178561"
   ]
+ },
+ {
+  "id": "Q110096078",
+  "en": "2021 Flores earthquake",
+  "desc": "7.4 Mw earthquake in Flores Sea, Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "2021 Flores earthquake",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -7.603,
+   "lon": 122.2
+  }
+ },
+ {
+  "id": "Q135903787",
+  "en": "2025 Sulawesi earthquake",
+  "desc": "earthquake in Sulawesi, Indonesia",
+  "sitelinks": 5,
+  "wiki_en": "2025 Sulawesi earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.282,
+   "lon": 120.727
+  }
+ },
+ {
+  "id": "Q3536489",
+  "en": "Semanggi shootings",
+  "ar": "إطلاق النار في سيمانغي",
+  "fr": "Tragédie de Semanggi",
+  "desc": "shootings in Jakarta, Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "Semanggi shootings",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q4191063",
+  "en": "2011 Aceh Singkil Regency earthquakes",
+  "desc": "Earthquakes in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "2011 Aceh Singkil Regency earthquakes",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 2.81,
+   "lon": 97.85
+  }
+ },
+ {
+  "id": "Q4198279",
+  "en": "Poso riots",
+  "desc": "sectarian and religious conflict in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "Poso riots",
+  "kind": [
+   "Q124757",
+   "Q2447975",
+   "Q7311342"
+  ]
+ },
+ {
+  "id": "Q4216874",
+  "sitelinks": 4,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -1.692,
+   "lon": 128.135
+  }
+ },
+ {
+  "id": "Q4580449",
+  "en": "1982 Flores earthquake",
+  "ar": "زلزال فلوريس 1982",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "1982 Flores earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.405,
+   "lon": 123.08
+  }
+ },
+ {
+  "id": "Q4855826",
+  "en": "Banjarmasin riot",
+  "ar": "أعمال شغب بنجرماسين مايو 1997",
+  "desc": "1997 riot against Golkar supporters and minorities in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "1997 Banjarmasin riot",
+  "kind": [
+   "Q124757",
+   "Q3399774"
+  ]
+ },
+ {
+  "id": "Q5933984",
+  "en": "1968 Sulawesi earthquake",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "1968 Sulawesi earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 0.157,
+   "lon": 119.802
+  }
  },
  {
   "id": "Q6124464",
@@ -1174,6 +2519,34 @@
   ]
  },
  {
+  "id": "Q12483788",
+  "en": "2004 Alor earthquake",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "2004 Alor earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.167,
+   "lon": 124.823
+  }
+ },
+ {
+  "id": "Q12483797",
+  "en": "2008 Earthquake in Simeulue",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "2008 Simeulue earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 2.778,
+   "lon": 95.978
+  }
+ },
+ {
   "id": "Q12504995",
   "en": "Rengasdengklok Incident",
   "desc": "1945 Indonesian kidnapping",
@@ -1200,6 +2573,17 @@
   }
  },
  {
+  "id": "Q25456575",
+  "en": "Kuta Reh massacre",
+  "fr": "Kuta Reh",
+  "desc": "massacre by KNIL troops in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "Kuta Reh massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q27861981",
   "en": "November 2016 Jakarta protests",
   "ar": "احتجاجات جاكرتا (نوفمبر 2016)",
@@ -1220,6 +2604,16 @@
   "wiki_en": "War of the League of the Indies",
   "kind": [
    "Q198"
+  ]
+ },
+ {
+  "id": "Q27960019",
+  "en": "Malino I Declaration",
+  "ar": "إعلان مالينو الأول",
+  "sitelinks": 4,
+  "wiki_en": "Malino I Declaration",
+  "kind": [
+   "Q625298"
   ]
  },
  {
@@ -1292,6 +2686,56 @@
   ]
  },
  {
+  "id": "Q106365455",
+  "en": "2021 floods in Indonesia and East Timor",
+  "fr": "inondations de 2021 en Indonésie et au Timor oriental",
+  "desc": "natural disaster",
+  "sitelinks": 4,
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q109016264",
+  "en": "1815 Bali earthquake",
+  "desc": "1815 natural disaster in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "1815 Bali earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8,
+   "lon": 115
+  }
+ },
+ {
+  "id": "Q110239809",
+  "en": "1999 Sunda Strait earthquake",
+  "ar": "زلزال مضيق سوندا 1999",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "1999 Sunda Strait earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -6.845,
+   "lon": 105.555
+  }
+ },
+ {
+  "id": "Q110654969",
+  "en": "1871 Ruang eruption and tsunami",
+  "desc": "volcanic eruption and tsunami in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "1871 Ruang eruption and tsunami",
+  "kind": [
+   "Q7692360",
+   "Q8070"
+  ]
+ },
+ {
   "id": "Q115623724",
   "en": "Astana Anyar bombing",
   "ar": "تفجير أستانا أنيار",
@@ -1319,6 +2763,30 @@
   ]
  },
  {
+  "id": "Q125088267",
+  "en": "2024 East Java earthquakes",
+  "desc": "earthquakes at Java, Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "2024 East Java earthquakes",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 5.867,
+   "lon": 112.362
+  }
+ },
+ {
+  "id": "Q130357391",
+  "en": "2024 West Java earthquake",
+  "desc": "earthquake in Bandung, Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "2024 West Java earthquake",
+  "kind": [
+   "Q7944"
+  ]
+ },
+ {
   "id": "Q131405728",
   "en": "Majapahit Attack on Nansarunai",
   "desc": "1355–1362 invasion",
@@ -1326,6 +2794,58 @@
   "wiki_en": "Majapahit invasion of Nan Sarunai",
   "kind": [
    "Q467011"
+  ]
+ },
+ {
+  "id": "Q131847359",
+  "en": "2025 Pekalongan flood and landslide",
+  "fr": "Inondation et glissement de terrain de Pekalongan en 2025",
+  "desc": "2025 flood and landslide in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "2025 Pekalongan flood and landslide",
+  "kind": [
+   "Q8068",
+   "Q167903"
+  ],
+  "coord": {
+   "lat": -7.133333333333334,
+   "lon": 109.73333333333333
+  }
+ },
+ {
+  "id": "Q137171495",
+  "en": "2025 Southeast Asia floods and landslides",
+  "ar": "فيضانات وانهيارات جنوب شرق آسيا 2025",
+  "desc": "natural disasters in Southeast Asia in 2025",
+  "sitelinks": 4,
+  "wiki_en": "2025 Southeast Asia floods and landslides",
+  "kind": [
+   "Q8068",
+   "Q8065"
+  ]
+ },
+ {
+  "id": "Q139718969",
+  "en": "May 2026 eruption of Dukono",
+  "desc": "Volcano eruption in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "May 2026 eruption of Dukono",
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": 1.7,
+   "lon": 127.8775
+  }
+ },
+ {
+  "id": "Q140196966",
+  "en": "June 2026 Indonesian protests",
+  "desc": "a series of ongoing student-led demonstrations against government regulations  in Indonesia",
+  "sitelinks": 4,
+  "wiki_en": "June 2026 Indonesian protests",
+  "kind": [
+   "Q273120"
   ]
  },
  {
@@ -1339,12 +2859,169 @@
   ]
  },
  {
+  "id": "Q1978691",
+  "en": "Edi Expedition",
+  "desc": "Dutch expedition in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Edi Expedition",
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q2008540",
+  "en": "2010 Kepulauan Obi earthquake",
+  "desc": "earthquake struck Indonesia on April 24, 2010",
+  "sitelinks": 3,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.912,
+   "lon": 128.122
+  }
+ },
+ {
   "id": "Q3254029",
   "en": "Jambi Uprising",
   "sitelinks": 3,
   "wiki_en": "Jambi uprising",
   "kind": [
    "Q124734"
+  ]
+ },
+ {
+  "id": "Q3535468",
+  "desc": "M 6.8 - Kepulauan Mentawai region",
+  "sitelinks": 3,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -3.762,
+   "lon": 100.991
+  }
+ },
+ {
+  "id": "Q4251541",
+  "en": "2009 Talaud Islands earthquake",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "2009 Talaud Islands earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 3.89,
+   "lon": 126.39
+  }
+ },
+ {
+  "id": "Q4535736",
+  "en": "APRA coup d'état",
+  "desc": "coup d'état in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "APRA coup d'état",
+  "kind": [
+   "Q45382"
+  ]
+ },
+ {
+  "id": "Q4555066",
+  "en": "1861 Sumatra earthquake",
+  "desc": "natural disaster in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "1861 Sumatra earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 1,
+   "lon": 97.5
+  }
+ },
+ {
+  "id": "Q4565196",
+  "en": "1943 Alahan Panjang earthquakes",
+  "desc": "Earthquakes in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "1943 Alahan Panjang earthquakes",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -0.827,
+   "lon": 100.736
+  }
+ },
+ {
+  "id": "Q4579858",
+  "en": "1981 Irian Jaya earthquake",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "1981 Irian Jaya earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -4.58,
+   "lon": 139.23
+  }
+ },
+ {
+  "id": "Q4581804",
+  "en": "1984 Northern Sumatra earthquake",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "1984 Northern Sumatra earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 0.2,
+   "lon": 98.03
+  }
+ },
+ {
+  "id": "Q4677247",
+  "en": "Action of 13 December 1964",
+  "desc": "naval action",
+  "sitelinks": 3,
+  "wiki_en": "Action of 13 December 1964",
+  "kind": [
+   "Q1261499"
+  ],
+  "coord": {
+   "lat": 1.16005556,
+   "lon": 103.74088889
+  }
+ },
+ {
+  "id": "Q4820586",
+  "en": "August 2009 Sumatra earthquake",
+  "desc": "Mentawai Islands",
+  "sitelinks": 3,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.397,
+   "lon": 99.473
+  }
+ },
+ {
+  "id": "Q4855828",
+  "en": "1987 Banyuwangi massacre",
+  "fr": "massacre de Banyuwangi de 1987",
+  "desc": "Mass stabbing in Banyuwangi Regency",
+  "sitelinks": 3,
+  "wiki_en": "1987 Banyuwangi massacre",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -1358,6 +3035,48 @@
   ]
  },
  {
+  "id": "Q5942892",
+  "en": "2004 Nabire earthquake",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "November 2004 Nabire earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -3.609,
+   "lon": 135.404
+  }
+ },
+ {
+  "id": "Q5944046",
+  "en": "1995 Kerinci earthquake",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "1995 Kerinci earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -2.045,
+   "lon": 101.436
+  }
+ },
+ {
+  "id": "Q6670042",
+  "en": "2012 Sulawesi earthquake",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "2012 Sulawesi earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.315,
+   "lon": 120.096
+  }
+ },
+ {
   "id": "Q6738826",
   "en": "Makassar Uprising",
   "desc": "skirmish between Indonesian and ex-Dutch soldiers",
@@ -1366,6 +3085,37 @@
   "kind": [
    "Q124734"
   ]
+ },
+ {
+  "id": "Q6743766",
+  "en": "Malino II Accord",
+  "ar": "اتفاق مالينو الثاني",
+  "sitelinks": 3,
+  "wiki_en": "Malino II Accord",
+  "kind": [
+   "Q625298"
+  ]
+ },
+ {
+  "id": "Q7639108",
+  "en": "Sunda Strait campaign of January 1794",
+  "desc": "1794 conflict between British and French",
+  "sitelinks": 3,
+  "wiki_en": "Sunda Strait campaign of January 1794",
+  "kind": [
+   "Q1261499"
+  ]
+ },
+ {
+  "id": "Q8194955",
+  "sitelinks": 3,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 2.433,
+   "lon": 93.21
+  }
  },
  {
   "id": "Q12504837",
@@ -1388,6 +3138,19 @@
   ]
  },
  {
+  "id": "Q15178090",
+  "en": "Action of 8 June 1945",
+  "sitelinks": 3,
+  "wiki_en": "Action of 8 June 1945",
+  "kind": [
+   "Q1261499"
+  ],
+  "coord": {
+   "lat": -1.98333333,
+   "lon": 104.93333333
+  }
+ },
+ {
   "id": "Q15631408",
   "en": "South Sulawesi Campaign",
   "ar": "حملة سولاوسي الجنوبية 1946–1947",
@@ -1397,6 +3160,49 @@
   "kind": [
    "Q831663"
   ]
+ },
+ {
+  "id": "Q17998829",
+  "en": "2000 Banggai Islands Earthquake",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "2000 Banggai Islands earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.408619,
+   "lon": 123.206363
+  }
+ },
+ {
+  "id": "Q18343591",
+  "en": "1899 Ceram earthquake",
+  "ar": "زلزال جزيرة سيرام عام 1899",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "1899 Ceram earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -3.29,
+   "lon": 128.65
+  }
+ },
+ {
+  "id": "Q19745837",
+  "en": "1926 Indonesia earthquake",
+  "desc": "Earthquakes in West Sumatra, Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "1926 Padang Panjang earthquakes",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -0.629,
+   "lon": 100.155
+  }
  },
  {
   "id": "Q19752611",
@@ -1445,6 +3251,41 @@
   ]
  },
  {
+  "id": "Q31173639",
+  "en": "February 2017 Jakarta protests",
+  "ar": "احتجاجات جاكرتا 2017",
+  "desc": "Mass protest by Islamist group in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "February 2017 Jakarta protests",
+  "kind": [
+   "Q273120"
+  ]
+ },
+ {
+  "id": "Q48382392",
+  "en": "2016–17 Jakarta protests",
+  "ar": "احتجاجات جاكرتا 2016–17",
+  "desc": "Islamic protests against Governor of Jakarta Basuki Tjahaja Purnama",
+  "sitelinks": 3,
+  "wiki_en": "2016–17 Jakarta protests",
+  "kind": [
+   "Q273120"
+  ]
+ },
+ {
+  "id": "Q59451851",
+  "en": "Nduga massacre",
+  "ar": "مجزرة ندوجا",
+  "fr": "massacre des Nduga",
+  "desc": "Mass killing in Highland Papua",
+  "sitelinks": 3,
+  "wiki_en": "Nduga massacre",
+  "kind": [
+   "Q21480300",
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q60649475",
   "en": "Invasion of Ambon",
   "desc": "Indonesian military operation against Republic of South Maluku",
@@ -1452,6 +3293,32 @@
   "wiki_en": "Invasion of Ambon",
   "kind": [
    "Q467011"
+  ]
+ },
+ {
+  "id": "Q66310380",
+  "en": "2019 Sunda Strait earthquake",
+  "desc": "7 July 2019, earthquakes in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "2019 Sunda Strait earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -7.54,
+   "lon": 104.58
+  }
+ },
+ {
+  "id": "Q85747813",
+  "en": "Bloody Paniai case",
+  "ar": "حالة بانياي الدموية",
+  "fr": "affaire Paniai sanglante",
+  "desc": "massacre",
+  "sitelinks": 3,
+  "wiki_en": "Bloody Paniai case",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -1464,6 +3331,20 @@
   ]
  },
  {
+  "id": "Q105163300",
+  "en": "1969 Sulawesi earthquake and tsunami",
+  "desc": "Earthquake off the coast of Indonesia 1969-02-23",
+  "sitelinks": 3,
+  "wiki_en": "1969 Sulawesi earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -3.201,
+   "lon": 118.904
+  }
+ },
+ {
   "id": "Q105634882",
   "en": "Fall of the Riau Islands",
   "ar": "سقوط جزر رياو",
@@ -1472,6 +3353,17 @@
   "wiki_en": "Fall of the Riau Islands",
   "kind": [
    "Q467011"
+  ]
+ },
+ {
+  "id": "Q108673191",
+  "en": "2021 Central Kalimantan floods",
+  "ar": "فيضانات كالمنتان الوسطى 2021",
+  "desc": "floods in Kalimantan, Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "2021 Central Kalimantan floods",
+  "kind": [
+   "Q8068"
   ]
  },
  {
@@ -1497,6 +3389,22 @@
   ]
  },
  {
+  "id": "Q110312117",
+  "en": "2021 Banda Sea earthquake",
+  "desc": "7.3 magnitude earthquake in Maluku, Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "2021 Banda Sea earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -7.592,
+   "lon": 127.581
+  }
+ },
+ {
   "id": "Q111575729",
   "en": "2022 Indonesian student protests",
   "desc": "2022 protests by students in Indonesia",
@@ -1505,6 +3413,38 @@
   "kind": [
    "Q175331"
   ]
+ },
+ {
+  "id": "Q111942431",
+  "en": "1998 North Maluku earthquake",
+  "ar": "زلزال مالوكو الشمالية 1998",
+  "desc": "earthquake in North Maluku, Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "1998 North Maluku earthquake",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -1.89,
+   "lon": 124.86
+  }
+ },
+ {
+  "id": "Q116265507",
+  "en": "Biak massacre",
+  "fr": "massacre de Biak",
+  "desc": "1998 massacre in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Biak massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": -8.5875,
+   "lon": 125.342
+  }
  },
  {
   "id": "Q116731613",
@@ -1521,6 +3461,16 @@
   }
  },
  {
+  "id": "Q116885825",
+  "en": "2023 Wamena riot",
+  "desc": "a riot in Wamena, Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "2023 Wamena riot",
+  "kind": [
+   "Q124757"
+  ]
+ },
+ {
   "id": "Q122611123",
   "en": "Kiwirok bombings",
   "desc": "Bombings against civilians in Indonesia",
@@ -1528,6 +3478,27 @@
   "wiki_en": "Kiwirok bombings",
   "kind": [
    "Q180684"
+  ]
+ },
+ {
+  "id": "Q124043932",
+  "en": "2023 Anti Rohingya Protest",
+  "ar": "احتجاج باندا آتشيه المناهض للروهينغا 2023",
+  "desc": "2023 protest by students in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "2023 Banda Aceh anti-Rohingya protest",
+  "kind": [
+   "Q273120"
+  ]
+ },
+ {
+  "id": "Q125727561",
+  "en": "2024 Sumatra flash floods",
+  "desc": "Indonesian natural disaster",
+  "sitelinks": 3,
+  "wiki_en": "2024 Sumatra flash floods",
+  "kind": [
+   "Q8068"
   ]
  },
  {
@@ -1581,6 +3552,16 @@
   ]
  },
  {
+  "id": "Q132970189",
+  "en": "2025 Jakarta floods",
+  "desc": "natural disaster in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "2025 Jakarta floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
   "id": "Q133521490",
   "en": "Fall of Jayakarta",
   "desc": "1619 battle",
@@ -1602,6 +3583,17 @@
   ]
  },
  {
+  "id": "Q135416124",
+  "en": "Yahukimo massacre (2025)",
+  "fr": "massacre de Yahukimo (2025)",
+  "desc": "Massacre in Indonesia",
+  "sitelinks": 3,
+  "wiki_en": "Yahukimo massacre (2025)",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q135703781",
   "en": "Malay-Acehnese conflicts",
   "desc": "1528–1629 conflict",
@@ -1610,6 +3602,22 @@
   "kind": [
    "Q180684"
   ]
+ },
+ {
+  "id": "Q138023785",
+  "en": "2026 Pacitan earthquake",
+  "desc": "earthquake in Java, Indonesia 2026",
+  "sitelinks": 3,
+  "wiki_en": "2026 Pacitan earthquake",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -8.787,
+   "lon": 111.226
+  }
  },
  {
   "id": "Q141902100",
@@ -1624,6 +3632,36 @@
   ]
  },
  {
+  "id": "Q4872189",
+  "en": "Battle of Duyon River",
+  "desc": "1629 naval battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Duyon River",
+  "kind": [
+   "Q1261499"
+  ]
+ },
+ {
+  "id": "Q119883763",
+  "en": "Battle of Perlis River",
+  "desc": "military action in Malaya in the 1540s",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Perlis River",
+  "kind": [
+   "Q1261499"
+  ]
+ },
+ {
+  "id": "Q120142816",
+  "en": "Battle of Formoso River",
+  "desc": "1615 naval battle between Aceh and Portugal in the Malay peninsula",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Formoso River",
+  "kind": [
+   "Q1261499"
+  ]
+ },
+ {
   "id": "Q148574",
   "en": "Operation fence of legs",
   "fr": "Fence des jambes",
@@ -1631,6 +3669,39 @@
   "sitelinks": 2,
   "kind": [
    "Q645883"
+  ]
+ },
+ {
+  "id": "Q4165194",
+  "en": "2006 Banda Sea earthquake",
+  "ar": "زلزال بحر باندا 2006",
+  "fr": "séisme de 2006 en mer de Banda",
+  "sitelinks": 2,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -5.473,
+   "lon": 128.131
+  }
+ },
+ {
+  "id": "Q4261317",
+  "sitelinks": 2,
+  "kind": [
+   "Q124757"
+  ]
+ },
+ {
+  "id": "Q4677282",
+  "en": "Action of 18 October 1806",
+  "desc": "Minor naval engagement during the French Revolutionary Wars",
+  "sitelinks": 2,
+  "wiki_en": "Action of 18 October 1806",
+  "kind": [
+   "Q1261499"
   ]
  },
  {
@@ -1644,6 +3715,20 @@
   ]
  },
  {
+  "id": "Q5942566",
+  "en": "1979 Yapen earthquake",
+  "desc": "earthquake in Papua Province, Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "1979 Yapen earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.679,
+   "lon": 136.94
+  }
+ },
+ {
   "id": "Q7096742",
   "en": "Operation Alpha 29",
   "desc": "Indonesian military operation",
@@ -1654,6 +3739,43 @@
   ]
  },
  {
+  "id": "Q7685327",
+  "en": "Tarakan riot",
+  "desc": "2010 ethnic riot",
+  "sitelinks": 2,
+  "wiki_en": "2010 Tarakan riot",
+  "kind": [
+   "Q124757"
+  ]
+ },
+ {
+  "id": "Q10845932",
+  "en": "2013 Tolikara earthquake",
+  "fr": "Séisme de 2013 en Papouasie",
+  "sitelinks": 2,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -3.517,
+   "lon": 138.476
+  }
+ },
+ {
+  "id": "Q11313270",
+  "en": "Aceh earthquake January 2013",
+  "ar": "زلزال آتشيه يناير 2013",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 2,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 4.927,
+   "lon": 95.907
+  }
+ },
+ {
   "id": "Q12474592",
   "en": "Liquidity Aid of Bank Indonesia",
   "sitelinks": 2,
@@ -1662,6 +3784,45 @@
    "Q189539",
    "Q1190554"
   ]
+ },
+ {
+  "id": "Q12483789",
+  "en": "2007 Java earthquake",
+  "sitelinks": 2,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -5.859,
+   "lon": 107.419
+  }
+ },
+ {
+  "id": "Q12483792",
+  "en": "2005 Banda Sea earthquake",
+  "sitelinks": 2,
+  "wiki_en": "2005 Banda Sea earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -6.527,
+   "lon": 129.933
+  }
+ },
+ {
+  "id": "Q12483805",
+  "en": "1996 Sulawesi earthquake",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "1996 Sulawesi earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -0.729,
+   "lon": 119.931
+  }
  },
  {
   "id": "Q12504786",
@@ -1689,6 +3850,21 @@
   "kind": [
    "Q1190554"
   ]
+ },
+ {
+  "id": "Q16868830",
+  "en": "1931 Southwest Sumatra earthquake",
+  "ar": "زلزال جنوب غرب سومطرة عام 1931",
+  "desc": "Earthquake in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "1931 Southwest Sumatra earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -5.18,
+   "lon": 102.51
+  }
  },
  {
   "id": "Q18326286",
@@ -1747,6 +3923,16 @@
   ]
  },
  {
+  "id": "Q23582995",
+  "en": "Semilir Eruption",
+  "desc": "major volcanic event",
+  "sitelinks": 2,
+  "wiki_en": "Semilir eruption",
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
   "id": "Q28709674",
   "en": "Dutch military actions in Borneo",
   "sitelinks": 2,
@@ -1772,6 +3958,31 @@
   "kind": [
    "Q645883"
   ]
+ },
+ {
+  "id": "Q56399388",
+  "sitelinks": 2,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -0.99,
+   "lon": 100.62
+  }
+ },
+ {
+  "id": "Q63108957",
+  "en": "2019 Banggai Islands earthquake",
+  "ar": "زلزال إندونيسيا 2019",
+  "desc": "earthquake occurred on April 12, 2019 in the Banggai Islands, Indonesia",
+  "sitelinks": 2,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.9,
+   "lon": 122.54
+  }
  },
  {
   "id": "Q65208454",
@@ -1812,6 +4023,15 @@
   ]
  },
  {
+  "id": "Q100588081",
+  "en": "Banda Massacre",
+  "fr": "massacre de Banda",
+  "sitelinks": 2,
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q105973510",
   "en": "Zahro Express disaster",
   "desc": "2017 ferry disaster in Indonesia",
@@ -1826,6 +4046,15 @@
   }
  },
  {
+  "id": "Q106223254",
+  "en": "Javanese Script Congress",
+  "desc": "a meeting that held to discuss Javanese script and its development",
+  "sitelinks": 2,
+  "kind": [
+   "Q2495862"
+  ]
+ },
+ {
   "id": "Q106390605",
   "en": "Operation Nemangkawi",
   "desc": "2018 Indonesian anti-seperatist operation",
@@ -1834,6 +4063,20 @@
   "kind": [
    "Q645883"
   ]
+ },
+ {
+  "id": "Q106947426",
+  "en": "2021 May East Java earthquake",
+  "ar": "زلزال جاوة الشرقية مايو 2021",
+  "desc": "5.9 Mw earthquake in Blitar, East Java",
+  "sitelinks": 2,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.63,
+   "lon": 112.34
+  }
  },
  {
   "id": "Q109110101",
@@ -1846,6 +4089,20 @@
   ]
  },
  {
+  "id": "Q111950903",
+  "en": "1933 Sumatra earthquake",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "1933 Sumatra earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -5.18,
+   "lon": 104.83
+  }
+ },
+ {
   "id": "Q112665913",
   "en": "Storming of Pleret",
   "desc": "1826 battle during the Java War",
@@ -1853,6 +4110,16 @@
   "wiki_en": "Storming of Pleret",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q115839558",
+  "en": "Battle of the Malacca Strait",
+  "desc": "1714 naval battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of the Malacca Strait (1714)",
+  "kind": [
+   "Q1261499"
   ]
  },
  {
@@ -1876,6 +4143,15 @@
   ]
  },
  {
+  "id": "Q116265791",
+  "en": "Indonesian Criminal Code Protest",
+  "sitelinks": 2,
+  "wiki_en": "2022 Indonesian penal code protest",
+  "kind": [
+   "Q273120"
+  ]
+ },
+ {
   "id": "Q117350122",
   "en": "Capture of Amboina",
   "ar": "الاستيلاء على أمبونا",
@@ -1894,6 +4170,40 @@
   "wiki_en": "Attack on Bintan (1521)",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q119716879",
+  "en": "1909 Kerinci earthquake",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "1909 Kerinci earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -2,
+   "lon": 101
+  }
+ },
+ {
+  "id": "Q120023845",
+  "en": "Battle of Aceh",
+  "desc": "1528 Portuguese engagement in 16th century against Aceh Sultanate",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Aceh (1528)",
+  "kind": [
+   "Q1261499"
+  ]
+ },
+ {
+  "id": "Q120682654",
+  "en": "Conquest of Sunda Kelapa",
+  "desc": "1527 conquest",
+  "sitelinks": 2,
+  "wiki_en": "Conquest of Sunda Kelapa",
+  "kind": [
+   "Q1361229"
   ]
  },
  {
@@ -2155,6 +4465,48 @@
   ]
  },
  {
+  "id": "Q134384553",
+  "en": "Sambas expeditions",
+  "desc": "1812–1813 military expeditions",
+  "sitelinks": 2,
+  "wiki_en": "Sambas expeditions",
+  "kind": [
+   "Q1384277"
+  ],
+  "coord": {
+   "lat": 1.3616666666666666,
+   "lon": 109.315
+  }
+ },
+ {
+  "id": "Q134503324",
+  "en": "2002 West Papua earthquake",
+  "desc": "earthquake in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "2002 West Papua earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.757,
+   "lon": 134.297
+  }
+ },
+ {
+  "id": "Q134522823",
+  "en": "Buleleng expedition",
+  "desc": "1814 military expedition",
+  "sitelinks": 2,
+  "wiki_en": "Buleleng expedition",
+  "kind": [
+   "Q1384277"
+  ],
+  "coord": {
+   "lat": -8.1266,
+   "lon": 115.0969
+  }
+ },
+ {
   "id": "Q134539643",
   "en": "Jayakatwang Rebellion",
   "desc": "1292 rebellion",
@@ -2235,6 +4587,64 @@
   }
  },
  {
+  "id": "Q135416108",
+  "en": "Yahukimo massacre (2023)",
+  "fr": "massacre de Yahukimo (2023)",
+  "sitelinks": 2,
+  "wiki_en": "Yahukimo massacre (2023)",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q135772997",
+  "en": "British expedition to Makassar",
+  "desc": "1814 military expedition",
+  "sitelinks": 2,
+  "wiki_en": "British expedition to Makassar",
+  "kind": [
+   "Q1384277"
+  ],
+  "coord": {
+   "lat": -5.1308,
+   "lon": 119.4215
+  }
+ },
+ {
+  "id": "Q135775281",
+  "en": "2025 Pati demonstrations",
+  "desc": "protest on government of Pati's policy on August 2025",
+  "sitelinks": 2,
+  "wiki_en": "2025 Pati demonstrations",
+  "kind": [
+   "Q273120"
+  ]
+ },
+ {
+  "id": "Q136309666",
+  "en": "2025 UNISBA and UNPAS campus clashes",
+  "sitelinks": 2,
+  "wiki_en": "2025 UNISBA and UNPAS campus clashes",
+  "kind": [
+   "Q124757",
+   "Q273120"
+  ]
+ },
+ {
+  "id": "Q136457406",
+  "en": "2025 East Java earthquake",
+  "desc": "2025 earthquake in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "2025 East Java earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -7.24,
+   "lon": 114.17
+  }
+ },
+ {
   "id": "Q136763011",
   "en": "Attack on Soanggama",
   "desc": "2025 military operation",
@@ -2257,6 +4667,29 @@
   "wiki_en": "Indonesian invasion of South Maluku",
   "kind": [
    "Q467011"
+  ]
+ },
+ {
+  "id": "Q136911182",
+  "en": "Mount Semeru 2025 eruption",
+  "desc": "volcano eruption in Indonesia",
+  "sitelinks": 2,
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": -8.104650484665118,
+   "lon": 112.92339205225785
+  }
+ },
+ {
+  "id": "Q137703924",
+  "en": "Sanggau Ledo riots",
+  "desc": "1997 ethnic violence in Indonesia",
+  "sitelinks": 2,
+  "wiki_en": "Sanggau Ledo riots",
+  "kind": [
+   "Q124757"
   ]
  },
  {
@@ -2295,6 +4728,16 @@
   }
  },
  {
+  "id": "Q139503187",
+  "en": "2026 East Kalimantan protests",
+  "desc": "demonstrations against the Governor of East Kalimantan, Indonesia on 21 April 2026",
+  "sitelinks": 2,
+  "wiki_en": "2026 East Kalimantan protests",
+  "kind": [
+   "Q273120"
+  ]
+ },
+ {
   "id": "Q140603099",
   "en": "Ra Kuti uprising",
   "desc": "1319 rebellion",
@@ -2312,6 +4755,16 @@
   "kind": [
    "Q175331",
    "Q273120"
+  ]
+ },
+ {
+  "id": "Q118966480",
+  "en": "Acehnese conquest of Perak",
+  "desc": "1620 conquest",
+  "sitelinks": 2,
+  "wiki_en": "Acehnese conquest of Perak",
+  "kind": [
+   "Q1361229"
   ]
  },
  {
@@ -2346,13 +4799,403 @@
   ]
  },
  {
-  "id": "Q1648564",
-  "en": "Japanese invasion of Southeast Asia",
-  "desc": "pacific war",
+  "id": "Q2737564",
+  "en": "2011 Sulawesi earthquake",
+  "desc": "earthquake",
   "sitelinks": 1,
   "kind": [
-   "Q467011"
-  ]
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -4.586,
+   "lon": 122.771
+  }
+ },
+ {
+  "id": "Q4191070",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -9.378,
+   "lon": 114.628
+  }
+ },
+ {
+  "id": "Q5881288",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 0.102,
+   "lon": 101.468
+  }
+ },
+ {
+  "id": "Q5888970",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -5.412,
+   "lon": 102.557
+  }
+ },
+ {
+  "id": "Q5889371",
+  "fr": "séisme de 1913 aux Îles Talaud",
+  "desc": "earthquake struck the Talaud Islands, Indonesia on March 14, 1913",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 4.5,
+   "lon": 126.5
+  }
+ },
+ {
+  "id": "Q5900783",
+  "fr": "séisme de 1909 à Sumatra",
+  "desc": "earthquake struck west central Sumatra, Indonesia on June 3, 1909",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -2,
+   "lon": 101
+  }
+ },
+ {
+  "id": "Q5905817",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 5.57,
+   "lon": 95.374
+  }
+ },
+ {
+  "id": "Q5908840",
+  "fr": "séisme de 1914 à Sumatra",
+  "desc": "earthquake struck off the southwestern coast of Sumatra, Indonesia on June 25, 1914",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -4.012,
+   "lon": 101.638
+  }
+ },
+ {
+  "id": "Q5914473",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -7,
+   "lon": 116
+  }
+ },
+ {
+  "id": "Q5926145",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -0.557,
+   "lon": 118.881
+  }
+ },
+ {
+  "id": "Q5929202",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -5.226,
+   "lon": 104.596
+  }
+ },
+ {
+  "id": "Q5930609",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 5.316,
+   "lon": 94.719
+  }
+ },
+ {
+  "id": "Q5932361",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 5.121,
+   "lon": 96.286
+  }
+ },
+ {
+  "id": "Q5934170",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 0.493,
+   "lon": 125.805
+  }
+ },
+ {
+  "id": "Q5934926",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.965,
+   "lon": 113.017
+  }
+ },
+ {
+  "id": "Q5940490",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 5.723,
+   "lon": 94.722
+  }
+ },
+ {
+  "id": "Q5941422",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -4.517,
+   "lon": 139.918
+  }
+ },
+ {
+  "id": "Q5941680",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 2.768,
+   "lon": 95.964
+  }
+ },
+ {
+  "id": "Q5941710",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -7.656,
+   "lon": 108.252
+  }
+ },
+ {
+  "id": "Q5941718",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 5.293,
+   "lon": 123.337
+  }
+ },
+ {
+  "id": "Q5941736",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -3.615,
+   "lon": 135.538
+  }
+ },
+ {
+  "id": "Q5941820",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.31,
+   "lon": 115.788
+  }
+ },
+ {
+  "id": "Q5941930",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -4.13,
+   "lon": 136.049
+  }
+ },
+ {
+  "id": "Q5942179",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.207,
+   "lon": 115.949
+  }
+ },
+ {
+  "id": "Q5942334",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 1.065,
+   "lon": 126.282
+  }
+ },
+ {
+  "id": "Q5942358",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -3.776,
+   "lon": 119.727
+  }
+ },
+ {
+  "id": "Q5942587",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 1.186,
+   "lon": 122.857
+  }
+ },
+ {
+  "id": "Q5943251",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.247,
+   "lon": 124.155
+  }
+ },
+ {
+  "id": "Q5943603",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -2.071,
+   "lon": 124.891
+  }
+ },
+ {
+  "id": "Q5943726",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 0.729,
+   "lon": 119.931
+  }
+ },
+ {
+  "id": "Q5944221",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.105,
+   "lon": 123.573
+  }
+ },
+ {
+  "id": "Q5944606",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.757,
+   "lon": 134.297
+  }
+ },
+ {
+  "id": "Q6310536",
+  "en": "July 2006 Sulawesi earthquake",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -0.415,
+   "lon": 123.177
+  }
+ },
+ {
+  "id": "Q6546954",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -6.985,
+   "lon": 112.054
+  }
+ },
+ {
+  "id": "Q6547204",
+  "desc": "earthquake struck off the northern coast of Papua, Indonesia on May 26, 1914",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.829,
+   "lon": 136.943
+  }
  },
  {
   "id": "Q11309686",
@@ -2364,10 +5207,55 @@
   ]
  },
  {
+  "id": "Q12483796",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.75,
+   "lon": 116.08
+  }
+ },
+ {
+  "id": "Q12483799",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ]
+ },
+ {
+  "id": "Q12483801",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 1.44,
+   "lon": 119.25
+  }
+ },
+ {
+  "id": "Q12483806",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ]
+ },
+ {
   "id": "Q12504543",
   "sitelinks": 1,
   "kind": [
    "Q1190554"
+  ]
+ },
+ {
+  "id": "Q16825552",
+  "en": "Capture of East India Company ship Nautilus",
+  "sitelinks": 1,
+  "wiki_en": "Capture of East India Company ship Nautilus",
+  "kind": [
+   "Q1261499"
   ]
  },
  {
@@ -2394,6 +5282,36 @@
   ]
  },
  {
+  "id": "Q19725887",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 1.83,
+   "lon": 99.09
+  }
+ },
+ {
+  "id": "Q19730590",
+  "fr": "massacre de Westerling",
+  "sitelinks": 1,
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q19751813",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.43,
+   "lon": 116.04
+  }
+ },
+ {
   "id": "Q19752061",
   "en": "Jazz Gunung",
   "desc": "Indonesian jazz event/festival",
@@ -2401,6 +5319,14 @@
   "kind": [
    "Q1656682",
    "Q27148732"
+  ]
+ },
+ {
+  "id": "Q20683545",
+  "en": "Tolikara riot",
+  "sitelinks": 1,
+  "kind": [
+   "Q124757"
   ]
  },
  {
@@ -2432,6 +5358,18 @@
   ]
  },
  {
+  "id": "Q25470151",
+  "en": "2015 Sorong Earthquake",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -0.59,
+   "lon": 131.27
+  }
+ },
+ {
   "id": "Q28219572",
   "en": "Demak–Majapahit conflicts",
   "desc": "1478 conflict in Java",
@@ -2461,6 +5399,19 @@
   ]
  },
  {
+  "id": "Q42264939",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -3.794,
+   "lon": 101.6
+  }
+ },
+ {
   "id": "Q56391616",
   "sitelinks": 1,
   "kind": [
@@ -2478,6 +5429,140 @@
   ]
  },
  {
+  "id": "Q56392158",
+  "fr": "massacre de Purwodadi",
+  "sitelinks": 1,
+  "kind": [
+   "Q3199915",
+   "Q1262732"
+  ]
+ },
+ {
+  "id": "Q56393874",
+  "fr": "massacre de  Solo du Bengawan en 1825",
+  "sitelinks": 1,
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q56394138",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -7.21,
+   "lon": 109.65
+  }
+ },
+ {
+  "id": "Q56394347",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -2.87,
+   "lon": 138.53
+  }
+ },
+ {
+  "id": "Q57009278",
+  "sitelinks": 1,
+  "kind": [
+   "Q2495862"
+  ]
+ },
+ {
+  "id": "Q60317737",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -7.217,
+   "lon": 128.723
+  }
+ },
+ {
+  "id": "Q60327381",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -4.054,
+   "lon": 101.096
+  }
+ },
+ {
+  "id": "Q60329509",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 1.239,
+   "lon": 126.213
+  }
+ },
+ {
+  "id": "Q60389590",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -4.963,
+   "lon": 133.76
+  }
+ },
+ {
+  "id": "Q60673438",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -7.907,
+   "lon": 107.879
+  }
+ },
+ {
+  "id": "Q60681612",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 4.64,
+   "lon": 96.832
+  }
+ },
+ {
+  "id": "Q61009190",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -1.461,
+   "lon": 119.35
+  }
+ },
+ {
+  "id": "Q63433950",
+  "en": "Laha Massacre",
+  "fr": "massacre de Laha",
+  "desc": "Massacre",
+  "sitelinks": 1,
+  "kind": [
+   "Q3199915",
+   "Q135010"
+  ]
+ },
+ {
   "id": "Q64796945",
   "en": "Battle of Celebes",
   "desc": "1942 battle",
@@ -2487,11 +5572,57 @@
   ]
  },
  {
+  "id": "Q65204739",
+  "en": "2019 Banda Sea earthquake",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -6.51,
+   "lon": 129.27
+  }
+ },
+ {
+  "id": "Q94579933",
+  "en": "1979 Dieng eruption",
+  "desc": "volcanic eruption in Indonesia",
+  "sitelinks": 1,
+  "wiki_en": "1979 eruption of Sinila crater",
+  "kind": [
+   "Q7692360",
+   "Q8065"
+  ]
+ },
+ {
+  "id": "Q97241522",
+  "en": "2022 Haruku Island riot",
+  "desc": "2022 riot in Maluku, Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q124757"
+  ],
+  "coord": {
+   "lat": -3.5666666666666664,
+   "lon": 128.48333333333332
+  }
+ },
+ {
   "id": "Q97435579",
   "en": "Operation T",
   "sitelinks": 1,
   "kind": [
    "Q467011"
+  ]
+ },
+ {
+  "id": "Q104854264",
+  "en": "2020 Indonesia and Malaysia floods",
+  "desc": "flash floods in Medan, December",
+  "sitelinks": 1,
+  "wiki_en": "2020 Indonesia and Malaysia floods",
+  "kind": [
+   "Q8068"
   ]
  },
  {
@@ -2514,6 +5645,17 @@
   ]
  },
  {
+  "id": "Q108030188",
+  "en": "Balikpapan massacre",
+  "fr": "massacre de Balikpapan",
+  "desc": "mass murder in 1942",
+  "sitelinks": 1,
+  "wiki_en": "Balikpapan massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q108083917",
   "en": "First inauguration of Suharto",
   "desc": "swearing in of Indonesian president",
@@ -2524,11 +5666,46 @@
   ]
  },
  {
+  "id": "Q108393395",
+  "en": "2021 North Sulawesi earthquake",
+  "desc": "7.1 magnitude earthquake in Philippines sea",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 4.9800053,
+   "lon": 127.3778113
+  }
+ },
+ {
   "id": "Q109432680",
   "sitelinks": 1,
   "kind": [
    "Q178561"
   ]
+ },
+ {
+  "id": "Q109438601",
+  "fr": "massacre de Palembang",
+  "sitelinks": 1,
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q109439007",
+  "en": "2020 South Pagai earthquake",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -3.3099946,
+   "lon": 100.3178113
+  }
  },
  {
   "id": "Q109440974",
@@ -2554,6 +5731,21 @@
   ]
  },
  {
+  "id": "Q110554450",
+  "en": "Banten earthquake 2022",
+  "desc": "6.6 magnitude earthquake in Sunda Strait",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -6.845,
+   "lon": 105.555
+  }
+ },
+ {
   "id": "Q110897328",
   "en": "Wadas conflict",
   "desc": "2018–present conflict in Indonesia",
@@ -2564,6 +5756,107 @@
   "coord": {
    "lat": -7.6249,
    "lon": 110.0839
+  }
+ },
+ {
+  "id": "Q111169973",
+  "en": "1843 Nias earthquake",
+  "desc": "1843 earthquake and tsunami in Indonesia",
+  "sitelinks": 1,
+  "wiki_en": "1843 Nias earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 1.5,
+   "lon": 98
+  }
+ },
+ {
+  "id": "Q113596584",
+  "en": "2020 Mount Sinabung eruption",
+  "desc": "Volcanic eruption in Indonesia (2020)",
+  "sitelinks": 1,
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": 0,
+   "lon": 102
+  }
+ },
+ {
+  "id": "Q113685871",
+  "en": "February 2004 Nabire earthquakes",
+  "desc": "earthquakes affecting Indonesia",
+  "sitelinks": 1,
+  "wiki_en": "February 2004 Nabire earthquakes",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -3.643,
+   "lon": 135.524
+  }
+ },
+ {
+  "id": "Q114796983",
+  "en": "2016 South Kalimantan earthquake",
+  "desc": "earthquake in Tabalong, South Kalimantan",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -1.94,
+   "lon": 115.46
+  }
+ },
+ {
+  "id": "Q115187498",
+  "en": "2021 Central Sulawesi earthquake",
+  "desc": "earthquake in Tojo Una-Una",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": -0.73,
+   "lon": 121.92
+  }
+ },
+ {
+  "id": "Q115196219",
+  "en": "2020 Banda Sea earthquake",
+  "desc": "earthquake in Larantuka, East Nusa Tenggara",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -6.88,
+   "lon": 123.55
+  }
+ },
+ {
+  "id": "Q115196727",
+  "en": "2020 August Bengkulu eartquake",
+  "desc": "earthquake in Bengkulu, Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": -4.5,
+   "lon": 100.91
   }
  },
  {
@@ -2586,12 +5879,113 @@
   ]
  },
  {
+  "id": "Q120719134",
+  "en": "Terremoto de Bali de 1815",
+  "desc": "Terremoto en Indonesia en 1815",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ]
+ },
+ {
+  "id": "Q120776086",
+  "en": "Attack on Jailolo",
+  "desc": "battle in Jailolo, 16th century",
+  "sitelinks": 1,
+  "wiki_en": "Attack on Jailolo",
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
   "id": "Q121090955",
   "en": "Battle of Tidore",
   "sitelinks": 1,
   "wiki_en": "Battle of Tidore",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q122618443",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -8.378,
+   "lon": 125.127
+  }
+ },
+ {
+  "id": "Q123944247",
+  "en": "1979 eruption of Mount Marapi",
+  "desc": "volcanic eruption in West Sumatra, Indonesia",
+  "sitelinks": 1,
+  "wiki_en": "1979 eruption of Mount Marapi",
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": -0.38,
+   "lon": 100.4742
+  }
+ },
+ {
+  "id": "Q125565162",
+  "en": "2020 North Luwu flash flood",
+  "desc": "flash floods in Indonesia",
+  "sitelinks": 1,
+  "wiki_en": "2020 North Luwu flash flood",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q127375335",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ]
+ },
+ {
+  "id": "Q127868094",
+  "en": "Ternate expedition",
+  "desc": "1585 military expedition",
+  "sitelinks": 1,
+  "wiki_en": "Ternate expedition (1585)",
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q127868095",
+  "en": "Ternate expedition",
+  "desc": "1603 military expedition",
+  "sitelinks": 1,
+  "wiki_en": "Ternate expedition (1603)",
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q127868159",
+  "en": "Ternate expedition",
+  "desc": "1582 military expedition",
+  "sitelinks": 1,
+  "wiki_en": "Ternate expedition (1582)",
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q130198485",
+  "en": "Battle of Jambi",
+  "desc": "1630 naval battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Jambi",
+  "kind": [
+   "Q1261499"
   ]
  },
  {
@@ -2602,6 +5996,16 @@
   "wiki_en": "Battle of Maguwo",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q130520222",
+  "en": "Spanish conquest of the Moluccas",
+  "desc": "1606 conquest",
+  "sitelinks": 1,
+  "wiki_en": "Spanish conquest of the Moluccas",
+  "kind": [
+   "Q1361229"
   ]
  },
  {
@@ -2625,6 +6029,15 @@
   ]
  },
  {
+  "id": "Q131405714",
+  "en": "Majapahit conquest of Pasai",
+  "desc": "1349–1350 conquest",
+  "sitelinks": 1,
+  "kind": [
+   "Q1361229"
+  ]
+ },
+ {
   "id": "Q131598182",
   "en": "Majapahit–Sundanese conflicts",
   "desc": "series of conflicts between Majapahit and Sundanese kingdoms",
@@ -2632,6 +6045,23 @@
   "wiki_en": "Majapahit–Sundanese conflicts",
   "kind": [
    "Q180684"
+  ]
+ },
+ {
+  "id": "Q131607928",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ]
+ },
+ {
+  "id": "Q131686861",
+  "en": "Battle of Pulo Buton",
+  "desc": "1606 naval battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Pulo Buton",
+  "kind": [
+   "Q1261499"
   ]
  },
  {
@@ -2672,6 +6102,30 @@
   ]
  },
  {
+  "id": "Q133896573",
+  "en": "Expedition to Riau",
+  "desc": "c. 15th-century military expedition",
+  "sitelinks": 1,
+  "wiki_en": "Assault of Riau",
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q134522790",
+  "en": "British expedition to Palembang",
+  "desc": "1812 military expedition",
+  "sitelinks": 1,
+  "wiki_en": "British expedition to Palembang",
+  "kind": [
+   "Q1384277"
+  ],
+  "coord": {
+   "lat": -2.9923,
+   "lon": 104.7597
+  }
+ },
+ {
   "id": "Q135180898",
   "sitelinks": 1,
   "kind": [
@@ -2696,6 +6150,15 @@
   "sitelinks": 1,
   "kind": [
    "Q1190554"
+  ]
+ },
+ {
+  "id": "Q136213515",
+  "en": "Battle of Malacca",
+  "desc": "1513 naval battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q1261499"
   ]
  },
  {
@@ -2739,6 +6202,17 @@
   }
  },
  {
+  "id": "Q137258551",
+  "en": "Palembang Massacre",
+  "fr": "massacre de Palembang",
+  "desc": "1811 massacre",
+  "sitelinks": 1,
+  "wiki_en": "Palembang Massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q137527932",
   "sitelinks": 1,
   "kind": [
@@ -2758,6 +6232,25 @@
    "lat": -7.2724351,
    "lon": 112.663976
   }
+ },
+ {
+  "id": "Q137718384",
+  "en": "Gamrange expedition",
+  "desc": "1783 military expedition",
+  "sitelinks": 1,
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q137863997",
+  "en": "Purwakarta Chinese riot",
+  "desc": "1832 riot",
+  "sitelinks": 1,
+  "wiki_en": "Purwakarta Chinese riot",
+  "kind": [
+   "Q124757"
+  ]
  },
  {
   "id": "Q138781773",
@@ -2800,6 +6293,44 @@
   "coord": {
    "lat": 0.935,
    "lon": 104.4475
+  }
+ },
+ {
+  "id": "Q141325065",
+  "en": "2026 eruptions of Mount Anak Krakatoa",
+  "desc": "eruption in Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q7692360"
+  ],
+  "coord": {
+   "lat": -6.097918888888889,
+   "lon": 105.42636388888889
+  }
+ },
+ {
+  "id": "Q142089402",
+  "en": "2025 South Kalimantan earthquake",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -4.63,
+   "lon": 114.77
+  }
+ },
+ {
+  "id": "Q142386402",
+  "en": "2026 Kendari riot",
+  "desc": "incident in Southeast Sulawesi, Indonesia",
+  "sitelinks": 1,
+  "kind": [
+   "Q124757"
+  ],
+  "coord": {
+   "lat": -4,
+   "lon": 122.51666666666667
   }
  },
  {
@@ -2850,6 +6381,37 @@
   ]
  },
  {
+  "id": "Q60328629",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -2.329,
+   "lon": 136.484
+  }
+ },
+ {
+  "id": "Q60390918",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": -2.958,
+   "lon": 100.372
+  }
+ },
+ {
+  "id": "Q100156147",
+  "en": "Expedition to South-Celebes",
+  "desc": "1905 military expedition to modern day South Sulawesi",
+  "sitelinks": 0,
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
   "id": "Q105578528",
   "en": "Batak War",
   "fr": "guerre Batak",
@@ -2858,6 +6420,299 @@
   "kind": [
    "Q198"
   ]
+ },
+ {
+  "id": "Q112507422",
+  "en": "Kairatu earthquake",
+  "ar": "زلزال كايراتو",
+  "desc": "The earthquake that occurred in Maluku on September 26 2019",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 3.26,
+   "lon": 128.34
+  }
+ },
+ {
+  "id": "Q112507423",
+  "en": "Majene Earthquake",
+  "ar": "زلزال ماجيني",
+  "desc": "Earthquake in Majene",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 2.75,
+   "lon": 118.5
+  }
+ },
+ {
+  "id": "Q112507425",
+  "en": "Mamuju Earthquake",
+  "ar": "زلزال ماموجو",
+  "desc": "Earthquake in Mamuju",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 2.74,
+   "lon": 118.54
+  }
+ },
+ {
+  "id": "Q112507427",
+  "en": "Arfak Mountains Earthquake",
+  "ar": "زلزال جبال عرفك",
+  "desc": "Earthquake in Arfak Mountains",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 0.76,
+   "lon": 133.81
+  }
+ },
+ {
+  "id": "Q112507430",
+  "en": "Bolaang Earthquake (2022)",
+  "ar": "زلزال بولانج",
+  "desc": "Magnitude 6 Earthquake in Indonesia, 2022",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 0.08,
+   "lon": 123.7
+  }
+ },
+ {
+  "id": "Q112507433",
+  "desc": "earthquake",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 8.17,
+   "lon": 117.31
+  }
+ },
+ {
+  "id": "Q112507436",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 0.82,
+   "lon": 119.96
+  }
+ },
+ {
+  "id": "Q112507438",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 8.66,
+   "lon": 118.39
+  }
+ },
+ {
+  "id": "Q112507440",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 3.65,
+   "lon": 128.16
+  }
+ },
+ {
+  "id": "Q112507442",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 3.43,
+   "lon": 128.83
+  }
+ },
+ {
+  "id": "Q112507446",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 2.12,
+   "lon": 120.55
+  }
+ },
+ {
+  "id": "Q112507450",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 8.31,
+   "lon": 120.58
+  }
+ },
+ {
+  "id": "Q112507454",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 1.66,
+   "lon": 99.18
+  }
+ },
+ {
+  "id": "Q112507456",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 1.11,
+   "lon": 127.18
+  }
+ },
+ {
+  "id": "Q112507457",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 6.18,
+   "lon": 104.11
+  }
+ },
+ {
+  "id": "Q112507459",
+  "en": "Gayo Lues Earthquake",
+  "ar": "زلزال جايو لويس",
+  "desc": "Earthquake in Gayo Lues",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 3.86,
+   "lon": 97.33
+  }
+ },
+ {
+  "id": "Q112507462",
+  "en": "Painan Earthquake",
+  "ar": "زلزال بينان",
+  "desc": "Earthquake in Painan",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 1.75,
+   "lon": 100.29
+  }
+ },
+ {
+  "id": "Q112587756",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 7.06,
+   "lon": 120.97
+  }
+ },
+ {
+  "id": "Q112593114",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 4.68,
+   "lon": 123.32
+  }
+ },
+ {
+  "id": "Q112593150",
+  "en": "Nabire Earthquake",
+  "ar": "زلزال نابير",
+  "fr": "séisme en Indonésie",
+  "desc": "Earthquake in Nabire",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 2.74,
+   "lon": 135.88
+  }
+ },
+ {
+  "id": "Q112608448",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 8.67,
+   "lon": 111.42
+  }
  },
  {
   "id": "Q116973115",
@@ -2921,6 +6776,19 @@
   ]
  },
  {
+  "id": "Q137782040",
+  "en": "2026 Talaud Islands earthquake",
+  "desc": "major earthquake that struck Talaud Islands, Indonesia",
+  "sitelinks": 0,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 3.64,
+   "lon": 126.98
+  }
+ },
+ {
   "id": "Q138756975",
   "en": "Presidential Discussion on Geopolitics 2026",
   "desc": "event in Jakarta",
@@ -2937,6 +6805,348 @@
   "kind": [
    "Q175331",
    "Q273120"
+  ]
+ },
+ {
+  "id": "Q141973992",
+  "en": "1963 eruption of Mount Agung",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141973995",
+  "en": "1586 eruption of Kelut",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141974002",
+  "en": "1822 eruption of Gunung Galunggung",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141974262",
+  "en": "1593 eruption of Gunung Raung",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141974272",
+  "en": "1673 eruption of Mount Gamkonora",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984294",
+  "en": "c. 830 BCE eruption of Tengger massif",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984309",
+  "en": "2023 eruption of Lewotobi",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984323",
+  "en": "1966 eruption of Mount Awu",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984355",
+  "en": "2024 eruption of Mount Ruang",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984362",
+  "en": "1983 eruption of Colo",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984364",
+  "en": "1861 eruption of Makian",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984382",
+  "en": "1693 eruption of Mount Serua",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984459",
+  "en": "1983 eruption of Gamalama",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984460",
+  "en": "c. 1375 eruption of Dieng Volcanic Complex",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984463",
+  "en": "2018 eruption of Gunung Soputanpatepangan",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984468",
+  "en": "1698 eruption of Mount Cereme",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984477",
+  "en": "1938 eruption of Keli Mutubuurai",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984488",
+  "en": "1910 eruption of Tangkuban Perahu",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984498",
+  "en": "c. 1730 eruption of Mountain Sumbing",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984524",
+  "en": "c. 1210 eruption of Tidore Island",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984541",
+  "en": "2003 eruption of Lokon-Empung",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984543",
+  "en": "1840 eruption of Mount Gede",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984544",
+  "en": "1983 eruption of Karangetang",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984549",
+  "en": "2012 eruption of Rokatenda",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984558",
+  "en": "2014 eruption of Mountain Slamet",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984561",
+  "en": "1938 eruption of Mount Salak",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984562",
+  "en": "2025 eruption of Dempo",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984569",
+  "en": "1950 eruption of Arjuno-Welirang",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984570",
+  "en": "2007 eruption of Mount Talang",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984823",
+  "en": "1772 eruption of Mount Papandayan",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984827",
+  "en": "1933 eruption of Dukono",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984836",
+  "en": "2024 eruption of Mount Kerinci",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984839",
+  "en": "1936 eruption of Ijen",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984842",
+  "en": "1974 eruption of Mount Batur",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141984843",
+  "en": "1797 eruption of Mountain Merbabu",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141985119",
+  "en": "1680 eruption of Mount Tongkoko",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141985128",
+  "en": "1933 eruption of Suwoh",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
+  ]
+ },
+ {
+  "id": "Q141985132",
+  "en": "1660 eruption of Mount Teon",
+  "desc": "volcanic eruption",
+  "sitelinks": 0,
+  "kind": [
+   "Q7692360"
   ]
  }
 ]
