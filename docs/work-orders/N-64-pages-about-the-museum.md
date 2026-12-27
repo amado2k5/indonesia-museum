@@ -1,0 +1,64 @@
+# N-64 · The pages about the museum
+
+| | |
+|---|---|
+| Museum | Tanah Air, the museum of Indonesia (`amado2k5/indonesia-museum`) |
+| Needs | N-09; N-08; N-06; N-60 for the credits of the maps |
+| May run beside | every other order of group B; it shares `site/strings/en.json` with N-63 (“Files that several orders write”) |
+| Model | Opus; the reader Opus |
+| Size | 9 pages, whose words stand in `site/strings/en.json` as `ta.about.<page>.<n>`: 31 paragraphs or labels today, counted with `grep -c '"ta.about' site/strings/en.json` |
+| Second reader | yes: every claim against a count or a file, every credit against its licence |
+
+## Goal
+
+A visitor can see who made this museum, from what, under which licences, what it does not have, and how to report a fault. Every sentence is true on the day it is read.
+
+## Read
+
+- `docs/engineering/03-information-architecture.md`, sections 2.32 and 6; `docs/engineering/05-editorial-frames.md`, section 4, sentence 7; `docs/engineering/decisions.md`.
+- The engine's `contracts/library.md`, `contracts/maps.md` section 3.2 and `contracts/commons.md`: the credits.
+
+## Inputs
+
+- `site/theme/about.ts`: it prints the strings `ta.about.home`, `method`, `sources`, `licences`, `cite`, `data`, `accessibility`, `privacy` and `last-leaf` in the order of their numbers, and stops at the first number that is missing; `site/promises.json` (read, not changed); `schema/gaps.json`; `docs/work-orders/missing.md` of N-09.
+- **Example:** the strings of the slice, which are true for the slice; a number with its claim as `claim` in `site/theme/pages.ts` prints it.
+- `data/source/`, `data/media/`, `schema/sources.json`, `site/fonts/`.
+- No record class is changed. What is missing stands in the page `data`; corrections stand in `method`.
+
+## Steps
+
+1. Branch `wo/N-64-pages-about-the-museum` from `main`.
+2. **How it was made.** `ta.about.method.1` keeps its first sentence. The page says how a text is written, who reads it a second time (an AI model with no part in the writing), and what a quiet page and a page of accounts are.
+3. **The sentence on armed groups** is `ta.about.method.5`, that of section 4, number 7, of the frames, to the letter. `docs/engineering/03-information-architecture.md`, section 2.25, has an older one: it is not used. No other wording stands anywhere on the site.
+4. **Sources and licences:** one line for each source with its terms as its page prints them; the credits of pictures, maps, typefaces and data sets, word for word; what is read and cited only, and why; that Indonesia's heritage registers are cited by link.
+5. **What is missing:** from `docs/work-orders/missing.md` and the frames: the accounts that have no source, the thin groups, the languages and scripts without a text. Plain sentences, counted.
+6. **Accessibility:** `ta.about.accessibility.3` says that the museum has no map that can be moved. After N-60 this is no longer true: write what is.
+7. **Privacy:** what the site stores and sends, read from the built files and the headers, not from a wish.
+8. **Data:** the files by class, their licence, and the parts that stand under another licence (ODbL, CC BY-SA).
+9. Every number has a `data-claim`. The second reader checks each sentence against a file, a count or a licence page, one row each in `docs/work-orders/proof/N-64-reader.md`: page, sentence, the file, count or page, and last the answer. Repair and build.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- No praise of the museum. No claim that a check does not hold.
+- The page says that lists of people who are left out exist and are private. It gives no number by list and no name.
+- How to report a fault: the address of the museum's repository, as today; no address of a private person.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- a licence asks for a credit that the page's form cannot carry;
+
+## Done when
+
+| Command | Result |
+|---|---|
+| `for p in about about/method about/sources about/licences about/cite about/data about/accessibility about/privacy about/last-leaf; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/N-64-reader.md 31` | every sentence that claims something, 0 open |
+| `npm run check:built` | every `data-claim` equals its count |
+| `grep -c 'This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom.' site/strings/en.json` | 1 |
+| “The proof of a content order” of this folder's README | all rows |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also: the sentences that were taken out because nothing proves them.
