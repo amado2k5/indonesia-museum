@@ -189,8 +189,9 @@ picture in.
 
 **Without scripts.** The page is the same, unless its subsection says otherwise.
 
-**The parts that a script fills.** Each such element carries `data-fills="<name>"`. There are six. The build writes no
-answer into them; plain lists stand beside each one.
+**The parts that a script fills.** Each such element carries `data-fills="<name>"`. The first five are such elements;
+`harbour-in-view` carries `data-in-view` in its place. The build writes no answer into them; plain lists stand beside
+each one.
 
 | `data-fills` | Page | An answer | An empty answer | The service away |
 |---|---|---|---|---|
@@ -326,8 +327,9 @@ region, so a screen reader says the change once. It has its height kept, so the 
      island group of the first harbour>".
 - **Kit:** `chapterView` (`record`, `groups`, `areas`, `earlier`, `later`), `distance`, `cites`, `figure`.
 - **Fields:** the period record; and the museum's own file `schema/voyages.json`. For each voyage it lists the
-  harbours in order: the id of the place, what was carried to the next one (words, or the id of a record), the days of
-  sailing where known, and the source of each statement.
+  harbours in order: `place` (an id), `why` (one sentence, required), `src` (one source for the harbour) and, only
+  where that source gives them, `carried` (words, never an id) and `days` (days of sailing from the harbour before). A
+  voyage may have `order`, with `says` and `src`.
 - **A harbour in the list** links to `/place/<slug>/#call-<voyage>`.
 - **Without scripts:** the list is complete and the chart is a still drawing. `harbour-in-view` is not shown.
 - **Scripts:** `harbour-in-view`, states F16 to F18. The turmeric mark on the chart follows the same element.
@@ -339,15 +341,15 @@ region, so a screen reader says the change once. It has its height kept, so the 
 
 - **Address:** `/voyage/<voyage>/<group>/`. **Family:** `voyage-group`.
 - **For:** one age in one land.
-- **Blocks:** two links in the mooring line, the voyage and the group; the title "<voyage>: <group>"; the harbours of
-  this voyage that lie in the group; the records by class, up to twelve each, the rest through the lists of the
+- **Blocks:** two links in the mooring line, the voyage and the group; the title "<voyage> in <group>"; the harbours
+  of this voyage that lie in the group; the records by class, up to twelve each, the rest through the lists of the
   voyage; "By water and by land": "Sail on: <the same voyage, next group on its route>", "Go ashore: <group>".
 - **Kit:** `crossingView`, `rowOf`.
 - **Empty:** "The museum holds nothing of this voyage in <group> yet." The two links stay.
 - **Next group on its route:** the group of the next harbour in `schema/voyages.json` that lies in another group;
   after the last one, the voyage itself.
-- **Title:** `<voyage>: <group> · Tanah Air`. **Description:** "What the museum holds of <group> in the voyage
-  <voyage>." **Card:** text.
+- **Title:** `<voyage> in <group> · Tanah Air`. **Description:** "What the museum holds of the voyage “<voyage>” in
+  <group>." **Card:** text.
 
 ### 2.9 An island group
 
@@ -601,15 +603,17 @@ region, so a screen reader says the change once. It has its height kept, so the 
   5. "Where one fact is read in two ways": the tension cards.
   6. "The words that people use": each word that the frame leaves to others, with who uses it.
   7. The way out: one line, "Go ashore: <land>".
-- **The public sentence,** word for word from the frames, section 4: "This museum does not name armed groups of the
-  modern period that an official list holds. It tells what was done, where, when and to whom."
+- **The public sentence,** word for word from the frames, section 4: "This museum names an armed group of the modern
+  period only if it became a government, an army or a legal party, or signed a published agreement with a state, and
+  no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and
+  to whom."
 - **The way out** leads to the island group in which the event lies. An event in several groups leads to `/island/`.
 - **"By water and by land"** is not written here. Line 7 stands in its place.
 - **Numbers of sources** run through the page. A source stands in full in the block where it is cited first. A later
   block that cites it says "Source <n>, above", as a link.
 - **Kit:** `recordView`, `Notes` and `sourceRows` for each block, `sourceLine`, `cites`, `tensionView`, `figure`.
 - **Fields:** `flags`; `x.frame`, the row of the frames; `schema/perspectives.json`; `content/tensions/<slug>.json`;
-  `content/reviews/<page>.json`.
+  its line in `content/reviews/pages.json`.
 - **Words:** only the frame's own words in the museum's voice. No kind word of the engine is printed.
 - **Pictures:** a map, a document, a building, a memorial or a published list of names, inside the block that speaks
   of it. Never first on the page. Nobody who is dead, wounded or detained.
@@ -617,14 +621,15 @@ region, so a screen reader says the change once. It has its height kept, so the 
   of Indonesia is told on its own page, with the account of each side and the documents of the United Nations." It is
   the same sentence as on `/map/` (2.31). A map of East Timor carries the frame's words, "the years of Indonesian rule,
   1975 to 1999". The map stands after block 2.
-- **The sentences that the founder sees first** are used word for word from the frames, section 4. On East Timor:
-  "Indonesian forces entered East Timor in December 1975." On 1969: "In 1969 Indonesia held the consultation that its
-  agreement of 1962 with the Netherlands asked for. <number> representatives, selected under the Indonesian
-  administration, declared for remaining with Indonesia. The General Assembly took note of the report on it in
-  resolution 2504. Many Papuans reject that consultation."
+- **The sentences that the founder decided** on 26 December 2026 are used word for word from the frames, section 4. On
+  East Timor: "Indonesian forces entered East Timor in December 1975." On 1969: "In 1969 Indonesia held the
+  consultation that its agreement of 1962 with the Netherlands asked for. <number> representatives, selected under the
+  Indonesian administration, declared for remaining with Indonesia. The General Assembly took note of the report on it
+  in resolution 2504. Many Papuans reject that consultation."
 - **Look:** no binding dot, no turmeric mark, no slide, no leaf margin.
 - **It exists only** when a second reader has read it, and when every account has a source. For the bombings of the
-  2000s the founder has seen the sentences first. Until then no page, no strip and no list names the subject.
+  2000s the founder decided the sentences on 26 December 2026. Until the page exists, no page, no strip and no list
+  names the subject.
 - **Title and description:** the title from the record; the description from the first sentence of block 2. **Card:**
   always the text card.
 
@@ -658,10 +663,10 @@ region, so a screen reader says the change once. It has its height kept, so the 
 
 - **Address:** `/pile/`, `/pile/<class>/`, `/pile/<class>/<letter>/`, `/pile/<class>/kind/<kind>/`,
   `/pile/object/named/<name>/`. **Family:** `pile`, `pile-class`, `pile-letter`, `pile-kind`, `pile-named`.
-- **For:** finding any record by name without a script. A list is a pile of leaves; the page itself says "Lists from A
-  to Z".
-- **Blocks of `/pile/`:** the title "Lists from A to Z"; one strip for each class, with `<n>`; the way on: Islands and
-  Voyages.
+- **For:** finding any record by name without a script. A list is a pile of leaves; the page itself says "Every
+  record, from A to Z".
+- **Blocks of `/pile/`:** the title "Every record, from A to Z"; one strip for each class, with `<n>`; the way on:
+  Islands and Voyages.
 - **Blocks of a class:** the title "Islands and places, from A to Z" or the like; the letters, each with `<n>`; "Start
   here", the best known; "By kind".
 - **Blocks of a letter or a kind:** the letters; up to 100 strips; the pages of the list; a link up.
@@ -674,7 +679,7 @@ region, so a screen reader says the change once. It has its height kept, so the 
 
 ### 2.29 The finding page
 
-- **Address:** `/search/`, with `?q=<words>`. **Family:** `search`.
+- **Address:** `/search/`, with `#q=<words>`. **Family:** `search`.
 - **For:** typing a name.
 - **Blocks:** the title "Find an island or a town"; the line "Type a name: an island, a town, a person, a thing or a
   museum number."; the field and the button "Find"; the element `names`; the element `texts`; "Find by name, from A to
@@ -702,7 +707,8 @@ region, so a screen reader says the change once. It has its height kept, so the 
 
 ### 2.30 A passage between two
 
-- **Address:** `/passage/`, with `?from=<id>&to=<id>`. **Family:** `passage`. The page that asks the graph.
+- **Address:** `/passage/`, with `#from=<id>&to=<id>`; a record page links to it with `#q=<id>&name=<name>`.
+  **Family:** `passage`. The page that asks the graph.
 - **For:** how two records of the museum are tied.
 - **Blocks:** the title "A passage between two"; the line "Choose two names. The museum shows how its records tie
   them."; the fields "From" and "To", each with `passage-ends`; the button "Find the passage"; the element `passage`;
@@ -894,7 +900,7 @@ For a people, line 1 is always the name that the community uses for itself.
 | Phone, upright (360 to 430) | drawing above the list | one column; names wrap | harbours run down; small chart |
 | Phone on its side (740 × 360, 844 × 390) | drawing fits the screen | picture fits the screen | harbours run across; the strip of the one in view under them |
 | Tablet | drawing and list side by side | one column, wider margins | chart beside the list |
-| Laptop | the same | text at its measure; facts beside it | line of harbours across the top; list under it |
+| Laptop | the same | text at its measure; facts beside it | chart beside the list of harbours |
 | Large TV (1920 × 1080, three metres) | larger text and targets | larger text, same measure | chart beside the list |
 | Projector (1280 × 720, weak contrast) | thick lines; names beside points | no fact in pale text | thick route |
 
@@ -933,7 +939,6 @@ island groups is a word of the design, and the build checks it against `schema/a
 | The reading face for Jawi and Pegon, and whether Kawi needs another face | 6, 9, 10, 15, 21 |
 | The heritage registers cannot be reached from abroad; they are cited by link only | 14, 23, 32 |
 | The thin slice: Aceh with open pictures, or cited pages without pictures | 7, 11, 15, 17 |
-| The founder's answer on one name that the frames leave out | 25 |
 
 The binding list of voyages, with years and sources, is `schema/periods.json`. No page takes a date from the table in
 the concept.
@@ -996,10 +1001,8 @@ the concept.
 
 **Known gaps of the engine**
 
-- `standsFor`: the redirects from a class address to an own address are being added.
 - `standsFor` also needs to work for one kind of a class (`place` of kind `island`, `topic` of kind `script`), not
   only for a whole class.
-- `tensionView`, `schema/perspectives.json` and the check `reviewed` come in a later set.
 - A year in two overlapping voyages goes to the shorter one, so a record states its voyage itself (`in_period`).
 - `cardOf` gives a `contested` record a picture card. This is being repaired.
 - The engine computes no Saka or Javanese year. This museum prints such a year only from a source.
