@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "reviewed": [
+  {
+   "id": "event/banda-1621",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "c95496a200726d9059faa201a40bd46b24003081080cd1b365fb912d42bf6b60",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Read the whole page and its record. Over four readings opened and compared: the Nationaal Archief page, Mostert with Manuhutu, Borut and the Globalise guide in full; Miske's article and Mostert's thesis in the parts on Banda. In this reading each changed sentence was compared again with its source. Not opened: the Hikayat, van der Chijs, Kiers, Farid.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  }
+ ]
+}
