@@ -342,8 +342,9 @@ detained. It may show a map, a document, a building or a memorial, and only insi
 opens with a picture.
 
 Where a page tells of an armed group that the museum does not name, the first part ends with this public sentence:
-"This museum does not name armed groups of the modern period that an official list holds. It tells what was done,
-where, when and to whom."
+"This museum names an armed group of the modern period only if it became a government, an army or a legal party, or
+signed a published agreement with a state, and no official list of terrorist organisations holds it. For every other
+group it tells what was done, where, when and to whom."
 
 ### How they leave it
 
@@ -354,7 +355,9 @@ land. No other link competes with it. The header and the footer stay as they are
 
 - The page exists only after a second reader has read it.
 - No strip leads to it before that. The place page tells the event in no other words until then.
-- The bombings of the 2000s, and the other sentences that the frames show to the founder first, wait for that too.
+- The founder decided the sentences of the frames, section 4, on 26 December 2026. The pages on the bombings of the
+  2000s and on the other subjects of that section use them word for word, and wait for nothing but their second
+  reader.
 
 ## 5. Journeys between museums
 
