@@ -1,6 +1,7 @@
 // The pages about the museum: who speaks here, from what, and on which terms. Their words stand in
 // site/strings/en.json; every figure comes from the data.
 import { config, family } from '#engine/tools/lib/config.mjs';
+import { apiPage } from '#engine/site/kit/api-page.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl } from '#engine/site/kit/views.ts';
 import { editionDay } from '#engine/site/lib/edition.ts';
@@ -16,7 +17,7 @@ import { block, claim, cut, total, ways, way } from './pages.ts';
 import { GIVE, PARENT_COSTS, PARENT_VOLUNTEER } from './give.ts';
 import { DESIGN, emblem, HELP, leaf, mailLink } from './shell.ts';
 
-export const ABOUT = ['', 'volunteer', 'donate', 'method', 'sources', 'licences', 'cite', 'data', 'accessibility', 'privacy', 'last-leaf'] as const;
+export const ABOUT = ['', 'volunteer', 'donate', 'method', 'sources', 'licences', 'cite', 'data', 'api', 'accessibility', 'privacy', 'last-leaf'] as const;
 const titleOf = (key: string): string => (key ? t(`about.${key}.title`) : t('about.title'));
 const urlOf = (key: string): string => (key ? `/about/${key}/` : '/about/');
 
@@ -92,6 +93,9 @@ ${block('other', t('ta.donate.other'), h`<ul class="pile">${helpStrip('volunteer
   const first = (cls: string): R | undefined => [...(store.byClass.get(cls) ?? [])].filter((r) => hasPage(store, r)).sort(byImportance)[0];
   page('cite', h`${paragraphs('cite', { 2: (x) => cut(x, day.words) })}<h2>${t('ta.about.cite.page')}</h2>${example(first('state') ?? first('place'))}<h2>${t('ta.about.cite.object')}</h2>${example(first('object'))}`);
   page('data', h`${paragraphs('data')}<p>${dataTermsLine(store)}</p><ul class="names">${dataFiles(store).filter((f) => f.ids.size).map((f) => h`<li><a href="/data/${f.name}">${f.name}</a> <span class="names-of">${pluralOf(store, f.cls)}, ${f.licence}</span></li>`)}</ul><p><a href="${repositoryUrl()}" rel="external">${t('ta.about.data.repo')}</a></p>`);
+  // The engine writes the words of this page. Each heading keeps the id of the engine: the footer leads to #mcp.
+  const api = apiPage(store);
+  page('api', h`${paragraphs('api')}${api.intro}${api.sections.map((s) => h`<section class="block" aria-labelledby="${s.id}"><h2 id="${s.id}">${s.title}</h2>${s.body}</section>`)}`);
   page('accessibility', h`${paragraphs('accessibility')}<p><a href="${repositoryUrl()}/issues" rel="external">${t('ta.about.accessibility.report')}</a></p><p>${t('ta.about.accessibility.write')} ${mailLink()}</p>`);
   page('privacy', h`${paragraphs('privacy', { 2: (x) => cut(x, h`<code>/.webmcp/bridge.js</code>`), 3: (x) => cut(x, mailLink()) })}`);
   page('last-leaf', h`${paragraphs('last-leaf', { 1: (x) => cut(x, h`<a href="${parent.url}" rel="external">${parent.name}</a>`) })}<h2>${t('ta.about.last-leaf.faces')}</h2><ul class="names">${faces().map((f) => h`<li>${f} <span class="names-of">${t('ta.about.last-leaf.ofl')}</span></li>`)}</ul>
