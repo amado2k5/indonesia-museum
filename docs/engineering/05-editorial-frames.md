@@ -21,7 +21,7 @@ The closed list for `schema/perspectives.json`:
 - `Finding of <body>`: the UN General Assembly and Security Council; Indonesia's National Commission on Human Rights;
   Timor-Leste's Commission for Reception, Truth and Reconciliation; the Commission of Truth and Friendship of
   Indonesia and Timor-Leste; a court, named
-- `<Community>'s own account`: Acehnese, Papuan, East Timorese, Chinese Indonesian, Moluccan, Balinese, Dayak,
+- `<Community>'s own account`: Acehnese, Papuan, East Timorese, Chinese Indonesian, Moluccan, Wandan (the people of Banda who live in Kei), Balinese, Dayak,
   Madurese, Minangkabau, Batak, Bugis and Makassar, Javanese, Sundanese, Hadrami Arab, Indo-European, the followers
   of the indigenous beliefs, Ahmadi, Shi'i, and the survivors of 1965 and their families
 - `As <tradition> tells it`: Islamic, Hindu, Buddhist, Christian, Confucian tradition, and the tradition of a named
