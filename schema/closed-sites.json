@@ -1,10 +1,35 @@
 {
- "about": "Sites that Tanah Air may not read. Indonesia's heritage registers cannot be reached from abroad and are cited by link only (docs/engineering/01-concept.md, section 11); one journal host of the harvest is not used at all.",
+ "about": "Sites that Tanah Air may not read by program. Indonesia’s heritage registers cannot be reached from abroad and are cited by link only (docs/engineering/01-concept.md, section 11).",
  "sites": [
   [
-   "ejournal.brin.go.id",
-   "Three articles of one journal on this host meet a false match of the content rule of the family; nothing from the host is used",
-   "2026-12-26"
+   "volcano.si.edu",
+   "Its robots.txt names our agent: cited by link only",
+   "2026-12-27",
+   "programs"
+  ],
+  [
+   "documents.un.org",
+   "Closed to our programs: a person saves these papers by hand",
+   "2026-12-27",
+   "programs"
+  ],
+  [
+   "un.org",
+   "Closed to our programs: a person saves these papers by hand",
+   "2026-12-27",
+   "programs"
+  ],
+  [
+   "undocs.org",
+   "Closed to our programs: a person saves these papers by hand",
+   "2026-12-27",
+   "programs"
+  ],
+  [
+   "whc.unesco.org",
+   "Closed to our programs: a person saves these papers by hand",
+   "2026-12-27",
+   "programs"
   ]
  ]
 }

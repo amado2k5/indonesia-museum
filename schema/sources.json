@@ -189,6 +189,206 @@
    "url": "https://www.nu.or.id/risalah-redaksi/wali-songo-lebih-dari-sekedar-keyakinan-masyarakat-rofdU",
    "publisher": "Nahdlatul Ulama",
    "terms": "No licence stated. Read and cited, not copied."
+  },
+  {
+   "id": "source/cleveland",
+   "kind": "museum-collection",
+   "label": "Cleveland Museum of Art Open Access",
+   "desc": "The open records of the Cleveland Museum of Art",
+   "lic": "cc0",
+   "url": "https://www.clevelandart.org/home",
+   "publisher": "The Cleveland Museum of Art",
+   "terms": "CC0 1.0 (Cleveland Museum of Art Open Access)"
+  },
+  {
+   "id": "source/walters",
+   "kind": "museum-collection",
+   "label": "Walters Art Museum open data",
+   "desc": "The open records of the Walters Art Museum, Baltimore",
+   "lic": "cc0",
+   "url": "https://thewalters.org/",
+   "publisher": "The Walters Art Museum",
+   "terms": "CC0 1.0 (The Walters Art Museum open data)"
+  },
+  {
+   "id": "source/aic",
+   "kind": "museum-collection",
+   "label": "Art Institute of Chicago open data",
+   "desc": "The open records of the Art Institute of Chicago",
+   "lic": "cc0",
+   "url": "https://www.artic.edu/",
+   "publisher": "Art Institute of Chicago",
+   "terms": "CC0 1.0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "id": "source/mia",
+   "kind": "museum-collection",
+   "label": "Minneapolis Institute of Art collection data",
+   "desc": "The open records of the Minneapolis Institute of Art",
+   "lic": "cc0",
+   "url": "https://new.artsmia.org/",
+   "publisher": "Minneapolis Institute of Art",
+   "terms": "metadata CC0 1.0; a picture only where it is in the public domain"
+  },
+  {
+   "id": "source/smithsonian",
+   "kind": "museum-collection",
+   "label": "Smithsonian Open Access",
+   "desc": "The open records of the museums of the Smithsonian Institution",
+   "lic": "cc0",
+   "url": "https://www.si.edu/openaccess",
+   "publisher": "Smithsonian Institution",
+   "terms": "CC0 1.0 (Smithsonian Open Access, metadata_usage.access=CC0)"
+  },
+  {
+   "id": "source/wellcome",
+   "kind": "museum-collection",
+   "label": "Wellcome Collection catalogue",
+   "desc": "The open catalogue of the Wellcome Collection, London",
+   "lic": "cc0",
+   "url": "https://wellcomecollection.org/",
+   "publisher": "Wellcome Collection",
+   "terms": "CC0 1.0 (Wellcome catalogue data); each picture has a licence of its own"
+  },
+  {
+   "id": "source/wikimedia-commons",
+   "kind": "media-collection",
+   "label": "Wikimedia Commons",
+   "desc": "Free pictures; each file states its own maker and licence",
+   "lic": "read-only",
+   "url": "https://commons.wikimedia.org/wiki/Main_Page",
+   "publisher": "Wikimedia Foundation",
+   "terms": "The licence stands on each file and in each picture's own record; none holds for all"
+  },
+  {
+   "id": "source/usgs",
+   "kind": "dataset",
+   "label": "U.S. Geological Survey",
+   "desc": "Data on earthquakes and volcanoes of the islands",
+   "lic": "pd",
+   "url": "https://www.usgs.gov/",
+   "publisher": "U.S. Geological Survey",
+   "terms": "Public domain (USGS-authored or produced data and information)"
+  },
+  {
+   "id": "source/copernicus-dem",
+   "kind": "dataset",
+   "label": "Copernicus DEM GLO-30",
+   "desc": "The heights of the land, for the map",
+   "lic": "copernicus",
+   "url": "https://dataspace.copernicus.eu/",
+   "publisher": "European Union and ESA",
+   "terms": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30."
+  },
+  {
+   "id": "source/esa-worldcover",
+   "kind": "dataset",
+   "label": "ESA WorldCover 2021",
+   "desc": "What covers the land, for the map",
+   "lic": "cc-by",
+   "url": "https://esa-worldcover.org/en",
+   "publisher": "ESA WorldCover consortium",
+   "terms": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium; CC BY 4.0"
+  },
+  {
+   "id": "source/openstreetmap",
+   "kind": "dataset",
+   "label": "OpenStreetMap",
+   "desc": "Rivers and coast, for the map",
+   "lic": "odbl",
+   "url": "https://www.openstreetmap.org/copyright",
+   "publisher": "OpenStreetMap contributors",
+   "terms": "© OpenStreetMap contributors, ODbL 1.0"
+  },
+  {
+   "id": "source/natural-earth",
+   "kind": "dataset",
+   "label": "Natural Earth",
+   "desc": "Seas and the land abroad, for the map",
+   "lic": "pd",
+   "url": "https://www.naturalearthdata.com/",
+   "publisher": "Natural Earth",
+   "terms": "All versions of Natural Earth raster + vector map data found on this website are in the public domain."
+  },
+  {
+   "id": "source/geoboundaries",
+   "kind": "dataset",
+   "label": "geoBoundaries",
+   "desc": "The outlines of provinces (2017) and regencies (2020)",
+   "lic": "read-only",
+   "url": "https://www.geoboundaries.org/",
+   "publisher": "geoBoundaries",
+   "terms": "Provinces, 2017: ODbL 1.0 (OpenStreetMap, Wambacher). Regencies, 2020: CC BY 3.0 IGO (BPS Statistics Indonesia, WFP, OCHA ROAP)"
+  },
+  {
+   "id": "source/dharma-nusantara",
+   "kind": "dataset",
+   "label": "DHARMA: Nusantara epigraphy",
+   "desc": "Editions of inscriptions of the islands",
+   "lic": "cc-by-sa",
+   "url": "https://dharmalekha.info/",
+   "publisher": "DHARMA project",
+   "terms": "CC BY-SA 4.0: the licence element of the files"
+  },
+  {
+   "id": "source/dharma-nusantara-philology",
+   "kind": "dataset",
+   "label": "DHARMA: Nusantara philology",
+   "desc": "Editions of texts of the islands",
+   "lic": "cc-by",
+   "url": "https://github.com/erc-dharma",
+   "publisher": "DHARMA project",
+   "terms": "CC BY 4.0: the licence element of the files"
+  },
+  {
+   "id": "source/wikisource",
+   "kind": "reference",
+   "label": "Wikisource",
+   "desc": "Old texts, typed by volunteers",
+   "lic": "cc-by-sa",
+   "url": "https://wikisource.org/wiki/Wikisource:Main_Page",
+   "publisher": "Wikimedia Foundation",
+   "terms": "CC BY-SA 4.0 for the transcription; the text below it is free or official, as its page says"
+  },
+  {
+   "id": "source/hdx",
+   "kind": "dataset",
+   "label": "Humanitarian Data Exchange",
+   "desc": "Tables on people, languages and places of Indonesia",
+   "lic": "read-only",
+   "url": "https://data.humdata.org/",
+   "publisher": "OCHA, for the makers of each table",
+   "terms": "The licence stands at each table; none holds for all"
+  },
+  {
+   "id": "source/wikipedia-en",
+   "kind": "encyclopedia",
+   "label": "Wikipedia, the English edition",
+   "desc": "Single articles. A text that cites one names its title and the number of the revision that was read",
+   "lic": "cc-by-sa",
+   "url": "https://en.wikipedia.org/wiki/Main_Page",
+   "publisher": "Wikimedia Foundation",
+   "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/zenodo",
+   "kind": "dataset",
+   "label": "Zenodo",
+   "desc": "Research data and articles; each item states its makers",
+   "lic": "cc-by",
+   "url": "https://zenodo.org/",
+   "publisher": "CERN, for the makers of each item",
+   "terms": "CC BY 4.0 in the items that are used; each item has its DOI and its licence"
+  },
+  {
+   "id": "source/mendeley",
+   "kind": "dataset",
+   "label": "Mendeley Data",
+   "desc": "Research data; each item states its makers",
+   "lic": "cc-by",
+   "url": "https://data.mendeley.com/",
+   "publisher": "Elsevier, for the makers of each item",
+   "terms": "CC BY 4.0 in the items that are used; each item has its DOI and its licence"
   }
  ]
 }
