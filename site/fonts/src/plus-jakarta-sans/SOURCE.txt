@@ -1,0 +1,5 @@
+Plus Jakarta Sans
+Package: @fontsource/plus-jakarta-sans 6.0.0 (licence: OFL-1.1), copied from the build machine on 26 December 2026.
+The files here are files of the package as it gives them, byte for byte, with the ending .woff2.src. `museum fonts:subset` cuts the files of site/fonts/text/ from them. The licence is ../OFL-plus-jakarta-sans.txt.
+plus-jakarta-sans-latin-400-normal.woff2.src
+plus-jakarta-sans-latin-600-normal.woff2.src

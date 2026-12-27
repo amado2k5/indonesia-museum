@@ -1,0 +1,25 @@
+{
+ "about": "The words of Tanah Air for five classes (docs/engineering/03-information-architecture.md, section 1). A label changes words on a page and never an address.",
+ "classes": {
+  "period": {
+   "label": "voyage",
+   "plural": "voyages"
+  },
+  "area": {
+   "label": "island group",
+   "plural": "island groups"
+  },
+  "route": {
+   "label": "sea route or road",
+   "plural": "sea routes and roads"
+  },
+  "group": {
+   "label": "people, community or institution",
+   "plural": "peoples, communities and institutions"
+  },
+  "story": {
+   "label": "picture story",
+   "plural": "picture stories"
+  }
+ }
+}

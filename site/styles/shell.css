@@ -1,0 +1,48 @@
+/* The header and the footer: the same on every page. The header is not fixed: it leaves with the page. */
+.site-head, .site-foot, main { width: min(100% - 2 * var(--space-16), var(--column)); margin-inline: auto; }
+@media (min-width: 48rem) { .site-head, .site-foot, main { width: min(100% - 2 * var(--space-32), var(--column)); } }
+.site-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4) var(--space-16); padding-block: var(--space-12); border-block-end: 1px solid var(--rule); font-family: var(--face-interface); font-size: var(--step-0); }
+.site-head a { color: var(--ink); }
+.site-head .home { font-family: var(--face-reading); font-weight: 700; font-size: var(--step-1); text-decoration: none; padding-block: var(--space-8); margin-inline-end: auto; }
+.site-head ul { list-style: none; margin: 0; padding: 0; }
+.site-head li { max-width: none; }
+.site-head nav a, .site-head details a, .find-link { display: inline-block; padding: var(--space-12) var(--space-4); }
+.site-head [aria-current="page"] { font-weight: 600; text-decoration-thickness: 3px; text-decoration-color: var(--ink); }
+
+/* A phone: one line with the name, the way to the finding page and the parts of the museum behind one word. */
+.parts-wide, .site-head .find { display: none; }
+.parts-small { position: relative; }
+.parts-small summary { cursor: pointer; padding: var(--space-12) var(--space-4); list-style-position: inside; }
+.parts-small[open] { flex-basis: 100%; }
+.parts-small ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-16); padding-block-end: var(--space-8); }
+@media (min-width: 62rem) {
+  .parts-small, .find-link { display: none; }
+  .parts-wide { display: block; flex-basis: 100%; order: 3; }
+  .parts-wide ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-24); }
+  .site-head .find { display: flex; flex-wrap: nowrap; gap: var(--space-8); align-items: center; flex: 0 1 24rem; }
+  .site-head .find input { flex: 1 1 0; min-width: 0; }
+}
+/* The field of the header says its purpose inside itself; the label stays for a screen reader. */
+.site-head .find label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+input::placeholder { color: var(--ink2); opacity: 1; }
+
+.find { display: flex; flex-wrap: wrap; gap: var(--space-8); align-items: end; }
+.find-home, .find-page { margin-block: var(--space-24); }
+.find-home label, .find-page label { flex-basis: 100%; font-weight: 600; }
+.find-home input, .find-page input { flex: 1 1 12rem; }
+
+main { padding-block: var(--space-24) var(--space-64); min-height: 60vh; }
+/* A phone on its side is low: the header and the room above the page take less of it. */
+@media (max-height: 30rem) {
+  .site-head { padding-block: 0; }
+  main { padding-block-start: var(--space-8); }
+}
+/* The finding page keeps a screen for its answers, so that the footer does not move when they come. */
+main:has(.leaf-find) { min-height: 100vh; }
+.find-az summary { cursor: pointer; padding-block: var(--space-12); font-family: var(--face-interface); font-weight: 600; }
+.site-foot { border-block-start: 1px solid var(--rule); padding-block: var(--space-24) var(--space-48); font-family: var(--face-interface); font-size: var(--interface-size); color: var(--ink2); }
+.site-foot ul { list-style: none; margin: 0 0 var(--space-12); padding: 0; display: flex; flex-wrap: wrap; gap: 0 var(--space-16); }
+.site-foot li { max-width: none; }
+.site-foot a { display: inline-block; padding-block: var(--space-12); color: var(--ink); }
+.site-foot .colophon { max-width: var(--measure); }
+.switch { font-size: var(--interface-size); }

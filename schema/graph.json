@@ -1,0 +1,10 @@
+{
+ "about": "The order in which the records of Tanah Air are loaded into the graph, most important first (engine: docs/engineering/05-graph.md, section 3). Media and sources are never loaded.",
+ "steps": [
+  { "name": "states, rulers and what happened", "where": { "cls": ["state", "person", "event", "group"] } },
+  { "name": "monuments, works and subjects", "where": { "cls": ["monument", "work", "topic", "route"] } },
+  { "name": "objects and their holders", "where": { "cls": ["object", "holder"] } },
+  { "name": "islands, towns and waters", "where": { "cls": ["place"] } }
+ ],
+ "never": ["media", "source"]
+}

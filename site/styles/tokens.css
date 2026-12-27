@@ -1,0 +1,86 @@
+/* Made by tools/tokens.mjs from site/design.json. Do not change this file by hand: change the design and run the tool. */
+:root {
+  --ground: #FCF2D6;
+  --ground2: #DEE3C0;
+  --ink: #1B2550;
+  --ink2: #46507A;
+  --rule: #767C9C;
+  --link: #2433A0;
+  --visited: #5E3A8C;
+  --accent: #E0A91E;
+  --on-accent: #1B2550;
+  --focus: #2433A0;
+  --second: #6B4423;
+  --accent-edge: #1B2550;
+  --focus-on-accent: #2433A0;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #10173A;
+    --ground2: #1A2350;
+    --ink: #F1ECDD;
+    --ink2: #BDBACB;
+    --rule: #7C84AE;
+    --link: #BABAFF;
+    --visited: #D4B8F7;
+    --accent: #F0BE3C;
+    --on-accent: #10173A;
+    --focus: #BABAFF;
+    --second: #D9B38C;
+    --accent-edge: #F1ECDD;
+    --focus-on-accent: #10173A;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #10173A;
+  --ground2: #1A2350;
+  --ink: #F1ECDD;
+  --ink2: #BDBACB;
+  --rule: #7C84AE;
+  --link: #BABAFF;
+  --visited: #D4B8F7;
+  --accent: #F0BE3C;
+  --on-accent: #10173A;
+  --focus: #BABAFF;
+  --second: #D9B38C;
+  --accent-edge: #F1ECDD;
+  --focus-on-accent: #10173A;
+}
+html {
+  --face-reading: "Literata", "Literata Fallback", "Literata Fallback 2", "Literata Fallback 3", serif;
+  --face-interface: "Plus Jakarta Sans", "Plus Jakarta Sans Fallback", sans-serif;
+  --face-arabic: "Noto Sans Arabic", "Noto Sans Arabic Fallback", "Noto Sans Arabic Fallback 2", sans-serif;
+  --step-small: 0.8333rem;
+  --step-0: 1rem;
+  --step-1: 1.1944rem;
+  --step-2: 1.4444rem;
+  --step-3: 1.7222rem;
+  --step-4: 2.0833rem;
+  --step-5: 2.5rem;
+  --interface-size: 0.8056rem;
+  --leading: 1.6;
+  --measure: 68ch;
+  --column: 46rem;
+  --heading-weight: 700;
+  --space-4: 0.2222rem;
+  --space-8: 0.4444rem;
+  --space-12: 0.6667rem;
+  --space-16: 0.8889rem;
+  --space-24: 1.3333rem;
+  --space-32: 1.7778rem;
+  --space-48: 2.6667rem;
+  --space-64: 3.5556rem;
+  --space-96: 5.3333rem;
+  --radius-control: 10px;
+  --radius-panel: 18px;
+  --radius-figure: 6px;
+  --sail-time: 300ms;
+  --sail-curve: cubic-bezier(.25,.8,.25,1);
+  font-size: 112.5%;
+}
+@media (min-width: 1600px) { html { font-size: 115.625%; } }
+@media (min-width: 1920px) { html { font-size: 125%; } }
+@media (min-width: 2560px) { html { font-size: 168.75%; } }
+@media (min-width: 3840px) { html { font-size: 243.75%; } }
+/* A projector of 1280 by 720 pixels: the layout of a laptop with the body size one step up. */
+@media (width: 1280px) and (height: 720px) { html { font-size: 115.625%; } }

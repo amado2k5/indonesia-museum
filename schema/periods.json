@@ -1,0 +1,53 @@
+{
+ "about": "The voyages of Tanah Air that the thin slice needs, with the source of each boundary year. The working table of docs/engineering/01-concept.md, section 4, lists eleven; the others are added with their sources when their records are imported. Voyages overlap, as the routes did.",
+ "first_sure_year": 1500,
+ "first_dated_year": 1200,
+ "chapters": [
+  {
+   "n": 1,
+   "id": "period/harbour-sultanates",
+   "label": "The harbour sultanates",
+   "long": "The age of the sultanates that grew in harbour towns of the islands, Samudra Pasai and Aceh among them.",
+   "start": 1267,
+   "end": 1700,
+   "src": {
+    "start": {
+     "wikidata": "Q3284315",
+     "label": "Samudra Pasai",
+     "note": "Wikidata gives 1267 as the year in which the sultanate of Samudra Pasai began. The last year, 1700, is a round year of the museum's own."
+    }
+   }
+  },
+  {
+   "n": 2,
+   "id": "period/spice-race-and-the-company",
+   "label": "The spice race and the Company",
+   "long": "The age in which ships from Europe came for the spices of Maluku, and the Dutch East India Company took harbours and islands.",
+   "start": 1511,
+   "end": 1800,
+   "src": {
+    "end": {
+     "wikidata": "Q188161",
+     "label": "Dutch East Indies",
+     "note": "Wikidata dates the rule of the Dutch state over the colony from 1 January 1800. The first year, 1511, is the museum's own working year from its concept."
+    }
+   }
+  },
+  {
+   "n": 3,
+   "id": "period/netherlands-indies",
+   "label": "The Netherlands Indies",
+   "long": "The age of the Dutch colonial state in the islands.",
+   "start": 1800,
+   "end": 1942,
+   "src": {
+    "start": {
+     "wikidata": "Q188161",
+     "label": "Dutch East Indies",
+     "note": "Wikidata dates the rule of the Dutch state over the colony from 1 January 1800. The last year, 1942, is the museum's own working year from its concept."
+    }
+   }
+  }
+ ],
+ "words": []
+}

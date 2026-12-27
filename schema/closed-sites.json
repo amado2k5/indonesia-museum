@@ -1,0 +1,10 @@
+{
+ "about": "Sites that Tanah Air may not read. Indonesia's heritage registers cannot be reached from abroad and are cited by link only (docs/engineering/01-concept.md, section 11); one journal host of the harvest is not used at all.",
+ "sites": [
+  [
+   "ejournal.brin.go.id",
+   "Three articles of one journal on this host meet a false match of the content rule of the family; nothing from the host is used",
+   "2026-12-26"
+  ]
+ ]
+}

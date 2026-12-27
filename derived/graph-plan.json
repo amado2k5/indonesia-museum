@@ -1,0 +1,87 @@
+{
+ "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
+ "museum": "indonesia",
+ "rev": "c3fe67b9f6769cbe",
+ "limits": {
+  "nodes": 200000,
+  "relationships": 400000,
+  "share": 0.85
+ },
+ "budget": {
+  "nodes": 170000,
+  "relationships": 340000
+ },
+ "records": 42,
+ "nodes": 24,
+ "relationships": 28,
+ "used_percent": {
+  "nodes": 0.01,
+  "relationships": 0.01
+ },
+ "labels": {
+  "Holder": 3,
+  "Monument": 2,
+  "Object": 4,
+  "Person": 5,
+  "Place": 7,
+  "State": 2,
+  "Work": 1
+ },
+ "types": {
+  "BORN_IN": 2,
+  "CAPITAL_OF": 1,
+  "CHILD_OF": 1,
+  "DIED_IN": 2,
+  "HELD_BY": 4,
+  "IN_REIGN_OF": 1,
+  "LOCATED_IN": 3,
+  "MADE_IN": 3,
+  "PART_OF": 1,
+  "RELATED_TO": 1,
+  "RULER_OF": 4,
+  "SPOUSE_OF": 1,
+  "SUCCESSOR_OF": 1,
+  "UNDER_STATE": 2,
+  "WRITTEN_BY": 1
+ },
+ "steps": [
+  {
+   "name": "states, rulers and what happened",
+   "records": 7,
+   "loaded": 7,
+   "left_out": 0
+  },
+  {
+   "name": "monuments, works and subjects",
+   "records": 3,
+   "loaded": 3,
+   "left_out": 0
+  },
+  {
+   "name": "objects and their holders",
+   "records": 7,
+   "loaded": 7,
+   "left_out": 0
+  },
+  {
+   "name": "islands, towns and waters",
+   "records": 7,
+   "loaded": 7,
+   "left_out": 0
+  }
+ ],
+ "left_out": {
+  "never": {
+   "media": 3,
+   "source": 5
+  },
+  "no_step": 10,
+  "cut": 0,
+  "cut_by": null,
+  "relationships": 0
+ },
+ "properties": {
+  "in_area": 21,
+  "in_period": 5
+ }
+}

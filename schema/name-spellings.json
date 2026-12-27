@@ -1,0 +1,43 @@
+{
+ "about": "How the sources of the islands write names (engine: tools/ingest/lib/resolve.ts): words that stand before a name, and spellings that are one word.",
+ "particles": [
+  "al",
+  "el",
+  "ul"
+ ],
+ "same": [
+  [
+   "aceh",
+   "atjeh",
+   "acheh",
+   "achin",
+   "acheen"
+  ],
+  [
+   "syah",
+   "shah",
+   "sjah"
+  ],
+  [
+   "sultana",
+   "sultanah"
+  ],
+  [
+   "pulau",
+   "island"
+  ],
+  [
+   "kepulauan",
+   "islands"
+  ],
+  [
+   "selat",
+   "strait"
+  ],
+  [
+   "masjid",
+   "mesjid",
+   "mosque"
+  ]
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "about": "Tanah Air, the museum of Indonesia in the family of islam.museum. The engine reads this file; the design is in site/design.json and docs/engineering/.",
+ "country": {
+  "slug": "indonesia",
+  "name": "Indonesia",
+  "wikidata": "Q252",
+  "iso": "ID"
+ },
+ "engine": {
+  "ref": "ade875f128e8906d51a3b7516af2b394cb886712",
+  "sha": "ade875f128e8906d51a3b7516af2b394cb886712"
+ },
+ "lang": "en",
+ "title": "Tanah Air",
+ "short_title": "Tanah Air",
+ "tagline": "Land and water: the islands of Indonesia, and the sea that joined them.",
+ "themes": {
+  "dark": "Indigo vat",
+  "light": "Unbleached cotton"
+ },
+ "scripts": [
+  {
+   "id": "latn",
+   "lang": "en"
+  },
+  {
+   "id": "arab",
+   "lang": "ar",
+   "font": "Noto Sans Arabic",
+   "note": "Arabic, Jawi and Pegon are set in Noto Sans Arabic (docs/engineering/04-design-system.md, section 2.1)."
+  }
+ ],
+ "map": {
+  "frame": [
+   94.5,
+   -11.5,
+   141.5,
+   6.5
+  ],
+  "known": {
+   "north_of": [
+    "place/banda-aceh",
+    "place/banda-neira"
+   ],
+   "east_of": [
+    "place/banda-neira",
+    "place/banda-aceh"
+   ]
+  }
+ },
+ "floors": {
+  "connections": 2,
+  "same_point": 3,
+  "min_pages": 60,
+  "max_writes": 20000,
+  "min_nodes": 40,
+  "chapter_words": 300,
+  "chapter_citations": 5,
+  "chapter_pages": 20,
+  "cornerstone_accounts": 1,
+  "major_accounts": 0.5,
+  "stories": 3,
+  "guides": 1,
+  "start_people": 12,
+  "typed_queries": 20
+ },
+ "budgets": {
+  "scripts": 60000,
+  "fonts": 200000
+ }
+}

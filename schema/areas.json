@@ -1,0 +1,54 @@
+{
+ "about": "The seven island groups of Tanah Air from west to east (docs/engineering/01-concept.md, section 5). `units` holds the keys of the administrative units of a group; the thin slice has no administrative list yet, so each record names its group itself.",
+ "areas": [
+  {
+   "id": "area/sumatra",
+   "order": 1,
+   "label": "Sumatra",
+   "units": [],
+   "note": "The westernmost island group: Sumatra and the islands off its coasts."
+  },
+  {
+   "id": "area/java-and-madura",
+   "order": 2,
+   "label": "Java and Madura",
+   "units": [],
+   "note": "Java, Madura and the small islands beside them."
+  },
+  {
+   "id": "area/kalimantan",
+   "order": 3,
+   "label": "Kalimantan",
+   "units": [],
+   "note": "The Indonesian part of the island of Borneo."
+  },
+  {
+   "id": "area/sulawesi",
+   "order": 4,
+   "label": "Sulawesi",
+   "units": [],
+   "note": "Sulawesi and the islands around it."
+  },
+  {
+   "id": "area/bali-and-nusa-tenggara",
+   "order": 5,
+   "label": "Bali and Nusa Tenggara",
+   "units": [],
+   "note": "Bali and the chain of islands east of it, as far as Timor."
+  },
+  {
+   "id": "area/maluku",
+   "order": 6,
+   "label": "Maluku",
+   "units": [],
+   "note": "The islands between Sulawesi and New Guinea, among them Ambon, Banda, Ternate and Tidore."
+  },
+  {
+   "id": "area/papua",
+   "order": 7,
+   "label": "Papua",
+   "units": [],
+   "note": "The western half of New Guinea, today six provinces of Indonesia."
+  }
+ ]
+}

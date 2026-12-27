@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "about": "The inputs on which each step of ingest/order.json last ran. Written by \"museum ingest\"; never by hand.",
+ "steps": [
+  {
+   "name": "base",
+   "inputs": "ec8dadaea0bdad740a97eeaa619b305ffb3809857810b5460574f0ca8dd87aa3",
+   "after": ""
+  },
+  {
+   "name": "first-records",
+   "inputs": "3f76d4439d9de26b9a6ad0a17aeb6c1da6d24fba47394845d70078cf7c711eb8",
+   "after": "b5d5bfa307d76cd738adcb9118817bb326f5992fb8828ac4c60494a0ca03c77f"
+  }
+ ]
+}

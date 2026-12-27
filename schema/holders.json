@@ -1,0 +1,23 @@
+{
+ "about": "The museums and libraries that keep things of the islands, as far as the records of Tanah Air name them. A holder in Indonesia that is known from Wikidata alone is imported through ingest/selected/.",
+ "holders": [
+  {
+   "id": "holder/metropolitan-museum-of-art",
+   "label": "The Metropolitan Museum of Art",
+   "short": "The Met",
+   "city": "New York",
+   "country": "United States",
+   "url": "https://www.metmuseum.org/",
+   "source": "source/met"
+  },
+  {
+   "id": "holder/rijksmuseum",
+   "label": "Rijksmuseum",
+   "short": "Rijksmuseum",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "url": "https://www.rijksmuseum.nl/",
+   "source": "source/rijksmuseum"
+  }
+ ]
+}

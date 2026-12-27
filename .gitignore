@@ -75,3 +75,22 @@ sources-raw/read-only/*
 !sources-raw/read-only/*.md
 !sources-raw/read-only/*.json
 !sources-raw/read-only/*.jsonl
+
+# The engine's lines (museum-template/gitignore-additions of amado2k5/museum-engine), after the ground work's
+/.engine
+!/museum.json
+node_modules/
+/dist/
+.wrangler/
+._*
+.DS_Store
+.env
+.env.*
+.dev.vars
+# The lists of the import and its ledger are files of the museum (engine: docs/engineering/03-data-and-ingest.md)
+!/ingest/
+# The typefaces as their packages give them, with the licence text of each: the engine asks for them in git
+# (engine: tools/fonts/subset-text.py). This museum fetches no typeface, so the line above that keeps the folder out does not hold here.
+!/site/fonts/src/
+# The Python of `museum fonts:subset`.
+/.venv/
