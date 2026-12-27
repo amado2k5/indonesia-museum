@@ -4,15 +4,15 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 35 files, 72764 lines, 36369 different paths
+- 36 files, 72952 lines, 36477 different paths
 - 1 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 36368 paths are left to import
+- 36476 paths are left to import
 - 2 lines cannot be read
 
 ## Lines that cannot be read, by the reason
 
-- local_path leaves the raw folder: 2, such as `/Volumes/LaCie/country-museums/osm/extracts/indonesia.osm.pbf (harvest_manifest-osm.jsonl, line 1)`, `/Volumes/LaCie/country-museums/osm/extracts/indonesia.osm.pbf (harvest_manifest.classified.jsonl, line 5214)`
+- local_path leaves the raw folder: 2, such as `/Volumes/LaCie/country-museums/osm/extracts/indonesia.osm.pbf (harvest_manifest-osm.jsonl, line 1)`, `/Volumes/LaCie/country-museums/osm/extracts/indonesia.osm.pbf (harvest_manifest.classified.jsonl, line 5286)`
 
 ## Not copied, by the class of the ground work
 
@@ -22,8 +22,8 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 - cc-by: 75, such as `articles/open-access/women-survivors-1965.pdf`, `datasets/regional/east-belitung-heritage-2016-2020.xlsx`, `datasets/regional/east-belitung-heritage-2021-2025.xlsx`, `datasets/regional/rembang-traditional-arts-2018.xlsx`, `land/bmkg-coastal-inundation/_dataset.json`, `land/bmkg-coastal-inundation/coastal_inundation_model_bmkg.zip`, `land/hydroatlas-idn/_dataset.json`, `land/hydroatlas-idn/hydroatlas_techdoc_v10_1.pdf`, `land/hydroatlas-idn/idn_basinatlas.gpkg`, `land/hydroatlas-idn/idn_lakeatlas.gpkg`
 - official: 30, such as `modern/founding-texts/piagam-jakarta-1945.parse.json`, `modern/founding-texts/piagam-jakarta-1945.wikitext`, `modern/founding-texts/proklamasi-1945.parse.json`, `modern/founding-texts/proklamasi-1945.wikitext`, `modern/law/constitutions/dekret-presiden-1959.parse.json`, `modern/law/constitutions/dekret-presiden-1959.wikitext`, `modern/law/constitutions/konstitusi-ris-1949.parse.json`, `modern/law/constitutions/konstitusi-ris-1949.wikitext`, `modern/law/constitutions/uud-1945-amendment-1-1999.parse.json`, `modern/law/constitutions/uud-1945-amendment-1-1999.wikitext`
 - unicode: 20, such as `scripts-and-languages/unicode/ScriptExtensions.txt`, `scripts-and-languages/unicode/Scripts.txt`, `scripts-and-languages/unicode/U0000-basic-latin.pdf`, `scripts-and-languages/unicode/U0080-latin-1-supplement.pdf`, `scripts-and-languages/unicode/U0100-latin-extended-a.pdf`, `scripts-and-languages/unicode/U0600-arabic.pdf`, `scripts-and-languages/unicode/U0750-arabic-supplement.pdf`, `scripts-and-languages/unicode/U08A0-arabic-extended-a.pdf`, `scripts-and-languages/unicode/U11EE0-makasar.pdf`, `scripts-and-languages/unicode/U11F00-kawi.pdf`
+- read-only: 14, such as `books-public-domain/archive-org/in.ernet.dli.2015.79944/2015.79944.Mekka-In-The-Latter-Part-Of-The-Centure-19.pdf`, `books-public-domain/archive-org/in.ernet.dli.2015.79944/2015.79944.Mekka-In-The-Latter-Part-Of-The-Centure-19_djvu.txt`, `books-public-domain/archive-org/in.ernet.dli.2015.79944/_meta.json`, `modern/founding-texts/lahirnya-pancasila-1945.parse.json`, `modern/founding-texts/lahirnya-pancasila-1945.wikitext`, `modern/law/copyright/wipolex-id064-law-28-2014-en.pdf`, `modern/un/indonesia-un-read-and-cite.json`, `sources-raw/indonesia-data-link-only.json`, `sources-raw/read-only/mcp-anu-texts-2026-12-26.html`, `sources-raw/read-only/un/A-1393.pdf`
 - pd: 13, such as `images/res/usgs-calang-rebuilding.jpg`, `images/res/usgs-sinabung.jpg`, `maps/pcl/historical/asia_1892_amer_ency_brit.jpg`, `maps/pcl/historical/asia_mediaeval_commerce.jpg`, `maps/pcl/historical/batavia_1897.jpg`, `maps/pcl/historical/japan_euro_growth_1800.jpg`, `maps/pcl/historical/portugal_colonial_dominions.jpg`, `maps/pcl/historical/soerabaja_1897.jpg`, `maps/pcl/historical/txu-pclmaps-garoet_1914.jpg`, `maps/pcl/historical/txu-pclmaps-malay_java_sumatra_1914.jpg`
-- read-only: 11, such as `modern/founding-texts/lahirnya-pancasila-1945.parse.json`, `modern/founding-texts/lahirnya-pancasila-1945.wikitext`, `modern/law/copyright/wipolex-id064-law-28-2014-en.pdf`, `modern/un/indonesia-un-read-and-cite.json`, `sources-raw/indonesia-data-link-only.json`, `sources-raw/read-only/mcp-anu-texts-2026-12-26.html`, `sources-raw/read-only/un/A-1393.pdf`, `sources-raw/read-only/un/A-7723.pdf`, `sources-raw/read-only/un/E-CN4-2000-44.pdf`, `sources-raw/read-only/un/S-1417.pdf`
 - cc-by-sa: 4, such as `datasets/hdx/clear-indonesia-languages/_dataset.json`, `datasets/hdx/clear-indonesia-languages/clearglobal_language_use_idn_admin0.csv`, `datasets/hdx/clear-indonesia-languages/clearglobal_language_use_idn_admin1.csv`, `datasets/hdx/clear-indonesia-languages/clearglobal_language_use_idn_admin2.csv`
 
 ## For a person to decide
@@ -36,3 +36,15 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 - a class that the engine does not know: 20, such as `scripts-and-languages/unicode/ScriptExtensions.txt`, `scripts-and-languages/unicode/Scripts.txt`, `scripts-and-languages/unicode/U0000-basic-latin.pdf`, `scripts-and-languages/unicode/U0080-latin-1-supplement.pdf`, `scripts-and-languages/unicode/U0100-latin-extended-a.pdf`, `scripts-and-languages/unicode/U0600-arabic.pdf`, `scripts-and-languages/unicode/U0750-arabic-supplement.pdf`, `scripts-and-languages/unicode/U08A0-arabic-extended-a.pdf`, `scripts-and-languages/unicode/U11EE0-makasar.pdf`, `scripts-and-languages/unicode/U11F00-kawi.pdf`
 - public domain without a reason: 3, such as `images/res/usgs-calang-rebuilding.jpg`, `images/res/usgs-sinabung.jpg`, `video/res/usgs-tsunami-2004-landsat.mp4`
 - no known restrictions: 2, such as `places/hdx/itos-capital-cities/_dataset.json`, `places/hdx/itos-capital-cities/indonesia_capitals.zip`
+
+## The manifests (own-manifest.jsonl)
+
+- 1 files, 5 lines, 5 different paths
+- 0 paths are withdrawn; 0 of them have a live line that lost
+- 0 paths wait: their file is not finished
+- 5 paths are left to import
+- 0 lines cannot be read
+
+## Not copied, by the class of the ground work (own-manifest.jsonl)
+
+- read-only: 4, such as `borut-wandan.html`, `mostert-spice-war.html`, `nationaalarchief-banda.html`, `pala-1621.html`

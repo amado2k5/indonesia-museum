@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "indonesia",
- "rev": "940dbf02f42f1f51",
+ "rev": "93537e01f8e32fdb",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,17 +11,17 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 59,
- "nodes": 27,
+ "records": 100,
+ "nodes": 40,
  "relationships": 29,
  "used_percent": {
-  "nodes": 0.01,
+  "nodes": 0.02,
   "relationships": 0.01
  },
  "labels": {
   "Event": 1,
   "Group": 1,
-  "Holder": 3,
+  "Holder": 16,
   "Monument": 2,
   "Object": 4,
   "Person": 5,
@@ -63,8 +63,8 @@
   },
   {
    "name": "objects and their holders",
-   "records": 7,
-   "loaded": 7,
+   "records": 20,
+   "loaded": 20,
    "left_out": 0
   },
   {
@@ -77,9 +77,9 @@
  "left_out": {
   "never": {
    "media": 3,
-   "source": 19
+   "source": 39
   },
-  "no_step": 10,
+  "no_step": 18,
   "cut": 0,
   "cut_by": null,
   "relationships": 0
