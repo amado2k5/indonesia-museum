@@ -84,7 +84,21 @@ A visitor moves over the islands and the seas between them, finds a place, sees 
    `part` goes into `<main>`, `scripts` to the end of `<body>`, `styles` into the head. The museum writes no index and no file of points itself: the kit writes `/map/index.json` and the files.
 
    **The sentence on Papua** stands once on `/map/`. `notes` of `ingest/maps.json` are plain texts, and the kit prints them without a link. So the paragraph with `t('ta.map.papua')` at the end of `mapPage` goes when the notes print the same sentence. From the day on which `topic/papua-since-1962` has a page (N-51), `mapPage` prints the way to it itself, as a line of its own below the part of the map: a link whose words are the title of that page. The note stays as it is.
-7. **The sentence on Papua, on the page of its island group.** `islandGroupPages` in `site/theme/pages.ts` prints `<p class="note">${t('ta.map.papua')}</p>` under the still drawing when `group` is `papua`, and on no other group. When `topic/papua-since-1962` has a page, the sentence is a link to it.
+7. **The sentence on Papua, on the page of its island group.** `islandGroupPages` in `site/theme/pages.ts` prints `<p class="note">${t('ta.map.papua')}</p>` under the still drawing when `group` is `papua`, and on no other group. When `topic/papua-since-1962` has a page, the sentence is a link to it. Should an overlay ever be allowed here: `frame` has one exact form, and the tools stop at any other: `05-editorial-frames.md, section 2`, and behind it, when one row is meant, a comma and the first cell of that row, letter for letter.
+
+7a. **The notes on printed maps,** `schema/map-notes.json` (contract, section 7b). A scan of a printed map that shows land with a disputed border, or whose date is doubtful, waits in the import until this file has a note for it. The note then stands before the credit of the map on every page. An engine without `schema/disputed-borders.json` does not know the file: stop and tell. The file is `{ "notes": [ … ] }`, and its rows are:
+
+   - **a disputed land,** `{ "land": "<id>", "note": "…" }`: one or two sentences in the words of its row in section 2 of `docs/engineering/05-editorial-frames.md`, without a verdict and without a word that the row does not carry:
+
+     | `land` | The row of the frames | Scans that show it |
+     |---|---|---|
+     | `papua` | “Papua since 1962” | 102 |
+     | `east-timor` | “East Timor, 1975 to 2002” | 1 |
+
+   - **a doubtful date,** `{ "map": "<local_path of its line>", "note": "…" }`, for each such map that a page or a list of the museum uses: the date that is printed on the map itself, or the one in the record of its holder, and the note says which of the two. Open the map or the record; nobody guesses a year. When both are silent, the note says that. A row for a map takes the place of the notes on lands: when the map also shows a land of the table, the note says both.
+
+   Counted on 27 December 2026: 747 scans pass the rule of the maker; 103 of them wait for a land and none for its date. A map without its note stays out, and the hand-back says how many. The import reads the file by itself.
+
 8. **The licences of the map's own programs.** The moving map carries Leaflet, PMTiles and fflate, and the engine puts their licences into the site at `/assets/vendor/licences.txt` (E-15, step 9). The page `/about/licences/` links to that file: in `site/theme/about.ts`, `page('licences', …)`, after the list of the classes, one line with the string `ta.about.licences.map`, new in `site/strings/en.json`: “The programs of the moving map and their licences”.
 9. **The cut,** `site/theme/map-cut.ts`, a pure function with its test. For a record of the class `place` or `monument` with an area: `group` is the slug of its area; `step` is 1 for importance 1, 2 for importance 2 and 3, 3 for the rest; `rank`, where the higher number gets its name and its larger point first, is 80 for importance 1, 60 for 2, 40 for 3 and 20 for the rest, plus 5 for a monument; `file` is `<group>` for the step 2 and `<group>-<class>` for the step 3. A record without an area gives `null`: it stands in the lists. No file may be above 100,000 bytes, about 1,000 places: the kit stops and names the file. Then the class `place` of that group is cut once more, by the kind, `<group>-place-<kind>`. Java and Madura, Sumatra and Sulawesi will need it.
 10. **Only a sure position is a point.** The kit takes the records with `geop` `exact` and without the flags `rough-position`, `doubtful-position` and `snapped`. The moving map draws no open ring and no other sign for a rough position: such a place stands in the lists, with the words that the slice has for it. Islands and provinces have `centroid`: they stand in the lists too. A town or a building of `ingest/selected/first.json` without `geop` gets `"geop":"exact"` in its row, and the import runs again.
@@ -121,6 +135,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `python3 -I docs/work-orders/proof.py lies N-60` | seven pairs, all right |
+| `node -e 'import("./.engine/tools/ingest/lib/map-notes.ts").then((m) => console.log(m.mapRules().notes.length))'` | 2 or more: the notes on printed maps are read, and no row has a fault |
 | `python3 -I -c "import json;d=json.load(open('ingest/maps.json'));print(len(d['pairs']),len(d['overlays']),d['notes'][0])"` | `34 0 This map draws no border.` |
 | `python3 -I -c "import json;a=json.load(open('derived/tiles/tiles.json'));print([x['name'][:5] for x in a['archives']],bool(a['credit']))"` | `['dark-', 'light'] True` |
 | `node .engine/bin/museum.ts check:built map weight fills`, after the build | passes: the still map, the first note, the whole credit, no file of points above 100,000 bytes, at most 75,000 bytes of scripts |
