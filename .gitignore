@@ -57,14 +57,13 @@ __pycache__/
 !/index/
 /index/*
 !/index/must-not-miss/
-!/index/other-libraries-syria-relevant.json
 !/index/gazetteer/
 /index/gazetteer/*
-!/index/gazetteer/syria-summary.json
+!/index/gazetteer/indonesia-summary.json
 !/index/wikidata/
 /index/wikidata/*
 !/index/wikidata/compact-summary.json
-!/index/gazetteer/syria-coordinates-joined-summary.json
+!/index/gazetteer/indonesia-coordinates-joined-summary.json
 # Originals never go to git (founder's rule): source PDFs and other binaries stay on the LaCie
 *.pdf
 *.djvu
