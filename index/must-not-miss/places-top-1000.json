@@ -135,37 +135,6 @@
   }
  },
  {
-  "id": "Q739751",
-  "en": "Fly River",
-  "fr": "Fly",
-  "desc": "river in Papua New Guinea and Indonesia",
-  "sitelinks": 45,
-  "wiki_en": "Fly River",
-  "kind": [
-   "Q4022"
-  ],
-  "coord": {
-   "lat": -5.3027777777778,
-   "lon": 141.51916666667
-  }
- },
- {
-  "id": "Q848308",
-  "en": "Sepik",
-  "ar": "سيبيك",
-  "fr": "Sepik",
-  "desc": "river in Papua New Guinea and Indonesia",
-  "sitelinks": 45,
-  "wiki_en": "Sepik",
-  "kind": [
-   "Q4022"
-  ],
-  "coord": {
-   "lat": -3.84233,
-   "lon": 144.53888
-  }
- },
- {
   "id": "Q646290",
   "en": "Bird's Head Peninsula",
   "fr": "péninsule de Doberai",
@@ -1914,21 +1883,6 @@
   "coord": {
    "lat": -8.2833333333333,
    "lon": 115.13333333333
-  }
- },
- {
-  "id": "Q2017009",
-  "en": "Ok Tedi River",
-  "fr": "Ok Tedi",
-  "desc": "river in Papua New Guinea and Indonesia",
-  "sitelinks": 14,
-  "wiki_en": "Ok Tedi River",
-  "kind": [
-   "Q4022"
-  ],
-  "coord": {
-   "lat": -5.09,
-   "lon": 141.21805555556
   }
  },
  {
@@ -6674,20 +6628,6 @@
   "coord": {
    "lat": -9.66666667,
    "lon": 124.93333333
-  }
- },
- {
-  "id": "Q4916336",
-  "en": "Birim River",
-  "desc": "river in Papua New Guinea and Indonesia",
-  "sitelinks": 5,
-  "wiki_en": "Birim River (New Guinea)",
-  "kind": [
-   "Q4022"
-  ],
-  "coord": {
-   "lat": -5.70711111,
-   "lon": 141.10027778
   }
  },
  {
@@ -14175,6 +14115,58 @@
   "coord": {
    "lat": 4.2926,
    "lon": 97.1777
+  }
+ },
+ {
+  "id": "Q25175098",
+  "en": "Burni Tri",
+  "desc": "mountain in Indonesia",
+  "sitelinks": 3,
+  "kind": [
+   "Q8502"
+  ],
+  "coord": {
+   "lat": 4.3288,
+   "lon": 97.1644
+  }
+ },
+ {
+  "id": "Q25175099",
+  "en": "Burni Tetegak",
+  "desc": "mountain in Indonesia",
+  "sitelinks": 3,
+  "kind": [
+   "Q8502"
+  ],
+  "coord": {
+   "lat": 4.4844,
+   "lon": 97.056
+  }
+ },
+ {
+  "id": "Q25175100",
+  "en": "Burni Telegetemu",
+  "desc": "mountain in Indonesia",
+  "sitelinks": 3,
+  "kind": [
+   "Q8502"
+  ],
+  "coord": {
+   "lat": 4.3245,
+   "lon": 97.1944
+  }
+ },
+ {
+  "id": "Q25175101",
+  "en": "Burni Tawar",
+  "desc": "mountain in Indonesia",
+  "sitelinks": 3,
+  "kind": [
+   "Q8502"
+  ],
+  "coord": {
+   "lat": 4.421,
+   "lon": 97.2081
   }
  }
 ]

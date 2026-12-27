@@ -609,23 +609,6 @@
   ]
  },
  {
-  "id": "Q57763",
-  "en": "Ludwig Leichhardt",
-  "ar": "لودفيغ ليخهارت",
-  "fr": "Ludwig Leichhardt",
-  "desc": "German explorer of Australia (1813-1848)",
-  "sitelinks": 32,
-  "wiki_en": "Ludwig Leichhardt",
-  "born": 1813,
-  "died": 1848,
-  "occupation": [
-   "Q11900058",
-   "Q350979",
-   "Q2374149",
-   "Q520549"
-  ]
- },
- {
   "id": "Q28481203",
   "en": "Muammar Z.A.",
   "ar": "معمر زين العاشقين",
@@ -1349,21 +1332,6 @@
   "born": 1984,
   "occupation": [
    "Q13141064"
-  ]
- },
- {
-  "id": "Q1065180",
-  "en": "Charles Kingsford Smith",
-  "ar": "تشارلز إدوارد كينغسفورد",
-  "fr": "Charles Kingsford Smith",
-  "desc": "Australian aviator (1897-1935)",
-  "sitelinks": 25,
-  "wiki_en": "Charles Kingsford Smith",
-  "born": 1897,
-  "died": 1935,
-  "occupation": [
-   "Q2095549",
-   "Q104787833"
   ]
  },
  {
@@ -3835,20 +3803,6 @@
    "Q33999",
    "Q10800557",
    "politician"
-  ]
- },
- {
-  "id": "Q599058",
-  "en": "Jan Joosten van Lodensteijn",
-  "fr": "Jan Joosten van Lodensteijn",
-  "desc": "Dutch sailor",
-  "sitelinks": 17,
-  "wiki_en": "Jan Joosten van Lodensteijn",
-  "born": 1556,
-  "died": 1623,
-  "occupation": [
-   "Q38142",
-   "Q11900058"
   ]
  },
  {
@@ -12472,19 +12426,6 @@
   ]
  },
  {
-  "id": "Q2077755",
-  "en": "John Leach",
-  "fr": "John Leach",
-  "desc": "Royal Navy officer (1894–1941)",
-  "sitelinks": 10,
-  "wiki_en": "John Leach (Royal Navy officer)",
-  "born": 1894,
-  "died": 1941,
-  "occupation": [
-   "Q47064"
-  ]
- },
- {
   "id": "Q2084739",
   "en": "Andik Vermansyah",
   "ar": "أنديك فيرمانسياه",
@@ -16298,23 +16239,6 @@
   "occupation": [
    "Q1930187",
    "Q36180"
-  ]
- },
- {
-  "id": "Q6777860",
-  "en": "Martín de Rada",
-  "ar": "مارتين دي رادا",
-  "fr": "Martín de Rada",
-  "desc": "Spanish mathematician and missionary (1533-1578)",
-  "sitelinks": 9,
-  "wiki_en": "Martín de Rada",
-  "born": 1533,
-  "died": 1578,
-  "occupation": [
-   "Q14467526",
-   "Q11744022",
-   "Q36180",
-   "Q219477"
   ]
  },
  {
@@ -20651,5 +20575,77 @@
   "wiki_en": "Radin Inten II",
   "born": 1834,
   "died": 1856
+ },
+ {
+  "id": "Q7450674",
+  "en": "Tommy Kurniawan",
+  "fr": "Tommy Kurniawan",
+  "desc": "Indonesian actor",
+  "sitelinks": 8,
+  "wiki_en": "Tommy Kurniawan",
+  "born": 1984,
+  "occupation": [
+   "Q33999",
+   "Q4610556",
+   "politician"
+  ]
+ },
+ {
+  "id": "Q7475781",
+  "en": "Armand Maulana",
+  "fr": "Armand Maulana",
+  "desc": "Indonesian singer-songwriter",
+  "sitelinks": 8,
+  "born": 1971,
+  "occupation": [
+   "Q753110",
+   "Q177220",
+   "Q488205",
+   "Q33999"
+  ]
+ },
+ {
+  "id": "Q7475841",
+  "en": "Dwiki Dharmawan",
+  "fr": "Dwiki Dharmawan",
+  "desc": "Indonesian musician, songwriter, composer and conductor",
+  "sitelinks": 8,
+  "wiki_en": "Dwiki Dharmawan",
+  "born": 1966,
+  "occupation": [
+   "Q488205",
+   "Q15981151",
+   "Q36834",
+   "Q486748"
+  ]
+ },
+ {
+  "id": "Q7476084",
+  "en": "Dinda Kanya Dewi",
+  "fr": "Dinda Kanya Dewi",
+  "desc": "Indonesian actress",
+  "sitelinks": 8,
+  "born": 1987,
+  "occupation": [
+   "Q33999",
+   "Q4610556",
+   "Q13590141",
+   "Q2526255"
+  ]
+ },
+ {
+  "id": "Q7478518",
+  "en": "Vania Larissa",
+  "ar": "فانيا لاريسا",
+  "fr": "Vania Larissa",
+  "desc": "Indonesian singer",
+  "sitelinks": 8,
+  "wiki_en": "Vania Larissa",
+  "born": 1995,
+  "occupation": [
+   "Q177220",
+   "Q18581305",
+   "Q33999"
+  ]
  }
 ]

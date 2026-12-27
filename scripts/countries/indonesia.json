@@ -73,6 +73,10 @@
   "Q4437068": "Q2114397"
  },
  "land": {
+  "event_types": [
+   "Q7692360",
+   "Q8068"
+  ],
   "note": "Filters index/must-not-miss to what lies in, comes from or ruled today's Indonesia (scripts/must_not_miss.py). states: their citizens, works and participants count as the land's; also_states: kept in the state list only (empires and companies whose centre lay elsewhere, sultanates shared with Malaysia, Brunei or the Philippines, and Portuguese Timor and Timor-Leste, told up to 2002); not_land_countries: modern neighbours inside the box.",
   "states": [
    "Q252",
@@ -138,6 +142,12 @@
    -11.1,
    141.1,
    6.1
+  ],
+  "drop": [
+   "Q700569",
+   "Q123474732",
+   "Q552392",
+   "Q125747196"
   ]
  },
  "museum_filters": {

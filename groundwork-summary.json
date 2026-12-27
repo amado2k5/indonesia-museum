@@ -1,10 +1,10 @@
 {
- "written": "2026-12-27T05:30:38+00:00",
- "manifest_lines": 23633,
+ "written": "2026-12-27T13:58:52+00:00",
+ "manifest_lines": 36454,
  "manifest_counted_from": "manifests/harvest_manifest.classified.jsonl",
  "manifest_by_source": {
-  "rijksmuseum": 7266,
-  "mendeley": 6494,
+  "mendeley": 15498,
+  "rijksmuseum": 10348,
   "met": 2907,
   "usgs": 1686,
   "wikidata": 1447,
@@ -13,6 +13,9 @@
   "dharma": 511,
   "copernicus-dem-glo30": 419,
   "wikisource": 370,
+  "cleveland": 285,
+  "wellcome": 178,
+  "mia": 162,
   "aic": 131,
   "copernicus-dem": 122,
   "noaa-ghcn": 110,
@@ -20,6 +23,8 @@
   "globalise": 94,
   "hdx": 84,
   "esa-worldcover": 74,
+  "archive-org": 63,
+  "ground-work-index": 60,
   "nusax": 54,
   "id-wikisource": 26,
   "anu": 24,
@@ -28,7 +33,6 @@
   "noaa-ncei-hazards": 20,
   "article": 17,
   "brin": 15,
-  "ground-work-index": 14,
   "natural-earth": 9,
   "pmc-oa": 9,
   "smithsonian": 9,
@@ -41,6 +45,7 @@
   "government.nl": 2,
   "volkstelling1930": 2,
   "walters": 2,
+  "openstreetmap": 1,
   "penn-museum": 1,
   "rembang": 1,
   "awm": 1,
@@ -50,17 +55,18 @@
   "link-list": 1
  },
  "manifest_by_license_class": {
-  "cc0": 12546,
-  "cc-by": 7066,
-  "pd": 1707,
+  "cc0": 16211,
+  "cc-by": 16084,
+  "pd": 1770,
   "us-gov": 896,
   "cc-by-sa": 785,
   "copernicus": 541,
+  "pdm": 73,
   "official": 30,
   "ofl": 22,
   "unicode": 20,
   "read-only": 11,
-  "odbl": 8,
+  "odbl": 10,
   "withdrawn": 1
  },
  "folders": {
@@ -115,6 +121,25 @@
     "pmc": {
      "files": 9,
      "gb": 0.034,
+     "images": 0
+    }
+   }
+  },
+  "books-public-domain": {
+   "files": 64,
+   "gb": 0.918,
+   "images": 0,
+   "pdf": 23,
+   "top_ext": {
+    ".pdf": 23,
+    ".txt": 20,
+    ".json": 20,
+    ".part": 1
+   },
+   "sub": {
+    "archive-org": {
+     "files": 64,
+     "gb": 0.918,
      "images": 0
     }
    }
@@ -234,12 +259,12 @@
    }
   },
   "index": {
-   "files": 14,
-   "gb": 0.076,
+   "files": 23,
+   "gb": 0.08,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".json": 12,
+    ".json": 21,
     ".gz": 1,
     ".jsonl": 1
    },
@@ -250,6 +275,11 @@
      "images": 0
     },
     "must-not-miss": {
+     "files": 9,
+     "gb": 0.004,
+     "images": 0
+    },
+    "must-not-miss-before-20261227": {
      "files": 9,
      "gb": 0.004,
      "images": 0
@@ -308,12 +338,12 @@
    }
   },
   "manifests": {
-   "files": 35,
-   "gb": 0.039,
+   "files": 36,
+   "gb": 0.048,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".jsonl": 35
+    ".jsonl": 36
    }
   },
   "maps": {
@@ -500,12 +530,12 @@
    }
   },
   "scripts": {
-   "files": 113,
+   "files": 114,
    "gb": 0.002,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".py": 79,
+    ".py": 80,
     ".json": 18,
     ".sh": 10,
     ".txt": 6
@@ -634,12 +664,12 @@
    }
   },
   "wikidata": {
-   "files": 1477,
+   "files": 1478,
    "gb": 0.794,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".gz": 1447,
+    ".gz": 1448,
     ".json": 28,
     ".txt": 2
    },
@@ -650,7 +680,7 @@
      "images": 0
     },
     "entities-extra": {
-     "files": 10,
+     "files": 11,
      "gb": 0.025,
      "images": 0
     },
@@ -702,26 +732,26 @@
   }
  },
  "index/wikidata/compact-summary.json": {
-  "items": 720684,
+  "items": 720688,
   "labels_by_language": {
-   "en": 654920,
-   "id": 600031,
-   "fr": 105769,
-   "es": 94614,
-   "de": 85737,
-   "tr": 17292,
-   "ar": 9292,
+   "en": 654924,
+   "id": 600035,
+   "fr": 105773,
+   "es": 94618,
+   "de": 85740,
+   "tr": 17296,
+   "ar": 9296,
    "arz": 4098,
-   "ur": 3233,
-   "fa": 2906,
-   "he": 2221,
-   "el": 1453,
+   "ur": 3235,
+   "fa": 2910,
+   "he": 2224,
+   "el": 1456,
    "ku": 1239,
    "hy": 1230,
    "kab": 1136,
-   "diq": 1119,
+   "diq": 1120,
    "lad": 981,
-   "ka": 972,
+   "ka": 975,
    "lzz": 883,
    "rif": 876,
    "ckb": 420,
@@ -740,13 +770,13 @@
   "dates": "Wikidata time values kept as given, with precision and calendar (julian or gregorian)"
  },
  "index/must-not-miss/summary.json": {
-  "states_and_dynasties": 235,
-  "state_keys_with_rulers": 48,
-  "ruler_rows": 11703,
+  "states_and_dynasties": 233,
+  "state_keys_with_rulers": 47,
+  "ruler_rows": 11692,
   "people-top-1500.json": 1493,
   "places-top-1000.json": 1000,
   "buildings-and-sites-top-800.json": 800,
-  "events-top-800.json": 263,
+  "events-top-800.json": 605,
   "works-top-500.json": 500,
   "rows_left_out_by_the_hard_block": 11
  }
