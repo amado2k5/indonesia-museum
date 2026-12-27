@@ -184,6 +184,11 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 ### 3.2 The emblem
 
+**What it shows.** Three golden islands over two pale bands of water, on an indigo tile: land and water, the two words of
+the museum's name.
+
+**Who drew it.** ChatGPT, in two rounds; the lead of the build chose the drawing (decision D13).
+
 - One drawing, `site/static/emblem.svg`, on a tile of its own, so that it serves both themes. No tool and no style
   changes it.
 - It stands before the name in the header (2.2 rem), beside "About Tanah Air" in the menu of a phone (1.5 rem), above

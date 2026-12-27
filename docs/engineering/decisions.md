@@ -154,6 +154,11 @@ and for links to Volunteer, Shop and Donate on every page. The header shows the 
 phone inside "Parts of the museum". `site/design.json` is unchanged: the five words of the header are still the five
 parts of the museum.
 
+**The drawing.** ChatGPT drew the emblem, as the founder asked. It answered in text, the lines of an SVG file, and that
+text was written into the file as it came. The lead of the build, an AI agent, sent remarks back after the first
+round and chose the drawing after the second. Round one had two groups of land with one
+wave between them; round two has three islands above two bands of water, and it is the drawing in use. It has nothing of the emblem of islam.museum.
+
 **Why.** A visitor must be able to recognise the museum, to write to it and to help it from any page. The gaps on the
 Volunteer page are read from the records, so the page stays true while the museum is being filled. The ways to give
 belong to islam.museum, and the page says that the money serves the whole family.
