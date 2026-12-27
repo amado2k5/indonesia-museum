@@ -262,3 +262,37 @@ engine. A record under a frame, or with a caution flag, uses `/share.jpg`.
 - Each face of section 2 with real names, in both themes, at 320 px and at 3840 px.
 - Each movement of section 4, with and without reduced motion.
 - The contrast table against the rendered page, not only against the tokens.
+
+## 12. The land map
+
+The sea comes first: it is a deep indigo, and the islands lie in it as pale palm leaf with strong relief.
+
+The file `site/map-styles.json` holds these colours for both themes. The engine draws the land with them
+(order E-09, `tools/maps/build-basemap.py`), and the moving map takes the colour of its places from it
+(`03-information-architecture.md`, section 2.31). The file is final, by decision E30 of the engine; no order changes it.
+
+| What it is | Name in the file | Light | Dark |
+|---|---|---|---|
+| The ground of the page | `background` | `#FCF2D6` | `#10173A` |
+| Bare land, in shadow | `land.shadow` | `#C6CC9C` | `#1B2A2A` |
+| Bare land, flat | `land.flat` | `#E3E6C6` | `#2C3D35` |
+| Bare land, in the light | `land.light` | `#F8F6E0` | `#475A47` |
+| Farmland, in shadow | `cultivated.shadow` | `#CDD79F` | `#2C4231` |
+| Farmland, flat | `cultivated.flat` | `#DAE2B4` | `#385039` |
+| Farmland, in the light | `cultivated.light` | `#E6ECC8` | `#466045` |
+| Scrub | `scrub` | `#D3DDAE` | `#314633` |
+| Built land | `built` | `#E3C48A` | `#5A4A24` |
+| Wetland | `wetland` | `#B9D3BE` | `#24494A` |
+| Shallow water | `water_shallow` | `#B4C3EC` | `#1E2F74` |
+| Deep water | `water_deep` | `#8FA3DE` | `#141F55` |
+| Rivers | `river_line` | `#7F93D6` | `#34489A` |
+| Canals | `canal_line` | `#B4C3EC` | `#1E2F74` |
+| The coast | `coast_line` | `#1B2550` | `#F1ECDD` |
+| A place on the map | `point` | `#2433A0` | `#F0BE3C` |
+| Strength of scrub, a share of 1 | `scrub_strength` | 0.5 | 0.5 |
+| Strength of built land, a share of 1 | `built_strength` | 0.8 | 0.8 |
+| Strength of the coast, a share of 1 | `coast_strength` | 0.55 | 0.35 |
+| Strength of the relief on farmland, a share of 1 | `relief_on_cultivated` | 0.7 | 0.7 |
+
+- A place has at least 3 to 1 against every layer of the land, the shadows included.
+- The picture of the land holds no border and no name.

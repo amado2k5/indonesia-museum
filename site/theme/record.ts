@@ -1,11 +1,14 @@
 // The page of one record, in the form of its class: a place with the voyages that called there, a thing with its own
 // voyage, a state with its rulers, and the quiet page of a framed subject.
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { ROOT } from '#engine/tools/lib/paths.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { cites, sourceLine } from '#engine/site/kit/parts.ts';
 import { tensionView } from '#engine/site/kit/frames.ts';
 import { chapterYears, listView, recordView, rowOf, sourceRows, type Group, type RecordView, type SourceRow } from '#engine/site/kit/views.ts';
 import { hasPage } from '#engine/site/lib/floor.ts';
-import { readPageReviews, tensions, frameOf } from '#engine/site/lib/frames.ts';
+import { readPageReviews, frameOf } from '#engine/site/lib/frames.ts';
 import { h, num, raw, type Raw } from '#engine/site/lib/html.ts';
 import { capital } from '#engine/site/lib/labels.ts';
 import { Notes } from '#engine/site/lib/prose.ts';
@@ -16,6 +19,9 @@ import { chart, isOnChart } from './chart.ts';
 import { byWaterAndLand, classIndex, glance, hereMark, linked, mooring, nameLine, namesBlock, pictures, pile, pileOf, plainStrip, slugOf, sourcesBlock, strip, tieLine } from './parts.ts';
 import { leaf, partOf } from './shell.ts';
 import { callsAt, harboursOf, type Harbour } from './voyages.ts';
+
+/** The tension cards of a page, by the full id of its record: two records of different classes can share a slug. */
+const CARDS = (JSON.parse(readFileSync(join(ROOT, 'site', 'data', 'pages.json'), 'utf8')) as { cards: Record<string, readonly string[]> }).cards;
 
 /** The order of the groups of ties on a page: the places first, then what stands and happened there, then people and things. */
 export const GROUP_ORDER = ['units', 'i-places', 'place', 'monument', 'event', 'state', 'person', 'group', 'object', 'work', 'holder', 'topic', 'route'] as const;
@@ -192,7 +198,7 @@ function quietPage(ctx: Ctx, v: RecordView): void {
   // The cards of this page, numbered with the sources of the page.
   const notes = new Notes();
   for (const s of v.sources) notes.add({ id: s.id, ...(s.loc ? { loc: s.loc } : {}), ...(s.href ? { url: s.href } : {}) });
-  const cards = [...tensions().keys()].filter((slug) => slug.startsWith(`${r.slug}-`)).flatMap((slug) => tensionView(slug, notes) ?? []);
+  const cards = (CARDS[r.id] ?? []).flatMap((slug) => tensionView(slug, notes) ?? []);
   const rows = sourceRows(store, notes);
   const listed = new Set<number>();
   const place = (r.rel ?? []).filter((e) => e[0] === 'occurred_at').map((e) => store.byId.get(e[1])).find((x): x is R => Boolean(x));
@@ -207,7 +213,7 @@ function quietPage(ctx: Ctx, v: RecordView): void {
   const day = (d: string) => date({ y: Number(d.slice(0, 4)), m: Number(d.slice(5, 7)), d: Number(d.slice(8, 10)), p: 'day' });
   const body = h`<article class="leaf leaf-quiet" data-tone="${quiet.tone}">
 <p class="moored"><span class="moored-word">${t('ta.quiet.where')}</span> <a href="${quiet.wayOut.href}">${quiet.wayOut.label}</a> <span aria-hidden="true">·</span> <a href="/about/cite/">${t('foot.cite')}</a></p>
-<div class="leaf-head"><p class="kind">${capital(store.schema.classes.event!.label)}</p><h1>${v.title}</h1>${v.when ? h`<p class="when">${v.when}</p>` : ''}${place ? h`<p class="when">${linked(store, place)}</p>` : ''}</div>
+<div class="leaf-head"><p class="kind">${capital(store.schema.classes[r.cls]!.label)}</p><h1>${v.title}</h1>${v.when ? h`<p class="when">${v.when}</p>` : ''}${place ? h`<p class="when">${linked(store, place)}</p>` : ''}</div>
 <section class="quiet-block" aria-labelledby="h-core"><h2 id="h-core">${frame.core.title}</h2>${frame.core.text}${core}</section>
 <section class="quiet-block" aria-labelledby="h-accounts"><h2 id="h-accounts">${frame.accounts.title}</h2><p class="note">${quiet.order} ${quiet.verdict}</p>
 ${accounts}${gaps}
