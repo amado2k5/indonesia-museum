@@ -1,0 +1,4165 @@
+{
+ "about": "Places whose administrative chain gives no single area. The museum uses the recorded point and the dated ADM1 outline.",
+ "leftOut": [],
+ "labels": [],
+ "words": [],
+ "descs": [],
+ "dates": [],
+ "rels": [
+  {
+   "wikidata": "Q25016750",
+   "label": "Angemuk",
+   "pred": "in_area",
+   "target": "area/papua",
+   "targetLabel": "Papua",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Papua"
+   },
+   "says": "The point -3.5, 138.56667 falls inside the Papua shape in the 2017 file. The museum assigns it to Papua."
+  },
+  {
+   "wikidata": "Q4794762",
+   "label": "Arnhemia",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Sumatra"
+   },
+   "says": "The point 3.46667, 98.6 falls inside the North Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q959717",
+   "label": "Bada Valley",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Sulawesi"
+   },
+   "says": "The point -1.88, 120.25 falls inside the Central Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q25015779",
+   "label": "Balaipungut",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Riau"
+   },
+   "says": "The point 1.05944, 101.29056 falls inside the Riau shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25015810",
+   "label": "Balau",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Lampung"
+   },
+   "says": "The point -5.38333, 105.25 falls inside the Lampung shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25012204",
+   "label": "Bambanglipuro",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Special Region of Yogyakarta"
+   },
+   "says": "The point -7.95, 110.28333 falls inside the Special Region of Yogyakarta shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q649051",
+   "label": "Barisan Mountains",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sumatra"
+   },
+   "says": "The point -3, 102.25 falls inside the South Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q4867812",
+   "label": "Baso",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Sumatra"
+   },
+   "says": "The point -0.28333, 100.45 falls inside the West Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q1199713",
+   "label": "Batavia",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Jakarta Special Capital Region"
+   },
+   "says": "The point -6.13484, 106.81322 falls inside the Jakarta Special Capital Region shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q10981490",
+   "label": "Batu Karas",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -7.75, 108.5 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q19731427",
+   "label": "Bedali Lake",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.9507, 113.271 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q3411804",
+   "label": "Blambangan Peninsula",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -8.7, 114.5 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821592",
+   "label": "Boheng",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.2763, 95.2579 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q10772870",
+   "label": "Bringin",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.40444, 111.59139 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24824652",
+   "label": "Bukit Batak",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.7364, 97.6208 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q4180299",
+   "label": "Bukit Daun",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bengkulu"
+   },
+   "says": "The point -3.38, 102.37 falls inside the Bengkulu shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824641",
+   "label": "Bukit Karang Putih",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.1614, 97.8713 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24819316",
+   "label": "Bukit Panji",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.1274, 97.5754 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q1087346",
+   "label": "Bukit Peninsula",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bali"
+   },
+   "says": "The point -8.8109, 115.1691 falls inside the Bali shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q24821253",
+   "label": "Bukung",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.05472, 97.59361 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q1555073",
+   "label": "Buntu Rantekambola",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sulawesi"
+   },
+   "says": "The point -3.35, 120.01667 falls inside the South Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q1568730",
+   "label": "Buntu Rantemario",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sulawesi"
+   },
+   "says": "The point -3.385, 120.02417 falls inside the South Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q24821121",
+   "label": "Burni Alur Manti",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.3296, 97.0534 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821041",
+   "label": "Burni Angkip",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.6233, 97.0112 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824905",
+   "label": "Burni Arul Relem",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.0218, 97.5457 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824640",
+   "label": "Burni Bampo",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2222, 97.7381 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821119",
+   "label": "Burni Beru",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.5201, 97.2663 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821971",
+   "label": "Burni Gajah",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.1121, 97.3909 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824637",
+   "label": "Burni Gamut",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.1179, 97.6169 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821043",
+   "label": "Burni Genting Kera",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.6754, 97.1137 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24822097",
+   "label": "Burni Kembar",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.8273, 97.6531 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824639",
+   "label": "Burni Kepayang",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2249, 97.5327 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821111",
+   "label": "Burni Lampahan",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.4006, 97.3377 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821114",
+   "label": "Burni Nanong",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.4662, 97.4358 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824659",
+   "label": "Burni Panomon",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.18611, 97.31694 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824660",
+   "label": "Burni Pantan Dedap",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.1945, 97.057 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824638",
+   "label": "Burni Pasir Putih",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.1554, 97.5242 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824907",
+   "label": "Burni Resam",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2445, 97.6448 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821040",
+   "label": "Burni Samargadeng",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.6591, 97.292 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824646",
+   "label": "Burni Singgalang",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.296, 97.5989 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824648",
+   "label": "Burni Tangga Seratus",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.328, 97.5563 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175101",
+   "label": "Burni Tawar",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.421, 97.2081 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175100",
+   "label": "Burni Telegetemu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.3245, 97.1944 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175099",
+   "label": "Burni Tetegak",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.4844, 97.056 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175098",
+   "label": "Burni Tri",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.3288, 97.1644 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824906",
+   "label": "Burni Tui",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2365, 97.5721 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175096",
+   "label": "Burni Ujung Sunti",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2926, 97.1777 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175093",
+   "label": "Burni Uning Bau",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2574, 97.2416 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175092",
+   "label": "Burni Upes Api",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.3127, 97.2336 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175091",
+   "label": "Burni Utan Gantung",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.3062, 97.2275 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q14950608",
+   "label": "Buyu Balease",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sulawesi"
+   },
+   "says": "The point -2.40689, 120.54211 falls inside the South Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q24843716",
+   "label": "Ci Sanggarung",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -6.80278, 108.82556 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24982613",
+   "label": "Colomad",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Java"
+   },
+   "says": "The point -7.53333, 110.75 falls inside the Central Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24824550",
+   "label": "Cot Anuraya",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.85139, 95.3475 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821661",
+   "label": "Cot Awemeulu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.3827, 95.7305 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821081",
+   "label": "Cot Batee Pageu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.79444, 95.29861 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821975",
+   "label": "Cot Garot",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.0788, 96.9342 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821089",
+   "label": "Cot Kenaloi",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.80667, 95.31778 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824684",
+   "label": "Cot Kulam",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.81278, 95.28194 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821461",
+   "label": "Cot Labubau",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.85667, 95.32444 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821078",
+   "label": "Cot Lampase",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.78417, 95.32167 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821472",
+   "label": "Cot Leumo Mate",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.81333, 95.31722 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824543",
+   "label": "Cot Lueng Angen",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.83472, 95.325 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824562",
+   "label": "Cot Lueng Angen",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.86167, 95.2525 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821088",
+   "label": "Cot Mapadon",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.82306, 95.32806 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24819275",
+   "label": "Cot Murong",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.4632, 95.7605 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821087",
+   "label": "Cot Palana",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.80556, 95.29167 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824570",
+   "label": "Cot Parada",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.8674, 95.2424 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821899",
+   "label": "Cot Ruenglipis",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.4908, 95.5143 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821901",
+   "label": "Cot Seupeung",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.4299, 95.545 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821477",
+   "label": "Cot Simeureugun",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.78806, 95.32667 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24818469",
+   "label": "Cot Tulopo",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.6102, 95.4549 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q12480802",
+   "label": "Danau Aneuk Laot",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.86944, 95.32806 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q19745752",
+   "label": "Danau Melintang",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Kalimantan"
+   },
+   "says": "The point -0.30056, 116.33861 falls inside the East Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q19725194",
+   "label": "Danau Rana",
+   "pred": "in_area",
+   "target": "area/maluku",
+   "targetLabel": "Maluku",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Maluku"
+   },
+   "says": "The point -3.40222, 126.56861 falls inside the Maluku shape in the 2017 file. The museum assigns it to Maluku."
+  },
+  {
+   "wikidata": "Q19725195",
+   "label": "Danau Sagea",
+   "pred": "in_area",
+   "target": "area/maluku",
+   "targetLabel": "Maluku",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Maluku"
+   },
+   "says": "The point 0.48813, 128.06881 falls inside the North Maluku shape in the 2017 file. The museum assigns it to Maluku."
+  },
+  {
+   "wikidata": "Q12480834",
+   "label": "Danau Tigi",
+   "pred": "in_area",
+   "target": "area/papua",
+   "targetLabel": "Papua",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Papua"
+   },
+   "says": "The point -4.06611, 136.24361 falls inside the Papua shape in the 2017 file. The museum assigns it to Papua."
+  },
+  {
+   "wikidata": "Q12480832",
+   "label": "Danau Tuadale",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -10.32502, 123.51111 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q56392783",
+   "label": "Danau Weekuri",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -9.49107, 118.96006 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q25175032",
+   "label": "Deleng Megaro",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.3703, 97.7765 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175024",
+   "label": "Deleng Puntung",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.4655, 97.895 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175022",
+   "label": "Deleng Rutungtajal",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.4154, 97.7925 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q14203368",
+   "label": "Denpasar Metropolitan Area",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bali"
+   },
+   "says": "The point -8.66266, 115.20238 falls inside the Bali shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q24819472",
+   "label": "Dolok Sibau",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 2.5595, 96.2679 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q4261865",
+   "label": "Dreamland Beach",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bali"
+   },
+   "says": "The point -8.79944, 115.11778 falls inside the Bali shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q4251773",
+   "label": "East Peninsula",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Sulawesi"
+   },
+   "says": "The point -1.33333, 122 falls inside the Central Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q25018639",
+   "label": "Fuyul Sojol",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Sulawesi"
+   },
+   "says": "The point 0.5783, 120.2044 falls inside the Central Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q30688241",
+   "label": "Gading Serpong",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Banten"
+   },
+   "says": "The point -6.243, 106.629 falls inside the Banten shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24966245",
+   "label": "Galesong",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sulawesi"
+   },
+   "says": "The point -5.31667, 119.36611 falls inside the South Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q24966418",
+   "label": "Gampengrejo",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.76667, 112.01667 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q10772916",
+   "label": "Geneng",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.4911, 111.42947 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q4262723",
+   "label": "Gerih",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.52063, 111.37335 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q1524354",
+   "label": "Gili Islands",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Nusa Tenggara"
+   },
+   "says": "The point -8.35, 116.06 falls inside the West Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q24824470",
+   "label": "Gle Arun",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.5476, 95.2209 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824625",
+   "label": "Gle Bateemubinteh",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.5367, 95.2495 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24822262",
+   "label": "Gle Blang Malo",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.1111, 95.9102 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821962",
+   "label": "Gle Dua",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.5293, 95.7044 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824466",
+   "label": "Gle Gire",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.5168, 95.2321 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821492",
+   "label": "Gle Guasarang",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.7427, 95.0366 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821651",
+   "label": "Gle Jeunghung",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.235, 95.276 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824891",
+   "label": "Gle Kling",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.5093, 95.2175 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821580",
+   "label": "Gle Krut",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.2594, 95.246 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821539",
+   "label": "Gle Layang",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.5571, 95.2219 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821584",
+   "label": "Gle Lhoh",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.3043, 95.2442 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821168",
+   "label": "Gle Meulintang",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.0699, 95.9967 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24819268",
+   "label": "Gle Meureuseu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.0977, 95.9522 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24819460",
+   "label": "Gle Seulawah Inong",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.4299, 95.7694 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824469",
+   "label": "Gle Ubah",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.5317, 95.2214 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821438",
+   "label": "Gleraya",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.52528, 95.23528 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821987",
+   "label": "Goh Cuma",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.7012, 95.0793 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24822206",
+   "label": "Goh Leumo",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.5294, 95.2339 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q17998861",
+   "label": "Greater Banjar",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Kalimantan"
+   },
+   "says": "The point -3.32, 114.5925 falls inside the South Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q65061424",
+   "label": "Greater Malang",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -8, 112.61667 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q11255440",
+   "label": "Grudo",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.40556, 111.42222 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821633",
+   "label": "Gunung Anu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.23333, 97.43333 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821637",
+   "label": "Gunung Api",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.055, 97.2682 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821714",
+   "label": "Gunung Basuet",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.2155, 95.7029 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821735",
+   "label": "Gunung Batee-raya",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.1099, 96.6323 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821725",
+   "label": "Gunung Bateehitam",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.2414, 95.7593 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821116",
+   "label": "Gunung Bateekapay",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.7321, 97.385 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821729",
+   "label": "Gunung Bateekeubeue",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.8915, 96.4719 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175075",
+   "label": "Gunung Batu Empahat",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.2538, 97.4146 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24999857",
+   "label": "Gunung Betiri",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -8.4165, 113.8824 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q25133999",
+   "label": "Gunung Blego",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.75917, 111.29361 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821164",
+   "label": "Gunung Bleue",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.0273, 96.2085 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24822126",
+   "label": "Gunung Burniklieuteun",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.5522, 96.9574 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24965616",
+   "label": "Gunung Endut",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Banten"
+   },
+   "says": "The point -6.6204, 106.3623 falls inside the Banten shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24824636",
+   "label": "Gunung Huluranggas",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.0138, 97.9575 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24822030",
+   "label": "Gunung Iboih",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.8876, 95.23 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24822099",
+   "label": "Gunung Kemiri",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.7621, 97.4824 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24884016",
+   "label": "Gunung Kerihun",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Kalimantan"
+   },
+   "says": "The point 1.06667, 113.9 falls inside the West Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q25175071",
+   "label": "Gunung Kukusan",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.2785, 97.3062 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25033715",
+   "label": "Gunung Lalakon",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -6.95806, 107.52056 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821209",
+   "label": "Gunung Megahah",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.4, 96.4893 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24822306",
+   "label": "Gunung Meukek",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.5483, 97.1278 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25119880",
+   "label": "Gunung Midangan",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Java"
+   },
+   "says": "The point -7.4456, 109.7517 falls inside the Central Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24819273",
+   "label": "Gunung Mugajah",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2705, 97.4238 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824464",
+   "label": "Gunung Mulieng",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.5057, 95.2195 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821112",
+   "label": "Gunung Ngohlembu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.3096, 97.3314 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q150869",
+   "label": "Gunung Palung",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Kalimantan"
+   },
+   "says": "The point -1.2117, 110.14 falls inside the West Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q3492253",
+   "label": "Gunung Patah",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bengkulu"
+   },
+   "says": "The point -4.27, 103.3 falls inside the Bengkulu shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q11215956",
+   "label": "Gunung Pesagi",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Lampung"
+   },
+   "says": "The point -4.92338, 104.14615 falls inside the Lampung shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24819345",
+   "label": "Gunung Peutsagu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.9061, 96.3048 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q42174",
+   "label": "Gunung Rajabasa",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Lampung"
+   },
+   "says": "The point -5.78333, 105.625 falls inside the Lampung shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24843473",
+   "label": "Gunung Sabatai",
+   "pred": "in_area",
+   "target": "area/maluku",
+   "targetLabel": "Maluku",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Maluku"
+   },
+   "says": "The point 2.2267, 128.4242 falls inside the North Maluku shape in the 2017 file. The museum assigns it to Maluku."
+  },
+  {
+   "wikidata": "Q24819429",
+   "label": "Gunung Segama",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.0629, 97.8072 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24819441",
+   "label": "Gunung Sembuang",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.6378, 97.4109 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824667",
+   "label": "Gunung Sibabau",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.0718, 96.5401 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q19745855",
+   "label": "Gunung Sipandu",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Java"
+   },
+   "says": "The point -7.1875, 109.89639 falls inside the Central Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q19741627",
+   "label": "Gunung Suket",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -8.0845, 114.0796 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q20455903",
+   "label": "Gunung Tambuku",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.01667, 113.6 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821259",
+   "label": "Gunung Teungku",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 2.8673, 97.8002 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824642",
+   "label": "Gunung Titiakar",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2248, 97.8693 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q17191410",
+   "label": "Gunung Toba",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Sumatra"
+   },
+   "says": "The point 2.61667, 98.81667 falls inside the North Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821159",
+   "label": "Gunung Ujeuen",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.8217, 97.1268 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q9283836",
+   "label": "Iran Mountains",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Kalimantan"
+   },
+   "says": "The point 2.45793, 115.1231 falls inside the North Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q3757",
+   "label": "Java",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Java"
+   },
+   "says": "The point -7.31167, 109.41833 falls inside the Central Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q4200359",
+   "label": "Jogorogo",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.52222, 111.25083 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q19745966",
+   "label": "Kalimantan",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Kalimantan"
+   },
+   "says": "The point -0.63719, 113.85132 falls inside the Central Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q7358823",
+   "label": "Kaliurang",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Special Region of Yogyakarta"
+   },
+   "says": "The point -7.6, 110.4167 falls inside the Special Region of Yogyakarta shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q10773027",
+   "label": "Karanganyar",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.35143, 111.19356 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q10773056",
+   "label": "Karangjati",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.46083, 111.60361 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q10773087",
+   "label": "Kasreman",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.40713, 111.51356 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24882829",
+   "label": "Kebomas",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.16667, 112.6333 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q3181133",
+   "label": "Kedu Plain",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Java"
+   },
+   "says": "The point -7.60833, 110.21667 falls inside the Central Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q10773115",
+   "label": "Kedunggalar",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.43389, 111.30056 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q5009256",
+   "label": "Kendal",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.56, 111.30111 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q12489692",
+   "label": "Kerto",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Special Region of Yogyakarta"
+   },
+   "says": "The point -7.87114, 110.40069 falls inside the Special Region of Yogyakarta shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24895488",
+   "label": "Kesiman",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bali"
+   },
+   "says": "The point -8.61667, 115.21667 falls inside the Bali shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q19731429",
+   "label": "Klakah Lake",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.9857, 113.2717 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q19746052",
+   "label": "Kondas",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -8.57518, 120.03855 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q24886515",
+   "label": "Kraksaan",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.75845, 113.39624 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821336",
+   "label": "Kulungan",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 2.38028, 96.34722 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q10773277",
+   "label": "Kwadungan",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.51, 111.5075 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q29569314",
+   "label": "Lake Bleder",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Java"
+   },
+   "says": "The point -7.38361, 110.34639 falls inside the Central Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q25080518",
+   "label": "Lake Jombor",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Java"
+   },
+   "says": "The point -7.74944, 110.62639 falls inside the Central Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q16862913",
+   "label": "Lake Kaco",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Jambi"
+   },
+   "says": "The point -2.32678, 101.53986 falls inside the Jambi shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q3124736",
+   "label": "Lake Laut Tawar",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.6112, 96.9267 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q3215011",
+   "label": "Lake Lindu",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Sulawesi"
+   },
+   "says": "The point -1.3187, 120.0809 falls inside the Central Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q12480821",
+   "label": "Lake Rombebai",
+   "pred": "in_area",
+   "target": "area/papua",
+   "targetLabel": "Papua",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Papua"
+   },
+   "says": "The point -1.86556, 137.9125 falls inside the Papua shape in the 2017 file. The museum assigns it to Papua."
+  },
+  {
+   "wikidata": "Q2173175",
+   "label": "Lake Segara Anak",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Nusa Tenggara"
+   },
+   "says": "The point -8.4042, 116.4004 falls inside the West Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q3215204",
+   "label": "Lake Sidenreng",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sulawesi"
+   },
+   "says": "The point -3.98972, 119.87194 falls inside the South Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q6477773",
+   "label": "Lake Sidihoni",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Sumatra"
+   },
+   "says": "The point 2.60148, 98.74476 falls inside the North Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24829456",
+   "label": "Lake Tihu",
+   "pred": "in_area",
+   "target": "area/maluku",
+   "targetLabel": "Maluku",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Maluku"
+   },
+   "says": "The point -7.79528, 126.36972 falls inside the Maluku shape in the 2017 file. The museum assigns it to Maluku."
+  },
+  {
+   "wikidata": "Q24821556",
+   "label": "Lamteh",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.3353, 95.2822 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821255",
+   "label": "Laotbangko",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.0311, 97.4644 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821250",
+   "label": "Leumbang",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.07556, 97.38694 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821165",
+   "label": "Lheesagu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.01556, 96.13083 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821242",
+   "label": "Lhokpawoh Selatan",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.3622, 97.1711 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821233",
+   "label": "Lhokpawoh Utara",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.60917, 96.94222 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q1822737",
+   "label": "Liang Bua",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -8.53417, 120.46028 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q6668748",
+   "label": "Lokon-Empung",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Sulawesi"
+   },
+   "says": "The point 1.358, 124.791 falls inside the North Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q57079173",
+   "label": "Makale",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sulawesi"
+   },
+   "says": "The point -3.08603, 119.84686 falls inside the South Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q24828295",
+   "label": "Makassar",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sulawesi"
+   },
+   "says": "The point -5.14, 119.4221 falls inside the South Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q2786660",
+   "label": "Malang Plain",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -8.02, 112.68 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24879628",
+   "label": "Manismata",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Kalimantan"
+   },
+   "says": "The point -2.46667, 111.03333 falls inside the West Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q10773325",
+   "label": "Mantingan",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.34694, 111.16667 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24457353",
+   "label": "Mata Menge",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -8.704, 121.1061 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q1018524",
+   "label": "Merak",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Banten"
+   },
+   "says": "The point -5.93333, 106 falls inside the Banten shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q937746",
+   "label": "Meratus Mountains",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Kalimantan"
+   },
+   "says": "The point -2.75, 115.66667 falls inside the South Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q12498816",
+   "label": "Mojomanis",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.53917, 111.54833 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q6898536",
+   "label": "Moncong Lompobatang",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sulawesi"
+   },
+   "says": "The point -5.34668, 119.93167 falls inside the South Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q24819270",
+   "label": "Monsiron",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.2815, 95.7988 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q19942574",
+   "label": "Mount Bukit Raya",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Kalimantan"
+   },
+   "says": "The point -0.48333, 112.6 falls inside the West Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q6921586",
+   "label": "Mount Kapalatmada",
+   "pred": "in_area",
+   "target": "area/maluku",
+   "targetLabel": "Maluku",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Maluku"
+   },
+   "says": "The point -3.25583, 126.12417 falls inside the Maluku shape in the 2017 file. The museum assigns it to Maluku."
+  },
+  {
+   "wikidata": "Q24886475",
+   "label": "Mount Karacak",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -7.2692, 107.9719 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q1093279",
+   "label": "Mount Kemul",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Kalimantan"
+   },
+   "says": "The point 1.86028, 116.17639 falls inside the North Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q4179896",
+   "label": "Mount Pandan",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bengkulu"
+   },
+   "says": "The point -2.7416, 101.84768 falls inside the Bengkulu shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q1087175",
+   "label": "Mount Pangulubao",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Sumatra"
+   },
+   "says": "The point 2.59778, 99.06528 falls inside the North Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q8530405",
+   "label": "Mount Rumput",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Kalimantan"
+   },
+   "says": "The point 1.71667, 109.66667 falls inside the West Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q6923386",
+   "label": "Mount Sahendaruman",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Sulawesi"
+   },
+   "says": "The point 3.51667, 125.53333 falls inside the North Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q24843709",
+   "label": "Mount Sanggabuana",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -6.59083, 107.22056 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q2105492",
+   "label": "Mount Sukaria",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -8.792, 121.77 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q1087196",
+   "label": "Mount Sumbing",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Jambi"
+   },
+   "says": "The point -2.414, 101.728 falls inside the Jambi shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q13199288",
+   "label": "Mount Sunda",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -6.43, 107.32 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q6924047",
+   "label": "Mount Tarakan",
+   "pred": "in_area",
+   "target": "area/maluku",
+   "targetLabel": "Maluku",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Maluku"
+   },
+   "says": "The point 1.83, 127.83 falls inside the North Maluku shape in the 2017 file. The museum assigns it to Maluku."
+  },
+  {
+   "wikidata": "Q12484877",
+   "label": "Mount Tilu",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -7.1188, 108.6992 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821596",
+   "label": "Mountain Abong Abong",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2411, 96.7945 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175053",
+   "label": "Mountain Alas",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Sumatra"
+   },
+   "says": "The point 3.4944, 97.9273 falls inside the North Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25016352",
+   "label": "Mountain Ayamayam",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Java"
+   },
+   "says": "The point -7.63333, 110.13333 falls inside the Central Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q25175074",
+   "label": "Mountain Batu Putih",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.329, 97.2802 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24824658",
+   "label": "Mountain Batubale",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.0191, 97.0943 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25005463",
+   "label": "Mountain Bawang",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Kalimantan"
+   },
+   "says": "The point 0.9, 109.4 falls inside the West Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q24821828",
+   "label": "Mountain Beureulang",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.0552, 96.5227 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821872",
+   "label": "Mountain Buluh",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Sumatra"
+   },
+   "says": "The point 3.5166, 98.0356 falls inside the North Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24989451",
+   "label": "Mountain Cakrabuana",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -7.0422, 108.1392 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q7343895",
+   "label": "Mountain Dampal",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Sulawesi"
+   },
+   "says": "The point 0.7125, 120.33 falls inside the Central Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q24824666",
+   "label": "Mountain Gle-gohdara",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.0023, 96.6335 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821130",
+   "label": "Mountain Glegoh",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.0415, 96.6238 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24819380",
+   "label": "Mountain Gleran",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.1442, 96.5925 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25175054",
+   "label": "Mountain Gulu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.3546, 97.9816 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q19738087",
+   "label": "Mountain Harun",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Kalimantan"
+   },
+   "says": "The point 4.13422, 115.81135 falls inside the North Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q10949627",
+   "label": "Mountain Hulumasen",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.0456, 95.6319 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q675072",
+   "label": "Mountain Kendang",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -7.23, 107.72 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24822197",
+   "label": "Mountain Lembu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2219, 97.4348 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24822229",
+   "label": "Mountain Leunop",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.0262, 96.0578 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q12484777",
+   "label": "Mountain Mebo",
+   "pred": "in_area",
+   "target": "area/papua",
+   "targetLabel": "Papua",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Papua"
+   },
+   "says": "The point -1.152, 133.9956 falls inside the West Papua shape in the 2017 file. The museum assigns it to Papua."
+  },
+  {
+   "wikidata": "Q24819264",
+   "label": "Mountain Mesjid",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2342, 97.8323 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24819289",
+   "label": "Mountain Obar",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.0492, 97.5675 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q1373835",
+   "label": "Mountain Patuha",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -7.16028, 107.4 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q12484812",
+   "label": "Mountain Pojoktiga",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -7.15167, 108.69278 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24855246",
+   "label": "Mountain Ranti",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -8.0995, 114.2141 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821085",
+   "label": "Mountain Sarong Kris",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.8175, 95.28556 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821194",
+   "label": "Mountain Sawa Alengoh",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.7282, 95.6471 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q7344471",
+   "label": "Mountain Seminung",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sumatra"
+   },
+   "says": "The point -4.91111, 103.96333 falls inside the South Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821207",
+   "label": "Mountain Sikundo",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.4712, 96.4373 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821108",
+   "label": "Mountain Singgahmata",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.06389, 96.39083 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24831138",
+   "label": "Mountain Subang",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -7.15583, 108.58583 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821205",
+   "label": "Mountain Tampeue",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.5944, 96.32 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24818420",
+   "label": "Mountain Tanggak",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.3623, 96.5907 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24818457",
+   "label": "Mountain Tiusa",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 2.2202, 97.2421 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821123",
+   "label": "Mountain Tungkuh Tige",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.799, 97.0233 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q19744727",
+   "label": "Mountain Umsini",
+   "pred": "in_area",
+   "target": "area/papua",
+   "targetLabel": "Papua",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Papua"
+   },
+   "says": "The point -1.1642, 133.9592 falls inside the West Papua shape in the 2017 file. The museum assigns it to Papua."
+  },
+  {
+   "wikidata": "Q25175014",
+   "label": "Mountain Uning Sigugur",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.3724, 97.7985 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q19730537",
+   "label": "Müller Mountains",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Kalimantan"
+   },
+   "says": "The point 0.66667, 113.83333 falls inside the West Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q12698833",
+   "label": "Ngada Bawa",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -8.78389, 120.98194 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q30622210",
+   "label": "Ngaled",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -6.43333, 106.56667 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q10773354",
+   "label": "Ngawi",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.40444, 111.44583 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q11108",
+   "label": "Ngawi",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.46361, 111.29833 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q13535190",
+   "label": "Ngawi",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.38417, 111.465 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q10773386",
+   "label": "Ngrambe",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.50361, 111.23056 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24849537",
+   "label": "Paciran",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -6.87666, 112.37606 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q10773396",
+   "label": "Padas",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.41917, 111.52083 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q10773462",
+   "label": "Pangkur",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.49861, 111.54111 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821542",
+   "label": "Paran",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.52972, 95.21278 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q10773491",
+   "label": "Paron",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.47083, 111.37028 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24819449",
+   "label": "Pegunungan Bendahara",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.9165, 97.8832 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24965778",
+   "label": "Pegunungan Fakfak",
+   "pred": "in_area",
+   "target": "area/papua",
+   "targetLabel": "Papua",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Papua"
+   },
+   "says": "The point -2.8328, 132.3332 falls inside the West Papua shape in the 2017 file. The museum assigns it to Papua."
+  },
+  {
+   "wikidata": "Q25069342",
+   "label": "Pegunungan Fenema",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Sulawesi"
+   },
+   "says": "The point -2.0617, 120.5747 falls inside the Central Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q24923943",
+   "label": "Pegunungan Iyang",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.96667, 113.63333 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821161",
+   "label": "Pegunungan Pase",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.83, 97.04056 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24847505",
+   "label": "Pegunungan Pompangeo",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Sulawesi"
+   },
+   "says": "The point -1.6566, 120.9664 falls inside the Central Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q24819372",
+   "label": "Pegunungan Pusatgayo",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.2152, 97.1359 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q11703132",
+   "label": "Pegunungan Schwaner",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Kalimantan"
+   },
+   "says": "The point -0.66667, 112.66667 falls inside the Central Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q24829513",
+   "label": "Pegunungan Tineba",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Sulawesi"
+   },
+   "says": "The point -1.66667, 120.41667 falls inside the Central Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q24827455",
+   "label": "Pegunungan Verbeek",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sulawesi"
+   },
+   "says": "The point -2.58333, 121.41667 falls inside the South Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q14917415",
+   "label": "Pelem",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.39194, 111.45111 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q12523801",
+   "label": "Penjalin Reservoir",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Java"
+   },
+   "says": "The point -7.32833, 109.04944 falls inside the Central Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821234",
+   "label": "Peuetsagu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.90278, 96.29444 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q10773530",
+   "label": "Pitu",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.35944, 111.35778 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q1236222",
+   "label": "Poco Likang",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -8.65, 120.45 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q2901375",
+   "label": "Poco Ranaka",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -8.63664, 120.53095 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q24819364",
+   "label": "Pucoalueweh",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.3262, 95.8016 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q26756278",
+   "label": "Pulau Pujung",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Sumatra"
+   },
+   "says": "The point -1.0045, 101.3616 falls inside the West Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q19747274",
+   "label": "Puncak Lawang",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Sumatra"
+   },
+   "says": "The point -0.26365, 100.24296 falls inside the West Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821134",
+   "label": "Ragom",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.24194, 95.78167 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q901605",
+   "label": "Ranu Kumbolo",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -8.05, 112.91667 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q2381562",
+   "label": "Riang Kotang",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -8.3, 122.892 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q2885450",
+   "label": "Saguling Reservoir",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -6.91944, 107.38167 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q12511580",
+   "label": "Salakan",
+   "pred": "in_area",
+   "target": "area/sulawesi",
+   "targetLabel": "Sulawesi",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Sulawesi"
+   },
+   "says": "The point -1.31218, 123.29839 falls inside the Central Sulawesi shape in the 2017 file. The museum assigns it to Sulawesi."
+  },
+  {
+   "wikidata": "Q24821504",
+   "label": "Salam",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.45833, 95.33333 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q12511635",
+   "label": "Salemba",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Jakarta Special Capital Region"
+   },
+   "says": "The point -6.19278, 106.85028 falls inside the Jakarta Special Capital Region shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821291",
+   "label": "Sanulok",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 2.73722, 95.84556 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q10867132",
+   "label": "Sematan Subdistrict",
+   "pred": "in_area",
+   "target": "area/kalimantan",
+   "targetLabel": "Kalimantan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Kalimantan"
+   },
+   "says": "The point 1.80417, 109.525 falls inside the West Kalimantan shape in the 2017 file. The museum assigns it to Kalimantan."
+  },
+  {
+   "wikidata": "Q24821322",
+   "label": "Sialu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 2.5175, 96.20611 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q10773568",
+   "label": "Sine",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.52472, 111.17389 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q25016965",
+   "label": "Situ Aksan",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -6.92222, 107.58167 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q578708",
+   "label": "Situ Gintung",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Banten"
+   },
+   "says": "The point -6.3053, 106.7622 falls inside the Banten shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24940230",
+   "label": "Situ Gunung",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -6.83194, 106.92306 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821316",
+   "label": "Siwaulu",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 2.60222, 96.04139 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821589",
+   "label": "Srang",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 5.3149, 95.2564 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q3492",
+   "label": "Sumatra",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Riau"
+   },
+   "says": "The point -0.29889, 101.27083 falls inside the Riau shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q16754705",
+   "label": "Suroloyo Peak",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Special Region of Yogyakarta"
+   },
+   "says": "The point -7.64728, 110.18 falls inside the Special Region of Yogyakarta shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24821231",
+   "label": "Susoh",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.81333, 96.83917 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q24821191",
+   "label": "Tambo",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 4.74222, 95.61694 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q26757220",
+   "label": "Tanjungraya",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, South Sumatra"
+   },
+   "says": "The point -3.2672, 104.9082 falls inside the South Sumatra shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q19743945",
+   "label": "Telaga Ngebel",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.797, 111.6326 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q2239161",
+   "label": "Telaga Warna",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Java"
+   },
+   "says": "The point -6.7025, 106.99639 falls inside the West Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q7375967",
+   "label": "Tes Lake",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bengkulu"
+   },
+   "says": "The point -3.22778, 102.348 falls inside the Bengkulu shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q83067",
+   "label": "Timor",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -9.08333, 125.08333 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q24821248",
+   "label": "Tinggi",
+   "pred": "in_area",
+   "target": "area/sumatra",
+   "targetLabel": "Sumatra",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aceh"
+   },
+   "says": "The point 3.16111, 97.46944 falls inside the Aceh shape in the 2017 file. The museum assigns it to Sumatra."
+  },
+  {
+   "wikidata": "Q25053394",
+   "label": "Tolire Lakes",
+   "pred": "in_area",
+   "target": "area/maluku",
+   "targetLabel": "Maluku",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, North Maluku"
+   },
+   "says": "The point 0.836, 127.307 falls inside the North Maluku shape in the 2017 file. The museum assigns it to Maluku."
+  },
+  {
+   "wikidata": "Q134454323",
+   "label": "Tugu Pembangunan",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Java"
+   },
+   "says": "The point -7.42166, 109.23767 falls inside the Central Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q24827361",
+   "label": "Undundi-Wandandi",
+   "pred": "in_area",
+   "target": "area/papua",
+   "targetLabel": "Papua",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Papua"
+   },
+   "says": "The point -3.55, 136.4 falls inside the Papua shape in the 2017 file. The museum assigns it to Papua."
+  },
+  {
+   "wikidata": "Q25135265",
+   "label": "Ungaran",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Central Java"
+   },
+   "says": "The point -7.1425, 110.41389 falls inside the Central Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q7960673",
+   "label": "Waiwerang",
+   "pred": "in_area",
+   "target": "area/bali-and-nusa-tenggara",
+   "targetLabel": "Bali and Nusa Tenggara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Nusa Tenggara"
+   },
+   "says": "The point -8.38333, 123.15 falls inside the East Nusa Tenggara shape in the 2017 file. The museum assigns it to Bali and Nusa Tenggara."
+  },
+  {
+   "wikidata": "Q24885132",
+   "label": "Weyland Mountains",
+   "pred": "in_area",
+   "target": "area/papua",
+   "targetLabel": "Papua",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Papua"
+   },
+   "says": "The point -3.85861, 135.83889 falls inside the Papua shape in the 2017 file. The museum assigns it to Papua."
+  },
+  {
+   "wikidata": "Q10773618",
+   "label": "Widodaren",
+   "pred": "in_area",
+   "target": "area/java-and-madura",
+   "targetLabel": "Java and Madura",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, East Java"
+   },
+   "says": "The point -7.38611, 111.24139 falls inside the East Java shape in the 2017 file. The museum assigns it to Java and Madura."
+  },
+  {
+   "wikidata": "Q2168930",
+   "label": "Wondiboy Peninsula",
+   "pred": "in_area",
+   "target": "area/papua",
+   "targetLabel": "Papua",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, West Papua"
+   },
+   "says": "The point -2.6, 134.575 falls inside the West Papua shape in the 2017 file. The museum assigns it to Papua."
+  }
+ ],
+ "names": [],
+ "notes": [],
+ "texts": [],
+ "wikidataOf": [],
+ "imSame": [],
+ "onePerson": [],
+ "pleiadesOf": [],
+ "former": []
+}

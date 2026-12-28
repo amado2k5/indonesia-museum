@@ -6,7 +6,7 @@ import { ROOT } from '#engine/tools/lib/paths.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { rowOf } from '#engine/site/kit/views.ts';
 import { h, num, type Raw } from '#engine/site/lib/html.ts';
-import { byName, type R, type Store } from '#engine/site/lib/store.ts';
+import { byImportance, byName, type R, type Store } from '#engine/site/lib/store.ts';
 import { t } from '#engine/site/lib/strings.ts';
 import { chart, chartGroups, isOnChart } from './chart.ts';
 import { pile, pluralOf, slugOf, strip } from './parts.ts';
@@ -56,10 +56,10 @@ ${loaded !== undefined ? h`<p class="note">${t('ta.passage.holds.a')} ${num(load
 export function mapPage(ctx: Ctx): void {
   const { store } = ctx;
   const places = (store.byClass.get('place') ?? []).filter((r) => !WATER.includes(r.kind));
-  const waters = (store.byClass.get('place') ?? []).filter((r) => WATER.includes(r.kind)).sort(byName);
+  const waters = (store.byClass.get('place') ?? []).filter((r) => WATER.includes(r.kind)).sort(byImportance).slice(0, 35).sort(byName);
   const groups = store.areas.map((a) => {
     const group = slugOf(a.id);
-    const own = places.filter((r) => r.area === a.id).sort(byName);
+    const own = places.filter((r) => r.area === a.id).sort(byImportance).slice(0, 35).sort(byName);
     const shown: R[] = own.filter((r) => r.geop !== 'centroid' && isOnChart(r.geo));
     return h`<section class="block map-group" id="${group}" aria-labelledby="h-m-${group}"><h2 id="h-m-${group}">${a.label}</h2>
 ${chartGroups().includes(group) ? h`<div class="still">${chart({ groups: [group], view: group, marks: shown.map((r, i) => ({ geo: r.geo!, n: i + 1 })) })}</div>` : ''}
@@ -70,6 +70,7 @@ ${own.length > shown.length ? h`<h3>${t('ta.map.unplaced')}</h3>${pile(store, ow
   const body = h`<div class="leaf leaf-map"><div class="leaf-head"><h1>${t('ta.map.title')}</h1><p class="lede">${t('ta.map.line')}</p></div>
 <section class="block" aria-labelledby="h-groups"><h2 id="h-groups">${t('ta.map.groups')}</h2><ol class="pile numbered">${store.areas.map((a) => h`<li class="strip"><span class="strip-text"><a class="strip-name" href="#${slugOf(a.id)}">${a.label}</a></span></li>`)}</ol></section>
 ${groups}
+${pileLinks(store)}
 ${block('waters', t('ta.islands.waters'), waters.length ? pile(store, waters.map((r) => rowOf(store, r))) : '')}
 <p class="note">${t('ta.map.sources')}</p><p class="note">${t('ta.map.papua')}</p></div>`;
   ctx.page('/map/', leaf(store, { url: '/map/', title: t('ta.map.title'), desc: t('ta.map.desc'), part: 'islands' }, body), { family: 'map' });

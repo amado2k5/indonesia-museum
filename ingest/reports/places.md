@@ -1,0 +1,1289 @@
+# Places: what came in, and what a person must look at
+
+Written by the importer of places (contracts/places.md, section 9). A name in it is as the source writes it.
+
+## Records
+
+- in the country: 9582
+- abroad, named by a record: 222
+- from Pleiades alone: 0
+
+## Records in the country by rule of the floor (one place can pass several)
+
+- a: 7195
+- b: 60
+- d: 961
+- e: 2432
+- f: 501
+
+## Records by kind
+
+- subdistrict: 6721
+- village: 728
+- quarter: 433
+- regency: 431
+- mountain: 403
+- river: 287
+- island: 197
+- city: 154
+- settlement: 104
+- lake: 86
+- hill: 74
+- town: 55
+- province: 42
+- strait: 21
+- region: 14
+- sea: 14
+- bay: 13
+- peninsula: 12
+- ancient-city: 4
+- cave: 4
+- former-settlement: 3
+- valley: 3
+- plain: 1
+
+## Items in the country that are left out, by kind and reason
+
+- village: below the floor: 74374
+- river: below the floor: 42237
+- mountain: below the floor: 23572
+- quarter: below the floor: 7618
+- island: below the floor: 4891
+- hill: below the floor: 4164
+- bay: below the floor: 2107
+- lake: below the floor: 1743
+- reef: below the floor: 846
+- settlement: below the floor: 559
+- protected-area: below the floor: 220
+- cave: below the floor: 193
+- spring: below the floor: 122
+- region: below the floor: 38
+- strait: below the floor: 33
+- peninsula: below the floor: 24
+- valley: below the floor: 16
+- plain: below the floor: 8
+- pass: below the floor: 4
+- sea: below the floor: 2
+
+## The gazetteer of the ground work
+
+- items: 87612
+- with a record: 1437
+- left out: 82553
+
+## Types that are in no table, of items in the country
+
+- Q1080794 "public school": 169014
+- Q97042318 "sekolah dasar": 79787
+- Q423208 "private school": 63578
+- Q9842 "primary school": 53508
+- Q97500812 "Sekolah Menengah Pertama": 43086
+- Q322563 "vocational school": 14645
+- Q97598588 "Sekolah Menengah Atas": 14569
+- Q207524 "islet": 13466
+- Q12496021 "Madrasah Tsanawiyah": 12471
+- Q12496019 "madrasah aliyah": 10043
+- Q24529780 "point": 6360
+- Q56855687 "perseroan terbatas": 6028
+- Q679206 "organizational unit": 4014
+- Q12496022 "madrasah ibtidaiyah": 3533
+- Q16465938 "seasonal river": 3259
+- Q16917 "hospital": 2888
+- Q334453 "division": 2848
+- Q12513145 "sekolah tinggi": 2743
+- Q1110689 "special education school": 2334
+- Q108911597 "closed educational institution": 1463
+- Q47521 "stream": 1453
+- Q126807 "kindergarten": 1365
+- Q162633 "academy": 1133
+- Q55488 "railway station": 1086
+- Q34038 "waterfall": 994
+- Q2460422 "guest house": 952
+- Q2095 "food": 908
+- Q891723 "public company": 899
+- Q83828 "ethnic groups in Indonesia": 851
+- Q1945590 "native Indonesians": 840
+- Q15281004 "mukim of Indonesia": 804
+- Q165758 "commandite company": 784
+- Q15966540 "local election": 747
+- Q4200298 "distrik": 724
+- Q5341295 "educational organization": 688
+- Q12488911 "kampung of Lampung Province": 673
+- Q1420027 "fishing port": 671
+- Q137640311 "LPSE Instance": 619
+- Q176799 "military unit": 591
+- Q12284 "canal": 579
+- Q38723 "higher education institution": 568
+- Q882149 "nagari of Sumatera Barat Province": 531
+- Q107357104 "type of dance": 514
+- Q140260461 "Regency-level KPU Election commission": 513
+- Q20427295 "Resort Police": 511
+- Q19751615 "City/Regency Regional People's Representative Council": 505
+- Q140276315 "regency/city statistics office of Indonesia": 490
+- Q19944049 "pekon of Lampung Province": 487
+- Q138509281 "land registry office in Indonesia": 486
+- Q40080 "beach": 463
+
+## Types without a label
+
+- Q4885308: 1
+- Q11398033: 1
+- Q12474515: 1
+- Q12486667: 1
+- Q12489168: 24
+- Q12493226: 1
+- Q12501477: 1
+- Q12505350: 3
+- Q12507722: 1
+- Q12509031: 3
+- Q12509123: 164
+- Q13149383: 1
+- Q16324214: 1
+- Q16677896: 1
+- Q17998573: 34
+- Q19743998: 10
+- Q19747551: 1
+- Q19752228: 1
+- Q23759293: 1
+- Q25453117: 1
+- Q25457593: 39
+- Q25470007: 4
+- Q56235673: 1
+- Q56410044: 1
+- Q56410258: 1
+- Q61360801: 1
+- Q97212913: 182
+- Q97226306: 1
+- Q97374262: 33
+- Q107722980: 2
+- Q109640282: 1
+- Q109790090: 90
+- Q109790101: 64
+- Q109790209: 33
+- Q109790386: 1
+- Q109790418: 2
+- Q109860353: 22
+- Q110240583: 1
+- Q111961980: 31
+- Q112154599: 1
+- Q112897639: 1
+- Q123196717: 1
+- Q123591356: 1
+- Q134053554: 19
+- Q137506836: 1
+- Q137894610: 11
+- Q138510454: 7
+- Q138510475: 2
+- Q138510478: 2
+- Q138510488: 3
+- Q138510491: 3
+- Q138510496: 20
+- Q138611607: 34
+- Q138611608: 4
+- Q138611609: 28
+- Q138611610: 309
+- Q138611611: 207
+- Q138680485: 86
+- Q138680503: 1
+- Q138681979: 4
+- Q138715849: 34
+- Q138737418: 1
+- Q138801644: 36
+- Q139998171: 2
+- Q140170324: 1
+- Q140259155: 15
+- Q140260413: 38
+- Q140262435: 4
+- Q140262772: 173
+- Q140275580: 14
+- Q140275585: 71
+- Q140275600: 34
+- Q140275603: 17
+- Q140275608: 11
+- Q140275641: 5
+- Q140336189: 22
+- Q140336205: 24
+- Q140336217: 28
+- Q140336533: 36
+- Q140336657: 28
+- Q140469789: 3
+- Q140469793: 8
+- Q140469794: 6
+- Q141099617: 1
+
+## Places without an area
+
+- place/aberdeen: abroad, named by another record
+- place/adelaide: abroad, named by another record
+- place/aden: abroad, named by another record
+- place/al-mazraa-ash-sharqiya: abroad, named by another record
+- place/alas-strait: the chain reaches no unit of an area
+- place/alexandria: abroad, named by another record
+- place/alicante: abroad, named by another record
+- place/aloban: the chain reaches no unit of an area
+- place/alor-strait: the chain reaches no unit of an area
+- place/amboina: abroad, named by another record
+- place/amersfoort: abroad, named by another record
+- place/ampang: abroad, named by another record
+- place/amstelveen: abroad, named by another record
+- place/amsterdam: abroad, named by another record
+- place/apeldoorn: abroad, named by another record
+- place/arafura-sea: the chain reaches no unit of an area
+- place/armidale: abroad, named by another record
+- place/arnhem: abroad, named by another record
+- place/assen: abroad, named by another record
+- place/at-sea: abroad, named by another record
+- place/aur-duri-jambi: the chain reaches no unit of an area
+- place/baarn: abroad, named by another record
+- place/badung-strait: the chain reaches no unit of an area
+- place/baku: abroad, named by another record
+- place/bali-sea: the chain reaches no unit of an area
+- place/bali-strait: the chain reaches no unit of an area
+- place/baltistan: abroad, named by another record
+- place/bamako: abroad, named by another record
+- place/banda-sea: the chain reaches no unit of an area
+- place/bangka-strait: the chain reaches no unit of an area
+- place/bangkok: abroad, named by another record
+- place/banua-wuhu: the chain reaches no unit of an area
+- place/barcelona: abroad, named by another record
+- place/basel: abroad, named by another record
+- place/batam-barat: the chain reaches no unit of an area
+- place/batam-timur: the chain reaches no unit of an area
+- place/batavia: abroad, named by another record
+- place/batu-kuning-lakitan-ulu: the chain reaches no unit of an area
+- place/bebesen-bener-meriah: the chain reaches no unit of an area
+- place/beekbergen: abroad, named by another record
+- place/benalla: abroad, named by another record
+- place/bentveld: abroad, named by another record
+- place/bergen-op-zoom: abroad, named by another record
+- place/bilthoven: abroad, named by another record
+- place/bogota: abroad, named by another record
+- place/bonn: abroad, named by another record
+- place/borneo: the chain reaches no unit of an area
+- place/boskoop: abroad, named by another record
+- place/boston: abroad, named by another record
+- place/breda: abroad, named by another record
+- place/bremen: abroad, named by another record
+- place/breukelen: abroad, named by another record
+- place/brielle: abroad, named by another record
+- place/brisbane: abroad, named by another record
+- place/brussels-city: abroad, named by another record
+- place/brussels: abroad, named by another record
+- place/bussum: abroad, named by another record
+- place/cairo: abroad, named by another record
+- place/canberra: abroad, named by another record
+- place/cape-town: abroad, named by another record
+- place/cenderawasih-bay: the chain reaches no unit of an area
+- place/central-sumatra: the chain reaches no unit of an area
+- place/chicago: abroad, named by another record
+- place/chinsurah: abroad, named by another record
+- place/ciemas-palabuhanratu: the chain reaches no unit of an area
+- place/cobham: abroad, named by another record
+- place/copenhagen: abroad, named by another record
+- place/culemborg: abroad, named by another record
+- place/dallas: abroad, named by another record
+- place/dampier-strait: the chain reaches no unit of an area
+- place/danau-kakaban: the chain reaches no unit of an area
+- place/danau-siombak: the chain reaches no unit of an area
+- place/dar-es-salaam: abroad, named by another record
+- place/delft: abroad, named by another record
+- place/denholm: abroad, named by another record
+- place/diepenveen: abroad, named by another record
+- place/dili: the chain reaches no unit of an area
+- place/doesburg: abroad, named by another record
+- place/dordrecht: abroad, named by another record
+- place/durian-tunggal: abroad, named by another record
+- place/eastrum: abroad, named by another record
+- place/eindhoven: abroad, named by another record
+- place/elmina: abroad, named by another record
+- place/emperor-of-china: the chain reaches no unit of an area
+- place/enkhuizen: abroad, named by another record
+- place/enschede: abroad, named by another record
+- place/enugu: abroad, named by another record
+- place/flores-sea: the chain reaches no unit of an area
+- place/fly-river: the chain reaches no unit of an area
+- place/frankfurt: abroad, named by another record
+- place/gelasa-strait: the chain reaches no unit of an area
+- place/geneva: abroad, named by another record
+- place/genoa: abroad, named by another record
+- place/genteng-city: the chain reaches no unit of an area
+- place/geulumpang-kabupaten-pidie: the chain reaches no unit of an area
+- place/ginneken: abroad, named by another record
+- place/glimmen: abroad, named by another record
+- place/goenga: abroad, named by another record
+- place/gothenburg: abroad, named by another record
+- place/greater-sunda-islands: the chain reaches no unit of an area
+- place/grenoble: abroad, named by another record
+- place/groningen: abroad, named by another record
+- place/gulangyu: abroad, named by another record
+- place/haarlem: abroad, named by another record
+- place/halmahera-sea: the chain reaches no unit of an area
+- place/hamadan: abroad, named by another record
+- place/hammanskraal: abroad, named by another record
+- place/hanover-town: abroad, named by another record
+- place/hanover: abroad, named by another record
+- place/hattem: abroad, named by another record
+- place/heelsum: abroad, named by another record
+- place/heemstede: abroad, named by another record
+- place/herwijnen: abroad, named by another record
+- place/hesselager: abroad, named by another record
+- place/hillegom: abroad, named by another record
+- place/hilversum: abroad, named by another record
+- place/hirwaun: abroad, named by another record
+- place/ho-chi-minh-city: abroad, named by another record
+- place/hoboken: abroad, named by another record
+- place/hong-kong: abroad, named by another record
+- place/horn: abroad, named by another record
+- place/houston: abroad, named by another record
+- place/hout-bay: abroad, named by another record
+- place/hoxton: abroad, named by another record
+- place/huizen: abroad, named by another record
+- place/huizum: abroad, named by another record
+- place/indian-ocean: abroad, named by another record
+- place/irian-jaya-tengah: the chain reaches no unit of an area
+- place/iv-angkat-candung-agam: the chain reaches no unit of an area
+- place/jakarta-bay: the chain reaches no unit of an area
+- place/java-sea: the chain reaches no unit of an area
+- place/jerusalem: abroad, named by another record
+- place/jiaxing: abroad, named by another record
+- place/johannesburg: abroad, named by another record
+- place/johor-bahru: abroad, named by another record
+- place/kajang: abroad, named by another record
+- place/kampen: abroad, named by another record
+- place/karang-bolong: the chain reaches no unit of an area
+- place/kargopol: abroad, named by another record
+- place/karimata-strait: the chain reaches no unit of an area
+- place/kerto: abroad, named by another record
+- place/khan-yunis: abroad, named by another record
+- place/khorramabad: abroad, named by another record
+- place/kuala-lumpur: abroad, named by another record
+- place/kunming: abroad, named by another record
+- place/lahore: abroad, named by another record
+- place/lanark: abroad, named by another record
+- place/laren: abroad, named by another record
+- place/lease-islands: the chain reaches no unit of an area
+- place/leer: abroad, named by another record
+- place/leeuwarden: abroad, named by another record
+- place/leiden: abroad, named by another record
+- place/leidschendam: abroad, named by another record
+- place/lembeh-strait: the chain reaches no unit of an area
+- place/linge-isaq-aceh-tengah: the chain reaches no unit of an area
+- place/liverpool: abroad, named by another record
+- place/livno: abroad, named by another record
+- place/london: abroad, named by another record
+- place/los-angeles: abroad, named by another record
+- place/luak-lima-puluh-kota: the chain reaches no unit of an area
+- place/lutjegast: abroad, named by another record
+- place/lviv: abroad, named by another record
+- place/maarheeze: abroad, named by another record
+- place/maastricht: abroad, named by another record
+- place/mainz: abroad, named by another record
+- place/makassar-strait: the chain reaches no unit of an area
+- place/malacca-city: abroad, named by another record
+- place/malaga: abroad, named by another record
+- place/maluku-islands: the chain reaches no unit of an area
+- place/mangana: abroad, named by another record
+- place/manila: abroad, named by another record
+- place/margakabupaten-lampung-timur: the chain reaches no unit of an area
+- place/masally: abroad, named by another record
+- place/mauritius-island: abroad, named by another record
+- place/mecca: abroad, named by another record
+- place/medina: abroad, named by another record
+- place/melanesia: the chain reaches no unit of an area
+- place/melbourne: abroad, named by another record
+- place/meldorf: abroad, named by another record
+- place/menoreh-mountain: the chain reaches no unit of an area
+- place/mentawai-strait: the chain reaches no unit of an area
+- place/middelburg: abroad, named by another record
+- place/mierlo: abroad, named by another record
+- place/minneapolis: abroad, named by another record
+- place/molucca-sea: the chain reaches no unit of an area
+- place/montrose: abroad, named by another record
+- place/moscow: abroad, named by another record
+- place/mota-masin: the chain reaches no unit of an area
+- place/mount-arafat: abroad, named by another record
+- place/mount-ilas-bungaan: the chain reaches no unit of an area
+- place/mount-serua: the chain reaches no unit of an area
+- place/muara-kabupaten-pidie: the chain reaches no unit of an area
+- place/munich: abroad, named by another record
+- place/munshiganj: abroad, named by another record
+- place/murray-hill: abroad, named by another record
+- place/natuna-sea: the chain reaches no unit of an area
+- place/new-delhi: abroad, named by another record
+- place/new-york-city: abroad, named by another record
+- place/nieuwerkerk: the chain reaches no unit of an area
+- place/nordstrand: abroad, named by another record
+- place/nove-mesto-nad-vahom: abroad, named by another record
+- place/nuenen: abroad, named by another record
+- place/oegstgeest: abroad, named by another record
+- place/ok-tedi-river: the chain reaches no unit of an area
+- place/ombai-strait: the chain reaches no unit of an area
+- place/onitsha: abroad, named by another record
+- place/oosterbeek: abroad, named by another record
+- place/oostvoorne: abroad, named by another record
+- place/oss: abroad, named by another record
+- place/ottawa: abroad, named by another record
+- place/oude-wetering: abroad, named by another record
+- place/padang-panjang-timur-padang-panjang: the chain reaches no unit of an area
+- place/pakuan-pajajaran: the chain reaches no unit of an area
+- place/palolo-donggala: the chain reaches no unit of an area
+- place/palu-bay: the chain reaches no unit of an area
+- place/paramaribo: abroad, named by another record
+- place/paris: abroad, named by another record
+- place/pataudi: abroad, named by another record
+- place/payakumbuh-limposi-tigo-nagori-payakumbuh: the chain reaches no unit of an area
+- place/pegunungan-takolekaju: the chain reaches no unit of an area
+- place/pengging-wangi-pati: the chain reaches no unit of an area
+- place/peshawar: abroad, named by another record
+- place/philippine-sea: the chain reaches no unit of an area
+- place/podgorica: abroad, named by another record
+- place/poitiers: abroad, named by another record
+- place/port-morant: abroad, named by another record
+- place/port-of-spain: abroad, named by another record
+- place/pubai-lampung-tengah: the chain reaches no unit of an area
+- place/purmerend: abroad, named by another record
+- place/quanzhou: abroad, named by another record
+- place/rander: abroad, named by another record
+- place/renkum: abroad, named by another record
+- place/rio-de-janeiro: abroad, named by another record
+- place/riyadh: abroad, named by another record
+- place/rockanje: abroad, named by another record
+- place/roermond: abroad, named by another record
+- place/rome: abroad, named by another record
+- place/roosendaal: abroad, named by another record
+- place/rotherham: abroad, named by another record
+- place/rotterdam: abroad, named by another record
+- place/rudkobing: abroad, named by another record
+- place/s-hertogenbosch: abroad, named by another record
+- place/saleh-bay: the chain reaches no unit of an area
+- place/sandridge: abroad, named by another record
+- place/santa-ana: abroad, named by another record
+- place/sape-strait: the chain reaches no unit of an area
+- place/savu-sea: the chain reaches no unit of an area
+- place/scheveningen: abroad, named by another record
+- place/schiedam: abroad, named by another record
+- place/sebakor-bay: the chain reaches no unit of an area
+- place/sedinginan-rokan-hilir: the chain reaches no unit of an area
+- place/selayar-strait: the chain reaches no unit of an area
+- place/semarang-metropolitan-area: the chain reaches no unit of an area
+- place/sepik: the chain reaches no unit of an area
+- place/seram-sea: the chain reaches no unit of an area
+- place/shenden: the chain reaches no unit of an area
+- place/shenzhen: abroad, named by another record
+- place/shwiaka-tulkarm: abroad, named by another record
+- place/sibela: the chain reaches no unit of an area
+- place/sibford-gower: abroad, named by another record
+- place/sikabumi: the chain reaches no unit of an area
+- place/simpang-banyak-aceh-singkil: the chain reaches no unit of an area
+- place/simpang-kabupaten-pidie: the chain reaches no unit of an area
+- place/singapore-strait: the chain reaches no unit of an area
+- place/singapore: abroad, named by another record
+- place/sloten: abroad, named by another record
+- place/soest: abroad, named by another record
+- place/somerset: abroad, named by another record
+- place/south-china-sea: the chain reaches no unit of an area
+- place/south-east-peninsula-sulawesi: the chain reaches no unit of an area
+- place/south-peninsula-celebes: the chain reaches no unit of an area
+- place/southeast-asia: the chain reaches no unit of an area
+- place/spaarndam: abroad, named by another record
+- place/star-mountains: the chain reaches no unit of an area
+- place/steyl: abroad, named by another record
+- place/stockholm: abroad, named by another record
+- place/strait-of-malacca: the chain reaches no unit of an area
+- place/stuttgart: abroad, named by another record
+- place/sulawesi-province: the chain reaches no unit of an area
+- place/sulawesi: the chain reaches no unit of an area
+- place/sumba-strait: the chain reaches no unit of an area
+- place/sunda-islands: the chain reaches no unit of an area
+- place/sunda-kecil: the chain reaches no unit of an area
+- place/sunda-strait: the chain leads to more than one area
+- place/sunyayang-tanah-datar: the chain reaches no unit of an area
+- place/sydney: abroad, named by another record
+- place/tanahmerah-bay: the chain reaches no unit of an area
+- place/teluk-belanga: the chain reaches no unit of an area
+- place/teluk-meranti-rokan-hilir: the chain reaches no unit of an area
+- place/teluk-tolo: the chain reaches no unit of an area
+- place/temerloh: abroad, named by another record
+- place/teteringen: abroad, named by another record
+- place/the-hague: abroad, named by another record
+- place/tigo-lurah-bajanjang-solok: the chain reaches no unit of an area
+- place/timor-sea: the chain reaches no unit of an area
+- place/tokyo-city: abroad, named by another record
+- place/tokyo: abroad, named by another record
+- place/trebatsch: abroad, named by another record
+- place/tulkarm: abroad, named by another record
+- place/turku: abroad, named by another record
+- place/ueda: abroad, named by another record
+- place/ulm: abroad, named by another record
+- place/umzinto: abroad, named by another record
+- place/utrecht: abroad, named by another record
+- place/valdivia: abroad, named by another record
+- place/wageningen: abroad, named by another record
+- place/warnsveld: abroad, named by another record
+- place/washington-d-c: abroad, named by another record
+- place/wassenaar: abroad, named by another record
+- place/west-chiltington: abroad, named by another record
+- place/wetar-strait: the chain reaches no unit of an area
+- place/weurt: abroad, named by another record
+- place/winchester: abroad, named by another record
+- place/woudenberg: abroad, named by another record
+- place/wroclaw: abroad, named by another record
+- place/wurzburg: abroad, named by another record
+- place/yapen-waropen: the chain reaches no unit of an area
+- place/yersey: the chain reaches no unit of an area
+- place/zagreb: abroad, named by another record
+- place/zoetermeer: abroad, named by another record
+- place/zurich: abroad, named by another record
+- place/zutphen: abroad, named by another record
+- place/zwolle-city: abroad, named by another record
+- place/zwolle: abroad, named by another record
+
+## What is missing
+
+- without a position: 389
+- without a name beside the label: 1695
+- without a unit: 645
+- in the country without an area: 102
+- relations to a place without a record: 293
+- a population without a year, left out: 348
+
+## Heights
+
+- from Wikidata with a source: 406
+- from Wikidata without a source: 4328
+- none: 5070
+- with a unit that the table does not have: 2
+
+## Places whose units lead to two areas
+
+- Q192790 "Sunda Strait": area/java-and-madura, area/sumatra
+
+## Places that say their own area (schema/record-fixes.json)
+
+- Q3492 "Sumatra": area/sumatra; the chain gives none
+- Q3757 "Java": area/java-and-madura; the chain gives none
+- Q11108 "Ngawi": area/java-and-madura; the chain gives none
+- Q42174 "Gunung Rajabasa": area/sumatra; the chain gives none
+- Q83067 "Timor": area/bali-and-nusa-tenggara; the chain gives none
+- Q150869 "Gunung Palung": area/kalimantan; the chain gives none
+- Q578708 "Situ Gintung": area/java-and-madura; the chain gives none
+- Q649051 "Barisan Mountains": area/sumatra; the chain gives none
+- Q675072 "Mountain Kendang": area/java-and-madura; the chain gives none
+- Q901605 "Ranu Kumbolo": area/java-and-madura; the chain gives none
+- Q937746 "Meratus Mountains": area/kalimantan; the chain gives none
+- Q959717 "Bada Valley": area/sulawesi; the chain gives none
+- Q1018524 "Merak": area/java-and-madura; the chain gives none
+- Q1087175 "Mount Pangulubao": area/sumatra; the chain gives none
+- Q1087196 "Mount Sumbing": area/sumatra; the chain gives area/java-and-madura, area/sumatra
+- Q1087346 "Bukit Peninsula": area/bali-and-nusa-tenggara; the chain gives none
+- Q1093279 "Mount Kemul": area/kalimantan; the chain gives none
+- Q1236222 "Poco Likang": area/bali-and-nusa-tenggara; the chain gives none
+- Q1373835 "Mountain Patuha": area/java-and-madura; the chain gives none
+- Q1524354 "Gili Islands": area/bali-and-nusa-tenggara; the chain gives none
+- Q1555073 "Buntu Rantekambola": area/sulawesi; the chain gives none
+- Q1568730 "Buntu Rantemario": area/sulawesi; the chain gives none
+- Q1822737 "Liang Bua": area/bali-and-nusa-tenggara; the chain gives none
+- Q2105492 "Mount Sukaria": area/bali-and-nusa-tenggara; the chain gives none
+- Q2168930 "Wondiboy Peninsula": area/papua; the chain gives none
+- Q2173175 "Lake Segara Anak": area/bali-and-nusa-tenggara; the chain gives none
+- Q2239161 "Telaga Warna": area/java-and-madura; the chain gives none
+- Q2381562 "Riang Kotang": area/bali-and-nusa-tenggara; the chain gives none
+- Q2786660 "Malang Plain": area/java-and-madura; the chain gives none
+- Q2885450 "Saguling Reservoir": area/java-and-madura; the chain gives none
+- Q2901375 "Poco Ranaka": area/bali-and-nusa-tenggara; the chain gives none
+- Q3124736 "Lake Laut Tawar": area/sumatra; the chain gives none
+- Q3181133 "Kedu Plain": area/java-and-madura; the chain gives none
+- Q3215011 "Lake Lindu": area/sulawesi; the chain gives none
+- Q3215204 "Lake Sidenreng": area/sulawesi; the chain gives none
+- Q3411804 "Blambangan Peninsula": area/java-and-madura; the chain gives none
+- Q3492253 "Gunung Patah": area/sumatra; the chain gives none
+- Q4179896 "Mount Pandan": area/sumatra; the chain gives none
+- Q4180299 "Bukit Daun": area/sumatra; the chain gives none
+- Q4200359 "Jogorogo": area/java-and-madura; the chain gives none
+- Q4251773 "East Peninsula": area/sulawesi; the chain gives none
+- Q4261865 "Dreamland Beach": area/bali-and-nusa-tenggara; the chain gives none
+- Q4262723 "Gerih": area/java-and-madura; the chain gives none
+- Q4794762 "Arnhemia": area/sumatra; the chain gives none
+- Q4867812 "Baso": area/sumatra; the chain gives none
+- Q5009256 "Kendal": area/java-and-madura; the chain gives none
+- Q6477773 "Lake Sidihoni": area/sumatra; the chain gives none
+- Q6668748 "Lokon-Empung": area/sulawesi; the chain gives none
+- Q6898536 "Moncong Lompobatang": area/sulawesi; the chain gives none
+- Q6921586 "Mount Kapalatmada": area/maluku; the chain gives none
+- Q6923386 "Mount Sahendaruman": area/sulawesi; the chain gives none
+- Q6924047 "Mount Tarakan": area/maluku; the chain gives none
+- Q7343895 "Mountain Dampal": area/sulawesi; the chain gives none
+- Q7344471 "Mountain Seminung": area/sumatra; the chain gives none
+- Q7358823 "Kaliurang": area/java-and-madura; the chain gives none
+- Q7375967 "Tes Lake": area/sumatra; the chain gives none
+- Q7960673 "Waiwerang": area/bali-and-nusa-tenggara; the chain gives none
+- Q8530405 "Mount Rumput": area/kalimantan; the chain gives none
+- Q9283836 "Iran Mountains": area/kalimantan; the chain gives none
+- Q10772870 "Bringin": area/java-and-madura; the chain gives none
+- Q10772916 "Geneng": area/java-and-madura; the chain gives none
+- Q10773027 "Karanganyar": area/java-and-madura; the chain gives none
+- Q10773056 "Karangjati": area/java-and-madura; the chain gives none
+- Q10773087 "Kasreman": area/java-and-madura; the chain gives none
+- Q10773115 "Kedunggalar": area/java-and-madura; the chain gives none
+- Q10773277 "Kwadungan": area/java-and-madura; the chain gives none
+- Q10773325 "Mantingan": area/java-and-madura; the chain gives none
+- Q10773354 "Ngawi": area/java-and-madura; the chain gives none
+- Q10773386 "Ngrambe": area/java-and-madura; the chain gives none
+- Q10773396 "Padas": area/java-and-madura; the chain gives none
+- Q10773462 "Pangkur": area/java-and-madura; the chain gives none
+- Q10773491 "Paron": area/java-and-madura; the chain gives none
+- Q10773530 "Pitu": area/java-and-madura; the chain gives none
+- Q10773568 "Sine": area/java-and-madura; the chain gives none
+- Q10773618 "Widodaren": area/java-and-madura; the chain gives none
+- Q10867132 "Sematan Subdistrict": area/kalimantan; the chain gives none
+- Q10949627 "Mountain Hulumasen": area/sumatra; the chain gives none
+- Q10981490 "Batu Karas": area/java-and-madura; the chain gives none
+- Q11215956 "Gunung Pesagi": area/sumatra; the chain gives none
+- Q11255440 "Grudo": area/java-and-madura; the chain gives none
+- Q11703132 "Pegunungan Schwaner": area/kalimantan; the chain gives none
+- Q12480802 "Danau Aneuk Laot": area/sumatra; the chain gives none
+- Q12480821 "Lake Rombebai": area/papua; the chain gives none
+- Q12480832 "Danau Tuadale": area/bali-and-nusa-tenggara; the chain gives none
+- Q12480834 "Danau Tigi": area/papua; the chain gives none
+- Q12484777 "Mountain Mebo": area/papua; the chain gives none
+- Q12484812 "Mountain Pojoktiga": area/java-and-madura; the chain gives none
+- Q12484877 "Mount Tilu": area/java-and-madura; the chain gives none
+- Q12498816 "Mojomanis": area/java-and-madura; the chain gives none
+- Q12511580 "Salakan": area/sulawesi; the chain gives none
+- Q12511635 "Salemba": area/java-and-madura; the chain gives none
+- Q12523801 "Penjalin Reservoir": area/java-and-madura; the chain gives none
+- Q12698833 "Ngada Bawa": area/bali-and-nusa-tenggara; the chain gives none
+- Q13199288 "Mount Sunda": area/java-and-madura; the chain gives none
+- Q13535190 "Ngawi": area/java-and-madura; the chain gives none
+- Q14203368 "Denpasar Metropolitan Area": area/bali-and-nusa-tenggara; the chain gives none
+- Q14917415 "Pelem": area/java-and-madura; the chain gives none
+- Q14950608 "Buyu Balease": area/sulawesi; the chain gives none
+- Q16754705 "Suroloyo Peak": area/java-and-madura; the chain gives none
+- Q16862913 "Lake Kaco": area/sumatra; the chain gives none
+- Q17191410 "Gunung Toba": area/sumatra; the chain gives none
+- Q17998861 "Greater Banjar": area/kalimantan; the chain gives none
+- Q19725194 "Danau Rana": area/maluku; the chain gives none
+- Q19725195 "Danau Sagea": area/maluku; the chain gives none
+- Q19730537 "Müller Mountains": area/kalimantan; the chain gives none
+- Q19731427 "Bedali Lake": area/java-and-madura; the chain gives none
+- Q19731429 "Klakah Lake": area/java-and-madura; the chain gives none
+- Q19738087 "Mountain Harun": area/kalimantan; the chain gives none
+- Q19741627 "Gunung Suket": area/java-and-madura; the chain gives none
+- Q19743945 "Telaga Ngebel": area/java-and-madura; the chain gives none
+- Q19744727 "Mountain Umsini": area/papua; the chain gives none
+- Q19745752 "Danau Melintang": area/kalimantan; the chain gives none
+- Q19745855 "Gunung Sipandu": area/java-and-madura; the chain gives none
+- Q19745966 "Kalimantan": area/kalimantan; the chain gives none
+- Q19746052 "Kondas": area/bali-and-nusa-tenggara; the chain gives none
+- Q19747274 "Puncak Lawang": area/sumatra; the chain gives none
+- Q19942574 "Mount Bukit Raya": area/kalimantan; the chain gives none
+- Q20455903 "Gunung Tambuku": area/java-and-madura; the chain gives none
+- Q24457353 "Mata Menge": area/bali-and-nusa-tenggara; the chain gives none
+- Q24818420 "Mountain Tanggak": area/sumatra; the chain gives none
+- Q24818457 "Mountain Tiusa": area/sumatra; the chain gives none
+- Q24818469 "Cot Tulopo": area/sumatra; the chain gives none
+- Q24819264 "Mountain Mesjid": area/sumatra; the chain gives none
+- Q24819268 "Gle Meureuseu": area/sumatra; the chain gives none
+- Q24819270 "Monsiron": area/sumatra; the chain gives none
+- Q24819273 "Gunung Mugajah": area/sumatra; the chain gives none
+- Q24819275 "Cot Murong": area/sumatra; the chain gives none
+- Q24819289 "Mountain Obar": area/sumatra; the chain gives none
+- Q24819316 "Bukit Panji": area/sumatra; the chain gives none
+- Q24819345 "Gunung Peutsagu": area/sumatra; the chain gives none
+- Q24819364 "Pucoalueweh": area/sumatra; the chain gives none
+- Q24819372 "Pegunungan Pusatgayo": area/sumatra; the chain gives none
+- Q24819380 "Mountain Gleran": area/sumatra; the chain gives none
+- Q24819429 "Gunung Segama": area/sumatra; the chain gives none
+- Q24819441 "Gunung Sembuang": area/sumatra; the chain gives none
+- Q24819449 "Pegunungan Bendahara": area/sumatra; the chain gives none
+- Q24819460 "Gle Seulawah Inong": area/sumatra; the chain gives none
+- Q24819472 "Dolok Sibau": area/sumatra; the chain gives none
+- Q24821040 "Burni Samargadeng": area/sumatra; the chain gives none
+- Q24821041 "Burni Angkip": area/sumatra; the chain gives none
+- Q24821043 "Burni Genting Kera": area/sumatra; the chain gives none
+- Q24821078 "Cot Lampase": area/sumatra; the chain gives none
+- Q24821081 "Cot Batee Pageu": area/sumatra; the chain gives none
+- Q24821085 "Mountain Sarong Kris": area/sumatra; the chain gives none
+- Q24821087 "Cot Palana": area/sumatra; the chain gives none
+- Q24821088 "Cot Mapadon": area/sumatra; the chain gives none
+- Q24821089 "Cot Kenaloi": area/sumatra; the chain gives none
+- Q24821108 "Mountain Singgahmata": area/sumatra; the chain gives none
+- Q24821111 "Burni Lampahan": area/sumatra; the chain gives none
+- Q24821112 "Gunung Ngohlembu": area/sumatra; the chain gives none
+- Q24821114 "Burni Nanong": area/sumatra; the chain gives none
+- Q24821116 "Gunung Bateekapay": area/sumatra; the chain gives none
+- Q24821119 "Burni Beru": area/sumatra; the chain gives none
+- Q24821121 "Burni Alur Manti": area/sumatra; the chain gives none
+- Q24821123 "Mountain Tungkuh Tige": area/sumatra; the chain gives none
+- Q24821130 "Mountain Glegoh": area/sumatra; the chain gives none
+- Q24821134 "Ragom": area/sumatra; the chain gives none
+- Q24821159 "Gunung Ujeuen": area/sumatra; the chain gives none
+- Q24821161 "Pegunungan Pase": area/sumatra; the chain gives none
+- Q24821164 "Gunung Bleue": area/sumatra; the chain gives none
+- Q24821165 "Lheesagu": area/sumatra; the chain gives none
+- Q24821168 "Gle Meulintang": area/sumatra; the chain gives none
+- Q24821191 "Tambo": area/sumatra; the chain gives none
+- Q24821194 "Mountain Sawa Alengoh": area/sumatra; the chain gives none
+- Q24821205 "Mountain Tampeue": area/sumatra; the chain gives none
+- Q24821207 "Mountain Sikundo": area/sumatra; the chain gives none
+- Q24821209 "Gunung Megahah": area/sumatra; the chain gives none
+- Q24821231 "Susoh": area/sumatra; the chain gives none
+- Q24821233 "Lhokpawoh Utara": area/sumatra; the chain gives none
+- Q24821234 "Peuetsagu": area/sumatra; the chain gives none
+- Q24821242 "Lhokpawoh Selatan": area/sumatra; the chain gives none
+- Q24821248 "Tinggi": area/sumatra; the chain gives none
+- Q24821250 "Leumbang": area/sumatra; the chain gives none
+- Q24821253 "Bukung": area/sumatra; the chain gives none
+- Q24821255 "Laotbangko": area/sumatra; the chain gives none
+- Q24821259 "Gunung Teungku": area/sumatra; the chain gives none
+- Q24821291 "Sanulok": area/sumatra; the chain gives none
+- Q24821316 "Siwaulu": area/sumatra; the chain gives none
+- Q24821322 "Sialu": area/sumatra; the chain gives none
+- Q24821336 "Kulungan": area/sumatra; the chain gives none
+- Q24821438 "Gleraya": area/sumatra; the chain gives none
+- Q24821461 "Cot Labubau": area/sumatra; the chain gives none
+- Q24821472 "Cot Leumo Mate": area/sumatra; the chain gives none
+- Q24821477 "Cot Simeureugun": area/sumatra; the chain gives none
+- Q24821492 "Gle Guasarang": area/sumatra; the chain gives none
+- Q24821504 "Salam": area/sumatra; the chain gives none
+- Q24821539 "Gle Layang": area/sumatra; the chain gives none
+- Q24821542 "Paran": area/sumatra; the chain gives none
+- Q24821556 "Lamteh": area/sumatra; the chain gives none
+- Q24821580 "Gle Krut": area/sumatra; the chain gives none
+- Q24821584 "Gle Lhoh": area/sumatra; the chain gives none
+- Q24821589 "Srang": area/sumatra; the chain gives none
+- Q24821592 "Boheng": area/sumatra; the chain gives none
+- Q24821596 "Mountain Abong Abong": area/sumatra; the chain gives none
+- Q24821633 "Gunung Anu": area/sumatra; the chain gives none
+- Q24821637 "Gunung Api": area/sumatra; the chain gives none
+- Q24821651 "Gle Jeunghung": area/sumatra; the chain gives none
+- Q24821661 "Cot Awemeulu": area/sumatra; the chain gives none
+- Q24821714 "Gunung Basuet": area/sumatra; the chain gives none
+- Q24821725 "Gunung Bateehitam": area/sumatra; the chain gives none
+- Q24821729 "Gunung Bateekeubeue": area/sumatra; the chain gives none
+- Q24821735 "Gunung Batee-raya": area/sumatra; the chain gives none
+- Q24821828 "Mountain Beureulang": area/sumatra; the chain gives none
+- Q24821872 "Mountain Buluh": area/sumatra; the chain gives none
+- Q24821899 "Cot Ruenglipis": area/sumatra; the chain gives none
+- Q24821901 "Cot Seupeung": area/sumatra; the chain gives none
+- Q24821962 "Gle Dua": area/sumatra; the chain gives none
+- Q24821971 "Burni Gajah": area/sumatra; the chain gives none
+- Q24821975 "Cot Garot": area/sumatra; the chain gives none
+- Q24821987 "Goh Cuma": area/sumatra; the chain gives none
+- Q24822030 "Gunung Iboih": area/sumatra; the chain gives none
+- Q24822097 "Burni Kembar": area/sumatra; the chain gives none
+- Q24822099 "Gunung Kemiri": area/sumatra; the chain gives none
+- Q24822126 "Gunung Burniklieuteun": area/sumatra; the chain gives none
+- Q24822197 "Mountain Lembu": area/sumatra; the chain gives none
+- Q24822206 "Goh Leumo": area/sumatra; the chain gives none
+- Q24822229 "Mountain Leunop": area/sumatra; the chain gives none
+- Q24822262 "Gle Blang Malo": area/sumatra; the chain gives none
+- Q24822306 "Gunung Meukek": area/sumatra; the chain gives none
+- Q24824464 "Gunung Mulieng": area/sumatra; the chain gives none
+- Q24824466 "Gle Gire": area/sumatra; the chain gives none
+- Q24824469 "Gle Ubah": area/sumatra; the chain gives none
+- Q24824470 "Gle Arun": area/sumatra; the chain gives none
+- Q24824543 "Cot Lueng Angen": area/sumatra; the chain gives none
+- Q24824550 "Cot Anuraya": area/sumatra; the chain gives none
+- Q24824562 "Cot Lueng Angen": area/sumatra; the chain gives none
+- Q24824570 "Cot Parada": area/sumatra; the chain gives none
+- Q24824625 "Gle Bateemubinteh": area/sumatra; the chain gives none
+- Q24824636 "Gunung Huluranggas": area/sumatra; the chain gives none
+- Q24824637 "Burni Gamut": area/sumatra; the chain gives none
+- Q24824638 "Burni Pasir Putih": area/sumatra; the chain gives none
+- Q24824639 "Burni Kepayang": area/sumatra; the chain gives none
+- Q24824640 "Burni Bampo": area/sumatra; the chain gives none
+- Q24824641 "Bukit Karang Putih": area/sumatra; the chain gives none
+- Q24824642 "Gunung Titiakar": area/sumatra; the chain gives none
+- Q24824646 "Burni Singgalang": area/sumatra; the chain gives none
+- Q24824648 "Burni Tangga Seratus": area/sumatra; the chain gives none
+- Q24824652 "Bukit Batak": area/sumatra; the chain gives none
+- Q24824658 "Mountain Batubale": area/sumatra; the chain gives none
+- Q24824659 "Burni Panomon": area/sumatra; the chain gives none
+- Q24824660 "Burni Pantan Dedap": area/sumatra; the chain gives none
+- Q24824666 "Mountain Gle-gohdara": area/sumatra; the chain gives none
+- Q24824667 "Gunung Sibabau": area/sumatra; the chain gives none
+- Q24824684 "Cot Kulam": area/sumatra; the chain gives none
+- Q24824891 "Gle Kling": area/sumatra; the chain gives none
+- Q24824905 "Burni Arul Relem": area/sumatra; the chain gives none
+- Q24824906 "Burni Tui": area/sumatra; the chain gives none
+- Q24824907 "Burni Resam": area/sumatra; the chain gives none
+- Q24827361 "Undundi-Wandandi": area/papua; the chain gives none
+- Q24827455 "Pegunungan Verbeek": area/sulawesi; the chain gives none
+- Q24828295 "Makassar": area/sulawesi; the chain gives none
+- Q24829456 "Lake Tihu": area/maluku; the chain gives none
+- Q24829513 "Pegunungan Tineba": area/sulawesi; the chain gives none
+- Q24831138 "Mountain Subang": area/java-and-madura; the chain gives none
+- Q24843473 "Gunung Sabatai": area/maluku; the chain gives none
+- Q24843709 "Mount Sanggabuana": area/java-and-madura; the chain gives none
+- Q24843716 "Ci Sanggarung": area/java-and-madura; the chain gives none
+- Q24847505 "Pegunungan Pompangeo": area/sulawesi; the chain gives none
+- Q24849537 "Paciran": area/java-and-madura; the chain gives none
+- Q24855246 "Mountain Ranti": area/java-and-madura; the chain gives none
+- Q24879628 "Manismata": area/kalimantan; the chain gives none
+- Q24882829 "Kebomas": area/java-and-madura; the chain gives none
+- Q24884016 "Gunung Kerihun": area/kalimantan; the chain gives none
+- Q24885132 "Weyland Mountains": area/papua; the chain gives none
+- Q24886475 "Mount Karacak": area/java-and-madura; the chain gives none
+- Q24886515 "Kraksaan": area/java-and-madura; the chain gives none
+- Q24895488 "Kesiman": area/bali-and-nusa-tenggara; the chain gives none
+- Q24923943 "Pegunungan Iyang": area/java-and-madura; the chain gives none
+- Q24940230 "Situ Gunung": area/java-and-madura; the chain gives none
+- Q24965616 "Gunung Endut": area/java-and-madura; the chain gives none
+- Q24965778 "Pegunungan Fakfak": area/papua; the chain gives none
+- Q24966245 "Galesong": area/sulawesi; the chain gives none
+- Q24966418 "Gampengrejo": area/java-and-madura; the chain gives none
+- Q24982613 "Colomad": area/java-and-madura; the chain gives none
+- Q24989451 "Mountain Cakrabuana": area/java-and-madura; the chain gives none
+- Q24999857 "Gunung Betiri": area/java-and-madura; the chain gives none
+- Q25005463 "Mountain Bawang": area/kalimantan; the chain gives none
+- Q25012204 "Bambanglipuro": area/java-and-madura; the chain gives none
+- Q25015779 "Balaipungut": area/sumatra; the chain gives none
+- Q25015810 "Balau": area/sumatra; the chain gives none
+- Q25016352 "Mountain Ayamayam": area/java-and-madura; the chain gives none
+- Q25016750 "Angemuk": area/papua; the chain gives none
+- Q25016965 "Situ Aksan": area/java-and-madura; the chain gives none
+- Q25018639 "Fuyul Sojol": area/sulawesi; the chain gives none
+- Q25033715 "Gunung Lalakon": area/java-and-madura; the chain gives none
+- Q25053394 "Tolire Lakes": area/maluku; the chain gives none
+- Q25069342 "Pegunungan Fenema": area/sulawesi; the chain gives none
+- Q25080518 "Lake Jombor": area/java-and-madura; the chain gives none
+- Q25119880 "Gunung Midangan": area/java-and-madura; the chain gives none
+- Q25133999 "Gunung Blego": area/java-and-madura; the chain gives none
+- Q25135265 "Ungaran": area/java-and-madura; the chain gives none
+- Q25175014 "Mountain Uning Sigugur": area/sumatra; the chain gives none
+- Q25175022 "Deleng Rutungtajal": area/sumatra; the chain gives none
+- Q25175024 "Deleng Puntung": area/sumatra; the chain gives none
+- Q25175032 "Deleng Megaro": area/sumatra; the chain gives none
+- Q25175053 "Mountain Alas": area/sumatra; the chain gives none
+- Q25175054 "Mountain Gulu": area/sumatra; the chain gives none
+- Q25175071 "Gunung Kukusan": area/sumatra; the chain gives none
+- Q25175074 "Mountain Batu Putih": area/sumatra; the chain gives none
+- Q25175075 "Gunung Batu Empahat": area/sumatra; the chain gives none
+- Q25175091 "Burni Utan Gantung": area/sumatra; the chain gives none
+- Q25175092 "Burni Upes Api": area/sumatra; the chain gives none
+- Q25175093 "Burni Uning Bau": area/sumatra; the chain gives none
+- Q25175096 "Burni Ujung Sunti": area/sumatra; the chain gives none
+- Q25175098 "Burni Tri": area/sumatra; the chain gives none
+- Q25175099 "Burni Tetegak": area/sumatra; the chain gives none
+- Q25175100 "Burni Telegetemu": area/sumatra; the chain gives none
+- Q25175101 "Burni Tawar": area/sumatra; the chain gives none
+- Q26756278 "Pulau Pujung": area/sumatra; the chain gives none
+- Q26757220 "Tanjungraya": area/sumatra; the chain gives none
+- Q29569314 "Lake Bleder": area/java-and-madura; the chain gives none
+- Q30622210 "Ngaled": area/java-and-madura; the chain gives none
+- Q30688241 "Gading Serpong": area/java-and-madura; the chain gives none
+- Q56392783 "Danau Weekuri": area/bali-and-nusa-tenggara; the chain gives none
+- Q57079173 "Makale": area/sulawesi; the chain gives none
+- Q65061424 "Greater Malang": area/java-and-madura; the chain gives none
+- Q134454323 "Tugu Pembangunan": area/java-and-madura; the chain gives none
+
+## Tests with the outline of the country
+
+- points more than 5 km outside, left out: 60
+- Q5775 "Southwest Aceh": 3.79111, 95.91667
+- Q11708 "Southeast Asia": 12, 105.1
+- Q15839 "Sangihe Islands": 3, 125.5
+- Q26785 "Raja Ampat": -0.5, 130
+- Q48359 "Strait of Malacca": 2.833, 101.037
+- Q128880 "Arafura Sea": -9.5, 135
+- Q150370 "Flores Sea": -7, 119.66667
+- Q171510 "Banda Sea": -5.36409, 127.21153
+- Q185291 "Molucca Sea": -0.41667, 125.41667
+- Q187050 "South Thousand Islands": -5.855, 106.62583
+- Q187080 "North Kepulauan Seribu": -5.65643, 106.57341
+- Q192790 "Sunda Strait": -5.97028, 105.76972
+- Q193465 "Savu Sea": -9.53972, 122.00333
+- Q194477 "Makassar Strait": -0.83333, 118.16667
+- Q205655 "Singapore Strait": 1.22, 103.92
+- Q210855 "Seram Sea": -2.5, 128
+- Q212083 "Halmahera Sea": -0.33333, 128.83333
+- Q277014 "Bali Sea": -7.66194, 116.07056
+- Q546796 "Jakarta Bay": -6.0572, 106.8517
+- Q662674 "Barat Daya Islands": -7.41667, 128
+- Q732650 "Bangka Strait": -2.5425, 105.74333
+- Q739751 "Fly River": -5.30278, 141.51917
+- Q745025 "Lombok Strait": -8.5, 115.83333
+- Q848308 "Sepik": -3.84233, 144.53888
+- Q848645 "Karimata Strait": -2.32417, 108.86139
+- Q1053381 "Cenderawasih Bay": -2.5, 135.33333
+- Q1075448 "Sabalana Islands": -6.75, 118.83333
+- Q1464646 "Ombai Strait": -8.70667, 124.64833
+- Q1777344 "Raijua": -10.61972, 121.57778
+- Q1808725 "Wetar Strait": -8.16806, 126.167
+- Q2017009 "Ok Tedi River": -5.09, 141.21806
+- Q2077560 "Mentawai Strait": -2, 100.5
+- Q2078615 "Gelasa Strait": -2.89641, 107.15515
+- Q2237908 "Nieuwerkerk": -6.6, 124.675
+- Q2286982 "Sumba Strait": -8.99639, 119.48194
+- Q2331528 "Selayar Strait": -5.69361, 120.466
+- Q2455801 "Badung Strait": -8.63056, 115.38806
+- Q2470142 "Yersey": -7.53, 123.95
+- Q2523067 "Sape Strait": -8.65, 119.3
+- Q2570755 "Alas Strait": -8.64083, 116.69806
+- Q3233971 "Dampier Strait": -0.66667, 130.66667
+- Q3304206 "Mega Island": -4.00722, 101.04528
+- Q4115014 "Balabalagan Islands": -2.3333, 117.4167
+- Q4175840 "Emperor of China": -6.61667, 124.21667
+- Q4190738 "Tebing Tinggi": 3.64833, 99.34444
+- Q4250333 "Pulau Sembilan": -5.09933, 120.41812
+- Q4964668 "Biawak Island": -5.92972, 108.38
+- Q7442336 "Sebakor Bay": -3.58333, 132.83333
+- Q12495019 "North Liukang Tupabbiring": -4.75027, 119.43258
+- Q12506798 "Kepala Island": 2.64384, 109.16617
+- Q12520612 "Semangka Bay": -5.69306, 104.75944
+- Q14839463 "Saleh Bay": -8.49944, 117.82833
+- Q19731173 "Raijua Island": -10.61944, 121.57694
+- Q19743960 "Lampung Bay": -5.66222, 105.33444
+- Q20427435 "Shenden": -6.1268, 110.4
+- Q25184489 "Liukang Tupabbiring": -4.94469, 119.39859
+- Q26252182 "Bala Balakang Islands": -2.45, 117.98333
+- Q28725523 "Sangkarrang Islands": -5.04783, 119.32981
+- Q104018603 "North Natuna Sea": 6.8229, 108.97598
+- Q135926748 "Sombori Islands": -3.03, 122.5
+
+## Joins
+
+- Pleiades: 0
+- al-Thurayya: 0
+- the list of units: 0
+
+## Places abroad without the fact "country"
+
+- Q1218 "Jerusalem": its item names 2 countries
+- Q1239 "Indian Ocean": its item names no country
+- Q1861 "Bangkok": its item names 2 countries
+- Q5011281 "Amboina": its item names no country
+- Q55438959 "at sea": its item names no country
+
+## Places whose item names no country
+
+- Q1239 "Indian Ocean"
+- Q5011281 "Amboina"
+- Q55438959 "at sea"
+
+## Labels from another language than English
+
+- Q11217206: "Kadi Bangedo, Sumba Barat" (id)
+- Q11940659: "Pedir" (nl)
+- Q12476330: "Bintang, Bener Meriah" (id)
+- Q12477913: "Bungo Utara" (id)
+- Q12478441: "Celala, Bener Meriah" (id)
+- Q12480813: "Danau Kakaban" (id)
+- Q12480828: "Danau Siombak" (id)
+- Q12480832: "Danau Tuadale" (id)
+- Q12490063: "Kebayakan, Bener Meriah" (id)
+- Q12491470: "Ketol, Bener Meriah" (id)
+- Q12491956: "Koja Utara, Koja, Jakarta Utara" (id)
+- Q12493914: "Langsa Teungoh" (id)
+- Q12494090: "Laura, Sumba Barat" (id)
+- Q12494104: "Laut Tawar, Bener Meriah" (id)
+- Q12494923: "Linge Isaq, Bener Meriah" (id)
+- Q12503168: "Parewa" (id)
+- Q12504041: "Pegasing, Bener Meriah" (id)
+- Q12514790: "Silih Nara, Bener Meriah" (id)
+- Q12524469: "Wewena Barat, Sumba Barat" (id)
+- Q12524470: "Wewena Selatan, Sumba Barat" (id)
+- Q12524471: "Wewena Utara, Sumba Barat" (id)
+- Q12524472: "Wewena Timur, Sumba Barat" (id)
+- Q12710086: "Suro Baru, Aceh Singkil" (id)
+- Q13095666: "Palolo, Donggala" (jv)
+- Q13097957: "Tinggiran Sari Baru, Tamban, Barito Kuala" (id)
+- Q16044491: "Aur Duri, Jambi" (min)
+- Q16044674: "Geulumpang Kabupaten, Pidie" (min)
+- Q16044743: "IV Angkat Candung, Agam" (min)
+- Q16045465: "Luak, Lima Puluh Kota" (min)
+- Q16045670: "MargaKabupaten, Lampung Timur" (min)
+- Q16045811: "Muara Kabupaten, Pidie" (min)
+- Q16046668: "Payakumbuh Limposi Tigo Nagori, Payakumbuh" (min)
+- Q16047523: "Sedinginan, Rokan Hilir" (min)
+- Q16047878: "Simpang Kabupaten, Pidie" (min)
+- Q16048463: "Sunyayang, Tanah Datar" (min)
+- Q16049027: "Teluk Meranti, Rokan Hilir" (min)
+- Q16049119: "Tigo Lurah Bajanjang, Solok" (min)
+- Q16050217: "Pubai, Lampung Tengah" (min)
+- Q16050379: "Simpang Banyak, Aceh Singkil" (min)
+- Q17191410: "Gunung Toba" (id)
+- Q17997202: "Bebesen, Bener Meriah" (id)
+- Q19728476: "Linge Isaq, Aceh Tengah" (id)
+- Q19747274: "Puncak Lawang" (id)
+- Q24287338: "Damar Timur" (id)
+- Q24340583: "Ellat" (id)
+- Q24340589: "Tayaoelo Taam" (id)
+- Q24383968: "Letti" (id)
+- Q25465832: "Pengging Wangi, Pati" (id)
+- Q31173226: "Ciemas, Palabuhanratu" (id)
+- Q56392783: "Danau Weekuri" (id)
+- Q65252056: "Padang Panjang Timur, Padang Panjang" (min)
+- Q134454323: "Tugu Pembangunan" (id)
+
+## Aliases that are left out, for a person
+
+- 29407 in all; the first 200:
+- Q60 "New York City": the en alias "NYC" is not like a label
+- Q60 "New York City": the en alias "NY" is not like a label
+- Q60 "New York City": the en alias "N.Y." is no plain name
+- Q60 "New York City": the en alias "N.Y.C." is no plain name
+- Q60 "New York City": the en alias "N. Y. C." is no plain name
+- Q60 "New York City": the en alias "N. Y." is no plain name
+- Q60 "New York City": the en alias "Big Apple" is not like a label
+- Q60 "New York City": the en alias "New York, New York" is not like a label
+- Q60 "New York City": the en alias "the five boroughs" is not like a label
+- Q60 "New York City": the en alias "NY City" is not like a label
+- Q60 "New York City": the en alias "New York City, New York" is no plain name
+- Q60 "New York City": the en alias "New York, NY" is not like a label
+- Q60 "New York City": the en alias "New York City, NY" is not like a label
+- Q60 "New York City": the en alias "Capital of the World" is not like a label
+- Q60 "New York City": the en alias "New York City (NYC)" is not like a label
+- Q60 "New York City": the en alias "Center of the Universe" is not like a label
+- Q60 "New York City": the en alias "New York City, USA" is not like a label
+- Q60 "New York City": the en alias "New York City, United States of America" is no plain name
+- Q60 "New York City": the en alias "New York, New York, USA" is no plain name
+- Q60 "New York City": the en alias "New York (NY)" is not like a label
+- Q60 "New York City": the en alias "New York, N.Y." is no plain name
+- Q60 "New York City": the en alias "NY, NY" is not like a label
+- Q60 "New York City": the en alias "New York City, United States" is no plain name
+- Q60 "New York City": the en alias "N. Y., N. Y." is no plain name
+- Q60 "New York City": the en alias "New York City, New York, United States" is no plain name
+- Q60 "New York City": the en alias "Empire City" is not like a label
+- Q60 "New York City": the nl alias "Nieuw Amsterdam" is not like a label
+- Q60 "New York City": the su alias "Apel Gedé" is not like a label
+- Q60 "New York City": the ms alias "Bandaraya New York" is not like a label
+- Q60 "New York City": the ar alias "نيورك" is not like a label
+- Q61 "Washington, D.C.": the en alias "US-DC" is not like a label
+- Q61 "Washington, D.C.": the en alias "D.C." is no plain name
+- Q61 "Washington, D.C.": the en alias "D. C." is no plain name
+- Q61 "Washington, D.C.": the en alias "DC" is not like a label
+- Q61 "Washington, D.C.": the en alias "WDC" is not like a label
+- Q61 "Washington, D.C.": the en alias "District of Columbia" is not like a label
+- Q61 "Washington, D.C.": the en alias "D.C. Washington" is not like a label
+- Q61 "Washington, D.C.": the en alias "The District" is not like a label
+- Q61 "Washington, D.C.": the en alias "City of Washington, D.C." is no plain name
+- Q61 "Washington, D.C.": the en alias "Washington City, D.C." is no plain name
+- Q61 "Washington, D.C.": the en alias "Nation's Capital (D.C.)" is not like a label
+- Q61 "Washington, D.C.": the en alias "Federal City (D.C.)" is not like a label
+- Q61 "Washington, D.C.": the id alias "Washington Distrik Columbia" is not like a label
+- Q61 "Washington, D.C.": the id alias "Washington Distrik Kolumbia" is not like a label
+- Q61 "Washington, D.C.": the id alias "Distrik Columbia" is not like a label
+- Q61 "Washington, D.C.": the id alias "Distrik Kolumbia" is not like a label
+- Q61 "Washington, D.C.": the ms alias "Washington, Daerah Columbia" is not like a label
+- Q61 "Washington, D.C.": the ace alias "Washinton DC" is not like a label
+- Q65 "Los Angeles": the en alias "LA" is not like a label
+- Q65 "Los Angeles": the en alias "L.A." is no plain name
+- Q65 "Los Angeles": the en alias "Pink City" is not like a label
+- Q65 "Los Angeles": the en alias "The town of Our Lady the Queen of the Angels of the Little Portion" is no plain name
+- Q65 "Los Angeles": the en alias "La La Land" is not like a label
+- Q65 "Los Angeles": the en alias "Tinsel Town" is not like a label
+- Q65 "Los Angeles": the en alias "City of Angels" is not like a label
+- Q65 "Los Angeles": the en alias "LA, California" is not like a label
+- Q65 "Los Angeles": the en alias "Double Dubuque" is not like a label
+- Q65 "Los Angeles": the en alias "Los Angeles, CA" is not like a label
+- Q65 "Los Angeles": the nl alias "The City of Angels" is not like a label
+- Q65 "Los Angeles": the ar alias "لوس انجيلوس" is not like a label
+- Q65 "Los Angeles": the ar alias "لوس أنجلس" is not like a label
+- Q65 "Los Angeles": the ar alias "إل آي" is not like a label
+- Q71 "Geneva": the en alias "Geneva GE" is not like a label
+- Q71 "Geneva": the en alias "Genf" is not like a label
+- Q72 "Zurich": the en alias "ZH" is not like a label
+- Q72 "Zurich": the en alias "City of Zurich" is not like a label
+- Q72 "Zurich": the en alias "Stadt Zürich" is not like a label
+- Q72 "Zurich": the en alias "Zurich, Switzerland" is not like a label
+- Q78 "Basel": the en alias "Bâle" is not like a label
+- Q78 "Basel": the en alias "Basel BS" is not like a label
+- Q78 "Basel": the ar alias "باسل" is not like a label
+- Q84 "London": the en alias "London, UK" is not like a label
+- Q84 "London": the en alias "London, United Kingdom" is not like a label
+- Q84 "London": the en alias "London, England" is not like a label
+- Q84 "London": the en alias "London UK" is not like a label
+- Q84 "London": the en alias "London U.K." is no plain name
+- Q84 "London": the en alias "Londinium" is not like a label
+- Q84 "London": the en alias "Loñ" is not like a label
+- Q84 "London": the en alias "Lundenwic" is not like a label
+- Q84 "London": the en alias "Londiniensium" is not like a label
+- Q84 "London": the en alias "Augusta" is not like a label
+- Q84 "London": the en alias "Trinovantum" is not like a label
+- Q84 "London": the en alias "Kaerlud" is not like a label
+- Q84 "London": the en alias "Karelundein" is not like a label
+- Q84 "London": the en alias "Big Smoke" is not like a label
+- Q84 "London": the en alias "the Big Smoke" is not like a label
+- Q84 "London": the en alias "Lundenburh" is not like a label
+- Q84 "London": the en alias "Lundenburgh" is not like a label
+- Q84 "London": the en alias "Loniniensi" is not like a label
+- Q84 "London": the en alias "Lon." is no plain name
+- Q84 "London": the en alias "Loñ." is no plain name
+- Q84 "London": the en alias "Lond." is no plain name
+- Q84 "London": the en alias "LDN" is not like a label
+- Q84 "London": the nl alias "Londen, VK" is not like a label
+- Q84 "London": the nl alias "Londen, Verenigd Koninkrijk" is not like a label
+- Q84 "London": the nl alias "Londen, Engeland" is not like a label
+- Q84 "London": the nl alias "LDN" is not like a label
+- Q84 "London": the ban alias "ᬮᭀᬦ᭄ᬤᭀᬦ᭄" is not like a label
+- Q85 "Cairo": the en alias "Cairo, Egypt" is not like a label
+- Q85 "Cairo": the ar alias "قاهرة المعز" is not like a label
+- Q85 "Cairo": the ar alias "مدينة الالف مئذنة" is not like a label
+- Q87 "Alexandria": the en alias "Mediterranean's Bride" is not like a label
+- Q87 "Alexandria": the en alias "Pearl of the Mediterranean" is not like a label
+- Q87 "Alexandria": the en alias "Alexandria, Egypt" is not like a label
+- Q87 "Alexandria": the ar alias "عروس البحر الأبيض المتوسط" is not like a label
+- Q90 "Paris": the en alias "City of Light" is not like a label
+- Q90 "Paris": the en alias "City of Love" is not like a label
+- Q90 "Paris": the en alias "Lutetia" is not like a label
+- Q90 "Paris": the nl alias "Lutetia" is not like a label
+- Q90 "Paris": the nl alias "Parijs (Frankrijk)" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts" is not like a label
+- Q100 "Boston": the en alias "Beantown" is not like a label
+- Q100 "Boston": the en alias "The Cradle of Liberty" is not like a label
+- Q100 "Boston": the en alias "The Hub" is not like a label
+- Q100 "Boston": the en alias "The Cradle of Modern America" is no plain name
+- Q100 "Boston": the en alias "The Athens of America" is not like a label
+- Q100 "Boston": the en alias "The Walking City" is not like a label
+- Q100 "Boston": the en alias "The Hub of the Universe" is no plain name
+- Q100 "Boston": the en alias "Boston, MA" is not like a label
+- Q100 "Boston": the en alias "Boston, Mass." is no plain name
+- Q100 "Boston": the en alias "Puritan City" is not like a label
+- Q100 "Boston": the en alias "Boston (MA)" is not like a label
+- Q100 "Boston": the en alias "The hub of the universe" is no plain name
+- Q100 "Boston": the en alias "City of Boston" is not like a label
+- Q100 "Boston": the en alias "Boston, USA" is not like a label
+- Q100 "Boston": the en alias "Capital of Massachusetts" is not like a label
+- Q100 "Boston": the en alias "Bean Town" is not like a label
+- Q100 "Boston": the en alias "Boston, United States" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts, United States" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts, US" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts, United States of America" is no plain name
+- Q100 "Boston": the en alias "Boston MA, United States" is not like a label
+- Q100 "Boston": the en alias "Boston, Mass" is not like a label
+- Q100 "Boston": the ar alias "بُسْطُنُ" is not like a label
+- Q220 "Rome": the en alias "The Eternal City" is not like a label
+- Q220 "Rome": the en alias "Rome, Italy" is not like a label
+- Q220 "Rome": the en alias "City of Seven Hills" is not like a label
+- Q220 "Rome": the en alias "Eternal City" is not like a label
+- Q220 "Rome": the en alias "The City of Marble" is not like a label
+- Q220 "Rome": the en alias "City of Marble" is not like a label
+- Q220 "Rome": the en alias "The Capital of the World" is no plain name
+- Q220 "Rome": the en alias "Capital of the World" is not like a label
+- Q220 "Rome": the ar alias "رومية" is not like a label
+- Q220 "Rome": the ar alias "رومة" is not like a label
+- Q239 "Brussels": the en alias "Bruxelles" is not like a label
+- Q239 "Brussels": the en alias "Brussels City" is not like a label
+- Q239 "Brussels": the en alias "Brussels (municipality)" is not like a label
+- Q239 "Brussels": the en alias "City of Brussels" is not like a label
+- Q239 "Brussels": the nl alias "Brussel-stad" is not like a label
+- Q239 "Brussels": the nl alias "Stad Brussel" is not like a label
+- Q334 "Singapore": the en alias "SG" is not like a label
+- Q334 "Singapore": the en alias "SGP" is not like a label
+- Q334 "Singapore": the en alias "SIN" is not like a label
+- Q334 "Singapore": the en alias "sg" is not like a label
+- Q334 "Singapore": the en alias "Singapore City" is not like a label
+- Q334 "Singapore": the en alias "Lion City" is not like a label
+- Q334 "Singapore": the en alias "Garden City" is not like a label
+- Q334 "Singapore": the en alias "S'pore" is not like a label
+- Q334 "Singapore": the ms alias "sg" is not like a label
+- Q586 "Bonn": the en alias "Bonn, Germany" is not like a label
+- Q586 "Bonn": the en alias "Bonn, West Germany" is not like a label
+- Q586 "Bonn": the en alias "Federal City of Bonn" is not like a label
+- Q649 "Moscow": the en alias "Moskva" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russia" is not like a label
+- Q649 "Moscow": the en alias "Moskva Federal City, Russia" is not like a label
+- Q649 "Moscow": the en alias "Moscow, USSR" is not like a label
+- Q649 "Moscow": the en alias "Moskva, Russia" is not like a label
+- Q649 "Moscow": the en alias "City of Moscow" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russian Federation" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Soviet Union" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russian SFSR" is not like a label
+- Q649 "Moscow": the en alias "Moskva, Rossiya" is not like a label
+- Q649 "Moscow": the en alias "Moskovĭ" is not like a label
+- Q649 "Moscow": the en alias "Moskvi" is not like a label
+- Q649 "Moscow": the en alias "Moskve" is not like a label
+- Q649 "Moscow": the en alias "Moskvë" is not like a label
+- Q690 "Delft": the nl alias "gemeente Delft" is not like a label
+- Q690 "Delft": the nl alias "Delft (gemeente)" is not like a label
+- Q690 "Delft": the nl alias "Gemeente Delft" is not like a label
+- Q690 "Delft": the nl alias "Delft (plaats)" is not like a label
+- Q727 "Amsterdam": the en alias "Mokum" is not like a label
+- Q727 "Amsterdam": the en alias "Amsterdam, North Holland" is not like a label
+- Q727 "Amsterdam": the en alias "Amsterdam, NL" is not like a label
+- Q727 "Amsterdam": the en alias "Amsterdam, Netherlands" is not like a label
+- Q727 "Amsterdam": the en alias "A'dam" is not like a label
+- Q727 "Amsterdam": the nl alias "Mokum" is not like a label
+- Q727 "Amsterdam": the nl alias "A'dam" is not like a label
+- Q727 "Amsterdam": the nl alias "Damsko" is not like a label
+- Q727 "Amsterdam": the nl alias "Asd" is not like a label
+- Q727 "Amsterdam": the nl alias "Mokum Alef" is not like a label
+- Q727 "Amsterdam": the nl alias "AMS" is not like a label
+- Q749 "Groningen": the nl alias "Martinistad" is not like a label
+- Q749 "Groningen": the nl alias "Groot Loug" is not like a label
+- Q749 "Groningen": the nl alias "Stad Groningen" is not like a label
+- Q749 "Groningen": the nl alias "Grunn" is not like a label
+- Q749 "Groningen": the nl alias "Groningen Stad" is not like a label
+- Q749 "Groningen": the nl alias "Stad" is not like a label
+- Q749 "Groningen": the ar alias "خرونينغن" is not like a label
+- Q793 "Zwolle": the en alias "Zwolle, Overijssel" is not like a label
+- Q793 "Zwolle": the nl alias "gemeente Zwolle" is not like a label
+
+## Dates that are left out, for a person
+
+- Q72 "Zurich": founded in 200
+- Q84 "London": founded in 47
+- Q87 "Alexandria": founded in -331
+- Q90 "Paris": founded in -300
+- Q220 "Rome": founded in -753
+- Q1218 "Jerusalem": founded in -4000
+- Q1720 "Mainz": founded in -12
+- Q1794 "Frankfurt": founded in 100
+- Q8851 "Málaga": founded in -800
+- Q11959 "Alicante": founded in -231
+- Q35484 "Medina": founded in -900
+- Q68695 "Quanzhou": founded in 260
+- Q985531 "Tulkarm": founded in -3000
+
+## Must not miss: the items of the list without a place record
+
+- 39 of 1000
+- Q42798 "Borobudur": is a monument
+- Q842328 "Sangiran": is a monument
+- Q2037360 "Goa Gajah": is a monument
+- Q3120910 "Gunung Padang Megalithic Site": is a monument
+- Q962410 "Trowulan Temple": is a monument
+- Q2638276 "Merdeka Square": is a monument
+- Q1318724 "Trinil": is a monument
+- Q3517565 "Kalasan Temple": is a monument
+- Q2936254 "Sewu": is a monument
+- Q2491478 "Penataran": is a monument
+- Q2605109 "Gunung Kawi": is a monument
+- Q3101233 "Candi Muara Takus": is a monument
+- Q3111557 "Ratu Boko Temple": is a monument
+- Q2725535 "Muaro Jambi Temple Compounds": is a monument
+- Q3517536 "Badut": is a monument
+- Q19745571 "Batujaya": is a monument
+- Q2936250 "Agung Temple": is a monument
+- Q11157349 "Arjuna Temple": is a monument
+- Q25053359 "Fatahillah Square": is a monument
+- Q2425334 "Anakalang": is a monument
+- Q3517543 "Bojongmenje": is a monument
+- Q66023283 "Prehistoric Cave Sites in Maros-Pangkep": is a monument
+- Q2936251 "Candi Laras": is a monument
+- Q3117263 "Pettakere cave": is a monument
+- Q4251759 "Plumpungan Inscription": is a monument
+- Q11124187 "Candi Bima": is a monument
+- Q12493957 "Lapangan Banteng": is a monument
+- Q2610231 "Kemusuk": no mapped type
+- Q11114097 "Liyangan": is a monument
+- Q12478284 "no label": no English label
+- Q12683612 "Minye Tujoh inscription": is a monument
+- Q126201615 "Alun-Alun Banjarnegara": is a monument
+- Q2973302 "Gelaralam": no mapped type
+- Q7204619 "Plered": is a monument
+- Q10977579 "Alun-alun Garut": is a monument
+- Q12471672 "Alun-alun Bandung": is a monument
+- Q12515569 "Cibuaya": is a monument
+- Q12515573 "Mantup Site": is a monument
+- Q25173945 "Situ Cikumpay": below the floor
+
+## Places already in a selected list
+
+- Q1534265: place/banda-neira
+- Q1823: place/aceh
+- Q2658452: place/banda-besar
+- Q48359: place/strait-of-malacca; its selected record gives its own position and no in_area relation
+- Q739411: place/banda-islands

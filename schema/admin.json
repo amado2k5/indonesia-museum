@@ -33,5 +33,48 @@
    "rank": 2
   }
  ],
- "units": []
+ "units": [
+  {
+   "unit": "sumatra",
+   "kind": "region",
+   "name": "Sumatra",
+   "record": "place/sumatra-group"
+  },
+  {
+   "unit": "java-and-madura",
+   "kind": "region",
+   "name": "Java and Madura",
+   "record": "place/java-and-madura-group"
+  },
+  {
+   "unit": "kalimantan",
+   "kind": "region",
+   "name": "Kalimantan",
+   "record": "place/kalimantan-group"
+  },
+  {
+   "unit": "sulawesi",
+   "kind": "region",
+   "name": "Sulawesi",
+   "record": "place/sulawesi-group"
+  },
+  {
+   "unit": "bali-and-nusa-tenggara",
+   "kind": "region",
+   "name": "Bali and Nusa Tenggara",
+   "record": "place/bali-and-nusa-tenggara-group"
+  },
+  {
+   "unit": "maluku",
+   "kind": "region",
+   "name": "Maluku",
+   "record": "place/maluku-group"
+  },
+  {
+   "unit": "papua",
+   "kind": "region",
+   "name": "Papua",
+   "record": "place/papua-group"
+  }
+ ]
 }
