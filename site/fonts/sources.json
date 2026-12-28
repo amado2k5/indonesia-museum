@@ -1,5 +1,5 @@
 {
- "about": "The typefaces of Tanah Air and the files that `museum fonts:subset` cuts them from. The files in src/ are those of the @fontsource packages (src/<package>/SOURCE.txt), one for each weight, style and range. The faces of the device that stand in are in site/styles/fallback.css, one for each weight and style. The packages also hold the range latin-ext (long vowels, letters with a dot below); it is added here when a page shows such a letter, and the check `fonts` says so.",
+ "about": "The typefaces of Tanah Air and the files that `museum fonts:subset` cuts them from. The files in src/ are those of the @fontsource packages (src/<package>/SOURCE.txt), one for each weight, style and range. The faces of the device that stand in are in site/styles/fallback.css, one for each weight and style. The packages also hold the range latin-ext (long vowels, letters with a dot below); it is added here when a page shows such a letter, and the check `fonts` says so. The four additional Noto Sans faces and their OFL files are from the museum’s Google Fonts harvest.",
  "faces": [
   {
    "family": "Literata",
@@ -49,6 +49,130 @@
    "weight": "700",
    "style": "normal",
    "licence": "OFL-noto-sans-arabic.txt"
+  },
+  {
+   "family": "Noto Sans Javanese",
+   "file": "NotoSansJavanese-wght.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "java"
+   ],
+   "licence": "OFL-notosansjavanese.txt"
+  },
+  {
+   "family": "Noto Sans Balinese",
+   "file": "NotoSansBalinese-wght.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "bali"
+   ],
+   "licence": "OFL-notosansbalinese.txt"
+  },
+  {
+   "family": "Noto Sans Sundanese",
+   "file": "NotoSansSundanese-wght.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "sund"
+   ],
+   "licence": "OFL-notosanssundanese.txt"
+  },
+  {
+   "family": "Noto Sans Buginese",
+   "file": "NotoSansBuginese-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "bugi"
+   ],
+   "licence": "OFL-notosansbuginese.txt"
+  },
+  {
+   "family": "Literata",
+   "file": "literata/literata-latin-ext-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-literata.txt"
+  },
+  {
+   "family": "Literata",
+   "file": "literata/literata-latin-ext-400-italic.woff2.src",
+   "weight": "400",
+   "style": "italic",
+   "licence": "OFL-literata.txt"
+  },
+  {
+   "family": "Literata",
+   "file": "literata/literata-latin-ext-700-normal.woff2.src",
+   "weight": "700",
+   "style": "normal",
+   "licence": "OFL-literata.txt"
+  },
+  {
+   "family": "Plus Jakarta Sans",
+   "file": "plus-jakarta-sans/plus-jakarta-sans-latin-ext-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-plus-jakarta-sans.txt"
+  },
+  {
+   "family": "Plus Jakarta Sans",
+   "file": "plus-jakarta-sans/plus-jakarta-sans-latin-ext-600-normal.woff2.src",
+   "weight": "600",
+   "style": "normal",
+   "licence": "OFL-plus-jakarta-sans.txt"
+  },
+  {
+   "family": "Noto Sans Arabic",
+   "file": "noto-sans-arabic/noto-sans-arabic-latin-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-noto-sans-arabic.txt"
+  },
+  {
+   "family": "Noto Sans Arabic",
+   "file": "noto-sans-arabic/noto-sans-arabic-latin-700-normal.woff2.src",
+   "weight": "700",
+   "style": "normal",
+   "licence": "OFL-noto-sans-arabic.txt"
+  },
+  {
+   "family": "Literata",
+   "file": "literata/literata-vietnamese-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-literata.txt"
+  },
+  {
+   "family": "Literata",
+   "file": "literata/literata-vietnamese-400-italic.woff2.src",
+   "weight": "400",
+   "style": "italic",
+   "licence": "OFL-literata.txt"
+  },
+  {
+   "family": "Literata",
+   "file": "literata/literata-vietnamese-700-normal.woff2.src",
+   "weight": "700",
+   "style": "normal",
+   "licence": "OFL-literata.txt"
+  },
+  {
+   "family": "Plus Jakarta Sans",
+   "file": "plus-jakarta-sans/plus-jakarta-sans-vietnamese-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-plus-jakarta-sans.txt"
+  },
+  {
+   "family": "Plus Jakarta Sans",
+   "file": "plus-jakarta-sans/plus-jakarta-sans-vietnamese-600-normal.woff2.src",
+   "weight": "600",
+   "style": "normal",
+   "licence": "OFL-plus-jakarta-sans.txt"
   }
  ]
 }

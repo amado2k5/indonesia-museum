@@ -1,0 +1,46 @@
+{
+ "map": [
+  [
+   "Q5098",
+   "province of Indonesia",
+   "place",
+   "province"
+  ],
+  [
+   "Q3191695",
+   "regency of Indonesia",
+   "place",
+   "regency"
+  ],
+  [
+   "Q3700011",
+   "kecamatan",
+   "place",
+   "subdistrict"
+  ],
+  [
+   "Q26211545",
+   "desa",
+   "place",
+   "village"
+  ],
+  [
+   "Q965568",
+   "kelurahan",
+   "place",
+   "quarter"
+  ],
+  [
+   "Q12488913",
+   "kampung of Papua",
+   "place",
+   "village"
+  ],
+  [
+   "Q4285979",
+   "gampong of Aceh Province",
+   "place",
+   "village"
+  ]
+ ]
+}

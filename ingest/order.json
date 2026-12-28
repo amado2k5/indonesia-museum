@@ -7,6 +7,17 @@
    "stage": "base"
   },
   {
+   "name": "places",
+   "run": "places",
+   "stage": "places"
+  },
+  {
+   "name": "groups",
+   "run": "selected",
+   "stage": "places",
+   "list": "groups"
+  },
+  {
    "name": "first-records",
    "run": "selected",
    "stage": "objects",

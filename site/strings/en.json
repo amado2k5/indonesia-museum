@@ -146,7 +146,7 @@
  "ta.km.straight": "{0} km in a straight line",
  "ta.map.desc": "The places of the museum on a map, by island group.",
  "ta.map.groups": "The island groups",
- "ta.map.line": "The places of the museum, drawn group by group. Each drawing has its list beside it, and the numbers tie the two.",
+ "ta.map.line": "Each island group shows a selection of places. The numbers match the points to the list. Follow the links to browse all records.",
  "ta.map.papua": "How this land became part of Indonesia is told on its own page, with the account of each side and the documents of the United Nations.",
  "ta.map.see": "See it on the map",
  "ta.map.sources": "The coasts are drawn from Natural Earth, which is in the public domain. The position of each place comes from the source that its page names.",

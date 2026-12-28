@@ -1,0 +1,330 @@
+{
+ "v": 1,
+ "by": "ChatGPT",
+ "model": "ChatGPT",
+ "about": "The island groups and the position and Arabic name of their largest islands.",
+ "records": [
+  {
+   "id": "place/sumatra-group",
+   "kind": "region",
+   "label": "Sumatra",
+   "desc": "One of the seven island groups of this museum",
+   "geo": [
+    -0.29889,
+    101.27083
+   ],
+   "geop": "centroid",
+   "imp": 2,
+   "names": [
+    {
+     "t": "سومطرة",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/sumatra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "unit": "sumatra",
+    "s": {
+     "geo": 1,
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q3492"
+    }
+   ]
+  },
+  {
+   "id": "place/java-and-madura-group",
+   "kind": "region",
+   "label": "Java and Madura",
+   "desc": "One of the seven island groups of this museum",
+   "geo": [
+    -7.31167,
+    109.41833
+   ],
+   "geop": "centroid",
+   "imp": 2,
+   "names": [
+    {
+     "t": "جاوة",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/java-and-madura",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "unit": "java-and-madura",
+    "s": {
+     "geo": 1,
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q3757"
+    }
+   ]
+  },
+  {
+   "id": "place/kalimantan-group",
+   "kind": "region",
+   "label": "Kalimantan",
+   "desc": "One of the seven island groups of this museum",
+   "geo": [
+    -1,
+    114
+   ],
+   "geop": "centroid",
+   "imp": 2,
+   "names": [
+    {
+     "t": "بورنيو",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/kalimantan",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "unit": "kalimantan",
+    "s": {
+     "geo": 1,
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q36117"
+    }
+   ]
+  },
+  {
+   "id": "place/sulawesi-group",
+   "kind": "region",
+   "label": "Sulawesi",
+   "desc": "One of the seven island groups of this museum",
+   "geo": [
+    -2,
+    121
+   ],
+   "geop": "centroid",
+   "imp": 2,
+   "names": [
+    {
+     "t": "سولاوسي",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/sulawesi",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "unit": "sulawesi",
+    "s": {
+     "geo": 1,
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q3812"
+    }
+   ]
+  },
+  {
+   "id": "place/bali-and-nusa-tenggara-group",
+   "kind": "region",
+   "label": "Bali and Nusa Tenggara",
+   "desc": "One of the seven island groups of this museum",
+   "geo": [
+    -8.715,
+    121.49556
+   ],
+   "geop": "centroid",
+   "imp": 2,
+   "names": [
+    {
+     "t": "جزيرة فلوريس",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/bali-and-nusa-tenggara",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "unit": "bali-and-nusa-tenggara",
+    "s": {
+     "geo": 1,
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q148440"
+    }
+   ]
+  },
+  {
+   "id": "place/maluku-group",
+   "kind": "region",
+   "label": "Maluku",
+   "desc": "One of the seven island groups of this museum",
+   "geo": [
+    -3,
+    129
+   ],
+   "geop": "centroid",
+   "imp": 2,
+   "names": [
+    {
+     "t": "جزيرة سيرام",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/maluku",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "unit": "maluku",
+    "s": {
+     "geo": 1,
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q185532"
+    }
+   ]
+  },
+  {
+   "id": "place/papua-group",
+   "kind": "region",
+   "label": "Papua",
+   "desc": "One of the seven island groups of this museum",
+   "geo": [
+    -5,
+    140
+   ],
+   "geop": "centroid",
+   "imp": 2,
+   "names": [
+    {
+     "t": "غينيا الجديدة",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/papua",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "unit": "papua",
+    "s": {
+     "geo": 1,
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/indonesia-museum",
+     "loc": "schema/areas.json"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q40285"
+    }
+   ]
+  }
+ ]
+}

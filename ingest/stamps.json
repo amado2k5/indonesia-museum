@@ -4,23 +4,33 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "7ccdeb64e04f0cc9f709774efceb3714b829b79bb1cabe1ffa04c06323bdec3b",
+   "inputs": "c80b3cbc3cee1858de04c0b75334856d9458496ca627ae6871abbf244eecf4bf",
    "after": ""
   },
   {
+   "name": "places",
+   "inputs": "35150b25f5167acef0ac4b34a5eb6290917f359be009fe5726d5415a5d1f7b82",
+   "after": "5d57928e968b53b3f85bfdd0f44dd1dcdc2fe67addfa2a1e6df57520c5c3d903"
+  },
+  {
+   "name": "groups",
+   "inputs": "1284ac2a4a1f5cf245b0f26f3c2264f31354b0d80be7a95a6afd72733420cbe7",
+   "after": "fcc8cab6675072744412a944a02a0e01ddaa591fda4c4ebbc82253eeb1c0a567"
+  },
+  {
    "name": "first-records",
-   "inputs": "c515ab7fe09682f8f4961f312afe31df7e5048a0aa62e689fb6f307425cea3c4",
-   "after": "95a0920b496ee5ad20d8c998b7cdd57a9a30677ede3d3757e61a38cfccf37527"
+   "inputs": "cb0f423bd2521d1c1251cd7a8604b6570dd71760dff3dbe2f0db31e73e5e4d69",
+   "after": "0d46aabb42153dbd1cb5e1052a6f10f1846ea4e33a06711eda3ed772c440c6da"
   },
   {
    "name": "communities",
-   "inputs": "a49ae8865b41e7f16bb354b852c73cfd0b78d290e35e1b00324954d9883d71c6",
-   "after": "15afa7b34d6c8b53457548697dbd9f8f412d43e2198497379c6dc3a91306ec34"
+   "inputs": "788658943d0ad153602021610248a30c50628120feb7e1bb4751dcd9d5103e8b",
+   "after": "2b79bf4fe8559f72a46ccde62e20c83367a6756028b4a881be8f17b8a7b95dc1"
   },
   {
    "name": "saints-temples-and-first-kings",
-   "inputs": "56aeaa2c7861ce002f8f4745481f8e97d5cfb45cec5ead04b2337764757d8eb4",
-   "after": "70055d67a7b9695f78d4da89314318bc6eee83f9f885576ffdaef548adfc8b7b"
+   "inputs": "f65e932763ff53a984811db1611f6d89003cdf7c9a481e8b0404d456012f0b39",
+   "after": "fb97f54ff5b32812f2e7be7e49ceb3cbd341ed0e0531d8d825a9a925bac26cd1"
   }
  ]
 }

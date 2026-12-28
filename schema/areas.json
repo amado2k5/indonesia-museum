@@ -5,49 +5,94 @@
    "id": "area/sumatra",
    "order": 1,
    "label": "Sumatra",
-   "units": [],
+   "units": [
+    "Q1823",
+    "Q2140",
+    "Q2772",
+    "Q2175",
+    "Q2223",
+    "Q2051",
+    "Q1890",
+    "Q2271",
+    "Q1866",
+    "Q2110"
+   ],
    "note": "The westernmost island group: Sumatra and the islands off its coasts."
   },
   {
    "id": "area/java-and-madura",
    "order": 2,
    "label": "Java and Madura",
-   "units": [],
+   "units": [
+    "Q3540",
+    "Q3630",
+    "Q3724",
+    "Q3557",
+    "Q3741",
+    "Q3586"
+   ],
    "note": "Java, Madura and the small islands beside them."
   },
   {
    "id": "area/kalimantan",
    "order": 3,
    "label": "Kalimantan",
-   "units": [],
+   "units": [
+    "Q3916",
+    "Q3891",
+    "Q3906",
+    "Q3899",
+    "Q3903"
+   ],
    "note": "The Indonesian part of the island of Borneo."
   },
   {
    "id": "area/sulawesi",
    "order": 4,
    "label": "Sulawesi",
-   "units": [],
+   "units": [
+    "Q5068",
+    "Q5067",
+    "Q5065",
+    "Q5082",
+    "Q5078",
+    "Q5075"
+   ],
    "note": "Sulawesi and the islands around it."
   },
   {
    "id": "area/bali-and-nusa-tenggara",
    "order": 5,
    "label": "Bali and Nusa Tenggara",
-   "units": [],
+   "units": [
+    "Q3125978",
+    "Q5062",
+    "Q5061"
+   ],
    "note": "Bali and the chain of islands east of it, as far as Timor."
   },
   {
    "id": "area/maluku",
    "order": 6,
    "label": "Maluku",
-   "units": [],
+   "units": [
+    "Q5093",
+    "Q5094"
+   ],
    "note": "The islands between Sulawesi and New Guinea, among them Ambon, Banda, Ternate and Tidore."
   },
   {
    "id": "area/papua",
    "order": 7,
    "label": "Papua",
-   "units": [],
+   "units": [
+    "Q5095",
+    "Q5096",
+    "Q115253263",
+    "Q12486766",
+    "Q112810104",
+    "Q61439296"
+   ],
    "note": "The western half of New Guinea, today six provinces of Indonesia."
   }
  ]

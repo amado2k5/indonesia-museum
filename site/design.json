@@ -40,7 +40,13 @@
     "interface": "Plus Jakarta Sans",
     "arabic": [
       "Noto Sans Arabic"
-    ]
+    ],
+    "scripts": {
+      "java": "Noto Sans Javanese",
+      "bali": "Noto Sans Balinese",
+      "sund": "Noto Sans Sundanese",
+      "bugi": "Noto Sans Buginese"
+    }
   },
   "type": {
     "base": 18,

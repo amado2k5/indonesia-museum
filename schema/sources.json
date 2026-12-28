@@ -314,11 +314,11 @@
    "id": "source/geoboundaries",
    "kind": "dataset",
    "label": "geoBoundaries",
-   "desc": "The outlines of provinces (2017) and regencies (2020)",
-   "lic": "read-only",
+   "desc": "The ADM1 province outlines for 2017, from OpenStreetMap and Wambacher.",
+   "lic": "odbl",
    "url": "https://www.geoboundaries.org/",
    "publisher": "geoBoundaries",
-   "terms": "Provinces, 2017: ODbL 1.0 (OpenStreetMap, Wambacher). Regencies, 2020: CC BY 3.0 IGO (BPS Statistics Indonesia, WFP, OCHA ROAP)"
+   "terms": "ODbL 1.0 (OpenStreetMap, Wambacher, 2017)"
   },
   {
    "id": "source/dharma-nusantara",
