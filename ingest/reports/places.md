@@ -541,7 +541,7 @@ Written by the importer of places (contracts/places.md, section 9). A name in it
 ## What is missing
 
 - without a position: 389
-- without a name beside the label: 1695
+- without a name beside the label: 1626
 - without a unit: 645
 - in the country without an area: 102
 - relations to a place without a record: 293
@@ -1019,7 +1019,7 @@ Written by the importer of places (contracts/places.md, section 9). A name in it
 
 ## Aliases that are left out, for a person
 
-- 29407 in all; the first 200:
+- 29511 in all; the first 200:
 - Q60 "New York City": the en alias "NYC" is not like a label
 - Q60 "New York City": the en alias "NY" is not like a label
 - Q60 "New York City": the en alias "N.Y." is no plain name
@@ -1050,6 +1050,7 @@ Written by the importer of places (contracts/places.md, section 9). A name in it
 - Q60 "New York City": the su alias "Apel Gedé" is not like a label
 - Q60 "New York City": the ms alias "Bandaraya New York" is not like a label
 - Q60 "New York City": the ar alias "نيورك" is not like a label
+- Q60 "New York City": the uk alias "Новий Йорк" is not like a label
 - Q61 "Washington, D.C.": the en alias "US-DC" is not like a label
 - Q61 "Washington, D.C.": the en alias "D.C." is no plain name
 - Q61 "Washington, D.C.": the en alias "D. C." is no plain name
@@ -1068,6 +1069,10 @@ Written by the importer of places (contracts/places.md, section 9). A name in it
 - Q61 "Washington, D.C.": the id alias "Distrik Kolumbia" is not like a label
 - Q61 "Washington, D.C.": the ms alias "Washington, Daerah Columbia" is not like a label
 - Q61 "Washington, D.C.": the ace alias "Washinton DC" is not like a label
+- Q61 "Washington, D.C.": the uk alias "Вашинґтон" is not like a label
+- Q61 "Washington, D.C.": the uk alias "Вешинґтон" is not like a label
+- Q61 "Washington, D.C.": the uk alias "Вашингтон, округ Колумбія" is not like a label
+- Q61 "Washington, D.C.": the uk alias "Вешінґтон" is not like a label
 - Q65 "Los Angeles": the en alias "LA" is not like a label
 - Q65 "Los Angeles": the en alias "L.A." is no plain name
 - Q65 "Los Angeles": the en alias "Pink City" is not like a label
@@ -1082,6 +1087,8 @@ Written by the importer of places (contracts/places.md, section 9). A name in it
 - Q65 "Los Angeles": the ar alias "لوس انجيلوس" is not like a label
 - Q65 "Los Angeles": the ar alias "لوس أنجلس" is not like a label
 - Q65 "Los Angeles": the ar alias "إل آي" is not like a label
+- Q65 "Los Angeles": the uk alias "Лос-Анжелес" is not like a label
+- Q65 "Los Angeles": the uk alias "Лос-Анджелес (місто, Каліфорнія)" is not like a label
 - Q71 "Geneva": the en alias "Geneva GE" is not like a label
 - Q71 "Geneva": the en alias "Genf" is not like a label
 - Q72 "Zurich": the en alias "ZH" is not like a label
@@ -1170,6 +1177,7 @@ Written by the importer of places (contracts/places.md, section 9). A name in it
 - Q239 "Brussels": the en alias "City of Brussels" is not like a label
 - Q239 "Brussels": the nl alias "Brussel-stad" is not like a label
 - Q239 "Brussels": the nl alias "Stad Brussel" is not like a label
+- Q239 "Brussels": the uk alias "Брюсель" is not like a label
 - Q334 "Singapore": the en alias "SG" is not like a label
 - Q334 "Singapore": the en alias "SGP" is not like a label
 - Q334 "Singapore": the en alias "SIN" is not like a label
@@ -1179,6 +1187,9 @@ Written by the importer of places (contracts/places.md, section 9). A name in it
 - Q334 "Singapore": the en alias "Garden City" is not like a label
 - Q334 "Singapore": the en alias "S'pore" is not like a label
 - Q334 "Singapore": the ms alias "sg" is not like a label
+- Q334 "Singapore": the uk alias "Сингапур" is not like a label
+- Q334 "Singapore": the uk alias "Республіка Сінгапур" is not like a label
+- Q334 "Singapore": the uk alias "Республіка Сингапур" is not like a label
 - Q586 "Bonn": the en alias "Bonn, Germany" is not like a label
 - Q586 "Bonn": the en alias "Bonn, West Germany" is not like a label
 - Q586 "Bonn": the en alias "Federal City of Bonn" is not like a label
@@ -1196,6 +1207,10 @@ Written by the importer of places (contracts/places.md, section 9). A name in it
 - Q649 "Moscow": the en alias "Moskvi" is not like a label
 - Q649 "Moscow": the en alias "Moskve" is not like a label
 - Q649 "Moscow": the en alias "Moskvë" is not like a label
+- Q649 "Moscow": the uk alias "Москва (місто)" is not like a label
+- Q649 "Moscow": the uk alias "Москва, Росія" is not like a label
+- Q649 "Moscow": the uk alias "Москва, РФ" is not like a label
+- Q649 "Moscow": the uk alias "Москва (Росія)" is not like a label
 - Q690 "Delft": the nl alias "gemeente Delft" is not like a label
 - Q690 "Delft": the nl alias "Delft (gemeente)" is not like a label
 - Q690 "Delft": the nl alias "Gemeente Delft" is not like a label
@@ -1205,21 +1220,6 @@ Written by the importer of places (contracts/places.md, section 9). A name in it
 - Q727 "Amsterdam": the en alias "Amsterdam, NL" is not like a label
 - Q727 "Amsterdam": the en alias "Amsterdam, Netherlands" is not like a label
 - Q727 "Amsterdam": the en alias "A'dam" is not like a label
-- Q727 "Amsterdam": the nl alias "Mokum" is not like a label
-- Q727 "Amsterdam": the nl alias "A'dam" is not like a label
-- Q727 "Amsterdam": the nl alias "Damsko" is not like a label
-- Q727 "Amsterdam": the nl alias "Asd" is not like a label
-- Q727 "Amsterdam": the nl alias "Mokum Alef" is not like a label
-- Q727 "Amsterdam": the nl alias "AMS" is not like a label
-- Q749 "Groningen": the nl alias "Martinistad" is not like a label
-- Q749 "Groningen": the nl alias "Groot Loug" is not like a label
-- Q749 "Groningen": the nl alias "Stad Groningen" is not like a label
-- Q749 "Groningen": the nl alias "Grunn" is not like a label
-- Q749 "Groningen": the nl alias "Groningen Stad" is not like a label
-- Q749 "Groningen": the nl alias "Stad" is not like a label
-- Q749 "Groningen": the ar alias "خرونينغن" is not like a label
-- Q793 "Zwolle": the en alias "Zwolle, Overijssel" is not like a label
-- Q793 "Zwolle": the nl alias "gemeente Zwolle" is not like a label
 
 ## Dates that are left out, for a person
 

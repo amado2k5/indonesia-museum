@@ -7,7 +7,7 @@ The last column holds the numbers of “Hand back” in one line.
 |---|---|---|---|
 | N-01 | in review | wo/N-01-base-lists | 11 voyages, 7 island groups, 15 holders, 39 sources; 5 own pages saved, 1 in the harvest |
 | N-02 | in progress, ChatGPT, 28 December 2026 | | Local trial passed 42 source and 21 built checks. Seven island groups. 102 domestic places have no area yet. Independent reviews open. |
-| N-03 | open | | |
+| N-03 | taken by ChatGPT, 28 December 2026 | | 94 copies, three joins and 296 sources. Ten comparisons. The area test of N-02 is open. |
 | N-04 | open | | |
 | N-05 | open | | |
 | N-06 | open | | |

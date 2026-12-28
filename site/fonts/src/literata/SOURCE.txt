@@ -4,3 +4,6 @@ The files here are files of the package as it gives them, byte for byte, with th
 literata-latin-400-normal.woff2.src
 literata-latin-400-italic.woff2.src
 literata-latin-700-normal.woff2.src
+literata-cyrillic-400-normal.woff2.src
+literata-cyrillic-400-italic.woff2.src
+literata-cyrillic-700-normal.woff2.src
