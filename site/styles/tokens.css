@@ -50,6 +50,10 @@ html {
   --face-reading: "Literata", "Literata Fallback", "Literata Fallback 2", "Literata Fallback 3", serif;
   --face-interface: "Plus Jakarta Sans", "Plus Jakarta Sans Fallback", sans-serif;
   --face-arabic: "Noto Sans Arabic", "Noto Sans Arabic Fallback", "Noto Sans Arabic Fallback 2", sans-serif;
+  --face-java: "Noto Sans Javanese", var(--face-reading);
+  --face-bali: "Noto Sans Balinese", var(--face-reading);
+  --face-sund: "Noto Sans Sundanese", var(--face-reading);
+  --face-bugi: "Noto Sans Buginese", var(--face-reading);
   --step-small: 0.8333rem;
   --step-0: 1rem;
   --step-1: 1.1944rem;

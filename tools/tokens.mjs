@@ -26,6 +26,8 @@ export function tokensCss(design) {
   const space = [4, 8, 12, 16, 24, 32, 48, 64, 96].map((px) => `  --space-${px}: ${rem(px)};`).join('\n');
   // The stand-ins of site/styles/fallback.css, the first that the device has: `more` counts those after the first.
   const stack = (face, generic, more = 0) => [`"${face}"`, `"${face} Fallback"`, ...Array.from({ length: more }, (_, i) => `"${face} Fallback ${i + 2}"`), generic].join(', ');
+  const scripts = Object.entries(faces.scripts ?? {}).map(([script, face]) =>
+    `  --face-${script}: "${face}", var(--face-reading);`).join('\n');
   const percent = (px) => `${trim((px / 16) * 100)}%`;
   const wide = Object.entries(type.steps).sort(([a], [b]) => Number(a) - Number(b));
   const projector = type.steps['1600'];
@@ -45,6 +47,7 @@ html {
   --face-reading: ${stack(faces.reading, 'serif', 2)};
   --face-interface: ${stack(faces.interface, 'sans-serif')};
   --face-arabic: ${stack(faces.arabic[0], 'sans-serif', 1)};
+${scripts}
 ${steps}
   --interface-size: ${rem(type.interfaceSize)};
   --leading: ${type.leading};

@@ -40,7 +40,12 @@ test('the faces of the design are the faces of the font files', () => {
 
 test('every stack of faces begins with a face of the museum', () => {
   const css = read('site/styles/tokens.css');
-  for (const m of css.matchAll(/--face-[a-z]+: ([^;]+);/g)) assert.match(m[1], /^"(Literata|Plus Jakarta Sans|Noto Sans Arabic)"/);
+  const fonts = JSON.parse(read('site/fonts/fonts.json'));
+  const families = new Set((Array.isArray(fonts) ? fonts : fonts.fonts ?? fonts.files ?? []).map((row) => row.family));
+  for (const m of css.matchAll(/--face-[a-z]+: ([^;]+);/g)) {
+    const first = /^"([^"]+)"/.exec(m[1])?.[1];
+    assert.ok(families.has(first), `The first face in ${m[0]} must have a museum font file`);
+  }
   for (const file of ['base.css', 'shell.css', 'leaf.css', 'parts.css']) {
     for (const m of read(`site/styles/${file}`).matchAll(/font-family:\s*([^;]+);/g)) assert.match(m[1], /^var\(--face-/, `${file}: ${m[0]}`);
   }

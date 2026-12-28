@@ -48,8 +48,8 @@ input[type="search"] { background: var(--ground); border: 1px solid var(--rule);
 /* Where the device asks for less movement, every movement is an immediate change. */
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
-:lang(jv) { font-family: "Noto Sans Javanese", var(--face-reading); }
-:lang(ban) { font-family: "Noto Sans Balinese", var(--face-reading); }
-:lang(su) { font-family: "Noto Sans Sundanese", var(--face-reading); }
-:lang(bug), :lang(mak) { font-family: "Noto Sans Buginese", var(--face-reading); }
+:lang(jv) { font-family: var(--face-java); }
+:lang(ban) { font-family: var(--face-bali); }
+:lang(su) { font-family: var(--face-sund); }
+:lang(bug), :lang(mak) { font-family: var(--face-bugi); }
 :lang(ar-Latn) { font-family: var(--face-reading); }
