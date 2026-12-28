@@ -4,13 +4,14 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/literata-regular-latin-ae48722d5c.woff2",
-  "bytes": 13436,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C8-00C9, U+00E1-00E2, U+00E5, U+00E8-00EB, U+00ED, U+00EF, U+00F4, U+00F6, U+00F8, U+00FC, U+0131, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/literata-regular-latin-2311eaca09.woff2",
+  "bytes": 13668,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C8-00C9, U+00DC, U+00E1-00E2, U+00E5, U+00E8-00ED, U+00EF, U+00F4, U+00F6, U+00F8, U+00FC, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
+   "cyrl",
    "latn"
   ],
-  "source": "f55f163ae06fd253",
+  "source": "28bdcac3b1f25ab7",
   "licence": "text/OFL-literata.txt",
   "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },
@@ -19,13 +20,14 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/literata-italic-latin-4a9fb248f6.woff2",
-  "bytes": 13960,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C8-00C9, U+00E1-00E2, U+00E5, U+00E8-00EB, U+00ED, U+00EF, U+00F4, U+00F6, U+00F8, U+00FC, U+0131, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/literata-italic-latin-b507815686.woff2",
+  "bytes": 14184,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C8-00C9, U+00DC, U+00E1-00E2, U+00E5, U+00E8-00ED, U+00EF, U+00F4, U+00F6, U+00F8, U+00FC, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
+   "cyrl",
    "latn"
   ],
-  "source": "9ba9cb4a5815dc32",
+  "source": "92ee739a44ec810e",
   "licence": "text/OFL-literata.txt",
   "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },
@@ -34,13 +36,65 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/literata-bold-latin-2e3f5272ca.woff2",
-  "bytes": 14368,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C8-00C9, U+00E1-00E2, U+00E5, U+00E8-00EB, U+00ED, U+00EF, U+00F4, U+00F6, U+00F8, U+00FC, U+0131, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/literata-bold-latin-27afa9b01a.woff2",
+  "bytes": 14580,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C8-00C9, U+00DC, U+00E1-00E2, U+00E5, U+00E8-00ED, U+00EF, U+00F4, U+00F6, U+00F8, U+00FC, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
+   "cyrl",
    "latn"
   ],
-  "source": "983e58c1bc25e342",
+  "source": "1169dd777422abda",
+  "licence": "text/OFL-literata.txt",
+  "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
+ },
+ {
+  "family": "Literata",
+  "weight": "400",
+  "style": "normal",
+  "subset": "cyrl",
+  "file": "text/literata-regular-cyrl-6a37d2a407.woff2",
+  "bytes": 7148,
+  "range": "U+0020, U+0404, U+0406, U+0410-0417, U+0419-0428, U+042E-0448, U+044C, U+044E-044F, U+0454, U+0456-0457, U+0491",
+  "script": "cyrl",
+  "scripts": [
+   "cyrl",
+   "latn"
+  ],
+  "source": "2cae269dbbb75edf",
+  "licence": "text/OFL-literata.txt",
+  "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
+ },
+ {
+  "family": "Literata",
+  "weight": "400",
+  "style": "italic",
+  "subset": "cyrl",
+  "file": "text/literata-italic-cyrl-509d8ffaf1.woff2",
+  "bytes": 7668,
+  "range": "U+0020, U+0404, U+0406, U+0410-0417, U+0419-0428, U+042E-0448, U+044C, U+044E-044F, U+0454, U+0456-0457, U+0491",
+  "script": "cyrl",
+  "scripts": [
+   "cyrl",
+   "latn"
+  ],
+  "source": "f5d263689a92eb77",
+  "licence": "text/OFL-literata.txt",
+  "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
+ },
+ {
+  "family": "Literata",
+  "weight": "700",
+  "style": "normal",
+  "subset": "cyrl",
+  "file": "text/literata-bold-cyrl-409fcaf302.woff2",
+  "bytes": 7432,
+  "range": "U+0020, U+0404, U+0406, U+0410-0417, U+0419-0428, U+042E-0448, U+044C, U+044E-044F, U+0454, U+0456-0457, U+0491",
+  "script": "cyrl",
+  "scripts": [
+   "cyrl",
+   "latn"
+  ],
+  "source": "682f5e13ebeab4fe",
   "licence": "text/OFL-literata.txt",
   "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },
@@ -49,9 +103,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/plus-jakarta-sans-regular-latin-a89c8220e0.woff2",
-  "bytes": 7128,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C8-00C9, U+00E1-00E2, U+00E5, U+00E8-00EB, U+00ED, U+00EF, U+00F4, U+00F6, U+00F8, U+00FC, U+0131, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/plus-jakarta-sans-regular-latin-6e189b9c9b.woff2",
+  "bytes": 7252,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C8-00C9, U+00DC, U+00E1-00E2, U+00E5, U+00E8-00ED, U+00EF, U+00F4, U+00F6, U+00F8, U+00FC, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
@@ -64,9 +118,9 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/plus-jakarta-sans-600-latin-a4af0675ec.woff2",
-  "bytes": 7388,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C8-00C9, U+00E1-00E2, U+00E5, U+00E8-00EB, U+00ED, U+00EF, U+00F4, U+00F6, U+00F8, U+00FC, U+0131, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/plus-jakarta-sans-600-latin-c44e58bc62.woff2",
+  "bytes": 7444,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C8-00C9, U+00DC, U+00E1-00E2, U+00E5, U+00E8-00ED, U+00EF, U+00F4, U+00F6, U+00F8, U+00FC, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
@@ -79,9 +133,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/noto-sans-arabic-regular-arab-ccd7480a6f.woff2",
-  "bytes": 8064,
-  "range": "U+0020, U+060C, U+0622-0623, U+0625-062F, U+0631-063A, U+0640-064A, U+064E-0652, U+067E, U+06A0, U+06A4, U+200C-200E",
+  "file": "text/noto-sans-arabic-regular-arab-99f9c63354.woff2",
+  "bytes": 8388,
+  "range": "U+0020, U+060C, U+0621-063A, U+0640-064A, U+064E-0652, U+0671, U+067E, U+06A0, U+06A4, U+06A9, U+200C-200E",
   "script": "arab",
   "scripts": [
    "arab"
@@ -95,9 +149,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "arab",
-  "file": "text/noto-sans-arabic-bold-arab-df21bcd5a0.woff2",
-  "bytes": 8476,
-  "range": "U+0020, U+060C, U+0622-0623, U+0625-062F, U+0631-063A, U+0640-064A, U+064E-0652, U+067E, U+06A0, U+06A4, U+200C-200E",
+  "file": "text/noto-sans-arabic-bold-arab-a848572b05.woff2",
+  "bytes": 8772,
+  "range": "U+0020, U+060C, U+0621-063A, U+0640-064A, U+064E-0652, U+0671, U+067E, U+06A0, U+06A4, U+06A9, U+200C-200E",
   "script": "arab",
   "scripts": [
    "arab"
@@ -175,13 +229,30 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/literata-regular-latin-ext-3991506e70.woff2",
-  "bytes": 1860,
-  "range": "U+0020, U+0101, U+0115, U+012B, U+0142, U+014D, U+016F, U+1E0C-1E0D, U+1E6D",
+  "file": "text/literata-regular-latin-ext-b6ff545b11.woff2",
+  "bytes": 2468,
+  "range": "U+0020, U+0101, U+0115, U+012B, U+0130, U+0142, U+014D, U+015E-015F, U+016B, U+016F, U+1E0C-1E0D, U+1E6D",
   "scripts": [
+   "cyrl",
    "latn"
   ],
-  "source": "1ef83f14afbef97d",
+  "source": "e19130f8fc821495",
+  "licence": "text/OFL-literata.txt",
+  "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
+ },
+ {
+  "family": "Literata",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/literata-regular-latin-more-a0f554b408.woff2",
+  "bytes": 824,
+  "range": "U+01D0",
+  "scripts": [
+   "cyrl",
+   "latn"
+  ],
+  "source": "e19130f8fc821495",
   "licence": "text/OFL-literata.txt",
   "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },
@@ -190,13 +261,30 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/literata-italic-latin-ext-9e48d69619.woff2",
-  "bytes": 1992,
-  "range": "U+0020, U+0101, U+0115, U+012B, U+0142, U+014D, U+016F, U+1E0C-1E0D, U+1E6D",
+  "file": "text/literata-italic-latin-ext-6444ceed0f.woff2",
+  "bytes": 2600,
+  "range": "U+0020, U+0101, U+0115, U+012B, U+0130, U+0142, U+014D, U+015E-015F, U+016B, U+016F, U+1E0C-1E0D, U+1E6D",
   "scripts": [
+   "cyrl",
    "latn"
   ],
-  "source": "2fa44632faa9eb24",
+  "source": "ac3d594896a2b432",
+  "licence": "text/OFL-literata.txt",
+  "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
+ },
+ {
+  "family": "Literata",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin-more",
+  "file": "text/literata-italic-latin-more-19b127c841.woff2",
+  "bytes": 844,
+  "range": "U+01D0",
+  "scripts": [
+   "cyrl",
+   "latn"
+  ],
+  "source": "ac3d594896a2b432",
   "licence": "text/OFL-literata.txt",
   "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },
@@ -205,13 +293,30 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/literata-bold-latin-ext-2228d0a28a.woff2",
-  "bytes": 1860,
-  "range": "U+0020, U+0101, U+0115, U+012B, U+0142, U+014D, U+016F, U+1E0C-1E0D, U+1E6D",
+  "file": "text/literata-bold-latin-ext-1ca4616a32.woff2",
+  "bytes": 2544,
+  "range": "U+0020, U+0101, U+0115, U+012B, U+0130, U+0142, U+014D, U+015E-015F, U+016B, U+016F, U+1E0C-1E0D, U+1E6D",
   "scripts": [
+   "cyrl",
    "latn"
   ],
-  "source": "71051db8e36a946b",
+  "source": "2a8873b4e820fcda",
+  "licence": "text/OFL-literata.txt",
+  "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
+ },
+ {
+  "family": "Literata",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/literata-bold-latin-more-b37812ce9a.woff2",
+  "bytes": 820,
+  "range": "U+01D0",
+  "scripts": [
+   "cyrl",
+   "latn"
+  ],
+  "source": "2a8873b4e820fcda",
   "licence": "text/OFL-literata.txt",
   "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },
@@ -220,9 +325,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/plus-jakarta-sans-regular-latin-ext-072ea39a4c.woff2",
-  "bytes": 1496,
-  "range": "U+0020, U+0101, U+0115, U+012B, U+0142, U+014D, U+016F, U+1E0C-1E0D, U+1E6D",
+  "file": "text/plus-jakarta-sans-regular-latin-ext-b6a1207248.woff2",
+  "bytes": 1900,
+  "range": "U+0020, U+0101, U+0115, U+012B, U+0130, U+0142, U+014D, U+015E-015F, U+016B, U+016F, U+1E0C-1E0D, U+1E6D",
   "scripts": [
    "latn"
   ],
@@ -235,9 +340,9 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/plus-jakarta-sans-600-latin-ext-8ba3d2ce4d.woff2",
-  "bytes": 1512,
-  "range": "U+0020, U+0101, U+0115, U+012B, U+0142, U+014D, U+016F, U+1E0C-1E0D, U+1E6D",
+  "file": "text/plus-jakarta-sans-600-latin-ext-a8147bdffb.woff2",
+  "bytes": 1940,
+  "range": "U+0020, U+0101, U+0115, U+012B, U+0130, U+0142, U+014D, U+015E-015F, U+016B, U+016F, U+1E0C-1E0D, U+1E6D",
   "scripts": [
    "latn"
   ],
@@ -250,9 +355,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/noto-sans-arabic-regular-latin-57f59166d9.woff2",
-  "bytes": 648,
-  "range": "U+0020, U+002D",
+  "file": "text/noto-sans-arabic-regular-latin-8c5e666504.woff2",
+  "bytes": 1320,
+  "range": "U+0020, U+0028-0029, U+002D-002E, U+0030-0033, U+0036, U+0039",
   "scripts": [
    "arab"
   ],
@@ -265,9 +370,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/noto-sans-arabic-bold-latin-d125d6ce28.woff2",
-  "bytes": 656,
-  "range": "U+0020, U+002D",
+  "file": "text/noto-sans-arabic-bold-latin-652693c3de.woff2",
+  "bytes": 1328,
+  "range": "U+0020, U+0028-0029, U+002D-002E, U+0030-0033, U+0036, U+0039",
   "scripts": [
    "arab"
   ],
@@ -284,9 +389,10 @@
   "bytes": 944,
   "range": "U+0020, U+1ED3",
   "scripts": [
+   "cyrl",
    "latn"
   ],
-  "source": "29ca5985a7fd42ad",
+  "source": "d1486306eeade8bd",
   "licence": "text/OFL-literata.txt",
   "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },
@@ -299,9 +405,10 @@
   "bytes": 908,
   "range": "U+0020, U+1ED3",
   "scripts": [
+   "cyrl",
    "latn"
   ],
-  "source": "6fc4f7636974b7fc",
+  "source": "def1c36a8bbda841",
   "licence": "text/OFL-literata.txt",
   "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },
@@ -314,9 +421,10 @@
   "bytes": 916,
   "range": "U+0020, U+1ED3",
   "scripts": [
+   "cyrl",
    "latn"
   ],
-  "source": "de2d7067adc43253",
+  "source": "ca8fae64c5b6facb",
   "licence": "text/OFL-literata.txt",
   "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)"
  },

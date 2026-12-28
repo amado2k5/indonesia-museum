@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "indonesia",
- "rev": "3574a198f3294855",
+ "rev": "8d8e79bd616a197b",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,48 +11,52 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 9906,
- "nodes": 9846,
- "relationships": 9485,
+ "records": 10297,
+ "nodes": 9940,
+ "relationships": 9553,
  "used_percent": {
-  "nodes": 4.92,
-  "relationships": 2.37
+  "nodes": 4.97,
+  "relationships": 2.39
  },
  "labels": {
   "Event": 1,
-  "Group": 1,
+  "Group": 2,
   "Holder": 16,
   "Monument": 2,
   "Object": 4,
-  "Person": 5,
-  "Place": 9813,
+  "Person": 97,
+  "Place": 9814,
   "State": 2,
   "Topic": 1,
   "Work": 1
  },
  "types": {
-  "BORN_IN": 2,
+  "BORN_IN": 28,
+  "BURIED_IN": 3,
   "CAPITAL_OF": 1,
-  "CHILD_OF": 1,
-  "DIED_IN": 2,
+  "CHILD_OF": 7,
+  "DIED_IN": 20,
   "HELD_BY": 4,
   "IN_REIGN_OF": 1,
+  "LIVED_IN": 10,
   "LOCATED_IN": 9159,
   "MADE_IN": 3,
   "OCCURRED_AT": 1,
   "PART_OF": 301,
   "RELATED_TO": 1,
   "RULER_OF": 4,
+  "SIBLING_OF": 1,
   "SPOUSE_OF": 1,
-  "SUCCESSOR_OF": 1,
+  "STUDENT_OF": 3,
+  "SUCCESSOR_OF": 2,
   "UNDER_STATE": 2,
   "WRITTEN_BY": 1
  },
  "steps": [
   {
    "name": "states, rulers and what happened",
-   "records": 9,
-   "loaded": 9,
+   "records": 102,
+   "loaded": 102,
    "left_out": 0
   },
   {
@@ -69,15 +73,15 @@
   },
   {
    "name": "islands, towns and waters",
-   "records": 9813,
-   "loaded": 9813,
+   "records": 9814,
+   "loaded": 9814,
    "left_out": 0
   }
  ],
  "left_out": {
   "never": {
    "media": 3,
-   "source": 39
+   "source": 336
   },
   "no_step": 18,
   "cut": 0,

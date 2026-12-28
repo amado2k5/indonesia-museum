@@ -45,7 +45,7 @@ ${set('dark')}
 }
 html {
   --face-reading: ${stack(faces.reading, 'serif', 2)};
-  --face-interface: ${stack(faces.interface, 'sans-serif')};
+  --face-interface: ${stack(faces.interface, 'sans-serif').replace(', ', ', "' + faces.reading + '", ')};
   --face-arabic: ${stack(faces.arabic[0], 'sans-serif', 1)};
 ${scripts}
 ${steps}

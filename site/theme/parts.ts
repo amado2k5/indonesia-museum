@@ -33,7 +33,7 @@ export const pluralOf = (store: Store, cls: string): string => capital(store.sch
 export function strip(store: Store, row: Row, extra: Raw | '' = ''): Raw {
   const meta = join([row.kind ? capital(row.kind) : '', row.where, row.when, row.doubt], ' · ');
   return h`<li class="strip">${row.thumb ? thumb(store, row.r, 400) : ''}<span class="strip-text">${row.url ? h`<a class="strip-name" href="${row.url}">${row.label}</a>` : h`<span class="strip-name">${row.label}</span>`}${
-    row.names.length ? h` <span class="strip-names">${join(row.names.map((n) => name(n.text, n.lang)), ' · ')}</span>` : ''}${meta.s ? h` <span class="strip-meta">${meta}</span>` : ''}${row.desc ? h`<br><span class="strip-line">${row.desc}</span>` : ''}${extra}</span></li>`;
+    row.names.length ? h` <span class="strip-names">${join(row.names.map((n) => name(n.text, n.lang)), ' · ')}</span>` : ''}${meta.s ? h` <span class="strip-meta">· ${meta}</span>` : ''}${row.desc ? h`<br><span class="strip-line">${row.desc}</span>` : ''}${extra}</span></li>`;
 }
 /** A pile of strips, or the sentence that says that the museum holds nothing here yet. */
 export const pile = (store: Store, rows: readonly Row[]): Raw => (rows.length ? h`<ul class="pile">${rows.map((r) => strip(store, r))}</ul>` : h`<p class="none">${t('list.empty')}</p>`);
@@ -41,7 +41,7 @@ export const pileOf = (store: Store, list: readonly R[], o: RowOpts = {}): Raw =
 
 /** A strip that is a link of the museum's own and no record: a voyage with its years, a pile, a page. */
 export const plainStrip = (href: string | undefined, label: string, meta = '', line = '', extra: Raw | '' = ''): Raw =>
-  h`<li class="strip"><span class="strip-text">${href ? h`<a class="strip-name" href="${href}">${label}</a>` : h`<span class="strip-name">${label}</span>`}${meta ? h` <span class="strip-meta">${meta}</span>` : ''}${line ? h`<br><span class="strip-line">${line}</span>` : ''}${extra}</span></li>`;
+  h`<li class="strip"><span class="strip-text">${href ? h`<a class="strip-name" href="${href}">${label}</a>` : h`<span class="strip-name">${label}</span>`}${meta ? h` <span class="strip-meta">· ${meta}</span>` : ''}${line ? h`<br><span class="strip-line">${line}</span>` : ''}${extra}</span></li>`;
 
 /** The mark of the harbour or the island that the visitor is in: turmeric with an indigo edge, and always the words. */
 export const hereMark = (): Raw => h`<span class="here">${t('ta.here')}</span>`;

@@ -23,6 +23,27 @@
    "licence": "OFL-literata.txt"
   },
   {
+   "family": "Literata",
+   "file": "literata/literata-cyrillic-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-literata.txt"
+  },
+  {
+   "family": "Literata",
+   "file": "literata/literata-cyrillic-400-italic.woff2.src",
+   "weight": "400",
+   "style": "italic",
+   "licence": "OFL-literata.txt"
+  },
+  {
+   "family": "Literata",
+   "file": "literata/literata-cyrillic-700-normal.woff2.src",
+   "weight": "700",
+   "style": "normal",
+   "licence": "OFL-literata.txt"
+  },
+  {
    "family": "Plus Jakarta Sans",
    "file": "plus-jakarta-sans/plus-jakarta-sans-latin-400-normal.woff2.src",
    "weight": "400",

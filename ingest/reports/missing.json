@@ -19,10 +19,10 @@
    "no_second_source": 0
   },
   "group": {
-   "records": 1,
+   "records": 2,
    "no_date": 1,
-   "no_place": 0,
-   "no_picture": 1,
+   "no_place": 1,
+   "no_picture": 2,
    "no_licence": 0,
    "no_second_source": 0
   },
@@ -67,28 +67,28 @@
    "no_second_source": 0
   },
   "person": {
-   "records": 5,
-   "no_date": 0,
-   "no_place": 0,
-   "no_picture": 5,
+   "records": 97,
+   "no_date": 1,
+   "no_place": 46,
+   "no_picture": 97,
    "no_licence": 0,
    "no_second_source": 0
   },
   "place": {
-   "records": 9813,
-   "no_date": 9203,
+   "records": 9814,
+   "no_date": 9204,
    "no_place": 79,
-   "no_picture": 9813,
+   "no_picture": 9814,
    "no_licence": 0,
-   "no_second_source": 9483
+   "no_second_source": 9480
   },
   "source": {
-   "records": 39,
-   "no_date": 39,
-   "no_place": 39,
-   "no_picture": 39,
+   "records": 336,
+   "no_date": 336,
+   "no_place": 336,
+   "no_picture": 336,
    "no_licence": 0,
-   "no_second_source": 39
+   "no_second_source": 336
   },
   "state": {
    "records": 2,

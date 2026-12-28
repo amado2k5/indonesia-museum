@@ -53,3 +53,4 @@ input[type="search"] { background: var(--ground); border: 1px solid var(--rule);
 :lang(su) { font-family: var(--face-sund); }
 :lang(bug), :lang(mak) { font-family: var(--face-bugi); }
 :lang(ar-Latn) { font-family: var(--face-reading); }
+:lang(uk) { font-family: var(--face-reading); }

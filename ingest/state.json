@@ -2,6 +2,7 @@
  "v": 1,
  "about": "What the import remembers between two runs: the step of each shard, the records that stand under another id, and the edges and pictures that wait for a record. Written by \"museum ingest\"; never by hand.",
  "shards": {
+  "im": "im",
   "places": "places",
   "schema": "base",
   "selected-communities": "communities",
@@ -10,5 +11,761 @@
   "selected-saints-temples-and-first-kings": "saints-temples-and-first-kings"
  },
  "heirs": {},
- "open": {}
+ "open": {
+  "group/bpjph": {
+   "rel": [
+    [
+     0,
+     [
+      "located_in",
+      "wikidata:Q252",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abdul-karim-amrullah": {
+   "rel": [
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q4260016",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abdullah-gymnastiar": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q10389",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/adam-malik": {
+   "rel": [
+    [
+     0,
+     [
+      "died_in",
+      "wikidata:Q10389",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/agus-salim": {
+   "rel": [
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q4260016",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ahmad-dahlan": {
+   "rel": [
+    [
+     1,
+     [
+      "born_in",
+      "wikidata:Q7568",
+      {
+       "s": 7
+      }
+     ]
+    ]
+   ]
+  },
+  "person/bj-habibie": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q14636",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q12509098",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/datuk-ri-bandang": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q1130350",
+      {
+       "cert": "low",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/eka-tjipta-widjaja": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q12489610",
+      {
+       "cert": "medium",
+       "s": 6
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "lived_in",
+      "wikidata:Q252",
+      {
+       "cert": "medium",
+       "s": 6
+      }
+     ]
+    ]
+   ]
+  },
+  "person/felix-siauw": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q8131",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/firanda-andirja": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q11462",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/habib-syech-bin-abdul-qadir-assegaf": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q4803",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/haji-misbach": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q4803",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/hamengkubuwono-i": {
+   "rel": [
+    [
+     0,
+     [
+      "died_in",
+      "wikidata:Q7568",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/hamengkubuwono-ix": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q7568",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/hanung-bramantyo": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q7568",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/joko-widodo": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q4803",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/maaz-aslam": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q252",
+      {
+       "cert": "low",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mangkunegara-i": {
+   "rel": [
+    [
+     0,
+     [
+      "died_in",
+      "wikidata:Q4803",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mas-mansoer": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q11462",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q252",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/maulana-yusuf-banten": {
+   "rel": [
+    [
+     0,
+     [
+      "died_in",
+      "wikidata:Q734867",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ]
+   ]
+  },
+  "person/megawati-sukarnoputri": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q7568",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mochtar-riady": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q11445",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mohammad-hatta": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q7248",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/pakubuwono-i": {
+   "rel": [
+    [
+     0,
+     [
+      "child_of",
+      "wikidata:Q2270649",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "successor_of",
+      "wikidata:Q1866639",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "born_in",
+      "wikidata:Q4803",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/rahmah-el-yunusiyah": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q7256",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/retno-marsudi": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q11025",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/robert-budi-hartono": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q11025",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/salim-a-fillah": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q7568",
+      {
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sri-mulyani-indrawati": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q8156",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sultan-haji-of-banten": {
+   "rel": [
+    [
+     0,
+     [
+      "child_of",
+      "wikidata:Q2914017",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "successor_of",
+      "wikidata:Q2914017",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "born_in",
+      "wikidata:Q734867",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sultan-hamengkubuwono-viii": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q2114397",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "born_in",
+      "wikidata:Q7568",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sunan-ampel": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q216786",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "buried_in",
+      "wikidata:Q56229615",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sunan-bonang": {
+   "rel": [
+    [
+     3,
+     [
+      "born_in",
+      "wikidata:Q11462",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sunan-drajat": {
+   "rel": [
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q4201195",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sunan-muria": {
+   "rel": [
+    [
+     0,
+     [
+      "child_of",
+      "wikidata:Q4201251",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "student_of",
+      "wikidata:Q4201251",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sutan-sjahrir": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q7256",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "buried_in",
+      "wikidata:Q6043072",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "buried_in",
+      "wikidata:Q10114",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ]
+   ]
+  },
+  "person/tjokroaminoto": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q7568",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/trenggana": {
+   "rel": [
+    [
+     0,
+     [
+      "child_of",
+      "wikidata:Q940578",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/trunajaya": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q252",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/william-tanuwijaya": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q5979",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/zheng-he": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q16666",
+      {
+       "cert": "medium",
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "lived_in",
+      "wikidata:Q9903",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  }
+ }
 }
